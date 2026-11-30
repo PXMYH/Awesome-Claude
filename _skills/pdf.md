@@ -17,34 +17,34 @@ prompt_preview: '---
   license: Complete terms in LICENSE....'
 full_prompt_length: 8021
 tools_mentioned:
-- JavaScript
 - Python
+- JavaScript
 - python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/pdf/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md
-fetched_at: '2026-11-28T09:47:25.693940Z'
+fetched_at: '2026-11-30T11:03:32.680904Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T10:11:42.790939Z'
+  evaluated_at: '2026-11-30T11:28:02.638965Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014d63c0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8441130 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014d63c0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8441130 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 201683
-  forks: 23600
-  open_issues: 1580
+  stars: 202549
+  forks: 23713
+  open_issues: 1601
   last_commit: '2026-11-16'
-  fetched_at: '2026-11-28T09:47:34.660399Z'
-indexed_at: '2026-11-28T10:14:42.077820Z'
+  fetched_at: '2026-11-30T11:03:44.510400Z'
+indexed_at: '2026-11-30T11:31:02.209816Z'
 ---

@@ -23,37 +23,37 @@ prompt_preview: '---
   Spring Boot, microservices architecture, and reactive pro...'
 full_prompt_length: 7653
 tools_mentioned:
-- rest
+- Java
+- Kubernetes
 - java
 - REST
-- Java
 - JUnit
-- Kubernetes
+- rest
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/java-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/java-architect.md
-fetched_at: '2026-11-28T09:46:49.327279Z'
+fetched_at: '2026-11-30T11:02:49.785658Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T09:50:58.610037Z'
+  evaluated_at: '2026-11-30T11:07:09.135495Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c0147ca10 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8336de0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c0147ca10 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8336de0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26814
-  forks: 3048
-  open_issues: 10
+  stars: 26860
+  forks: 3052
+  open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-28T09:47:34.173998Z'
-indexed_at: '2026-11-28T10:14:41.777379Z'
+  fetched_at: '2026-11-30T11:03:43.743964Z'
+indexed_at: '2026-11-30T11:31:01.926858Z'
 ---

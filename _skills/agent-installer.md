@@ -33,35 +33,35 @@ prompt_preview: '---
   3. Search for ag...'
 full_prompt_length: 3555
 tools_mentioned:
-- php
 - python
 - typescript
+- php
 - PHP
 category: 09-meta-orchestration
 category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/agent-installer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/agent-installer.md
-fetched_at: '2026-11-28T09:47:16.515020Z'
+fetched_at: '2026-11-30T11:03:20.442896Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T10:07:06.370708Z'
+  evaluated_at: '2026-11-30T11:23:25.776554Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014dc4a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832e330 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014dc4a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832e330 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26814
-  forks: 3048
-  open_issues: 10
+  stars: 26860
+  forks: 3052
+  open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-28T09:47:34.173998Z'
-indexed_at: '2026-11-28T10:14:42.002244Z'
+  fetched_at: '2026-11-30T11:03:43.743964Z'
+indexed_at: '2026-11-30T11:31:02.149003Z'
 ---

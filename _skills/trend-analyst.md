@@ -27,26 +27,26 @@ category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/trend-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/trend-analyst.md
-fetched_at: '2026-11-28T09:47:21.460452Z'
+fetched_at: '2026-11-30T11:03:26.733477Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T10:10:05.211961Z'
+  evaluated_at: '2026-11-30T11:26:24.956754Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014df380 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86aed80 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c014df380 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86aed80 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26814
-  forks: 3048
-  open_issues: 10
+  stars: 26860
+  forks: 3052
+  open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-28T09:47:34.173998Z'
-indexed_at: '2026-11-28T10:14:42.055858Z'
+  fetched_at: '2026-11-30T11:03:43.743964Z'
+indexed_at: '2026-11-30T11:31:02.188438Z'
 ---

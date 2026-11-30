@@ -23,37 +23,37 @@ prompt_preview: '---
 full_prompt_length: 4299
 tools_mentioned:
 - Redis
-- Vue
-- WebSocket
-- TypeScript
 - React
 - websocket
 - Angular
+- TypeScript
+- WebSocket
+- Vue
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/websocket-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/websocket-engineer.md
-fetched_at: '2026-11-28T09:46:46.525552Z'
+fetched_at: '2026-11-30T11:02:46.697146Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T09:49:21.074529Z'
+  evaluated_at: '2026-11-30T11:05:31.360164Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c019d90a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832a7e0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c019d90a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832a7e0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26814
-  forks: 3048
-  open_issues: 10
+  stars: 26860
+  forks: 3052
+  open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-28T09:47:34.173998Z'
-indexed_at: '2026-11-28T10:14:41.755000Z'
+  fetched_at: '2026-11-30T11:03:43.743964Z'
+indexed_at: '2026-11-30T11:31:01.904113Z'
 ---

@@ -23,35 +23,35 @@ prompt_preview: '---
   Your primary focus is creating...'
 full_prompt_length: 6384
 tools_mentioned:
-- graphql
-- REST
 - gRPC
+- REST
+- graphql
 - Kubernetes
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/microservices-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/microservices-architect.md
-fetched_at: '2026-11-28T09:46:45.655513Z'
+fetched_at: '2026-11-30T11:02:45.768225Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-28T09:48:48.595818Z'
+  evaluated_at: '2026-11-30T11:04:58.767533Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c0159d8e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86aeed0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7e6c0159d8e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86aeed0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26814
-  forks: 3048
-  open_issues: 10
+  stars: 26860
+  forks: 3052
+  open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-28T09:47:34.173998Z'
-indexed_at: '2026-11-28T10:14:41.747709Z'
+  fetched_at: '2026-11-30T11:03:43.743964Z'
+indexed_at: '2026-11-30T11:31:01.897207Z'
 ---
