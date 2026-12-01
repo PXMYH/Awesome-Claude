@@ -25,34 +25,34 @@ prompt_preview: '---
   1. Initialize the frontend re...'
 full_prompt_length: 3073
 tools_mentioned:
+- TypeScript
 - JavaScript
 - React
-- TypeScript
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/web-artifacts-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md
-fetched_at: '2026-11-30T11:03:34.915816Z'
+fetched_at: '2026-12-01T18:37:16.209529Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:28:43.335631Z'
+  evaluated_at: '2026-12-01T19:02:20.576823Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832fe90 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed5df0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832fe90 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed5df0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 202549
-  forks: 23713
-  open_issues: 1601
+  stars: 203153
+  forks: 23779
+  open_issues: 1606
   last_commit: '2026-11-16'
-  fetched_at: '2026-11-30T11:03:44.510400Z'
-indexed_at: '2026-11-30T11:31:02.218438Z'
+  fetched_at: '2026-12-01T18:37:23.845338Z'
+indexed_at: '2026-12-01T19:04:39.735180Z'
 ---

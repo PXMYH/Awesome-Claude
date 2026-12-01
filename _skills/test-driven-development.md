@@ -43,34 +43,34 @@ prompt_preview: '---
   - Behavior...'
 full_prompt_length: 9556
 tools_mentioned:
+- pytest
 - typescript
 - jest
-- pytest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/test-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md
-fetched_at: '2026-11-30T11:03:40.670920Z'
+fetched_at: '2026-12-01T18:37:20.599489Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:30:21.078046Z'
+  evaluated_at: '2026-12-01T19:03:58.332734Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a82f1790 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1eff0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a82f1790 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1eff0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 330276
-  forks: 29430
-  open_issues: 378
+  stars: 331564
+  forks: 29572
+  open_issues: 380
   last_commit: '2026-11-03'
-  fetched_at: '2026-11-30T11:03:45.225575Z'
-indexed_at: '2026-11-30T11:31:02.239432Z'
+  fetched_at: '2026-12-01T18:37:24.502926Z'
+indexed_at: '2026-12-01T19:04:39.768934Z'
 ---

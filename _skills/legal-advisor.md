@@ -28,26 +28,26 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/legal-advisor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/legal-advisor.md
-fetched_at: '2026-11-30T11:03:17.339011Z'
+fetched_at: '2026-12-01T18:37:01.861721Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:21:56.068192Z'
+  evaluated_at: '2026-12-01T18:55:33.119189Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832da00 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dad790 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832da00 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dad790 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26860
-  forks: 3052
+  stars: 26874
+  forks: 3056
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-30T11:03:43.743964Z'
-indexed_at: '2026-11-30T11:31:02.120364Z'
+  fetched_at: '2026-12-01T18:37:23.263437Z'
+indexed_at: '2026-12-01T19:04:39.588812Z'
 ---

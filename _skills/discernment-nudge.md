@@ -12,33 +12,33 @@ prompt_preview: "---\nname: discernment-nudge\ndescription: >\n  After you give 
   \  tied to something specific in what y..."
 full_prompt_length: 10492
 tools_mentioned:
-- go
 - rest
+- go
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/discernment-nudge/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md
-fetched_at: '2026-11-30T11:03:30.024542Z'
+fetched_at: '2026-12-01T18:37:12.452511Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:27:13.787623Z'
+  evaluated_at: '2026-12-01T19:00:50.947993Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8337230 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1eed0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8337230 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1eed0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 202549
-  forks: 23713
-  open_issues: 1601
+  stars: 203153
+  forks: 23779
+  open_issues: 1606
   last_commit: '2026-11-16'
-  fetched_at: '2026-11-30T11:03:44.510400Z'
-indexed_at: '2026-11-30T11:31:02.199186Z'
+  fetched_at: '2026-12-01T18:37:23.845338Z'
+indexed_at: '2026-12-01T19:04:39.703556Z'
 ---

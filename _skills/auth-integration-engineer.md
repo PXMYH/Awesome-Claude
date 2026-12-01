@@ -28,26 +28,26 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/auth-integration-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/auth-integration-engineer.md
-fetched_at: '2026-11-30T11:02:44.156882Z'
+fetched_at: '2026-12-01T18:36:27.946948Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:04:01.757660Z'
+  evaluated_at: '2026-12-01T18:37:41.063298Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a89c6ed0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808f43d40 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a89c6ed0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808f43d40 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26860
-  forks: 3052
+  stars: 26874
+  forks: 3056
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-30T11:03:43.743964Z'
-indexed_at: '2026-11-30T11:31:01.884853Z'
+  fetched_at: '2026-12-01T18:37:23.263437Z'
+indexed_at: '2026-12-01T19:04:39.182840Z'
 ---

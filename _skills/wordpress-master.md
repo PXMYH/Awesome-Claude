@@ -24,40 +24,40 @@ prompt_preview: '---
 full_prompt_length: 7559
 tools_mentioned:
 - Javascript
+- MySQL
+- GraphQL
+- React
 - PHP
-- Redis
 - Kubernetes
 - REST
-- React
-- MySQL
-- Vue
 - Docker
-- GraphQL
+- Vue
+- Redis
 category: 08-business-product
 category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/wordpress-master.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/wordpress-master.md
-fetched_at: '2026-11-30T11:03:19.828570Z'
+fetched_at: '2026-12-01T18:37:04.395414Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:23:17.585238Z'
+  evaluated_at: '2026-12-01T18:56:54.588371Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a83379e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dafe00 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a83379e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dafe00 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26860
-  forks: 3052
+  stars: 26874
+  forks: 3056
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-30T11:03:43.743964Z'
-indexed_at: '2026-11-30T11:31:02.147208Z'
+  fetched_at: '2026-12-01T18:37:23.263437Z'
+indexed_at: '2026-12-01T19:04:39.617722Z'
 ---

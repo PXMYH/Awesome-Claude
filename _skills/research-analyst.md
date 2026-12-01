@@ -28,26 +28,26 @@ category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/research-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/research-analyst.md
-fetched_at: '2026-11-30T11:03:25.844101Z'
+fetched_at: '2026-12-01T18:37:09.439500Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:26:00.517069Z'
+  evaluated_at: '2026-12-01T18:59:37.529076Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8337680 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed6660 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a8337680 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed6660 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26860
-  forks: 3052
+  stars: 26874
+  forks: 3056
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-30T11:03:43.743964Z'
-indexed_at: '2026-11-30T11:31:02.183130Z'
+  fetched_at: '2026-12-01T18:37:23.263437Z'
+indexed_at: '2026-12-01T19:04:39.676664Z'
 ---

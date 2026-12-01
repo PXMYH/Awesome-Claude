@@ -27,10 +27,10 @@ prompt_preview: '---
   **Core principle:** Detect existing isolation first....'
 full_prompt_length: 6803
 tools_mentioned:
-- go
-- Node.js
 - Go
 - Rust
+- Node.js
+- go
 - Python
 - pytest
 category: community
@@ -38,26 +38,26 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/using-git-worktrees/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md
-fetched_at: '2026-11-30T11:03:41.063542Z'
+fetched_at: '2026-12-01T18:37:20.975331Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:30:29.229532Z'
+  evaluated_at: '2026-12-01T19:04:06.460978Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832e5a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed60c0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a832e5a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed60c0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 330276
-  forks: 29430
-  open_issues: 378
+  stars: 331564
+  forks: 29572
+  open_issues: 380
   last_commit: '2026-11-03'
-  fetched_at: '2026-11-30T11:03:45.225575Z'
-indexed_at: '2026-11-30T11:31:02.241172Z'
+  fetched_at: '2026-12-01T18:37:24.502926Z'
+indexed_at: '2026-12-01T19:04:39.771806Z'
 ---

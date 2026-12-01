@@ -25,38 +25,38 @@ prompt_preview: '---
   When i...'
 full_prompt_length: 7190
 tools_mentioned:
-- PostgreSQL
-- React
-- Node.js
 - TypeScript
 - WebSocket
-- Docker
 - GraphQL
+- React
+- Node.js
+- Docker
+- PostgreSQL
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/fullstack-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/fullstack-developer.md
-fetched_at: '2026-11-30T11:02:45.314392Z'
+fetched_at: '2026-12-01T18:36:29.091768Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-11-30T11:04:42.502467Z'
+  evaluated_at: '2026-12-01T18:38:22.074694Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86f4530 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797809564860 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79a7a86f4530 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x797809564860 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26860
-  forks: 3052
+  stars: 26874
+  forks: 3056
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-11-30T11:03:43.743964Z'
-indexed_at: '2026-11-30T11:31:01.893645Z'
+  fetched_at: '2026-12-01T18:37:23.263437Z'
+indexed_at: '2026-12-01T19:04:39.197764Z'
 ---
