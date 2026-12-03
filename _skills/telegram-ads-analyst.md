@@ -26,26 +26,26 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/telegram-ads-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/telegram-ads-analyst.md
-fetched_at: '2026-12-01T18:37:03.692370Z'
+fetched_at: '2026-12-02T23:52:19.577535Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T18:56:30.155559Z'
+  evaluated_at: '2026-12-03T00:11:42.670100Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed46b0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036708c0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed46b0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036708c0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26874
-  forks: 3056
+  stars: 26895
+  forks: 3057
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-01T18:37:23.263437Z'
-indexed_at: '2026-12-01T19:04:39.609024Z'
+  fetched_at: '2026-12-02T23:52:37.097817Z'
+indexed_at: '2026-12-03T00:19:52.760589Z'
 ---

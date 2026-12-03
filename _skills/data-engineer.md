@@ -24,33 +24,33 @@ prompt_preview: '---
 full_prompt_length: 6548
 tools_mentioned:
 - AWS
-- Azure
 - Kubernetes
+- Azure
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/data-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/data-engineer.md
-fetched_at: '2026-12-01T18:36:48.046555Z'
+fetched_at: '2026-12-02T23:52:07.143196Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T18:48:26.684782Z'
+  evaluated_at: '2026-12-03T00:03:41.190130Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1c0e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d960361ba40 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808d1c0e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d960361ba40 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26874
-  forks: 3056
+  stars: 26895
+  forks: 3057
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-01T18:37:23.263437Z'
-indexed_at: '2026-12-01T19:04:39.423021Z'
+  fetched_at: '2026-12-02T23:52:37.097817Z'
+indexed_at: '2026-12-03T00:19:52.564564Z'
 ---

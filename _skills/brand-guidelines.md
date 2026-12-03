@@ -35,26 +35,26 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/brand-guidelines/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md
-fetched_at: '2026-12-01T18:37:11.370355Z'
+fetched_at: '2026-12-02T23:52:26.145583Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T19:00:26.502837Z'
+  evaluated_at: '2026-12-03T00:15:38.880070Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed7bf0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036704d0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed7bf0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036704d0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 203153
-  forks: 23779
-  open_issues: 1606
-  last_commit: '2026-11-16'
-  fetched_at: '2026-12-01T18:37:23.845338Z'
-indexed_at: '2026-12-01T19:04:39.694387Z'
+  stars: 203642
+  forks: 23843
+  open_issues: 1592
+  last_commit: '2026-12-01'
+  fetched_at: '2026-12-02T23:52:37.775477Z'
+indexed_at: '2026-12-03T00:19:52.864651Z'
 ---

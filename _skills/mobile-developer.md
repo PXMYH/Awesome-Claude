@@ -23,11 +23,11 @@ prompt_preview: '---
   deep expertise i...'
 full_prompt_length: 11067
 tools_mentioned:
-- TypeScript
-- GraphQL
 - React
-- SQLite
 - Jest
+- GraphQL
+- TypeScript
+- SQLite
 - rest
 - REST
 category: core-development
@@ -35,26 +35,26 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/mobile-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/mobile-developer.md
-fetched_at: '2026-12-01T18:36:29.751445Z'
+fetched_at: '2026-12-02T23:51:52.625602Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T18:38:46.574691Z'
+  evaluated_at: '2026-12-02T23:54:00.089508Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79780919e720 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671580 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x79780919e720 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671580 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26874
-  forks: 3056
+  stars: 26895
+  forks: 3057
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-01T18:37:23.263437Z'
-indexed_at: '2026-12-01T19:04:39.206647Z'
+  fetched_at: '2026-12-02T23:52:37.097817Z'
+indexed_at: '2026-12-03T00:19:52.331956Z'
 ---

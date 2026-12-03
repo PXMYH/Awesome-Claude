@@ -26,33 +26,33 @@ prompt_preview: '---
 full_prompt_length: 3073
 tools_mentioned:
 - TypeScript
-- JavaScript
 - React
+- JavaScript
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/web-artifacts-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md
-fetched_at: '2026-12-01T18:37:16.209529Z'
+fetched_at: '2026-12-02T23:52:30.707912Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T19:02:20.576823Z'
+  evaluated_at: '2026-12-03T00:17:32.981301Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed5df0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603673b00 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed5df0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603673b00 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 203153
-  forks: 23779
-  open_issues: 1606
-  last_commit: '2026-11-16'
-  fetched_at: '2026-12-01T18:37:23.845338Z'
-indexed_at: '2026-12-01T19:04:39.735180Z'
+  stars: 203642
+  forks: 23843
+  open_issues: 1592
+  last_commit: '2026-12-01'
+  fetched_at: '2026-12-02T23:52:37.775477Z'
+indexed_at: '2026-12-03T00:19:52.910046Z'
 ---

@@ -33,33 +33,33 @@ prompt_preview: '---
   Run the project''s full test suite (`npm test` / `cargo test` / `p...'
 full_prompt_length: 7729
 tools_mentioned:
-- pytest
 - go
+- pytest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-01T18:37:18.860244Z'
+fetched_at: '2026-12-02T23:52:33.118657Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T19:03:17.592100Z'
+  evaluated_at: '2026-12-03T00:18:30.269394Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed3f80 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670d70 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed3f80 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670d70 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 331564
-  forks: 29572
-  open_issues: 380
+  stars: 331411
+  forks: 29657
+  open_issues: 384
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-01T18:37:24.502926Z'
-indexed_at: '2026-12-01T19:04:39.754836Z'
+  fetched_at: '2026-12-02T23:52:38.335665Z'
+indexed_at: '2026-12-03T00:19:52.932264Z'
 ---

@@ -39,26 +39,26 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/verification-before-completion/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md
-fetched_at: '2026-12-01T18:37:21.608502Z'
+fetched_at: '2026-12-02T23:52:35.696284Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T19:04:22.757234Z'
+  evaluated_at: '2026-12-03T00:19:35.874002Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dac410 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670800 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dac410 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670800 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 331564
-  forks: 29572
-  open_issues: 380
+  stars: 331411
+  forks: 29657
+  open_issues: 384
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-01T18:37:24.502926Z'
-indexed_at: '2026-12-01T19:04:39.781931Z'
+  fetched_at: '2026-12-02T23:52:38.335665Z'
+indexed_at: '2026-12-03T00:19:52.957518Z'
 ---

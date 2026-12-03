@@ -22,33 +22,33 @@ prompt_preview: '---
   user research, feature prioritization, and go-to-market execution...'
 full_prompt_length: 6541
 tools_mentioned:
-- Go
 - go
+- Go
 category: 08-business-product
 category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/product-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/product-manager.md
-fetched_at: '2026-12-01T18:37:02.409160Z'
+fetched_at: '2026-12-02T23:52:18.651445Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T18:55:49.398127Z'
+  evaluated_at: '2026-12-03T00:11:01.867754Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dae300 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96038a3f50 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808dae300 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96038a3f50 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26874
-  forks: 3056
+  stars: 26895
+  forks: 3057
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-01T18:37:23.263437Z'
-indexed_at: '2026-12-01T19:04:39.594649Z'
+  fetched_at: '2026-12-02T23:52:37.097817Z'
+indexed_at: '2026-12-03T00:19:52.742534Z'
 ---

@@ -28,26 +28,26 @@ category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/data-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/data-analyst.md
-fetched_at: '2026-12-01T18:36:47.825077Z'
+fetched_at: '2026-12-02T23:52:06.960999Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-01T18:48:18.521538Z'
+  evaluated_at: '2026-12-03T00:03:33.061341Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed7080 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672510 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x797808ed7080 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672510 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26874
-  forks: 3056
+  stars: 26895
+  forks: 3057
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-01T18:37:23.263437Z'
-indexed_at: '2026-12-01T19:04:39.420167Z'
+  fetched_at: '2026-12-02T23:52:37.097817Z'
+indexed_at: '2026-12-03T00:19:52.561405Z'
 ---
