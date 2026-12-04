@@ -22,34 +22,34 @@ prompt_preview: '---
   update strategies, and optimization with emphasis on maint...'
 full_prompt_length: 6870
 tools_mentioned:
-- Go
 - PHP
 - Python
+- Go
 category: 06-developer-experience
 category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/dependency-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/dependency-manager.md
-fetched_at: '2026-12-02T23:52:09.825442Z'
+fetched_at: '2026-12-04T02:51:25.883673Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:05:27.016760Z'
+  evaluated_at: '2026-12-04T03:05:04.191642Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672b10 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609f080 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672b10 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609f080 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26895
-  forks: 3057
+  stars: 26907
+  forks: 3062
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-02T23:52:37.097817Z'
-indexed_at: '2026-12-03T00:19:52.606813Z'
+  fetched_at: '2026-12-04T02:52:10.699159Z'
+indexed_at: '2026-12-04T03:19:34.833096Z'
 ---

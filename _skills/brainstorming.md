@@ -26,34 +26,34 @@ prompt_preview: '---
   anything gets built....'
 full_prompt_length: 15190
 tools_mentioned:
-- go
-- react
 - rest
+- react
+- go
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/brainstorming/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-fetched_at: '2026-12-02T23:52:31.816673Z'
+fetched_at: '2026-12-04T02:52:00.691981Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:17:57.401390Z'
+  evaluated_at: '2026-12-04T03:17:39.494984Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671430 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76000230 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671430 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76000230 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 331411
-  forks: 29657
-  open_issues: 384
+  stars: 332315
+  forks: 29738
+  open_issues: 389
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-02T23:52:38.335665Z'
-indexed_at: '2026-12-03T00:19:52.919720Z'
+  fetched_at: '2026-12-04T02:52:12.536474Z'
+indexed_at: '2026-12-04T03:19:35.104302Z'
 ---

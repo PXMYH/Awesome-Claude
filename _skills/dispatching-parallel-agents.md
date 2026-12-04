@@ -30,26 +30,26 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/dispatching-parallel-agents/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md
-fetched_at: '2026-12-02T23:52:32.492082Z'
+fetched_at: '2026-12-04T02:52:01.890736Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:18:14.005599Z'
+  evaluated_at: '2026-12-04T03:17:55.909650Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036705c0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609e810 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036705c0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609e810 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 331411
-  forks: 29657
-  open_issues: 384
+  stars: 332315
+  forks: 29738
+  open_issues: 389
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-02T23:52:38.335665Z'
-indexed_at: '2026-12-03T00:19:52.925998Z'
+  fetched_at: '2026-12-04T02:52:12.536474Z'
+indexed_at: '2026-12-04T03:19:35.109714Z'
 ---

@@ -33,26 +33,26 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/powershell-7-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/powershell-7-expert.md
-fetched_at: '2026-12-02T23:51:57.243235Z'
+fetched_at: '2026-12-04T02:51:06.145362Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-02T23:57:08.927014Z'
+  evaluated_at: '2026-12-04T02:56:43.325101Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036725a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76594e30 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96036725a0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76594e30 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26895
-  forks: 3057
+  stars: 26907
+  forks: 3062
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-02T23:52:37.097817Z'
-indexed_at: '2026-12-03T00:19:52.407452Z'
+  fetched_at: '2026-12-04T02:52:10.699159Z'
+indexed_at: '2026-12-04T03:19:34.662039Z'
 ---

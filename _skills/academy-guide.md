@@ -12,33 +12,33 @@ prompt_preview: "---\nname: academy-guide\ndescription: >\n  Stop and check this
   \ connectors, MCP; requests about\n  rolling Clau..."
 full_prompt_length: 7715
 tools_mentioned:
-- go
 - rest
+- go
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/academy-guide/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md
-fetched_at: '2026-12-02T23:52:25.438572Z'
+fetched_at: '2026-12-04T02:51:49.328051Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:15:22.528614Z'
+  evaluated_at: '2026-12-04T03:15:03.394441Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96034bc080 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b6a50 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96034bc080 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b6a50 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 203642
-  forks: 23843
-  open_issues: 1592
+  stars: 204083
+  forks: 23888
+  open_issues: 1599
   last_commit: '2026-12-01'
-  fetched_at: '2026-12-02T23:52:37.775477Z'
-indexed_at: '2026-12-03T00:19:52.856946Z'
+  fetched_at: '2026-12-04T02:52:11.584442Z'
+indexed_at: '2026-12-04T03:19:35.050187Z'
 ---

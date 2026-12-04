@@ -27,33 +27,33 @@ prompt_preview: '---
   - `scripts/with_server.py` - Manages server lifecycle (supports multiple servers)...'
 full_prompt_length: 3861
 tools_mentioned:
-- python
 - Python
+- python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/webapp-testing/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md
-fetched_at: '2026-12-02T23:52:31.031132Z'
+fetched_at: '2026-12-04T02:51:59.274462Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:17:41.121709Z'
+  evaluated_at: '2026-12-04T03:17:22.773031Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672960 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609ed20 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603672960 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609ed20 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 203642
-  forks: 23843
-  open_issues: 1592
+  stars: 204083
+  forks: 23888
+  open_issues: 1599
   last_commit: '2026-12-01'
-  fetched_at: '2026-12-02T23:52:37.775477Z'
-indexed_at: '2026-12-03T00:19:52.913238Z'
+  fetched_at: '2026-12-04T02:52:11.584442Z'
+indexed_at: '2026-12-04T03:19:35.098602Z'
 ---

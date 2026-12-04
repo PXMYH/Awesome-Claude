@@ -28,26 +28,26 @@ category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/embedded-systems.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/embedded-systems.md
-fetched_at: '2026-12-02T23:52:13.534667Z'
+fetched_at: '2026-12-04T02:51:30.960284Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:07:45.884976Z'
+  evaluated_at: '2026-12-04T03:07:24.131708Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d960366fda0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76516930 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d960366fda0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76516930 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26895
-  forks: 3057
+  stars: 26907
+  forks: 3062
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-02T23:52:37.097817Z'
-indexed_at: '2026-12-03T00:19:52.665820Z'
+  fetched_at: '2026-12-04T02:52:10.699159Z'
+indexed_at: '2026-12-04T03:19:34.881291Z'
 ---

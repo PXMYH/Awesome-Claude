@@ -28,26 +28,26 @@ category_display: Quality & Security
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/04-quality-security/accessibility-tester.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/accessibility-tester.md
-fetched_at: '2026-12-02T23:52:02.872576Z'
+fetched_at: '2026-12-04T02:51:14.787552Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:00:49.943790Z'
+  evaluated_at: '2026-12-04T03:00:24.517717Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96034bfd70 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76003500 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d96034bfd70 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76003500 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26895
-  forks: 3057
+  stars: 26907
+  forks: 3062
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-02T23:52:37.097817Z'
-indexed_at: '2026-12-03T00:19:52.496743Z'
+  fetched_at: '2026-12-04T02:52:10.699159Z'
+indexed_at: '2026-12-04T03:19:34.738506Z'
 ---

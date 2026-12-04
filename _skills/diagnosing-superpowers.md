@@ -30,26 +30,26 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/diagnosing-superpowers/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md
-fetched_at: '2026-12-02T23:52:32.152849Z'
+fetched_at: '2026-12-04T02:52:01.201046Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-03T00:18:05.741150Z'
+  evaluated_at: '2026-12-04T03:17:47.675037Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670d70 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b7290 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603670d70 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b7290 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 331411
-  forks: 29657
-  open_issues: 384
+  stars: 332315
+  forks: 29738
+  open_issues: 389
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-02T23:52:38.335665Z'
-indexed_at: '2026-12-03T00:19:52.922861Z'
+  fetched_at: '2026-12-04T02:52:12.536474Z'
+indexed_at: '2026-12-04T03:19:35.107058Z'
 ---

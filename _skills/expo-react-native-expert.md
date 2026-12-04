@@ -24,36 +24,36 @@ prompt_preview: '---
 full_prompt_length: 9735
 tools_mentioned:
 - typescript
-- React
-- Jest
-- JavaScript
-- TypeScript
 - react
+- JavaScript
+- React
+- TypeScript
+- Jest
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/expo-react-native-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/expo-react-native-expert.md
-fetched_at: '2026-12-02T23:51:54.942160Z'
+fetched_at: '2026-12-04T02:51:01.692718Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-02T23:55:31.148996Z'
+  evaluated_at: '2026-12-04T02:55:05.081816Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671a60 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b77a0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7d9603671a60 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b77a0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26895
-  forks: 3057
+  stars: 26907
+  forks: 3062
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-02T23:52:37.097817Z'
-indexed_at: '2026-12-03T00:19:52.368353Z'
+  fetched_at: '2026-12-04T02:52:10.699159Z'
+indexed_at: '2026-12-04T03:19:34.627899Z'
 ---
