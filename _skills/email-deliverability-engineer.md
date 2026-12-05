@@ -28,26 +28,26 @@ category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/email-deliverability-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/email-deliverability-engineer.md
-fetched_at: '2026-12-04T02:51:30.722285Z'
+fetched_at: '2026-12-05T10:11:21.590106Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:07:15.627653Z'
+  evaluated_at: '2026-12-05T10:26:40.540293Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609f350 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bce00 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7609f350 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bce00 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.878503Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.744917Z'
 ---

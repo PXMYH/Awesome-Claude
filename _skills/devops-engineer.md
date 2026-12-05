@@ -23,37 +23,37 @@ prompt_preview: '---
   delive...'
 full_prompt_length: 6948
 tools_mentioned:
-- AWS
 - kubernetes
 - Kubernetes
-- Docker
+- AWS
 - GCP
 - Azure
+- Docker
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/devops-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/devops-engineer.md
-fetched_at: '2026-12-04T02:51:10.887549Z'
+fetched_at: '2026-12-05T10:11:07.917739Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T02:58:46.141081Z'
+  evaluated_at: '2026-12-05T10:18:17.498746Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca762baba0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5e80 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca762baba0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5e80 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.704905Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.623766Z'
 ---

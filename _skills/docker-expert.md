@@ -31,26 +31,26 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/docker-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/docker-expert.md
-fetched_at: '2026-12-04T02:51:11.416621Z'
+fetched_at: '2026-12-05T10:11:08.289844Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T02:59:02.563836Z'
+  evaluated_at: '2026-12-05T10:18:33.686184Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7615ea20 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74546db0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7615ea20 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74546db0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.710562Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.627314Z'
 ---

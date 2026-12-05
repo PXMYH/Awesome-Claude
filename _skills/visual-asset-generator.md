@@ -27,26 +27,26 @@ category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/visual-asset-generator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/visual-asset-generator.md
-fetched_at: '2026-12-04T02:51:29.275514Z'
+fetched_at: '2026-12-05T10:11:20.751966Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:06:50.990290Z'
+  evaluated_at: '2026-12-05T10:26:16.234281Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b3e30 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f7447e1e0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b3e30 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f7447e1e0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.870127Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.739380Z'
 ---

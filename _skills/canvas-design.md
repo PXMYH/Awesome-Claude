@@ -27,26 +27,26 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/canvas-design/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md
-fetched_at: '2026-12-04T02:51:51.006983Z'
+fetched_at: '2026-12-05T10:11:35.622495Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:15:27.962351Z'
+  evaluated_at: '2026-12-05T10:34:47.106138Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7628cce0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74546f60 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca7628cce0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74546f60 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 204083
-  forks: 23888
-  open_issues: 1599
-  last_commit: '2026-12-01'
-  fetched_at: '2026-12-04T02:52:11.584442Z'
-indexed_at: '2026-12-04T03:19:35.058776Z'
+  stars: 204536
+  forks: 23967
+  open_issues: 1603
+  last_commit: '2026-12-04'
+  fetched_at: '2026-12-05T10:11:47.507012Z'
+indexed_at: '2026-12-05T10:38:50.853373Z'
 ---

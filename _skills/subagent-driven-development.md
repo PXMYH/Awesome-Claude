@@ -25,33 +25,33 @@ prompt_preview: '---
   By precisely crafting their instructions and context, you ensure they sta...'
 full_prompt_length: 19625
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/subagent-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md
-fetched_at: '2026-12-04T02:52:05.027709Z'
+fetched_at: '2026-12-05T10:11:43.975820Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:18:36.921273Z'
+  evaluated_at: '2026-12-05T10:37:53.667338Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76002d80 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5640 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76002d80 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5640 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 332315
-  forks: 29738
+  stars: 333030
+  forks: 29846
   open_issues: 389
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-04T02:52:12.536474Z'
-indexed_at: '2026-12-04T03:19:35.124188Z'
+  fetched_at: '2026-12-05T10:11:48.112910Z'
+indexed_at: '2026-12-05T10:38:50.901230Z'
 ---

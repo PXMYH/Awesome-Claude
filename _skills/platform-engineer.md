@@ -30,26 +30,26 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/platform-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/platform-engineer.md
-fetched_at: '2026-12-04T02:51:12.774556Z'
+fetched_at: '2026-12-05T10:11:09.230558Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T02:59:35.340676Z'
+  evaluated_at: '2026-12-05T10:19:06.108132Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca767a6bd0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f7447e0c0 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca767a6bd0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f7447e0c0 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.721743Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.634412Z'
 ---

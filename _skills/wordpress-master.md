@@ -23,41 +23,41 @@ prompt_preview: '---
   You are a senior WordPre...'
 full_prompt_length: 7559
 tools_mentioned:
-- GraphQL
-- Redis
-- PHP
+- MySQL
 - Kubernetes
-- Docker
-- Vue
 - React
 - REST
-- MySQL
+- Docker
+- GraphQL
+- PHP
+- Vue
+- Redis
 - Javascript
 category: 08-business-product
 category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/wordpress-master.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/wordpress-master.md
-fetched_at: '2026-12-04T02:51:40.822187Z'
+fetched_at: '2026-12-05T10:11:28.505818Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:11:46.607726Z'
+  evaluated_at: '2026-12-05T10:31:08.018447Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76003200 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744dc320 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca76003200 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744dc320 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 26907
-  forks: 3062
+  stars: 26943
+  forks: 3067
   open_issues: 11
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-04T02:52:10.699159Z'
-indexed_at: '2026-12-04T03:19:34.980678Z'
+  fetched_at: '2026-12-05T10:11:46.893057Z'
+indexed_at: '2026-12-05T10:38:50.804663Z'
 ---

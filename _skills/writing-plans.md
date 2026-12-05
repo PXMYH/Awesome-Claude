@@ -26,34 +26,34 @@ prompt_preview: '---
   files, which...'
 full_prompt_length: 10317
 tools_mentioned:
-- pytest
-- python
 - go
+- python
+- pytest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/writing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md
-fetched_at: '2026-12-04T02:52:08.935542Z'
+fetched_at: '2026-12-05T10:11:45.793795Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-04T03:19:26.239187Z'
+  evaluated_at: '2026-12-05T10:38:42.265824Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b64e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bca70 state=finished
       raised HTTPError>]'
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x77ca761b64e0 state=finished
+    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bca70 state=finished
       raised HTTPError>]'
   overall_rating: 3.0
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 332315
-  forks: 29738
+  stars: 333030
+  forks: 29846
   open_issues: 389
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-04T02:52:12.536474Z'
-indexed_at: '2026-12-04T03:19:35.140307Z'
+  fetched_at: '2026-12-05T10:11:48.112910Z'
+indexed_at: '2026-12-05T10:38:50.912199Z'
 ---
