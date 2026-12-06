@@ -23,31 +23,28 @@ prompt_preview: '---
   Your job is to keep that shared contex...'
 full_prompt_length: 5279
 tools_mentioned: []
-category: 09-meta-orchestration
-category_display: 09 Meta Orchestration
+category: meta-orchestration
+category_display: Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/context-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/context-manager.md
-fetched_at: '2026-12-05T10:11:29.642184Z'
+fetched_at: '2026-12-06T23:27:52.588245+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:31:40.568114Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.647126Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bc5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bc5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 26943
-  forks: 3067
-  open_issues: 11
+  stars: 26980
+  forks: 3074
+  open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-05T10:11:46.893057Z'
-indexed_at: '2026-12-05T10:38:50.811874Z'
+  fetched_at: '2026-12-06T23:37:24.773674Z'
+indexed_at: '2026-12-06T23:38:09.647138Z'
 ---

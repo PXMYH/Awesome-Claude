@@ -18,26 +18,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/brahma-bhaga/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/brahma-bhaga/SKILL.md
-fetched_at: '2026-10-25T07:19:15.199025+00:00'
+fetched_at: '2026-12-06T23:34:30.073729+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:31:13.414226Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.040834Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fda0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fda0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.648966Z'
-indexed_at: '2026-10-25T12:12:07.648971Z'
+  fetched_at: '2026-12-06T23:38:16.040841Z'
+indexed_at: '2026-12-06T23:38:16.040847Z'
 ---

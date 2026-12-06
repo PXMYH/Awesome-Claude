@@ -10,8 +10,6 @@ prompt_preview: '---
   as-is on web. Migrate web code to native incrementally. For the end-to-end migration
   of a whole web app, use the expo-web-to-native skill.
 
-  version: 1.0.0
-
   license: MIT
 
   ---
@@ -22,37 +20,34 @@ prompt_preview: '---
 
   DOM components allow web code to run verbatim in a webview on native platforms while
   rendering as-is on web. This enables using web-only libraries like `recharts`, `react-syntax-highlighter`,
-  or any R...'
-full_prompt_length: 10348
+  or any React web librar...'
+full_prompt_length: 10491
 tools_mentioned:
-- JavaScript
-- React
 - javascript
 - react
+- React
+- JavaScript
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-dom/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-dom/SKILL.md
-fetched_at: '2026-10-25T07:17:46.184951+00:00'
+fetched_at: '2026-12-06T23:30:05.055207+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:27:27.133186Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.678690Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5190 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5190 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.517563Z'
-indexed_at: '2026-10-25T12:12:06.517568Z'
+  fetched_at: '2026-12-06T23:38:11.678697Z'
+indexed_at: '2026-12-06T23:38:11.678702Z'

@@ -15,32 +15,29 @@ prompt_preview: '---
   model on taxonomic abundance profiles, and converting MetaPhlAn, Kraken...'
 full_prompt_length: 16623
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/waypoint-bio/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/waypoint-bio/SKILL.md
-fetched_at: '2026-10-25T07:16:05.052423+00:00'
+fetched_at: '2026-12-06T23:26:26.381633+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:01:03.108328Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.587996Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7dec30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7dec30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.997898Z'
-indexed_at: '2026-10-25T12:12:04.997904Z'
+  fetched_at: '2026-12-06T23:38:08.588002Z'
+indexed_at: '2026-12-06T23:38:08.588008Z'

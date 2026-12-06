@@ -19,26 +19,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/analyze-generative-diffusion-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/analyze-generative-diffusion-model/SKILL.md
-fetched_at: '2026-10-25T07:19:11.849428+00:00'
+fetched_at: '2026-12-06T23:34:25.872783+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:27:34.067064Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.951904Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7ef0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7ef0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.582858Z'
-indexed_at: '2026-10-25T12:12:07.582863Z'
+  fetched_at: '2026-12-06T23:38:15.951910Z'
+indexed_at: '2026-12-06T23:38:15.951916Z'
 ---

@@ -4,45 +4,39 @@ slug: attribution
 name: Attribution
 description: '- **analytics** — event tracking, tracking plans, UTMs, GA4/GTM setup.
   Do this *before* attribution.'
-prompt_preview: '---
-
-  name: attribution
-
-  description: When the user wants to figure out which marketing actually drives conversions
-  and revenue, choose or interpret an attribution model, or reconcile conflicting
-  numbers across tools. Also use when the user mentions "attribution," "attribution
-  model," "first-touch vs last-touch," "multi-touch," "which channel drives revenue,"
-  "what''s my real CAC," "my dashboards disagree," "Google/Meta says X but GA says
-  Y," "media mix model," "MMM," "incrementality," "geo lift," "...'
-full_prompt_length: 23284
+prompt_preview: "---\nname: attribution\ndescription: \"When the user wants to work\
+  \ out which marketing drives revenue, or asks whether a channel is really working,\
+  \ which numbers to trust, or how to credit podcasts and dark social: attribution\
+  \ models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported\
+  \ attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking.\
+  \ For CRM revenue, see revops. For AI search blind spots, see ai-seo.\"\nmetadata:\n\
+  \  version: 1..."
+full_prompt_length: 22960
 tools_mentioned:
-- react
 - go
+- react
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/attribution/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md
-fetched_at: '2026-10-25T07:17:22.213148+00:00'
+fetched_at: '2026-12-06T23:29:26.063955+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:03:03.020085Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.997555Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057b30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057b30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.099320Z'
-indexed_at: '2026-10-25T12:12:06.099325Z'
+  fetched_at: '2026-12-06T23:38:10.997561Z'
+indexed_at: '2026-12-06T23:38:10.997567Z'
 ---

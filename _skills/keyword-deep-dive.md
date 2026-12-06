@@ -24,33 +24,30 @@ prompt_preview: '---
 
 
   ## I...'
-full_prompt_length: 6607
+full_prompt_length: 7102
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/keyword-deep-dive/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/keyword-deep-dive/SKILL.md
-fetched_at: '2026-10-25T07:18:27.523038+00:00'
+fetched_at: '2026-12-06T23:31:00.451576+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:04:32.876310Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.613446Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.179431Z'
-indexed_at: '2026-10-25T12:12:07.179436Z'
+  fetched_at: '2026-12-06T23:38:12.613452Z'
+indexed_at: '2026-12-06T23:38:12.613458Z'
 ---

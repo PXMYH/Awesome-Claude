@@ -12,10 +12,10 @@ prompt_preview: "---\nname: dev-to-hashnode\ndescription: When the user wants to
   \ strategy, platform-specific..."
 full_prompt_length: 10863
 tools_mentioned:
-- aws
-- Python
-- python
 - javascript
+- aws
+- python
+- Python
 - React
 - react
 category: community
@@ -23,26 +23,23 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/dev-to-hashnode/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/dev-to-hashnode/SKILL.md
-fetched_at: '2026-10-25T07:18:43.121115+00:00'
+fetched_at: '2026-12-06T23:31:09.700259+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:11:34.285074Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.693629Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5130 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5130 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.305927Z'
-indexed_at: '2026-10-25T12:12:07.305936Z'
+  fetched_at: '2026-12-06T23:38:12.693635Z'
+indexed_at: '2026-12-06T23:38:12.693640Z'
 ---

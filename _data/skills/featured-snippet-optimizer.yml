@@ -21,35 +21,32 @@ prompt_preview: '---
   Featured snippets get 42.9% CTR versus 39.8% for organic #1 without a snippet ([First
   Page Sage 2026 CTR study](https://firstpagesage.com/reports/google-click-through-rates-ctrs-by-ranking-position/)).
   If...'
-full_prompt_length: 8092
+full_prompt_length: 8219
 tools_mentioned:
-- vue
 - rest
 - react
+- vue
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/featured-snippet-optimizer/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/featured-snippet-optimizer/SKILL.md
-fetched_at: '2026-10-25T07:18:27.225460+00:00'
+fetched_at: '2026-12-06T23:31:00.130527+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:04:16.706082Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.607200Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d6d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d6d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.174489Z'
-indexed_at: '2026-10-25T12:12:07.174494Z'
+  fetched_at: '2026-12-06T23:38:12.607206Z'
+indexed_at: '2026-12-06T23:38:12.607212Z'

@@ -14,41 +14,36 @@ prompt_preview: '---
   groups, creatives, conversions, lead quality, budgets, bids, or approved LinkedIn
   campaign changes.
 
-  argument-hint: "<B2B goal, audience, account, or date range>"
-
   ---
 
 
   # Canonical NotFair workflow
 
 
-  Read [`../../paid-a...'
-full_prompt_length: 1094
+  Read [`../../paid-ads/paid-ads-linkedin/WORKFLOW.md`](../../paid-ads/paid-ads-lin...'
+full_prompt_length: 1032
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/paid-ads-linkedin/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/paid-ads-linkedin/SKILL.md
-fetched_at: '2026-10-25T07:18:56.291507+00:00'
+fetched_at: '2026-12-06T23:34:07.478317+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:20:55.334123Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.809725Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6360 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6360 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.468686Z'
-indexed_at: '2026-10-25T12:12:07.468691Z'
+  fetched_at: '2026-12-06T23:38:15.809732Z'
+indexed_at: '2026-12-06T23:38:15.809737Z'

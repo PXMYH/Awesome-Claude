@@ -15,36 +15,33 @@ prompt_preview: '---
   escaped mutants via mutation testing, creating cross-imple...'
 full_prompt_length: 19285
 tools_mentioned:
-- go
 - rust
-- Python
 - python
-- Go
+- Python
+- go
 - Rust
+- Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/vector-forge/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/vector-forge/SKILL.md
-fetched_at: '2026-10-25T07:20:44.924748+00:00'
+fetched_at: '2026-12-06T23:36:28.102068+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:50:00.596769Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.918687Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8440 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8440 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.090950Z'
-indexed_at: '2026-10-25T12:12:09.090954Z'
+  fetched_at: '2026-12-06T23:38:17.918694Z'
+indexed_at: '2026-12-06T23:38:17.918699Z'

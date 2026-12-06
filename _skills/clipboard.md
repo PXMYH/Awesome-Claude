@@ -17,26 +17,23 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/clipboard/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/clipboard/SKILL.md
-fetched_at: '2026-10-25T07:17:00.811106+00:00'
+fetched_at: '2026-12-06T23:28:28.706934+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:43:48.283971Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.024811Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5b50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5b50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.752307Z'
-indexed_at: '2026-10-25T12:12:05.752312Z'
+  fetched_at: '2026-12-06T23:38:10.024817Z'
+indexed_at: '2026-12-06T23:38:10.024822Z'
 ---

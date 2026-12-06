@@ -1,18 +1,18 @@
 id: suede-site-alchemy
 slug: suede-site-alchemy
-name: Suede Site Alchemy
+name: Suede Site Alchemy Skills
 description: '- Do not add pricing, guarantees, traffic claims, or visitor-ID percentages'
 prompt_preview: '---
 
   name: suede-site-alchemy
 
-  description: "Suede AI conversion-rate optimization for landing, launch, campaign,
-  and product pages. Turns a page into a conversion path: funnel stage, friction inventory,
-  hero, proof, CTA ladder, pricing presentation, mobile task path, and falsifiable
-  A/B hypotheses with a pre-registered experiment ledger, then implements and verifies
-  the changes. Use when a live or drafted page gets traffic but not enough sign-ups,
-  demos, or sales. NOT FOR: a scored SEO audit (use...'
-full_prompt_length: 23971
+  description: "Turn landing, launch, campaign, and product pages into measured conversion
+  paths: funnel stage, friction, hero, proof, CTAs, pricing, mobile QA, and pre-registered
+  experiments. Use when asked to \"fix this page that gets no signups\" or improve
+  demos and sales from existing traffic. Implements and verifies changes within scope.
+  NOT FOR: SEO scores (use suede-seo-audit), AI citations (use suede-ai-seo), promotion
+  grades (use suede-visibility-grader), or...'
+full_prompt_length: 20855
 tools_mentioned:
 - go
 category: community
@@ -20,25 +20,22 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-site-alchemy/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-site-alchemy/SKILL.md
-fetched_at: '2026-10-25T07:15:39.107750+00:00'
+fetched_at: '2026-12-06T23:25:55.045408+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:34:58.653695Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.973566Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f5220 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f5220 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.545542Z'
-indexed_at: '2026-10-25T12:12:04.545547Z'
+  fetched_at: '2026-12-06T23:38:07.973572Z'
+indexed_at: '2026-12-06T23:38:07.973578Z'

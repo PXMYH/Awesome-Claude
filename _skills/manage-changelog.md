@@ -19,26 +19,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-changelog/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-changelog/SKILL.md
-fetched_at: '2026-10-25T07:19:36.418211+00:00'
+fetched_at: '2026-12-06T23:34:56.037680+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:54:19.968536Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.574294Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee55e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee55e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.064832Z'
-indexed_at: '2026-10-25T12:12:08.064837Z'
+  fetched_at: '2026-12-06T23:38:16.574300Z'
+indexed_at: '2026-12-06T23:38:16.574306Z'
 ---

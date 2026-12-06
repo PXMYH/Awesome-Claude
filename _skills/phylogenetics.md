@@ -19,33 +19,30 @@ prompt_preview: '---
   compatibility: Requires MAFFT and IQ-TREE 3 or FastTree executables. Optional...'
 full_prompt_length: 9387
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/phylogenetics/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/phylogenetics/SKILL.md
-fetched_at: '2026-10-25T07:15:57.238030+00:00'
+fetched_at: '2026-12-06T23:26:17.606074+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:51:53.928980Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.379335Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f7c50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f7c50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.839214Z'
-indexed_at: '2026-10-25T12:12:04.839219Z'
+  fetched_at: '2026-12-06T23:38:08.379341Z'
+indexed_at: '2026-12-06T23:38:08.379347Z'
 ---

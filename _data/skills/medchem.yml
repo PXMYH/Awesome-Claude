@@ -20,33 +20,30 @@ prompt_preview: '---
   make, zli...'
 full_prompt_length: 15698
 tools_mentioned:
-- Python
 - python
 - Ruby
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/medchem/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/medchem/SKILL.md
-fetched_at: '2026-10-25T07:15:53.888092+00:00'
+fetched_at: '2026-12-06T23:26:13.783829+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:48:07.198799Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.291529Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f6ea0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f6ea0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.772882Z'
-indexed_at: '2026-10-25T12:12:04.772887Z'
+  fetched_at: '2026-12-06T23:38:08.291535Z'
+indexed_at: '2026-12-06T23:38:08.291540Z'

@@ -8,37 +8,35 @@ prompt_preview: "---\nname: verify-agent-output\ndescription: >\n  Validate deli
   \ and build evidence trails when work passes between\n  agents. Covers expected\
   \ outcome specification before execution, structured\n  evidence generation during\
   \ execution, deliverable validation against\n  external anchors after execution,\
-  \ fidelity checks for compressed or\n  summarized outputs, trust boundary classification,\
-  \ and structured\n  disagreement reporting on verification failure. Use when coordinating\n\
-  \  multi-agent workflow..."
-full_prompt_length: 18008
+  \ completion receipts for external side\n  effects, fidelity checks for compressed\
+  \ or summarized outputs, trust\n  boundary classification, and structured disagreement\
+  \ reporting on\n  verification fail..."
+full_prompt_length: 24678
 tools_mentioned:
+- rest
 - Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/verify-agent-output/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/verify-agent-output/SKILL.md
-fetched_at: '2026-10-25T07:19:56.283242+00:00'
+fetched_at: '2026-12-06T23:35:19.866294+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:15:13.763653Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.064671Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29a0f0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29a0f0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.461623Z'
-indexed_at: '2026-10-25T12:12:08.461627Z'
+  fetched_at: '2026-12-06T23:38:17.064677Z'
+indexed_at: '2026-12-06T23:38:17.064682Z'
 ---

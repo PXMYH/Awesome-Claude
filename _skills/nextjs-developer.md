@@ -24,35 +24,32 @@ prompt_preview: '---
 full_prompt_length: 6626
 tools_mentioned:
 - TypeScript
-- react
-- React
 - Docker
 - typescript
+- React
+- react
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/nextjs-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/nextjs-developer.md
-fetched_at: '2026-12-05T10:11:03.982050Z'
+fetched_at: '2026-12-06T23:27:34.748447+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:15:43.359990Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.275435Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74950140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f74950140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 26943
-  forks: 3067
-  open_issues: 11
+  stars: 26980
+  forks: 3074
+  open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-05T10:11:46.893057Z'
-indexed_at: '2026-12-05T10:38:50.588751Z'
+  fetched_at: '2026-12-06T23:37:24.773674Z'
+indexed_at: '2026-12-06T23:38:09.275448Z'
 ---

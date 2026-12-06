@@ -17,32 +17,29 @@ prompt_preview: '---
   approved Hugging Face access for initial gated...'
 full_prompt_length: 9937
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/deepspot-m/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/deepspot-m/SKILL.md
-fetched_at: '2026-10-25T07:15:47.864400+00:00'
+fetched_at: '2026-12-06T23:26:06.821605+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:41:28.859400Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.137791Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7890 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7890 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.657395Z'
-indexed_at: '2026-10-25T12:12:04.657400Z'
+  fetched_at: '2026-12-06T23:38:08.137797Z'
+indexed_at: '2026-12-06T23:38:08.137803Z'

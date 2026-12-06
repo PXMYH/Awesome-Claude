@@ -12,39 +12,36 @@ prompt_preview: "---\nname: implement-a2a-server\ndescription: >\n  Implement a 
   \ MIT..."
 full_prompt_length: 16094
 tools_mentioned:
+- Node.js
 - TypeScript
+- Redis
+- python
+- Python
 - PostgreSQL
 - typescript
-- Redis
 - fastapi
-- Python
-- python
-- Node.js
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/implement-a2a-server/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/implement-a2a-server/SKILL.md
-fetched_at: '2026-10-25T07:19:32.992083+00:00'
+fetched_at: '2026-12-06T23:34:51.979377+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:50:32.073150Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.490005Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.996368Z'
-indexed_at: '2026-10-25T12:12:07.996373Z'
+  fetched_at: '2026-12-06T23:38:16.490012Z'
+indexed_at: '2026-12-06T23:38:16.490017Z'
 ---

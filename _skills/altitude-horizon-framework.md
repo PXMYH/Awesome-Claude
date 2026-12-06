@@ -12,33 +12,30 @@ prompt_preview: "---\nname: altitude-horizon-framework\ndescription: Understand 
   \ zone is creating friction,..."
 full_prompt_length: 15323
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/altitude-horizon-framework/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/altitude-horizon-framework/SKILL.md
-fetched_at: '2026-10-25T07:17:34.624449+00:00'
+fetched_at: '2026-12-06T23:29:46.547314+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:15:24.050190Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.343251Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fdd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fdd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.302192Z'
-indexed_at: '2026-10-25T12:12:06.302197Z'
+  fetched_at: '2026-12-06T23:38:11.343257Z'
+indexed_at: '2026-12-06T23:38:11.343267Z'
 ---

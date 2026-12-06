@@ -5,40 +5,37 @@ name: Canonical NotFair workflow
 description: Read [`../../seo/geo-optimizer/WORKFLOW.md`](../../seo/geo-optimizer/WORKFLOW.md)
   completely, then follow it as the active workflow. Resolve every relative reference
   from that file against `../../seo/...
-prompt_preview: "---\nname: geo-optimizer\nargument-hint: \"<URL, file path, or topic\
-  \ to optimize for AI search>\"\ndescription: >\n  Generative Engine Optimization\
-  \ (GEO) — make content rank in AI search\n  answers from ChatGPT, Claude, Perplexity,\
-  \ Gemini, and Google AI Overviews.\n  Audits existing content, rewrites for AI citation,\
-  \ and produces per-engine\n  strategy. Use when asked to \"optimize for AI search\"\
-  , \"rank in ChatGPT\",\n  \"GEO audit\", \"improve AI citations\", \"rank in Perplexity\"\
-  , \"AI Overview\n  optimization\",..."
-full_prompt_length: 1156
+prompt_preview: "---\nname: geo-optimizer\ndescription: >\n  Audit, improve, and measure\
+  \ visibility in AI search answers from ChatGPT,\n  Claude, Perplexity, Gemini, and\
+  \ Google AI Overviews. Use for GEO, AEO, LLM SEO,\n  AI citation and search crawler\
+  \ audits, AI visibility strategy, buyer-question\n  baselines, brand mentions and\
+  \ fact checks in AI answers, or analysis of supplied\n  Bing AI Performance and\
+  \ Search Console Generative AI reports.\n---\n\n# Canonical NotFair workflow\n\n\
+  Read [`../../seo/geo-optimizer/WORKFLOW.m..."
+full_prompt_length: 676
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/geo-optimizer/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/geo-optimizer/SKILL.md
-fetched_at: '2026-10-25T07:18:53.909697+00:00'
+fetched_at: '2026-12-06T23:34:03.603864+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:18:05.187267Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.742092Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.423239Z'
-indexed_at: '2026-10-25T12:12:07.423243Z'
+  fetched_at: '2026-12-06T23:38:15.742098Z'
+indexed_at: '2026-12-06T23:38:15.742107Z'
 ---

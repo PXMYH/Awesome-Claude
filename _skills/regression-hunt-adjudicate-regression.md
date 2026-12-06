@@ -38,26 +38,23 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/regression-hunt/skills/adjudicate-regression/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/regression-hunt/skills/adjudicate-regression/SKILL.md
-fetched_at: '2026-10-25T07:20:38.532935+00:00'
+fetched_at: '2026-12-06T23:36:18.668875+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:43:45.081069Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.762335Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d100 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d100 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.977504Z'
-indexed_at: '2026-10-25T12:12:08.977508Z'
+  fetched_at: '2026-12-06T23:38:17.762341Z'
+indexed_at: '2026-12-06T23:38:17.762346Z'
 ---

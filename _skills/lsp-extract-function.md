@@ -17,41 +17,37 @@ prompt_preview: '---
 
   user-invocable: true
 
-  allowed-tools: mcp__lsp__list_symbols mcp__lsp__suggest_fixes mcp__lsp__execute_command
-  mcp_...'
-full_prompt_length: 7947
+  allowed-tools: mcp__agent-lsp__list_symbols mcp__agent-lsp__suggest_fixes mcp__agent-lsp__ex...'
+full_prompt_length: 8097
 tools_mentioned:
-- TypeScript
-- typescript
-- go
 - JavaScript
+- TypeScript
 - Python
+- go
+- typescript
 - Go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-extract-function/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-extract-function/SKILL.md
-fetched_at: '2026-10-25T07:17:08.298091+00:00'
+fetched_at: '2026-12-06T23:28:39.235324+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:51:15.136628Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.217178Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba0c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba0c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.889068Z'
-indexed_at: '2026-10-25T12:12:05.889072Z'
+  fetched_at: '2026-12-06T23:38:10.217184Z'
+indexed_at: '2026-12-06T23:38:10.217190Z'
 ---

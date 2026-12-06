@@ -20,33 +20,30 @@ prompt_preview: '---
   need qiskit; noisy simulation needs qiski...'
 full_prompt_length: 13265
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/qiskit/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/qiskit/SKILL.md
-fetched_at: '2026-10-25T07:16:00.222145+00:00'
+fetched_at: '2026-12-06T23:26:20.836370+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:55:19.468882Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.456152Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.898039Z'
-indexed_at: '2026-10-25T12:12:04.898043Z'
+  fetched_at: '2026-12-06T23:38:08.456158Z'
+indexed_at: '2026-12-06T23:38:08.456163Z'
 ---

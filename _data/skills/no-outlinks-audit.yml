@@ -11,38 +11,35 @@ prompt_preview: "---\nname: no-outlinks-audit\ndescription: >\n  Runs a full dea
   \  detects site framework (Next.js,..."
 full_prompt_length: 24444
 tools_mentioned:
-- PHP
-- go
-- Vue
 - Angular
 - JavaScript
-- python
 - javascript
+- python
+- go
+- PHP
 - React
+- Vue
 category: community
 category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/no-outlinks-audit/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/no-outlinks-audit/SKILL.md
-fetched_at: '2026-10-25T07:15:30.944580+00:00'
+fetched_at: '2026-12-06T23:25:40.401385+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:26:52.599448Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.714717Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.414048Z'
-indexed_at: '2026-10-25T12:12:04.414053Z'
+  fetched_at: '2026-12-06T23:38:07.714723Z'
+indexed_at: '2026-12-06T23:38:07.714728Z'

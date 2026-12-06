@@ -18,7 +18,7 @@ prompt_preview: '---
   license: MIT
 
   allowed-tools: Rea...'
-full_prompt_length: 21401
+full_prompt_length: 21597
 tools_mentioned:
 - Python
 category: community
@@ -26,25 +26,22 @@ category_display: Community
 source_repo: olgasafonova/SkillCheck-Free
 source_path: skills/skill-check/SKILL.md
 source_url: https://github.com/olgasafonova/SkillCheck-Free/blob/main/skills/skill-check/SKILL.md
-fetched_at: '2026-10-25T07:19:09.358917+00:00'
+fetched_at: '2026-12-06T23:34:22.857098+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:26:04.223243Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.920354Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43bc20 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43bc20 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.556045Z'
-indexed_at: '2026-10-25T12:12:07.556049Z'
+  fetched_at: '2026-12-06T23:38:15.920360Z'
+indexed_at: '2026-12-06T23:38:15.920365Z'

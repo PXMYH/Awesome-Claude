@@ -20,38 +20,35 @@ prompt_preview: '---
 full_prompt_length: 14905
 tools_mentioned:
 - Java
-- Kubernetes
-- docker
-- AWS
-- Python
 - Docker
-- Azure
+- Python
 - java
+- Azure
+- AWS
+- docker
+- Kubernetes
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/nextflow/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/nextflow/SKILL.md
-fetched_at: '2026-10-25T07:15:54.849702+00:00'
+fetched_at: '2026-12-06T23:26:14.963643+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:49:11.902405Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.316373Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4bf0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4bf0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.791689Z'
-indexed_at: '2026-10-25T12:12:04.791698Z'
+  fetched_at: '2026-12-06T23:38:08.316379Z'
+indexed_at: '2026-12-06T23:38:08.316384Z'
 ---

@@ -11,39 +11,36 @@ prompt_preview: "---\nname: docs-as-marketing\ndescription: |\n  Transform docum
   , \"developer documentation\", \"..."
 full_prompt_length: 10438
 tools_mentioned:
-- PHP
+- Node.js
 - Ruby
 - JavaScript
-- Python
 - javascript
-- Node.js
 - node.js
-- Go
+- Python
+- PHP
 - React
+- Go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/docs-as-marketing/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/docs-as-marketing/SKILL.md
-fetched_at: '2026-10-25T07:18:45.145318+00:00'
+fetched_at: '2026-12-06T23:31:11.967892+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:13:36.352743Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.740819Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f620 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f620 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.344452Z'
-indexed_at: '2026-10-25T12:12:07.344457Z'
+  fetched_at: '2026-12-06T23:38:12.740825Z'
+indexed_at: '2026-12-06T23:38:12.740830Z'

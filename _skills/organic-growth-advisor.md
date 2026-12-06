@@ -10,7 +10,7 @@ prompt_preview: "---\nname: organic-growth-advisor\nargument-hint: \"[product an
   intent: >-\n  Guide product managers through a fast triage to identify which of\
   \ four organic growth paths fits their current constraint: new customer segments\
   \ (L2), new geographies (L3), new distribution channe..."
-full_prompt_length: 20923
+full_prompt_length: 21330
 tools_mentioned:
 - go
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/organic-growth-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/organic-growth-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:38.518175+00:00'
+fetched_at: '2026-12-06T23:29:53.092576+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:20:15.711462Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.479023Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6cc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6cc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.390225Z'
-indexed_at: '2026-10-25T12:12:06.390229Z'
+  fetched_at: '2026-12-06T23:38:11.479030Z'
+indexed_at: '2026-12-06T23:38:11.479035Z'
 ---

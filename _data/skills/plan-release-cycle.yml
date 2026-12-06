@@ -12,33 +12,30 @@ prompt_preview: "---\nname: plan-release-cycle\ndescription: >\n  Plan a softwar
   \ the first\n  public release (v1.0.0)..."
 full_prompt_length: 12050
 tools_mentioned:
+- go
 - Node.js
 - Go
-- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/plan-release-cycle/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/plan-release-cycle/SKILL.md
-fetched_at: '2026-10-25T07:19:41.631211+00:00'
+fetched_at: '2026-12-06T23:35:02.005445+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:59:53.191445Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.702755Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057f50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057f50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.169348Z'
-indexed_at: '2026-10-25T12:12:08.169353Z'
+  fetched_at: '2026-12-06T23:38:16.702761Z'
+indexed_at: '2026-12-06T23:38:16.702766Z'

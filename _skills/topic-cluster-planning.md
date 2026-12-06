@@ -24,33 +24,30 @@ prompt_preview: '---
   and link up to the hub. Done right, this...'
 full_prompt_length: 6677
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/topic-cluster-planning/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/topic-cluster-planning/SKILL.md
-fetched_at: '2026-10-25T07:18:28.090345+00:00'
+fetched_at: '2026-12-06T23:31:01.084589+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:05:05.278381Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.625567Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.189324Z'
-indexed_at: '2026-10-25T12:12:07.189329Z'
+  fetched_at: '2026-12-06T23:38:12.625573Z'
+indexed_at: '2026-12-06T23:38:12.625579Z'
 ---

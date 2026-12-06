@@ -12,33 +12,30 @@ prompt_preview: "---\nname: deep-research\ndescription: \"Execute autonomous mul
   \ and synthesize information into compreh..."
 full_prompt_length: 2732
 tools_mentioned:
-- Python
 - Kubernetes
+- Python
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/deep-research/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/deep-research/SKILL.md
-fetched_at: '2026-10-25T07:20:15.405314+00:00'
+fetched_at: '2026-12-06T23:35:43.745439+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:30:02.074839Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.426605Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43be60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43be60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.733523Z'
-indexed_at: '2026-10-25T12:12:08.733528Z'
+  fetched_at: '2026-12-06T23:38:17.426611Z'
+indexed_at: '2026-12-06T23:38:17.426621Z'
 ---

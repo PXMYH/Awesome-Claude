@@ -10,32 +10,29 @@ prompt_preview: "---\nname: qdrant-monitoring\ndescription: \"Guides Qdrant moni
   \ up Prometheus, Grafana, health checks, or log centralization. Also use when debugging\
   \ production issues that require metric analysis.\"\nallowed-tools:\n  - Read\n\
   \  - Grep\n  - Glob\n---\n\n# Qdrant Mo..."
-full_prompt_length: 1469
+full_prompt_length: 1689
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-monitoring/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-monitoring/SKILL.md
-fetched_at: '2026-10-25T07:20:10.306707+00:00'
+fetched_at: '2026-12-06T23:35:36.800863+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:27:36.246803Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.367925Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.690453Z'
-indexed_at: '2026-10-25T12:12:08.690462Z'
+  fetched_at: '2026-12-06T23:38:17.367931Z'
+indexed_at: '2026-12-06T23:38:17.367937Z'

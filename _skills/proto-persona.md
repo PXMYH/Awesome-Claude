@@ -17,26 +17,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/proto-persona/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/proto-persona/SKILL.md
-fetched_at: '2026-10-25T07:17:40.319176+00:00'
+fetched_at: '2026-12-06T23:29:55.938465+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:22:42.681951Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.542364Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.433259Z'
-indexed_at: '2026-10-25T12:12:06.433264Z'
+  fetched_at: '2026-12-06T23:38:11.542371Z'
+indexed_at: '2026-12-06T23:38:11.542376Z'
 ---

@@ -22,32 +22,29 @@ prompt_preview: '---
   go into raw/...'
 full_prompt_length: 14254
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: Astro-Han/karpathy-llm-wiki
 source_path: SKILL.md
 source_url: https://github.com/Astro-Han/karpathy-llm-wiki/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:15:21.923108+00:00'
+fetched_at: '2026-12-06T23:25:17.897307+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:22:31.827514Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.438891Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e479010 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e479010 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.338524Z'
-indexed_at: '2026-10-25T12:12:04.338529Z'
+  fetched_at: '2026-12-06T23:38:07.438898Z'
+indexed_at: '2026-12-06T23:38:07.438903Z'

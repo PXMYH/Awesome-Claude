@@ -19,33 +19,30 @@ prompt_preview: '---
   processing needs NumPy, SciPy, pandas<3, scikit-learn, ma...'
 full_prompt_length: 15519
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/neurokit2/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/neurokit2/SKILL.md
-fetched_at: '2026-10-25T07:15:54.596179+00:00'
+fetched_at: '2026-12-06T23:26:14.680942+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:48:55.738561Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.310240Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6acbc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6acbc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.786921Z'
-indexed_at: '2026-10-25T12:12:04.786925Z'
+  fetched_at: '2026-12-06T23:38:08.310246Z'
+indexed_at: '2026-12-06T23:38:08.310251Z'
 ---

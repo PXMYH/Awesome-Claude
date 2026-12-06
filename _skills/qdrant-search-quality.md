@@ -21,26 +21,23 @@ category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-search-quality/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-search-quality/SKILL.md
-fetched_at: '2026-10-25T07:20:10.764393+00:00'
+fetched_at: '2026-12-06T23:35:37.440701+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:28:08.577137Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.379736Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d7950 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d7950 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.700051Z'
-indexed_at: '2026-10-25T12:12:08.700056Z'
+  fetched_at: '2026-12-06T23:38:17.379742Z'
+indexed_at: '2026-12-06T23:38:17.379748Z'
 ---

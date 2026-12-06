@@ -24,33 +24,30 @@ prompt_preview: '---
   through standard bash because they require a real terminal. tmux pr...'
 full_prompt_length: 5070
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: obra/superpowers-lab
 source_path: skills/using-tmux-for-interactive-commands/SKILL.md
 source_url: https://github.com/obra/superpowers-lab/blob/main/skills/using-tmux-for-interactive-commands/SKILL.md
-fetched_at: '2026-10-25T07:19:06.808208+00:00'
+fetched_at: '2026-12-06T23:34:20.966102+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:25:31.864151Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.910924Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.546325Z'
-indexed_at: '2026-10-25T12:12:07.546330Z'
+  fetched_at: '2026-12-06T23:38:15.910930Z'
+indexed_at: '2026-12-06T23:38:15.910935Z'
 ---

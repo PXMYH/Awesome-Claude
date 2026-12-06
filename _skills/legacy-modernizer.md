@@ -22,31 +22,28 @@ prompt_preview: '---
   and risk mitigation with emphasis on maintaining bu...'
 full_prompt_length: 6782
 tools_mentioned: []
-category: 06-developer-experience
-category_display: 06 Developer Experience
+category: developer-experience
+category_display: Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/legacy-modernizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/legacy-modernizer.md
-fetched_at: '2026-12-05T10:11:19.105379Z'
+fetched_at: '2026-12-06T23:27:45.476084+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:25:11.224508Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.498226Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bc530 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bc530 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 26943
-  forks: 3067
-  open_issues: 11
+  stars: 26980
+  forks: 3074
+  open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-05T10:11:46.893057Z'
-indexed_at: '2026-12-05T10:38:50.723352Z'
+  fetched_at: '2026-12-06T23:37:24.773674Z'
+indexed_at: '2026-12-06T23:38:09.498238Z'
 ---

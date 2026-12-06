@@ -26,26 +26,23 @@ category_display: Community
 source_repo: ZeroPointRepo/youtube-skills
 source_path: skills/video-transcript/SKILL.md
 source_url: https://github.com/ZeroPointRepo/youtube-skills/blob/main/skills/video-transcript/SKILL.md
-fetched_at: '2026-10-25T07:16:45.663113+00:00'
+fetched_at: '2026-12-06T23:27:59.340721+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:33:54.811396Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.736365Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae6c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae6c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.577902Z'
-indexed_at: '2026-10-25T12:12:05.577907Z'
+  fetched_at: '2026-12-06T23:38:09.736371Z'
+indexed_at: '2026-12-06T23:38:09.736377Z'
 ---

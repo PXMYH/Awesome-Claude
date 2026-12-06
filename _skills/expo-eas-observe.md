@@ -8,42 +8,39 @@ prompt_preview: '---
   name: eas-observe
 
   description: Use for anything related to EAS Observe - adding `expo-observe` to
-  an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInteractiveMarker,
-  the useObserve hook, the Expo Router / React Navigation integrations for per-route
-  metrics, user-defined events via `Observe.logEvent`, error reporting via ObserveErrorBoundary
-  and `Observe.reportError`, native crash reporting, source map upload for symbolicated
-  stack traces, and runtime config such as...'
-full_prompt_length: 4905
+  an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker,
+  the Expo Router / React Navigation integrations for per-route metrics, the expo-image
+  and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary
+  and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication,
+  network traces, and co...'
+full_prompt_length: 6205
 tools_mentioned:
-- Go
-- React
-- JavaScript
 - react
+- React
+- Go
+- JavaScript
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/eas-observe/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-observe/SKILL.md
-fetched_at: '2026-10-25T07:17:44.894575+00:00'
+fetched_at: '2026-12-06T23:30:03.474226+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:25:57.732972Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.641291Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7020 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7020 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.492190Z'
-indexed_at: '2026-10-25T12:12:06.492195Z'
+  fetched_at: '2026-12-06T23:38:11.641297Z'
+indexed_at: '2026-12-06T23:38:11.641303Z'
 ---

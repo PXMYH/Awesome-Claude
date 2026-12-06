@@ -13,35 +13,32 @@ prompt_preview: '---
   and AI analysis of posts (sentiment, brand mentions, news, market signals, viral
   score, custom labels). Also use for hashtag or @handle tracking when no other network
   is named, Xquik MCP setup, pricing, and X API comp...'
-full_prompt_length: 10408
+full_prompt_length: 10450
 tools_mentioned:
-- REST
 - go
+- REST
 category: community
 category_display: Community
 source_repo: Xquik-dev/x-twitter-scraper
 source_path: skills/x-twitter-scraper/SKILL.md
 source_url: https://github.com/Xquik-dev/x-twitter-scraper/blob/master/skills/x-twitter-scraper/SKILL.md
-fetched_at: '2026-10-25T07:16:44.126976+00:00'
+fetched_at: '2026-12-06T23:27:56.929848+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:32:58.145381Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.712136Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb020 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb020 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.561196Z'
-indexed_at: '2026-10-25T12:12:05.561201Z'
+  fetched_at: '2026-12-06T23:38:09.712142Z'
+indexed_at: '2026-12-06T23:38:09.712148Z'
 ---

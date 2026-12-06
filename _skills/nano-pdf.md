@@ -19,26 +19,23 @@ category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/nano-pdf/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-pdf/SKILL.md
-fetched_at: '2026-10-25T07:20:21.716397+00:00'
+fetched_at: '2026-12-06T23:35:54.889749+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:34:50.459573Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.544978Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8ea48110 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8ea48110 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.816268Z'
-indexed_at: '2026-10-25T12:12:08.816273Z'
+  fetched_at: '2026-12-06T23:38:17.544985Z'
+indexed_at: '2026-12-06T23:38:17.544994Z'
 ---

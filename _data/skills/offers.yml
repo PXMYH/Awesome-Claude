@@ -3,44 +3,38 @@ slug: offers
 name: Offer Design
 description: '- **pricing** — for price levels, tier structure, value metric, packaging,
   freemium'
-prompt_preview: '---
-
-  name: offers
-
-  description: "When the user wants to design, construct, or improve an offer — the
-  thing they actually sell — including value framing, bonus stacking, guarantee design,
-  scarcity/urgency, naming, and payment structure. Also use when the user mentions
-  ''offer,'' ''offer design,'' ''build an offer,'' ''grand slam offer,'' ''irresistible
-  offer,'' ''value stack,'' ''bonus stack,'' ''guarantee,'' ''risk reversal,'' ''money-back
-  guarantee,'' ''scarcity,'' ''urgency,'' ''high-ticket offer,'' ''productize a service...'
-full_prompt_length: 9921
+prompt_preview: "---\nname: offers\ndescription: \"When the user wants to design or\
+  \ improve the offer itself, or asks why it isn't selling or how to add urgency honestly:\
+  \ value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for\
+  \ services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing\
+  \ first. For price and tiers, see pricing. For the page, see copywriting. For the\
+  \ launch, see launch. For sales collateral, see sales-enablement.\"\nmetadata:\n\
+  \  version: 1.0.6\n---\n\n# Offer..."
+full_prompt_length: 9379
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/offers/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/offers/SKILL.md
-fetched_at: '2026-10-25T07:17:25.076387+00:00'
+fetched_at: '2026-12-06T23:29:29.912915+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:06:42.268662Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.080106Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7e00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7e00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.155150Z'
-indexed_at: '2026-10-25T12:12:06.155154Z'
+  fetched_at: '2026-12-06T23:38:11.080112Z'
+indexed_at: '2026-12-06T23:38:11.080118Z'

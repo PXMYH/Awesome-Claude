@@ -12,34 +12,31 @@ prompt_preview: "---\nname: competitor-tracking\ndescription: |\n  Systematic co
   \ battlecard\", \"compete against\", \"vs..."
 full_prompt_length: 9106
 tools_mentioned:
-- GCP
 - Azure
 - AWS
+- GCP
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/competitor-tracking/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/competitor-tracking/SKILL.md
-fetched_at: '2026-10-25T07:18:42.979855+00:00'
+fetched_at: '2026-12-06T23:31:09.550551+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:11:26.181691Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.690519Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.303487Z'
-indexed_at: '2026-10-25T12:12:07.303491Z'
+  fetched_at: '2026-12-06T23:38:12.690525Z'
+indexed_at: '2026-12-06T23:38:12.690534Z'
 ---

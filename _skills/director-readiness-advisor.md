@@ -10,7 +10,7 @@ prompt_preview: "---\nname: director-readiness-advisor\nargument-hint: \"[where 
   \ >-\n  Guide PMs and Directors through the specific challenges of the PM-to-Director\
   \ transition using adaptive questions and targeted coaching. Diagnoses where you\
   \ are in the journey and delive..."
-full_prompt_length: 19320
+full_prompt_length: 20069
 tools_mentioned:
 - go
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/director-readiness-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/director-readiness-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:36.128284+00:00'
+fetched_at: '2026-12-06T23:29:49.218204+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:17:17.485392Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.394335Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fb60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fb60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.337935Z'
-indexed_at: '2026-10-25T12:12:06.337940Z'
+  fetched_at: '2026-12-06T23:38:11.394341Z'
+indexed_at: '2026-12-06T23:38:11.394346Z'
 ---

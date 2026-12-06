@@ -17,26 +17,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/discover-stakeholder-summary/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/discover-stakeholder-summary/SKILL.md
-fetched_at: '2026-10-25T07:20:02.468125+00:00'
+fetched_at: '2026-12-06T23:35:27.428592+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:20:02.186650Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.183257Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6450 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6450 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.548160Z'
-indexed_at: '2026-10-25T12:12:08.548165Z'
+  fetched_at: '2026-12-06T23:38:17.183263Z'
+indexed_at: '2026-12-06T23:38:17.183269Z'
 ---

@@ -21,31 +21,28 @@ prompt_preview: '---
 full_prompt_length: 3022
 tools_mentioned:
 - go
-category: 08-business-product
-category_display: 08 Business Product
+category: business-product
+category_display: Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/assumption-mapping.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/assumption-mapping.md
-fetched_at: '2026-12-05T10:11:24.846827Z'
+fetched_at: '2026-12-06T23:27:49.420897+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:28:42.152363Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.578449Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bf4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bf4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 26943
-  forks: 3067
-  open_issues: 11
+  stars: 26980
+  forks: 3074
+  open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-05T10:11:46.893057Z'
-indexed_at: '2026-12-05T10:38:50.772453Z'
+  fetched_at: '2026-12-06T23:37:24.773674Z'
+indexed_at: '2026-12-06T23:38:09.578461Z'
 ---

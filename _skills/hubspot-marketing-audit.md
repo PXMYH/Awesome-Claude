@@ -19,26 +19,23 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/hubspot-marketing-audit/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/hubspot-marketing-audit/SKILL.md
-fetched_at: '2026-10-25T07:16:16.327827+00:00'
+fetched_at: '2026-12-06T23:27:25.951704+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:08:16.467135Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.128539Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.123249Z'
-indexed_at: '2026-10-25T12:12:05.123253Z'
+  fetched_at: '2026-12-06T23:38:09.128545Z'
+indexed_at: '2026-12-06T23:38:09.128551Z'
 ---

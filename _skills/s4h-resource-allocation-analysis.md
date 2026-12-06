@@ -27,26 +27,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-resource-allocation-analysis/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-resource-allocation-analysis/SKILL.md
-fetched_at: '2026-10-25T07:18:17.049965+00:00'
+fetched_at: '2026-12-06T23:30:48.596757+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:56:01.391344Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.413595Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.027406Z'
-indexed_at: '2026-10-25T12:12:07.027411Z'
+  fetched_at: '2026-12-06T23:38:12.413602Z'
+indexed_at: '2026-12-06T23:38:12.413608Z'
 ---

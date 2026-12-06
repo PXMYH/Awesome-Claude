@@ -12,34 +12,31 @@ prompt_preview: "---\nname: detect-anomalies-aiops\ndescription: >\n  Implement 
   \ patterns make thresholds i..."
 full_prompt_length: 9059
 tools_mentioned:
-- Python
-- python
 - go
+- python
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/detect-anomalies-aiops/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/detect-anomalies-aiops/SKILL.md
-fetched_at: '2026-10-25T07:19:26.379715+00:00'
+fetched_at: '2026-12-06T23:34:44.223892+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:43:27.085324Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.324436Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee70e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee70e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.868889Z'
-indexed_at: '2026-10-25T12:12:07.868893Z'
+  fetched_at: '2026-12-06T23:38:16.324442Z'
+indexed_at: '2026-12-06T23:38:16.324447Z'
 ---

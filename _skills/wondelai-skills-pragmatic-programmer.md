@@ -24,26 +24,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/pragmatic-programmer/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/pragmatic-programmer/SKILL.md
-fetched_at: '2026-10-25T07:21:05.452576+00:00'
+fetched_at: '2026-12-06T23:37:02.238385+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:06:46.965583Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.369754Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6e40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6e40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.360920Z'
-indexed_at: '2026-10-25T12:12:09.360924Z'
+  fetched_at: '2026-12-06T23:38:18.369760Z'
+indexed_at: '2026-12-06T23:38:18.369766Z'
 ---

@@ -12,8 +12,6 @@ prompt_preview: '---
   Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and
   header search bars.
 
-  version: 1.0.1
-
   license: MIT
 
   ---
@@ -23,8 +21,8 @@ prompt_preview: '---
 
 
   Navigation and routing for Expo Router apps. For screen styling, colors, controls,
-  media, and visual effects, use the `expo-native-ui` skill; for...'
-full_prompt_length: 7055
+  media, and visual effects, use the `expo-native-ui` skill; for motion and ges...'
+full_prompt_length: 7198
 tools_mentioned:
 - react
 category: community
@@ -32,26 +30,23 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-router/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-router/SKILL.md
-fetched_at: '2026-10-25T07:17:46.825674+00:00'
+fetched_at: '2026-12-06T23:30:05.970237+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:28:15.649166Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.697091Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.532988Z'
-indexed_at: '2026-10-25T12:12:06.532999Z'
+  fetched_at: '2026-12-06T23:38:11.697097Z'
+indexed_at: '2026-12-06T23:38:11.697103Z'
 ---

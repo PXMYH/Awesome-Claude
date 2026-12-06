@@ -19,26 +19,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/make-fire/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/make-fire/SKILL.md
-fetched_at: '2026-10-25T07:19:35.928413+00:00'
+fetched_at: '2026-12-06T23:34:55.476553+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:53:46.795651Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.562061Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056d50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056d50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.055203Z'
-indexed_at: '2026-10-25T12:12:08.055208Z'
+  fetched_at: '2026-12-06T23:38:16.562068Z'
+indexed_at: '2026-12-06T23:38:16.562073Z'
 ---

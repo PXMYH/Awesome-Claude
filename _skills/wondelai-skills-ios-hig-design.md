@@ -23,26 +23,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/ios-hig-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/ios-hig-design/SKILL.md
-fetched_at: '2026-10-25T07:21:03.959977+00:00'
+fetched_at: '2026-12-06T23:37:00.456680+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:05:09.233659Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.331499Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5dc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5dc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.334989Z'
-indexed_at: '2026-10-25T12:12:09.334993Z'
+  fetched_at: '2026-12-06T23:38:18.331506Z'
+indexed_at: '2026-12-06T23:38:18.331511Z'
 ---

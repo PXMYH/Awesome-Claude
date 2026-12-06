@@ -10,35 +10,32 @@ prompt_preview: "---\nname: derisk-measurement-advisor\nargument-hint: \"[produc
   \ structured risk scan across **10 dimensions** — 4 internal\n  (Desirability, Usability,\
   \ Feasibility, Viability) and 6 external (Political, Economic, Social,\n  Technological,\
   \ Environmental, Legal) — to ide..."
-full_prompt_length: 23501
+full_prompt_length: 24247
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/derisk-measurement-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/derisk-measurement-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:36.001563+00:00'
+fetched_at: '2026-12-06T23:29:49.073461+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:17:09.359257Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.391273Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7830 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7830 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.335424Z'
-indexed_at: '2026-10-25T12:12:06.335428Z'
+  fetched_at: '2026-12-06T23:38:11.391294Z'
+indexed_at: '2026-12-06T23:38:11.391299Z'
 ---

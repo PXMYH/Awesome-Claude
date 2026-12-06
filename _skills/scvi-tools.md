@@ -19,33 +19,30 @@ prompt_preview: '---
   compatibility: Requires Python 3.12+ and scvi-tools with model-specific dependencies....'
 full_prompt_length: 10233
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scvi-tools/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scvi-tools/SKILL.md
-fetched_at: '2026-10-25T07:16:02.526828+00:00'
+fetched_at: '2026-12-06T23:26:23.487878+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:58:01.324281Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.520231Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8f20 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8f20 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.945541Z'
-indexed_at: '2026-10-25T12:12:04.945545Z'
+  fetched_at: '2026-12-06T23:38:08.520237Z'
+indexed_at: '2026-12-06T23:38:08.520243Z'
 ---

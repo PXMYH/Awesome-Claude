@@ -22,35 +22,32 @@ prompt_preview: '---
   Combinatorial Testing)....'
 full_prompt_length: 10928
 tools_mentioned:
-- PostgreSQL
 - MySQL
-- Python
 - python
+- Python
+- PostgreSQL
 - SQLite
 category: community
 category_display: Community
 source_repo: omkamal/pypict-claude-skill
 source_path: SKILL.md
 source_url: https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:19:09.974549+00:00'
+fetched_at: '2026-12-06T23:34:23.526498+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:26:12.309797Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.923560Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cef0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cef0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.558528Z'
-indexed_at: '2026-10-25T12:12:07.558533Z'
+  fetched_at: '2026-12-06T23:38:15.923567Z'
+indexed_at: '2026-12-06T23:38:15.923572Z'

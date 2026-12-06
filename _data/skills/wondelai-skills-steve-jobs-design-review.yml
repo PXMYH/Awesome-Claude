@@ -21,25 +21,22 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/steve-jobs-design-review/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/steve-jobs-design-review/SKILL.md
-fetched_at: '2026-10-25T07:21:06.386625+00:00'
+fetched_at: '2026-12-06T23:37:03.437857+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:07:51.883998Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.396207Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7380 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7380 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.378366Z'
-indexed_at: '2026-10-25T12:12:09.378370Z'
+  fetched_at: '2026-12-06T23:38:18.396213Z'
+indexed_at: '2026-12-06T23:38:18.396219Z'

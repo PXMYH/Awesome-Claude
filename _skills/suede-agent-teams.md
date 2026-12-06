@@ -1,46 +1,40 @@
 ---
 id: suede-agent-teams
 slug: suede-agent-teams
-name: Agent Team Orchestrator
+name: Suede Agent Teams Skills
 description: '- The work is one repo''s change and a bundled DAG can run it end to
   end →'
-prompt_preview: '---
-
-  name: suede-agent-teams
-
-  description: "Suede AI agent-team orchestrator, the method behind multi-agent automation:
-  split complex work into coordinated lanes with explicit file ownership, WIP collision
-  detection, quality gates, escalation thresholds, rollback plans, and handoffs that
-  prove what shipped. Use when one shared change needs safe parallel ownership across
-  builders and reviewers, when a lane map must be resolved before anyone opens a file,
-  or when running a repeatable public-reposito...'
-full_prompt_length: 23125
+prompt_preview: "---\nname: suede-agent-teams\ndescription: \"Suede Agent Teams Skills.\
+  \ Use when asked to \\\"split this work across agents\\\" or run coordinated shared\
+  \ changes in lanes with exclusive file ownership, collision checks, worktrees, rollback\
+  \ plans and evidence handoffs; also supports bounded contribution programs. NOT\
+  \ FOR: one bundled code DAG (suede-graph-flo-xr), diff review (suede-code), CI wiring\
+  \ (suede-ci-gate), or choosing one skill (suede-workflow-skills).\"\nmetadata:\n\
+  \  display-name: \"Suede Agent Te..."
+full_prompt_length: 18754
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-agent-teams/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-agent-teams/SKILL.md
-fetched_at: '2026-10-25T07:15:32.786428+00:00'
+fetched_at: '2026-12-06T23:25:44.560023+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:27:57.743257Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.762532Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6f8aa0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6f8aa0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.436868Z'
-indexed_at: '2026-10-25T12:12:04.436873Z'
+  fetched_at: '2026-12-06T23:38:07.762538Z'
+indexed_at: '2026-12-06T23:38:07.762544Z'
 ---

@@ -16,33 +16,30 @@ prompt_preview: '---
   to convert document data for RAG pipelines, or as...'
 full_prompt_length: 9237
 tools_mentioned:
-- Python
 - python
+- Python
 category: data-analytics
 category_display: Data Analytics
 source_repo: jacob-g-park/polaris-datainsight-doc-extract
 source_path: skills/polaris-datainsight-doc-extract/SKILL.md
 source_url: https://github.com/jacob-g-park/polaris-datainsight-doc-extract/blob/main/skills/polaris-datainsight-doc-extract/SKILL.md
-fetched_at: '2026-10-25T07:18:30.119554+00:00'
+fetched_at: '2026-12-06T23:31:03.264709+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:05:30.037663Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.634855Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f260 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f260 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.196731Z'
-indexed_at: '2026-10-25T12:12:07.196735Z'
+  fetched_at: '2026-12-06T23:38:12.634861Z'
+indexed_at: '2026-12-06T23:38:12.634866Z'
 ---

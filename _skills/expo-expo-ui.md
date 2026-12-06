@@ -13,36 +13,33 @@ prompt_preview: '---
   @gorhom/bottom-sheet, or RN built-in Picker/Switch; use @expo/ui instead. Fall back
   to RN built-ins only when @expo/ui is missing the component. NOTE: @expo/ui List
   renders native grouped rows like an iOS Settings screen — it is NOT a v...'
-full_prompt_length: 6960
+full_prompt_length: 7169
 tools_mentioned:
-- Go
-- React
 - react
+- React
+- Go
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-ui/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-ui/SKILL.md
-fetched_at: '2026-10-25T07:17:46.939778+00:00'
+fetched_at: '2026-12-06T23:30:06.097888+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:28:23.737131Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.700084Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e4b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e4b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.535386Z'
-indexed_at: '2026-10-25T12:12:06.535391Z'
+  fetched_at: '2026-12-06T23:38:11.700090Z'
+indexed_at: '2026-12-06T23:38:11.700096Z'
 ---

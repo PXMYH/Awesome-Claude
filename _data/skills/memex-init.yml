@@ -12,33 +12,30 @@ prompt_preview: "---\nname: memex-init\ndescription: >\n  Run the memex session-
   \ the store/db) — this is the..."
 full_prompt_length: 8601
 tools_mentioned:
-- Docker
 - Rust
+- Docker
 - docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/memex-init/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/memex-init/SKILL.md
-fetched_at: '2026-10-25T07:19:37.685834+00:00'
+fetched_at: '2026-12-06T23:34:57.541805+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:55:41.612341Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.605428Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c440 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c440 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.092863Z'
-indexed_at: '2026-10-25T12:12:08.092867Z'
+  fetched_at: '2026-12-06T23:38:16.605434Z'
+indexed_at: '2026-12-06T23:38:16.605441Z'

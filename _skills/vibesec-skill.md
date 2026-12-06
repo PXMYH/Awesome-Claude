@@ -1,66 +1,51 @@
 ---
 id: vibesec-skill
 slug: vibesec-skill
-name: Secure Coding Guide for Web Applications
-description: When unsure, choose the more restrictive/secure option and document the
-  security consideration in comments.
+name: VibeSec
+description: '| Surface touched | Reference file |'
 prompt_preview: '---
 
-  name: VibeSec-Skill
+  name: vibesec
 
-  description: This skill helps Claude write secure web applications. Use this when
-  working on any web application or when a user requests a scan or audit to ensure
-  security best practices are followed.
+  description: Bug-hunter secure coding rules and audit workflow for web applications.
+  Use when writing, modifying, or reviewing web code that handles authentication,
+  authorization, webhooks, database queries, APIs, user input rendered in HTML/SVG/Markdown,
+  redirects, outbound URL fetching, file uploads, or XML parsing, or when the user
+  asks for a security review or audit. Do not load for pure styling, copy, or static
+  layout edits.
 
   ---
 
 
-  # Secure Coding Guide for Web Applications
+  # VibeSec
 
 
-  ## Overview
-
-
-  This guide provides comprehensive secure coding practices for web applications.
-  As an AI assistant, your role is to approach code from a **bug hunter''s perspective**
-  and make applications **as secure as possible**...'
-full_prompt_length: 24743
+  Approach web code from a bug hun...'
+full_prompt_length: 4926
 tools_mentioned:
-- WebSocket
-- PHP
 - GraphQL
-- Java
-- Vue
-- JavaScript
-- AWS
-- React
-- Python
-- php
 category: community
 category_display: Community
 source_repo: BehiSecc/VibeSec-Skill
 source_path: SKILL.md
 source_url: https://github.com/BehiSecc/VibeSec-Skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:15:22.488048+00:00'
+fetched_at: '2026-12-06T23:25:19.543552+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:22:39.906542Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.447600Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e0570e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e0570e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.340894Z'
-indexed_at: '2026-10-25T12:12:04.340899Z'
+  fetched_at: '2026-12-06T23:38:07.447606Z'
+indexed_at: '2026-12-06T23:38:07.447611Z'
 ---

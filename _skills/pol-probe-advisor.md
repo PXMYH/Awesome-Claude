@@ -10,35 +10,32 @@ prompt_preview: "---\nname: pol-probe-advisor\nargument-hint: \"[hypothesis or r
   \ right **Proof of Life (PoL) probe** type (of 5 flavors) based on their hypothesis,\
   \ risk, and available resources. Use this when you need to eliminate a specific\
   \ risk or test a narrow hypothe..."
-full_prompt_length: 21133
+full_prompt_length: 21540
 tools_mentioned:
-- Python
 - Flask
+- Python
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/pol-probe-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/pol-probe-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:38.919980+00:00'
+fetched_at: '2026-12-06T23:29:53.981185+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:20:48.648217Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.499576Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.399816Z'
-indexed_at: '2026-10-25T12:12:06.399821Z'
+  fetched_at: '2026-12-06T23:38:11.499582Z'
+indexed_at: '2026-12-06T23:38:11.499591Z'
 ---

@@ -11,34 +11,30 @@ prompt_preview: "---\nname: ornament-style-mono\ndescription: >\n  Design monoch
   \ Z-Image. Use when creating decorative borders, medallions, or\n  friezes in a\
   \ single color, exploring historical ornament styles through generative\n  AI, producing\
   \ line art or pen-and-ink ren..."
-full_prompt_length: 21035
-tools_mentioned:
-- Angular
+full_prompt_length: 14716
+tools_mentioned: []
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/ornament-style-mono/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/ornament-style-mono/SKILL.md
-fetched_at: '2026-10-25T07:19:40.592902+00:00'
+fetched_at: '2026-12-06T23:35:00.858973+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:58:48.311570Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.678272Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057a70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057a70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.149589Z'
-indexed_at: '2026-10-25T12:12:08.149594Z'
+  fetched_at: '2026-12-06T23:38:16.678293Z'
+indexed_at: '2026-12-06T23:38:16.678298Z'
 ---

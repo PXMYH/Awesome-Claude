@@ -15,33 +15,30 @@ prompt_preview: '---
   protein-ligand docking (DiffDock, Autodock Vina), binding-aff...'
 full_prompt_length: 13757
 tools_mentioned:
-- Python
 - REST
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/tamarind/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/tamarind/SKILL.md
-fetched_at: '2026-10-25T07:16:03.544145+00:00'
+fetched_at: '2026-12-06T23:26:24.649493+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:59:17.866145Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.547985Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.966919Z'
-indexed_at: '2026-10-25T12:12:04.966924Z'
+  fetched_at: '2026-12-06T23:38:08.547992Z'
+indexed_at: '2026-12-06T23:38:08.547997Z'
 ---

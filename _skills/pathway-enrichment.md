@@ -17,34 +17,31 @@ prompt_preview: '---
 full_prompt_length: 16651
 tools_mentioned:
 - Python
-- GO
-- python
 - go
+- python
+- GO
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pathway-enrichment/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pathway-enrichment/SKILL.md
-fetched_at: '2026-10-25T07:15:56.927801+00:00'
+fetched_at: '2026-12-06T23:26:17.216517+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:51:29.657389Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.368637Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e499700 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e499700 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.832013Z'
-indexed_at: '2026-10-25T12:12:04.832017Z'
+  fetched_at: '2026-12-06T23:38:08.368643Z'
+indexed_at: '2026-12-06T23:38:08.368648Z'
 ---

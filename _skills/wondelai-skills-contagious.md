@@ -23,26 +23,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/contagious/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/contagious/SKILL.md
-fetched_at: '2026-10-25T07:21:00.391956+00:00'
+fetched_at: '2026-12-06T23:36:55.837087+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:01:07.859749Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.232534Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ddc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ddc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.272322Z'
-indexed_at: '2026-10-25T12:12:09.272326Z'
+  fetched_at: '2026-12-06T23:38:18.232541Z'
+indexed_at: '2026-12-06T23:38:18.232551Z'
 ---

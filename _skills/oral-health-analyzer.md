@@ -87,26 +87,23 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/oral-health-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/oral-health-analyzer/SKILL.md
-fetched_at: '2026-10-25T07:17:54.833615+00:00'
+fetched_at: '2026-12-06T23:30:22.434295+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:33:31.395270Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.895840Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1da00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1da00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.622786Z'
-indexed_at: '2026-10-25T12:12:06.622790Z'
+  fetched_at: '2026-12-06T23:38:11.895846Z'
+indexed_at: '2026-12-06T23:38:11.895851Z'
 ---

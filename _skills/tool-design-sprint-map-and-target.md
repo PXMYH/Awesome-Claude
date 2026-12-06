@@ -17,33 +17,30 @@ prompt_preview: '---
   and Wednesday''s storyboard.
 
   license: Apache-2...'
-full_prompt_length: 8953
+full_prompt_length: 8987
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-design-sprint-map-and-target/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-design-sprint-map-and-target/SKILL.md
-fetched_at: '2026-10-25T07:20:05.609070+00:00'
+fetched_at: '2026-12-06T23:35:31.096859+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:23:16.733542Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.262890Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1db80 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1db80 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.607529Z'
-indexed_at: '2026-10-25T12:12:08.607534Z'
+  fetched_at: '2026-12-06T23:38:17.262896Z'
+indexed_at: '2026-12-06T23:38:17.262901Z'
 ---

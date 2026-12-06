@@ -13,38 +13,35 @@ prompt_preview: "---\nname: annotate-source-files\ndescription: >\n  Add PUT wor
   \  source files, or when documenting da..."
 full_prompt_length: 12131
 tools_mentioned:
-- typescript
-- go
 - Java
-- Python
 - javascript
-- Go
+- Python
+- go
 - Rust
+- typescript
+- Go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/annotate-source-files/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/annotate-source-files/SKILL.md
-fetched_at: '2026-10-25T07:19:12.590099+00:00'
+fetched_at: '2026-12-06T23:34:26.799109+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:28:23.094416Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.975337Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5460 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5460 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.597429Z'
-indexed_at: '2026-10-25T12:12:07.597434Z'
+  fetched_at: '2026-12-06T23:38:15.975343Z'
+indexed_at: '2026-12-06T23:38:15.975349Z'
 ---

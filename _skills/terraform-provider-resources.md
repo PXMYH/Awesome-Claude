@@ -12,33 +12,30 @@ prompt_preview: "---\nname: provider-resources\ndescription: >-\n  Implement Ter
   \ resource to the provider's\n  config..."
 full_prompt_length: 18248
 tools_mentioned:
-- aws
 - go
+- aws
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/provider-resources/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-resources/SKILL.md
-fetched_at: '2026-10-25T07:17:50.652752+00:00'
+fetched_at: '2026-12-06T23:30:17.314918+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:30:33.325745Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.822163Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fbc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1fbc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.571954Z'
-indexed_at: '2026-10-25T12:12:06.571959Z'
+  fetched_at: '2026-12-06T23:38:11.822169Z'
+indexed_at: '2026-12-06T23:38:11.822175Z'
 ---

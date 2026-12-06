@@ -21,26 +21,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/deliver-acceptance-criteria/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-acceptance-criteria/SKILL.md
-fetched_at: '2026-10-25T07:20:00.674572+00:00'
+fetched_at: '2026-12-06T23:35:25.301013+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:18:08.842086Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.131904Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6ae0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6ae0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.513405Z'
-indexed_at: '2026-10-25T12:12:08.513410Z'
+  fetched_at: '2026-12-06T23:38:17.131910Z'
+indexed_at: '2026-12-06T23:38:17.131920Z'
 ---

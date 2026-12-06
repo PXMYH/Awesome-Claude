@@ -8,38 +8,35 @@ prompt_preview: '---
 
   name: cold-email
 
-  description: Write and run B2B cold outbound that gets replies, from cold emails
-  and follow-ups to sending setup, LinkedIn, multichannel cadences, and reply handling.
-  Use when the user mentions "cold email," "cold outreach," "outbound," "prospecting
-  email," "SDR emails," "follow-up sequence," "nobody''s replying," "email deliverability,"
-  "sending domains," "warm up inboxes," "LinkedIn outreach," "connection request message,"
-  "multichannel sequence," "cadence," "cold call," "v...'
-full_prompt_length: 12499
+  description: "When the user wants to write or run B2B cold outbound, or asks whether
+  an opener, reason to reach out, or email works or why nobody replies: cold emails,
+  follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary
+  domains, verify lists first, turn off open tracking, stop every channel when a prospect
+  replies. No AI tells like ''it''s not X, it''s Y''. For the list, see prospecting.
+  For lifecycle email, see emails. For call scripts, see sale...'
+full_prompt_length: 13680
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/cold-email/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md
-fetched_at: '2026-10-25T07:17:22.515071+00:00'
+fetched_at: '2026-12-06T23:29:26.508868+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:03:27.325446Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.007126Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1db50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1db50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.105522Z'
-indexed_at: '2026-10-25T12:12:06.105526Z'
+  fetched_at: '2026-12-06T23:38:11.007132Z'
+indexed_at: '2026-12-06T23:38:11.007137Z'

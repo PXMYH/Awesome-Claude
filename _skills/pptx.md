@@ -17,36 +17,33 @@ prompt_preview: '---
   files; working with templates (.potx), layouts, speaker notes, or com...'
 full_prompt_length: 28171
 tools_mentioned:
-- go
-- react
-- Python
 - rest
 - python
+- Python
+- go
+- react
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/pptx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md
-fetched_at: '2026-12-05T10:11:38.728264Z'
+fetched_at: '2026-12-06T23:28:12.331494+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:36:00.117566Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.835963Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d4ec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d4ec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 204536
-  forks: 23967
-  open_issues: 1603
+  stars: 205132
+  forks: 24041
+  open_issues: 1605
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-05T10:11:47.507012Z'
-indexed_at: '2026-12-05T10:38:50.870264Z'
+  fetched_at: '2026-12-06T23:37:25.405219Z'
+indexed_at: '2026-12-06T23:38:09.835974Z'
 ---

@@ -23,26 +23,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/improve-code-quality/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/improve-code-quality/SKILL.md
-fetched_at: '2026-10-25T07:21:03.323902+00:00'
+fetched_at: '2026-12-06T23:36:59.633252+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:04:25.281535Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.315204Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.324183Z'
-indexed_at: '2026-10-25T12:12:09.324188Z'
+  fetched_at: '2026-12-06T23:38:18.315210Z'
+indexed_at: '2026-12-06T23:38:18.315220Z'
 ---

@@ -30,26 +30,23 @@ category_display: Community
 source_repo: ykdojo/claude-code-tips
 source_path: skills/half-clone/SKILL.md
 source_url: https://github.com/ykdojo/claude-code-tips/blob/main/skills/half-clone/SKILL.md
-fetched_at: '2026-10-25T07:21:09.712029+00:00'
+fetched_at: '2026-12-06T23:37:13.308241+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:09:37.082774Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.512250Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6480 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6480 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.407552Z'
-indexed_at: '2026-10-25T12:12:09.407557Z'
+  fetched_at: '2026-12-06T23:38:18.512256Z'
+indexed_at: '2026-12-06T23:38:18.512262Z'
 ---

@@ -1,19 +1,19 @@
 ---
 id: suede-revops
 slug: suede-revops
-name: Suede Revenue Operations
+name: Suede Revenue Operations Skills
 description: '- Use `suede-prospecting` to build and qualify the source list.'
 prompt_preview: '---
 
   name: suede-revops
 
-  description: "Suede AI revenue operations: lifecycle stage definitions, fit and
-  engagement lead scoring, MQL and SQL criteria, routing rules and speed-to-lead SLAs,
-  pipeline stages and hygiene, CRM automation build lists for HubSpot, Salesforce,
-  and Zapier, deal-desk approval tiers, enrichment and dedup, and a metrics dashboard
-  spec, including where AI agents can safely run enrichment, routing, and follow-up
-  steps. Returns implementation-ready documents the user can build...'
-full_prompt_length: 16972
+  description: "Define lifecycle stages, fit and engagement scores, MQL/SQL handoffs,
+  routing SLAs, pipeline hygiene, CRM automation, deal-desk tiers, and dashboard metrics.
+  Use when asked to \"fix our lead routing\" or specify revenue operations. Returns
+  implementation-ready rules with owners and measurement. NOT FOR: prospect lists
+  (use suede-prospecting), outbound copy (use suede-cold-email), lifecycle campaigns
+  (use suede-emails), pricing strategy (use suede-pricing), or...'
+full_prompt_length: 16995
 tools_mentioned:
 - go
 category: community
@@ -21,26 +21,23 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-revops/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-revops/SKILL.md
-fetched_at: '2026-10-25T07:15:38.486733+00:00'
+fetched_at: '2026-12-06T23:25:53.697500+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:34:18.229353Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.947028Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.534982Z'
-indexed_at: '2026-10-25T12:12:04.534990Z'
+  fetched_at: '2026-12-06T23:38:07.947034Z'
+indexed_at: '2026-12-06T23:38:07.947040Z'
 ---

@@ -26,36 +26,33 @@ prompt_preview: '---
 
 
   For a new rule r...'
-full_prompt_length: 13679
+full_prompt_length: 13771
 tools_mentioned:
-- Go
-- Java
 - python
 - go
+- Go
+- Java
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md
-fetched_at: '2026-10-25T07:20:40.440298+00:00'
+fetched_at: '2026-12-06T23:36:21.392464+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:45:14.379319Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.796561Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee55b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee55b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.002299Z'
-indexed_at: '2026-10-25T12:12:09.002304Z'
+  fetched_at: '2026-12-06T23:38:17.796567Z'
+indexed_at: '2026-12-06T23:38:17.796577Z'

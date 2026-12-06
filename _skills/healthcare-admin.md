@@ -23,31 +23,28 @@ prompt_preview: '---
   coveri...'
 full_prompt_length: 7896
 tools_mentioned: []
-category: 07-specialized-domains
-category_display: 07 Specialized Domains
+category: specialized-domains
+category_display: Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/healthcare-admin.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/healthcare-admin.md
-fetched_at: '2026-12-05T10:11:22.404768Z'
+fetched_at: '2026-12-06T23:27:47.678053+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:27:12.984331Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.544716Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bf3e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f743bf3e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 26943
-  forks: 3067
-  open_issues: 11
+  stars: 26980
+  forks: 3074
+  open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-05T10:11:46.893057Z'
-indexed_at: '2026-12-05T10:38:50.752122Z'
+  fetched_at: '2026-12-06T23:37:24.773674Z'
+indexed_at: '2026-12-06T23:38:09.544728Z'
 ---

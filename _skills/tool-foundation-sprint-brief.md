@@ -12,7 +12,7 @@ prompt_preview: "---\nname: tool-foundation-sprint-brief\ndescription: Pre-sprin
   \ a one-page artifact the team and Decider sign off on as the contract for the next\
   \ two days.\nlicense: Apache-2.0\nmetadata:\n  classification: tool\n  version:\
   \ \"1.0.0\"\n  updated: 2026-07-04..."
-full_prompt_length: 7705
+full_prompt_length: 7739
 tools_mentioned:
 - Go
 category: community
@@ -20,26 +20,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-brief/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-brief/SKILL.md
-fetched_at: '2026-10-25T07:20:06.554128+00:00'
+fetched_at: '2026-12-06T23:35:32.161674+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:24:13.375649Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.285301Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d280 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d280 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.625628Z'
-indexed_at: '2026-10-25T12:12:08.625633Z'
+  fetched_at: '2026-12-06T23:38:17.285308Z'
+indexed_at: '2026-12-06T23:38:17.285313Z'
 ---

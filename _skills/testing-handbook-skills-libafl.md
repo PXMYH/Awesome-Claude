@@ -25,33 +25,30 @@ prompt_preview: '---
   LibAFL is a modular fuzzing library that implements f...'
 full_prompt_length: 17143
 tools_mentioned:
-- Rust
 - rust
+- Rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/libafl/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/libafl/SKILL.md
-fetched_at: '2026-10-25T07:20:42.837554+00:00'
+fetched_at: '2026-12-06T23:36:24.822899+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:47:25.252629Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.847912Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba690 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba690 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.043075Z'
-indexed_at: '2026-10-25T12:12:09.043080Z'
+  fetched_at: '2026-12-06T23:38:17.847919Z'
+indexed_at: '2026-12-06T23:38:17.847924Z'
 ---

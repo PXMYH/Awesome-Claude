@@ -18,26 +18,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/test-team-coordination/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/test-team-coordination/SKILL.md
-fetched_at: '2026-10-25T07:19:54.233155+00:00'
+fetched_at: '2026-12-06T23:35:17.495107+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:13:03.911220Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.014239Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.421983Z'
-indexed_at: '2026-10-25T12:12:08.421988Z'
+  fetched_at: '2026-12-06T23:38:17.014245Z'
+indexed_at: '2026-12-06T23:38:17.014251Z'
 ---

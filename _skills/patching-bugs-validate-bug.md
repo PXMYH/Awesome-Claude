@@ -39,26 +39,23 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/patching-bugs/skills/validate-bug/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/patching-bugs/skills/validate-bug/SKILL.md
-fetched_at: '2026-10-25T07:20:37.858274+00:00'
+fetched_at: '2026-12-06T23:36:17.570154+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:43:20.799117Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.753010Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057cb0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057cb0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.970789Z'
-indexed_at: '2026-10-25T12:12:08.970793Z'
+  fetched_at: '2026-12-06T23:38:17.753016Z'
+indexed_at: '2026-12-06T23:38:17.753021Z'
 ---

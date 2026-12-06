@@ -18,34 +18,31 @@ prompt_preview: '---
   compatibility: Requires Python 3.10+ with openpiv installed (uv pip install openpi...'
 full_prompt_length: 19019
 tools_mentioned:
-- Python
-- python
-- Rust
 - rust
+- Rust
+- python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/openpiv/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/openpiv/SKILL.md
-fetched_at: '2026-10-25T07:15:55.675489+00:00'
+fetched_at: '2026-12-06T23:26:15.894593+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:50:08.509328Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.338026Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae690 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae690 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.808159Z'
-indexed_at: '2026-10-25T12:12:04.808163Z'
+  fetched_at: '2026-12-06T23:38:08.338032Z'
+indexed_at: '2026-12-06T23:38:08.338038Z'

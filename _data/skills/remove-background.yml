@@ -22,25 +22,22 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/remove-background/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/remove-background/SKILL.md
-fetched_at: '2026-10-25T07:15:23.866237+00:00'
+fetched_at: '2026-12-06T23:25:21.234243+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:23:28.442348Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.465727Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43be60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e43be60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.354022Z'
-indexed_at: '2026-10-25T12:12:04.354030Z'
+  fetched_at: '2026-12-06T23:38:07.465733Z'
+indexed_at: '2026-12-06T23:38:07.465738Z'

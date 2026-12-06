@@ -1,19 +1,16 @@
 ---
 id: suede-churn-prevention
 slug: suede-churn-prevention
-name: Suede AI Churn Prevention
+name: Suede Churn Prevention Skills
 description: '- Need retention, dunning, or win-back messages -> use `suede-emails`.'
-prompt_preview: '---
-
-  name: suede-churn-prevention
-
-  description: "Suede AI retention discipline for voluntary and involuntary churn:
-  transparent cancel flows that meet current cancellation law, pause and downgrade
-  paths, reason-matched save offers, failed payment recovery with smart retries and
-  dunning, health scores and proactive signals, and win-back design. Use when diagnosing
-  subscriber loss or designing a bounded retention intervention. NOT FOR: writing
-  the lifecycle emails themselves (use suede-emails), pric...'
-full_prompt_length: 17642
+prompt_preview: "---\nname: suede-churn-prevention\ndescription: \"Suede Churn Prevention\
+  \ Skills. Use when asked to \\\"reduce subscription churn\\\" or design cancel flows,\
+  \ reason-matched save offers, failed-payment recovery and win-back measurement.\
+  \ NOT FOR: lifecycle email copy (suede-emails), pricing architecture (suede-pricing),\
+  \ paywalls (suede-paywalls), or tracking implementation (suede-analytics).\"\nmetadata:\n\
+  \  display-name: \"Suede Churn Prevention Skills\"\n  version: 2.1.0\n---\n\n# Suede\
+  \ Churn Prevention Skills\n\nR..."
+full_prompt_length: 17840
 tools_mentioned:
 - go
 category: community
@@ -21,26 +18,23 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-churn-prevention/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-churn-prevention/SKILL.md
-fetched_at: '2026-10-25T07:15:33.642565+00:00'
+fetched_at: '2026-12-06T23:25:45.837842+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:28:54.379763Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.787195Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7df560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7df560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.451628Z'
-indexed_at: '2026-10-25T12:12:04.451640Z'
+  fetched_at: '2026-12-06T23:38:07.787201Z'
+indexed_at: '2026-12-06T23:38:07.787207Z'
 ---

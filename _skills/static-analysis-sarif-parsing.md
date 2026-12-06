@@ -12,37 +12,34 @@ prompt_preview: "---\nname: sarif-parsing\ndescription: >-\n  Parses and process
   ---\n\n# SARIF Parsing Best Practices\n\nYou ar..."
 full_prompt_length: 17755
 tools_mentioned:
-- go
-- JavaScript
-- Python
-- python
 - Node.js
+- JavaScript
+- python
+- Python
+- go
 - Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/static-analysis/skills/sarif-parsing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/static-analysis/skills/sarif-parsing/SKILL.md
-fetched_at: '2026-10-25T07:20:41.254634+00:00'
+fetched_at: '2026-12-06T23:36:22.526210+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:45:46.926195Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.809617Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056fc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056fc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.012655Z'
-indexed_at: '2026-10-25T12:12:09.012660Z'
+  fetched_at: '2026-12-06T23:38:17.809624Z'
+indexed_at: '2026-12-06T23:38:17.809629Z'
 ---

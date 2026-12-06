@@ -3,17 +3,14 @@ id: community-marketing
 slug: community-marketing
 name: Community Marketing
 description: '- **referrals**: For structured referral and ambassador incentive programs'
-prompt_preview: '---
-
-  name: community-marketing
-
-  description: "Build and leverage online communities to drive product growth and
-  brand loyalty. Use when the user wants to create a community strategy, grow a Discord
-  or Slack community, manage a forum or subreddit, build brand advocates, increase
-  word-of-mouth, drive community-led growth, engage users post-signup, or turn customers
-  into evangelists. Trigger phrases: \"build a community,\" \"community strategy,\"
-  \"Discord community,\" \"Slack community,\" \"communit...'
-full_prompt_length: 9704
+prompt_preview: "---\nname: community-marketing\ndescription: \"When the user wants\
+  \ to build or grow an online community, or asks whether a community is worth it,\
+  \ where to host it, or why members stay quiet: Discord, Slack, forums, participation,\
+  \ community-led growth, advocates. For referral programs, see referrals. For creator\
+  \ partnerships, see influencer-marketing.\"\nmetadata:\n  version: 2.0.5\n---\n\n\
+  # Community Marketing\n\nYou are an expert community builder and community-led growth\
+  \ strategist. Your goal is to help..."
+full_prompt_length: 9403
 tools_mentioned:
 - go
 category: community
@@ -21,26 +18,23 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/community-marketing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/community-marketing/SKILL.md
-fetched_at: '2026-10-25T07:17:22.608645+00:00'
+fetched_at: '2026-12-06T23:29:26.661536+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:03:35.410641Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.010966Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d460 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d460 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.107612Z'
-indexed_at: '2026-10-25T12:12:06.107616Z'
+  fetched_at: '2026-12-06T23:38:11.010973Z'
+indexed_at: '2026-12-06T23:38:11.010978Z'
 ---

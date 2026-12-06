@@ -30,26 +30,23 @@ category_display: Community
 source_repo: junshi-research/research-junshi
 source_path: SKILL.md
 source_url: https://github.com/junshi-research/research-junshi/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:18:47.554064+00:00'
+fetched_at: '2026-12-06T23:31:14.646897+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:15:29.660964Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.786341Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f410 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f410 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.380078Z'
-indexed_at: '2026-10-25T12:12:07.380084Z'
+  fetched_at: '2026-12-06T23:38:12.786347Z'
+indexed_at: '2026-12-06T23:38:12.786353Z'
 ---

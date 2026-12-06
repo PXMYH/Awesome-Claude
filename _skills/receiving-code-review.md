@@ -30,30 +30,27 @@ prompt_preview: '---
 full_prompt_length: 6165
 tools_mentioned: []
 category: community
-category_display: Community Skills
+category_display: Community
 source_repo: obra/superpowers
 source_path: skills/receiving-code-review/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md
-fetched_at: '2026-12-05T10:11:43.358266Z'
+fetched_at: '2026-12-06T23:34:18.722817+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:37:37.430411Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.873938Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744decc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744decc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 333030
-  forks: 29846
-  open_issues: 389
+  stars: 333884
+  forks: 29942
+  open_issues: 390
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-05T10:11:48.112910Z'
-indexed_at: '2026-12-05T10:38:50.897762Z'
+  fetched_at: '2026-12-06T23:37:26.070403Z'
+indexed_at: '2026-12-06T23:38:15.873950Z'
 ---

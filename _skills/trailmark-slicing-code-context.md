@@ -29,26 +29,23 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/slicing-code-context/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/slicing-code-context/SKILL.md
-fetched_at: '2026-10-25T07:20:44.206862+00:00'
+fetched_at: '2026-12-06T23:36:26.834690+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:49:03.985227Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.894298Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d010 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d010 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.073295Z'
-indexed_at: '2026-10-25T12:12:09.073300Z'
+  fetched_at: '2026-12-06T23:38:17.894304Z'
+indexed_at: '2026-12-06T23:38:17.894310Z'
 ---

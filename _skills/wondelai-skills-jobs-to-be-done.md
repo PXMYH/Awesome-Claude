@@ -22,26 +22,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/jobs-to-be-done/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/jobs-to-be-done/SKILL.md
-fetched_at: '2026-10-25T07:21:04.067757+00:00'
+fetched_at: '2026-12-06T23:37:00.597239+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:05:17.348700Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.334698Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1da30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1da30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.337202Z'
-indexed_at: '2026-10-25T12:12:09.337206Z'
+  fetched_at: '2026-12-06T23:38:18.334705Z'
+indexed_at: '2026-12-06T23:38:18.334710Z'
 ---

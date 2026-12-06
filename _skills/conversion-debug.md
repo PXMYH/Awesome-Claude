@@ -18,26 +18,23 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/conversion-debug/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/conversion-debug/SKILL.md
-fetched_at: '2026-10-25T07:17:13.405148+00:00'
+fetched_at: '2026-12-06T23:29:14.859911+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:54:54.440591Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.812174Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057950 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057950 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.953889Z'
-indexed_at: '2026-10-25T12:12:05.953895Z'
+  fetched_at: '2026-12-06T23:38:10.812182Z'
+indexed_at: '2026-12-06T23:38:10.812188Z'
 ---

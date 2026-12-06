@@ -13,33 +13,30 @@ prompt_preview: "---\nname: fit-drift-diffusion-model\ndescription: >\n  Fit cog
   \ speed-accuracy tradeoff effects in..."
 full_prompt_length: 15720
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/fit-drift-diffusion-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/fit-drift-diffusion-model/SKILL.md
-fetched_at: '2026-10-25T07:19:29.409972+00:00'
+fetched_at: '2026-12-06T23:34:47.885245+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:46:42.901827Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.402736Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee56a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee56a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.927369Z'
-indexed_at: '2026-10-25T12:12:07.927374Z'
+  fetched_at: '2026-12-06T23:38:16.402744Z'
+indexed_at: '2026-12-06T23:38:16.402751Z'
 ---

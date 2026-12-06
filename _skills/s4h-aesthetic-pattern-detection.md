@@ -27,26 +27,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-aesthetic-pattern-detection/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-aesthetic-pattern-detection/SKILL.md
-fetched_at: '2026-10-25T07:17:57.009241+00:00'
+fetched_at: '2026-12-06T23:30:24.984368+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:35:00.554047Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.929833Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d3a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d3a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.650277Z'
-indexed_at: '2026-10-25T12:12:06.650281Z'
+  fetched_at: '2026-12-06T23:38:11.929839Z'
+indexed_at: '2026-12-06T23:38:11.929845Z'
 ---

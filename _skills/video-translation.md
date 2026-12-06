@@ -45,26 +45,23 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/video-translation/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/video-translation/SKILL.md
-fetched_at: '2026-10-25T07:16:09.835416+00:00'
+fetched_at: '2026-12-06T23:27:18.012508+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:04:19.480975Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.026966Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6420 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6420 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.051184Z'
-indexed_at: '2026-10-25T12:12:05.051188Z'
+  fetched_at: '2026-12-06T23:38:09.026973Z'
+indexed_at: '2026-12-06T23:38:09.026978Z'
 ---

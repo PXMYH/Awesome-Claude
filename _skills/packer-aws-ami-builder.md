@@ -18,26 +18,23 @@ category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/packer/skills/aws-ami-builder/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/aws-ami-builder/SKILL.md
-fetched_at: '2026-10-25T07:17:49.333781+00:00'
+fetched_at: '2026-12-06T23:30:15.345563+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:29:04.188229Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.787360Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056ea0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056ea0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.548458Z'
-indexed_at: '2026-10-25T12:12:06.548463Z'
+  fetched_at: '2026-12-06T23:38:11.787365Z'
+indexed_at: '2026-12-06T23:38:11.787371Z'
 ---

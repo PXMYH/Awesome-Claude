@@ -16,35 +16,32 @@ prompt_preview: '---
   code for stripped units or broken uncertainty p...'
 full_prompt_length: 21676
 tools_mentioned:
-- rest
-- Python
-- python
 - go
+- rest
+- python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/uncertainty-and-units/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/uncertainty-and-units/SKILL.md
-fetched_at: '2026-10-25T07:16:04.577973+00:00'
+fetched_at: '2026-12-06T23:26:25.812842+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:00:30.762507Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.575625Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29b5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29b5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.988283Z'
-indexed_at: '2026-10-25T12:12:04.988288Z'
+  fetched_at: '2026-12-06T23:38:08.575631Z'
+indexed_at: '2026-12-06T23:38:08.575641Z'
 ---

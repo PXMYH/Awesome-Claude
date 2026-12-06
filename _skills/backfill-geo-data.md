@@ -14,33 +14,30 @@ prompt_preview: "---\nname: backfill-geo-data\ndescription: \"Enrich missing geo
   \ reporting, and compliance (GDPR, state privacy..."
 full_prompt_length: 4109
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/backfill-geo-data/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/backfill-geo-data/SKILL.md
-fetched_at: '2026-10-25T07:16:13.543640+00:00'
+fetched_at: '2026-12-06T23:27:22.609979+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:05:16.116900Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.055887Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e409190 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e409190 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.068148Z'
-indexed_at: '2026-10-25T12:12:05.068153Z'
+  fetched_at: '2026-12-06T23:38:09.055896Z'
+indexed_at: '2026-12-06T23:38:09.055903Z'
 ---

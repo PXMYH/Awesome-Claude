@@ -13,37 +13,34 @@ prompt_preview: "---\nname: jules\ndescription: \"Delegate coding tasks to Googl
 full_prompt_length: 8469
 tools_mentioned:
 - TypeScript
-- go
-- FastAPI
-- React
 - Python
-- Go
+- FastAPI
 - java
+- go
+- React
+- Go
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/jules/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/jules/SKILL.md
-fetched_at: '2026-10-25T07:20:16.194812+00:00'
+fetched_at: '2026-12-06T23:35:45.910750+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:31:40.752166Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.465044Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056e40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056e40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.763094Z'
-indexed_at: '2026-10-25T12:12:08.763103Z'
+  fetched_at: '2026-12-06T23:38:17.465050Z'
+indexed_at: '2026-12-06T23:38:17.465055Z'
 ---

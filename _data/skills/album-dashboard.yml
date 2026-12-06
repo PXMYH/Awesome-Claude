@@ -9,32 +9,29 @@ prompt_preview: "---\nname: album-dashboard\ndescription: Shows a structured pro
   \  - Glob\n  - Grep\n  - bitwize-music-mcp\n---\n\n## Your Task\n\n**Input**: $ARGUMENTS\
   \ (album name)\n\nGenerate a structured progress dashboard for the specified album.\n\
   \n---\n\n# Album Dashboard\n\nYou gene..."
-full_prompt_length: 4361
+full_prompt_length: 4644
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/album-dashboard/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-dashboard/SKILL.md
-fetched_at: '2026-10-25T07:17:00.596210+00:00'
+fetched_at: '2026-12-06T23:28:28.247924+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:43:32.104922Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.015807Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057800 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.747466Z'
-indexed_at: '2026-10-25T12:12:05.747486Z'
+  fetched_at: '2026-12-06T23:38:10.015813Z'
+indexed_at: '2026-12-06T23:38:10.015819Z'

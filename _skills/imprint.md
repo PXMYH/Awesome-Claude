@@ -2,51 +2,42 @@
 id: imprint
 slug: imprint
 name: Imprint
-description: Sharper every session. Corrections become permanent preferences. Lessons
-  become
-prompt_preview: '---
-
-  name: imprint
-
-  description: "Your habits, imprinted on AI. Learns how you work from conversation,
-  builds a portable profile, and applies judgment that adapts to you: when to act,
-  when to check with you, when to follow the project''s rules over your own defaults.
-  Use this skill whenever the user starts a new session, opens a project, writes or
-  reviews code, debugs, plans, or writes commits. If .dna.md does not exist yet, start
-  the onboarding conversation before doing anything else. Active in al...'
-full_prompt_length: 18738
+description: '- **Quiet** (default): Read and refine `.dna.md` silently.'
+prompt_preview: "---\nname: imprint\ndescription: \"Your habits, imprinted on AI.\
+  \ Learns how you work from conversation, builds a portable .dna.md profile, and\
+  \ applies iLang v5.0 judgment that adapts to you: when to act, when to check with\
+  \ you, and when project rules outrank personal defaults. Active across coding, review,\
+  \ debugging, planning, and commits.\"\nversion: 2.4.0\nauthor: iLang Inc.\nlicense:\
+  \ MIT\nmetadata:\n  hermes:\n    tags: [productivity, memory, workflow, judgment,\
+  \ code-review, portable-profile, ilang-v5]..."
+full_prompt_length: 7703
 tools_mentioned:
-- vue
-- go
-- Vue
-- rest
-- React
 - react
+- go
+- typescript
+- python
 category: community
 category_display: Community
 source_repo: ilang-ai/Imprint
 source_path: skills/imprint/SKILL.md
 source_url: https://github.com/ilang-ai/Imprint/blob/main/skills/imprint/SKILL.md
-fetched_at: '2026-10-25T07:18:25.026853+00:00'
+fetched_at: '2026-12-06T23:30:57.791875+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:03:27.856850Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.588493Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ef00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ef00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.160060Z'
-indexed_at: '2026-10-25T12:12:07.160070Z'
+  fetched_at: '2026-12-06T23:38:12.588498Z'
+indexed_at: '2026-12-06T23:38:12.588504Z'
 ---

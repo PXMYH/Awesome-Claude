@@ -16,32 +16,29 @@ prompt_preview: '---
   ambiguous feedback, or designing customer-discovery that avoids...'
 full_prompt_length: 16817
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/mom-test/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/mom-test/SKILL.md
-fetched_at: '2026-10-25T07:21:04.823899+00:00'
+fetched_at: '2026-12-06T23:37:01.468353+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:06:05.906885Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.353841Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6060 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6060 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.350022Z'
-indexed_at: '2026-10-25T12:12:09.350026Z'
+  fetched_at: '2026-12-06T23:38:18.353847Z'
+indexed_at: '2026-12-06T23:38:18.353853Z'

@@ -3,48 +3,41 @@ id: video
 slug: video
 name: Video
 description: '- **social**: For video content strategy, hooks, and what to post'
-prompt_preview: '---
-
-  name: video
-
-  description: "When the user wants to create, generate, or produce video content
-  using AI tools or programmatic frameworks. Also use when the user mentions ''video
-  production,'' ''AI video,'' ''Remotion,'' ''Hyperframes,'' ''HeyGen,'' ''Synthesia,''
-  ''Veo,'' ''Sora,'' ''Runway,'' ''Kling,'' ''Seedance,'' ''Hailuo,'' ''MiniMax,''
-  ''Pika,'' ''Hunyuan,'' ''Wan,'' ''video generation,'' ''AI avatar,'' ''talking head
-  video,'' ''programmatic video,'' ''video template,'' ''explainer video,'' ''product
-  demo video,'' ''record a product...'
-full_prompt_length: 15030
+prompt_preview: "---\nname: video\ndescription: \"When the user wants to create video\
+  \ with AI tools or code, or asks which approach to use (screen recording, AI avatar,\
+  \ generated, or templated) or how to make videos repeatably: product demos, AI generation\
+  \ (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social.\
+  \ For video ads, see ad-creative.\"\nmetadata:\n  version: 2.4.7\n---\n\n# Video\n\
+  \nYou are an expert video producer who helps create marketing videos using AI generation\
+  \ models, AI avatar..."
+full_prompt_length: 18530
 tools_mentioned:
+- TypeScript
 - Node.js
-- Python
 - React
-- AWS
+- Python
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/video/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md
-fetched_at: '2026-10-25T07:17:26.901140+00:00'
+fetched_at: '2026-12-06T23:29:32.564928+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:09:00.606904Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.134742Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.189652Z'
-indexed_at: '2026-10-25T12:12:06.189656Z'
+  fetched_at: '2026-12-06T23:38:11.134748Z'
+indexed_at: '2026-12-06T23:38:11.134754Z'
 ---

@@ -14,32 +14,29 @@ prompt_preview: '---
   skill orchestrates the day but does not author the sketches themselves. Use Tuesday
   morning after Monday''s target moment is locked. Output is the lightning demo board,
   sketch assignments, and the cohort of independent...'
-full_prompt_length: 8454
+full_prompt_length: 8488
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-design-sprint-sketch/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-design-sprint-sketch/SKILL.md
-fetched_at: '2026-10-25T07:20:06.025491+00:00'
+fetched_at: '2026-12-06T23:35:31.540458+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:23:41.013627Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.272504Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d5b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d5b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.615266Z'
-indexed_at: '2026-10-25T12:12:08.615271Z'
+  fetched_at: '2026-12-06T23:38:17.272510Z'
+indexed_at: '2026-12-06T23:38:17.272515Z'

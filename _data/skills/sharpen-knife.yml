@@ -10,7 +10,7 @@ prompt_preview: "---\nname: sharpen-knife\ndescription: >\n  Sharpen and maintai
   \ Use when a knife fails the fingernail\n  test, when cutting tasks require excessive\
   \ pressure, before a trip where a\n  sharp blade is essential, after heavy use,\
   \ or when a blade has visible nic..."
-full_prompt_length: 20695
+full_prompt_length: 12756
 tools_mentioned:
 - go
 category: community
@@ -18,25 +18,22 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/sharpen-knife/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/sharpen-knife/SKILL.md
-fetched_at: '2026-10-25T07:19:51.577326+00:00'
+fetched_at: '2026-12-06T23:35:13.987549+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:10:11.152698Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.949453Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.369517Z'
-indexed_at: '2026-10-25T12:12:08.369522Z'
+  fetched_at: '2026-12-06T23:38:16.949460Z'
+indexed_at: '2026-12-06T23:38:16.949466Z'

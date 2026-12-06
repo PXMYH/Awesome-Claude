@@ -15,39 +15,35 @@ prompt_preview: '---
 
   user-invocable: true
 
-  allowed-tools: mcp__lsp__start_lsp mcp__lsp__detect_lsp_servers mcp__lsp__list_symbols
-  mcp__lsp__find_symbol mcp__lsp__blast_radius mcp__lsp__run_build mcp__lsp__run_tests
-  m...'
-full_prompt_length: 4823
+  allowed-tools: mcp__agent-lsp__start_lsp mcp__agent-lsp__detect_lsp_servers mcp__agent-lsp__list_symbols
+  mcp__agent-lsp__find_symbol mcp__agent-lsp__blast_radius mcp__agent-...'
+full_prompt_length: 4901
 tools_mentioned:
 - TypeScript
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-onboard/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-onboard/SKILL.md
-fetched_at: '2026-10-25T07:17:09.298422+00:00'
+fetched_at: '2026-12-06T23:28:40.412971+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:52:20.102635Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.242147Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057830 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057830 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.908880Z'
-indexed_at: '2026-10-25T12:12:05.908885Z'
+  fetched_at: '2026-12-06T23:38:10.242154Z'
+indexed_at: '2026-12-06T23:38:10.242160Z'
 ---

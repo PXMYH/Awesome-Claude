@@ -37,26 +37,23 @@ category_display: Community
 source_repo: imbue-ai/blueprint
 source_path: skills/blueprint-generate/SKILL.md
 source_url: https://github.com/imbue-ai/blueprint/blob/main/skills/blueprint-generate/SKILL.md
-fetched_at: '2026-10-25T07:18:25.835276+00:00'
+fetched_at: '2026-12-06T23:30:58.656065+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:03:35.947174Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.591655Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cd70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cd70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.162452Z'
-indexed_at: '2026-10-25T12:12:07.162457Z'
+  fetched_at: '2026-12-06T23:38:12.591662Z'
+indexed_at: '2026-12-06T23:38:12.591667Z'
 ---

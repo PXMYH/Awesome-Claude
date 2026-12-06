@@ -22,25 +22,22 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/create-business/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/create-business/SKILL.md
-fetched_at: '2026-10-25T07:20:52.039352+00:00'
+fetched_at: '2026-12-06T23:36:44.846756+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:53:24.034302Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.047590Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee53d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee53d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.149058Z'
-indexed_at: '2026-10-25T12:12:09.149066Z'
+  fetched_at: '2026-12-06T23:38:18.047596Z'
+indexed_at: '2026-12-06T23:38:18.047602Z'

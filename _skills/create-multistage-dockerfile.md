@@ -12,40 +12,37 @@ prompt_preview: "---\nname: create-multistage-dockerfile\ndescription: >\n  Crea
   \ to constrained environments like edge..."
 full_prompt_length: 7070
 tools_mentioned:
-- go
-- rust
-- docker
-- Python
-- python
-- Docker
 - Node.js
-- Go
+- rust
+- python
+- Python
+- Docker
+- go
 - Rust
+- docker
+- Go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-multistage-dockerfile/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-multistage-dockerfile/SKILL.md
-fetched_at: '2026-10-25T07:19:21.784404+00:00'
+fetched_at: '2026-12-06T23:34:38.737353+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:38:35.659356Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.209698Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6630 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6630 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.780448Z'
-indexed_at: '2026-10-25T12:12:07.780453Z'
+  fetched_at: '2026-12-06T23:38:16.209704Z'
+indexed_at: '2026-12-06T23:38:16.209709Z'
 ---

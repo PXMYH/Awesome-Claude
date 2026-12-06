@@ -3,43 +3,37 @@ id: referrals
 slug: referrals
 name: Referral & Affiliate Programs
 description: '- **launch**: For launching referral program effectively'
-prompt_preview: '---
-
-  name: referrals
-
-  description: "When the user wants to create, optimize, or analyze a referral program,
-  affiliate program, or word-of-mouth strategy. Also use when the user mentions ''referral,''
-  ''affiliate,'' ''ambassador,'' ''word of mouth,'' ''viral loop,'' ''refer a friend,''
-  ''partner program,'' ''referral incentive,'' ''how to get referrals,'' ''customers
-  referring customers,'' ''affiliate payout,'' ''get more reviews,'' ''G2 reviews,''
-  ''review campaign,'' or ''respond to a bad review.'' Use this whenever someone w...'
-full_prompt_length: 10376
+prompt_preview: "---\nname: referrals\ndescription: \"When the user wants referral\
+  \ and affiliate programs or word of mouth, or asks what to reward, how much to pay,\
+  \ or which loop to start with: refer-a-friend incentives, commissions and payouts,\
+  \ partner programs, 'made with' badges, review campaigns. For launch virality, see\
+  \ launch. For creator deals, see influencer-marketing.\"\nmetadata:\n  version:\
+  \ 2.2.7\n---\n\n# Referral & Affiliate Programs\n\nYou are an expert in viral growth\
+  \ and referral marketing. Your goal is to..."
+full_prompt_length: 10046
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/referrals/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/referrals/SKILL.md
-fetched_at: '2026-10-25T07:17:25.957073+00:00'
+fetched_at: '2026-12-06T23:29:31.172718+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:07:55.163789Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.106933Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057e90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057e90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.173441Z'
-indexed_at: '2026-10-25T12:12:06.173445Z'
+  fetched_at: '2026-12-06T23:38:11.106939Z'
+indexed_at: '2026-12-06T23:38:11.106948Z'
 ---

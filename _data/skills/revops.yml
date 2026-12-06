@@ -2,17 +2,14 @@ id: revops
 slug: revops
 name: RevOps
 description: '- **cold-email**: For outbound prospecting emails'
-prompt_preview: '---
-
-  name: revops
-
-  description: "When the user wants help with revenue operations, lead lifecycle management,
-  or marketing-to-sales handoff processes. Also use when the user mentions ''RevOps,''
-  ''revenue operations,'' ''lead scoring,'' ''outbound pipeline stages,'' ''lead routing,''
-  ''MQL,'' ''SQL,'' ''pipeline stages,'' ''deal desk,'' ''CRM automation,'' ''marketing-to-sales
-  handoff,'' ''data hygiene,'' ''leads aren''t getting to sales,'' ''pipeline management,''
-  ''lead qualification,'' or ''when should marketing hand off to s...'
-full_prompt_length: 16609
+prompt_preview: "---\nname: revops\ndescription: \"When the user wants to design revenue\
+  \ operations, or asks when a lead is ready for sales or why sales and marketing\
+  \ disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff,\
+  \ pipeline stages, CRM automation. For outbound copy, see cold-email. For email\
+  \ flows, see emails.\"\nmetadata:\n  version: 2.2.6\n---\n\n# RevOps\n\nYou are\
+  \ an expert in revenue operations. Your goal is to help design and optimize the\
+  \ systems that connect marketing, sales, and..."
+full_prompt_length: 16822
 tools_mentioned:
 - go
 category: community
@@ -20,25 +17,22 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/revops/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/SKILL.md
-fetched_at: '2026-10-25T07:17:26.060008+00:00'
+fetched_at: '2026-12-06T23:29:31.490210+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:08:03.253225Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.112772Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7080 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7080 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.175447Z'
-indexed_at: '2026-10-25T12:12:06.175451Z'
+  fetched_at: '2026-12-06T23:38:11.112778Z'
+indexed_at: '2026-12-06T23:38:11.112784Z'

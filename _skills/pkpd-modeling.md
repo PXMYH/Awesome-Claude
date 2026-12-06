@@ -16,33 +16,30 @@ prompt_preview: '---
   Triggers include "pharmacoki...'
 full_prompt_length: 17567
 tools_mentioned:
-- Python
 - go
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pkpd-modeling/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pkpd-modeling/SKILL.md
-fetched_at: '2026-10-25T07:15:57.495575+00:00'
+fetched_at: '2026-12-06T23:26:17.858169+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:52:11.596372Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.385792Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7dec30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e7dec30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.844046Z'
-indexed_at: '2026-10-25T12:12:04.844051Z'
+  fetched_at: '2026-12-06T23:38:08.385799Z'
+indexed_at: '2026-12-06T23:38:08.385805Z'
 ---

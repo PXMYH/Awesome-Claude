@@ -12,37 +12,34 @@ prompt_preview: "---\nname: correlate-observability-signals\ndescription: >\n  U
   \ platform.\nlicense: MIT..."
 full_prompt_length: 12815
 tools_mentioned:
+- Flask
+- python
+- Python
 - go
 - flask
-- Python
-- python
-- Flask
 - Go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/correlate-observability-signals/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/correlate-observability-signals/SKILL.md
-fetched_at: '2026-10-25T07:19:20.808597+00:00'
+fetched_at: '2026-12-06T23:34:37.418208+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:37:30.702792Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.185115Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ef90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1ef90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.760738Z'
-indexed_at: '2026-10-25T12:12:07.760744Z'
+  fetched_at: '2026-12-06T23:38:16.185121Z'
+indexed_at: '2026-12-06T23:38:16.185127Z'
 ---

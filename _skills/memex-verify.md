@@ -13,34 +13,31 @@ prompt_preview: "---\nname: memex-verify\ndescription: >\n  Run the local pre-co
   \ up and `.env` is sourced.\n  This is a v..."
 full_prompt_length: 8581
 tools_mentioned:
-- docker
-- Rust
 - rust
+- Rust
+- docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/memex-verify/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/memex-verify/SKILL.md
-fetched_at: '2026-10-25T07:19:37.938676+00:00'
+fetched_at: '2026-12-06T23:34:57.824501+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:55:57.798029Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.611796Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d2b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d2b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.097771Z'
-indexed_at: '2026-10-25T12:12:08.097776Z'
+  fetched_at: '2026-12-06T23:38:16.611802Z'
+indexed_at: '2026-12-06T23:38:16.611807Z'
 ---

@@ -18,26 +18,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/apply-gematria/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/apply-gematria/SKILL.md
-fetched_at: '2026-10-25T07:19:12.707617+00:00'
+fetched_at: '2026-12-06T23:34:26.960189+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:28:31.181909Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.978563Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.599964Z'
-indexed_at: '2026-10-25T12:12:07.599968Z'
+  fetched_at: '2026-12-06T23:38:15.978570Z'
+indexed_at: '2026-12-06T23:38:15.978575Z'
 ---

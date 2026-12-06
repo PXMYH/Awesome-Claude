@@ -1,42 +1,40 @@
 id: persona
 slug: persona
-name: AI Persona Panels for Customer Research
-description: Full annotated tree in `references/directory-structure.md`.
-prompt_preview: "---\nname: persona\ndescription: >\n  Build a persona panel, explore\
-  \ customer motivations through open-ended\n  questions, and pressure-test product\
-  \ concepts before spending on fieldwork.\n  Generates diverse AI persona panels,\
-  \ runs agent-separated interviews\n  (qualitative ask or structured concept test),\
-  \ analyzes results with\n  theme synthesis, cross-tabs, and charts, and delivers\
-  \ executive research\n  reports. Use when the user wants to ask a panel about motivations\
-  \ or\n  barriers, which concept to..."
-full_prompt_length: 30641
+name: Persona panels for synthetic customer research
+description: '`references/simulation-prompt.md`, `references/adherence-check-prompt.md`,'
+prompt_preview: "---\nname: persona\ndescription: >-\n  Synthetic customer research\
+  \ with a panel of AI personas, each answering in\n  its own isolated model call.\
+  \ Use when the user wants to know how target\n  customers would react before paying\
+  \ for real fieldwork: which product\n  concept, message, ad headline, package, or\
+  \ value proposition would win; why\n  customers buy, hesitate, or ignore something;\
+  \ who to target first; or when\n  they want a reusable persona panel, synthetic\
+  \ focus group, or virtual survey\n  for a m..."
+full_prompt_length: 13558
 tools_mentioned:
+- rest
+- react
 - Python
-- python
 category: community
 category_display: Community
 source_repo: takechanman1228/claude-persona
 source_path: skills/persona/SKILL.md
 source_url: https://github.com/takechanman1228/claude-persona/blob/main/skills/persona/SKILL.md
-fetched_at: '2026-10-25T07:20:25.027836+00:00'
+fetched_at: '2026-12-06T23:35:59.444444+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:35:47.291441Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.571800Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4b60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4b60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.833672Z'
-indexed_at: '2026-10-25T12:12:08.833681Z'
+  fetched_at: '2026-12-06T23:38:17.571806Z'
+indexed_at: '2026-12-06T23:38:17.571811Z'

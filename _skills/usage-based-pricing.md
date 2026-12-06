@@ -19,26 +19,23 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/usage-based-pricing/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/usage-based-pricing/SKILL.md
-fetched_at: '2026-10-25T07:18:46.665105+00:00'
+fetched_at: '2026-12-06T23:31:13.648769+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:15:05.402436Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.776872Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d2e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d2e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.372499Z'
-indexed_at: '2026-10-25T12:12:07.372504Z'
+  fetched_at: '2026-12-06T23:38:12.776878Z'
+indexed_at: '2026-12-06T23:38:12.776884Z'
 ---

@@ -12,36 +12,33 @@ prompt_preview: "---\nname: cloud-uploader\ndescription: Uploads promo videos an
   \nAfter generating promo videos with `/bitwize-music:pr..."
 full_prompt_length: 8534
 tools_mentioned:
-- aws
-- AWS
-- Python
 - PYTHON
+- aws
 - python
+- Python
+- AWS
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/cloud-uploader/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/cloud-uploader/SKILL.md
-fetched_at: '2026-10-25T07:17:00.919120+00:00'
+fetched_at: '2026-12-06T23:28:28.831904+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:43:56.368931Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.027760Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8a40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8a40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.754659Z'
-indexed_at: '2026-10-25T12:12:05.754666Z'
+  fetched_at: '2026-12-06T23:38:10.027766Z'
+indexed_at: '2026-12-06T23:38:10.027771Z'
 ---

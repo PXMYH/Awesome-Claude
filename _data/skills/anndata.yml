@@ -20,32 +20,29 @@ prompt_preview: '---
   dask/lazy extras for lazy I/O; openpyxl for Exce...'
 full_prompt_length: 15745
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/anndata/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/anndata/SKILL.md
-fetched_at: '2026-10-25T07:15:44.707414+00:00'
+fetched_at: '2026-12-06T23:26:03.159429+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:38:05.784196Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.060354Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.597906Z'
-indexed_at: '2026-10-25T12:12:04.597911Z'
+  fetched_at: '2026-12-06T23:38:08.060361Z'
+indexed_at: '2026-12-06T23:38:08.060366Z'

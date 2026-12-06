@@ -28,26 +28,23 @@ category_display: Community
 source_repo: 1NickPappas/move-code-quality-skill
 source_path: SKILL.md
 source_url: https://github.com/1NickPappas/move-code-quality-skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:15:17.658690+00:00'
+fetched_at: '2026-12-06T23:25:10.192268+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:21:27.000654Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.400243Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e8d6030 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e8d6030 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.318830Z'
-indexed_at: '2026-10-25T12:12:04.318844Z'
+  fetched_at: '2026-12-06T23:38:07.400249Z'
+indexed_at: '2026-12-06T23:38:07.400254Z'
 ---

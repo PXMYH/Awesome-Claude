@@ -20,33 +20,30 @@ prompt_preview: '---
   requires reques...'
 full_prompt_length: 11940
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/glycoengineering/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/glycoengineering/SKILL.md
-fetched_at: '2026-10-25T07:15:50.968372+00:00'
+fetched_at: '2026-12-06T23:26:10.460966+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:44:52.176141Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.216363Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8eab5a30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8eab5a30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.716109Z'
-indexed_at: '2026-10-25T12:12:04.716113Z'
+  fetched_at: '2026-12-06T23:38:08.216369Z'
+indexed_at: '2026-12-06T23:38:08.216374Z'
 ---

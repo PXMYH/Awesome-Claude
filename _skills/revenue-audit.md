@@ -33,26 +33,23 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/revenue-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/revenue-audit/SKILL.md
-fetched_at: '2026-10-25T07:17:18.277783+00:00'
+fetched_at: '2026-12-06T23:29:21.136904+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:59:55.874859Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.927740Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbaa0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbaa0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.045007Z'
-indexed_at: '2026-10-25T12:12:06.045012Z'
+  fetched_at: '2026-12-06T23:38:10.927747Z'
+indexed_at: '2026-12-06T23:38:10.927752Z'
 ---

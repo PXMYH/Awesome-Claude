@@ -10,7 +10,7 @@ prompt_preview: "---\nname: lifecycle-play-advisor\nargument-hint: \"[product th
   \  Guided triage for a product at the mature-to-decline inflection. Establishes\
   \ the lifecycle stage\n  from the transition questions, identifies what is actually\
   \ driving the pressure, tests the\n  extensio..."
-full_prompt_length: 17414
+full_prompt_length: 17821
 tools_mentioned:
 - go
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/lifecycle-play-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/lifecycle-play-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:38.194574+00:00'
+fetched_at: '2026-12-06T23:29:52.522712+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:19:59.527225Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.466874Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056fc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056fc0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.385600Z'
-indexed_at: '2026-10-25T12:12:06.385605Z'
+  fetched_at: '2026-12-06T23:38:11.466880Z'
+indexed_at: '2026-12-06T23:38:11.466890Z'
 ---

@@ -21,34 +21,31 @@ prompt_preview: '---
   compatibility: Requires network access and a Latch account. The cu...'
 full_prompt_length: 10006
 tools_mentioned:
-- Python
-- python
 - Docker
+- python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/latchbio-integration/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/latchbio-integration/SKILL.md
-fetched_at: '2026-10-25T07:15:52.431903+00:00'
+fetched_at: '2026-12-06T23:26:12.186477+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:46:29.333862Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.253591Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.744646Z'
-indexed_at: '2026-10-25T12:12:04.744651Z'
+  fetched_at: '2026-12-06T23:38:08.253597Z'
+indexed_at: '2026-12-06T23:38:08.253603Z'
 ---

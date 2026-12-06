@@ -12,15 +12,16 @@ prompt_preview: '---
   @ExpoModule, @JS, @Event, @SharedObject, or @Record in an existing module. Do not
   use for creating a new module, general Expo SDK upgrades, or Android/Kotlin migrations.
 
-  version: 1.0.0
-
   license: MIT
 
   ---
 
 
-  # Migrate an...'
-full_prompt_length: 10451
+  # Migrate an Expo Module
+
+
+  M...'
+full_prompt_length: 13078
 tools_mentioned:
 - TypeScript
 - rest
@@ -30,25 +31,22 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo-experiments/skills/expo-migrate-module/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo-experiments/skills/expo-migrate-module/SKILL.md
-fetched_at: '2026-10-25T07:17:44.376151+00:00'
+fetched_at: '2026-12-06T23:30:02.855040+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:25:33.468376Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.632101Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8d10 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8d10 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.485008Z'
-indexed_at: '2026-10-25T12:12:06.485018Z'
+  fetched_at: '2026-12-06T23:38:11.632107Z'
+indexed_at: '2026-12-06T23:38:11.632112Z'

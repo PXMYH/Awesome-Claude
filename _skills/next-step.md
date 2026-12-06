@@ -11,7 +11,7 @@ prompt_preview: "---\nname: next-step\ndescription: Analyzes album state and rec
   ---\n\n## Your Task\n\n**Input**: $ARGUMENTS (optional album name)\n\nAnalyze current\
   \ project state and recommend the single best next action.\n\n---\n\n# Next Step\
   \ Advisor\n\nYou analyze the current state of albu..."
-full_prompt_length: 6522
+full_prompt_length: 6809
 tools_mentioned:
 - go
 category: community
@@ -19,26 +19,23 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/next-step/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/next-step/SKILL.md
-fetched_at: '2026-10-25T07:17:02.629058+00:00'
+fetched_at: '2026-12-06T23:28:32.158701+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:46:06.379861Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.092266Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.794643Z'
-indexed_at: '2026-10-25T12:12:05.794648Z'
+  fetched_at: '2026-12-06T23:38:10.092272Z'
+indexed_at: '2026-12-06T23:38:10.092300Z'
 ---

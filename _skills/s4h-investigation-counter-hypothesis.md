@@ -27,26 +27,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-investigation-counter-hypothesis/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-investigation-counter-hypothesis/SKILL.md
-fetched_at: '2026-10-25T07:18:10.641610+00:00'
+fetched_at: '2026-12-06T23:30:41.088353+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:49:14.194222Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.258545Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d970 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d970 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.906304Z'
-indexed_at: '2026-10-25T12:12:06.906308Z'
+  fetched_at: '2026-12-06T23:38:12.258552Z'
+indexed_at: '2026-12-06T23:38:12.258558Z'
 ---

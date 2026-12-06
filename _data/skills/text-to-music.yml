@@ -16,32 +16,29 @@ prompt_preview: '---
   these lyri...'
 full_prompt_length: 8726
 tools_mentioned:
-- Python
 - go
+- Python
 category: community
 category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/text-to-music/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/text-to-music/SKILL.md
-fetched_at: '2026-10-25T07:16:09.581732+00:00'
+fetched_at: '2026-12-06T23:27:17.727354+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:04:02.690533Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.020646Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb7a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb7a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.046787Z'
-indexed_at: '2026-10-25T12:12:05.046792Z'
+  fetched_at: '2026-12-06T23:38:09.020652Z'
+indexed_at: '2026-12-06T23:38:09.020658Z'

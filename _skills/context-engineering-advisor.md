@@ -10,35 +10,32 @@ prompt_preview: "---\nname: context-engineering-advisor\nargument-hint: \"[AI wo
   \ stuffing** (jamming volume without intent) or **context engineering** (shaping\
   \ structure for attention). Use this to identify context boundaries, fix \"Context\
   \ Hoarding Disorder,\" and implement..."
-full_prompt_length: 32350
+full_prompt_length: 32757
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/context-engineering-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/context-engineering-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:35.680445+00:00'
+fetched_at: '2026-12-06T23:29:48.522882+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:16:45.106764Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.379440Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.327804Z'
-indexed_at: '2026-10-25T12:12:06.327809Z'
+  fetched_at: '2026-12-06T23:38:11.379446Z'
+indexed_at: '2026-12-06T23:38:11.379452Z'
 ---

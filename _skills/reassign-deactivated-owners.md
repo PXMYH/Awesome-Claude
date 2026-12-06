@@ -12,34 +12,31 @@ prompt_preview: "---\nname: reassign-deactivated-owners\ndescription: \"Reassign
   \ HubSpot-owned contacts and companies be..."
 full_prompt_length: 19602
 tools_mentioned:
-- Python
-- python
 - go
+- python
+- Python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/reassign-deactivated-owners/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/reassign-deactivated-owners/SKILL.md
-fetched_at: '2026-10-25T07:16:17.046408+00:00'
+fetched_at: '2026-12-06T23:27:26.985112+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:09:05.188185Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.147460Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e0579e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e0579e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.137526Z'
-indexed_at: '2026-10-25T12:12:05.137530Z'
+  fetched_at: '2026-12-06T23:38:09.147466Z'
+indexed_at: '2026-12-06T23:38:09.147472Z'
 ---

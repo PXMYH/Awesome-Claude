@@ -17,34 +17,31 @@ prompt_preview: '---
   across replicas". Also trigger when choosing a datast...'
 full_prompt_length: 16784
 tools_mentioned:
-- PostgreSQL
-- MongoDB
 - go
+- MongoDB
+- PostgreSQL
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/ddia-systems/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/ddia-systems/SKILL.md
-fetched_at: '2026-10-25T07:21:01.384688+00:00'
+fetched_at: '2026-12-06T23:36:57.050730+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:02:15.331437Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.257886Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1cdd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1cdd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.289680Z'
-indexed_at: '2026-10-25T12:12:09.289684Z'
+  fetched_at: '2026-12-06T23:38:18.257892Z'
+indexed_at: '2026-12-06T23:38:18.257897Z'
 ---

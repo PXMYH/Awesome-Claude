@@ -14,33 +14,30 @@ prompt_preview: '---
   lifestyle scenes, marketplace listing variants. ALWAYS use this skill when the user
   wants to generate, edit, or transform any image — hero images, banners, social media
   visuals, product photos, illustrations, icons, thumbnails, a...'
-full_prompt_length: 22640
+full_prompt_length: 22833
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/bria-ai/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/bria-ai/SKILL.md
-fetched_at: '2026-10-25T07:15:23.485890+00:00'
+fetched_at: '2026-12-06T23:25:20.728567+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:23:04.183414Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.456720Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057cb0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057cb0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.347808Z'
-indexed_at: '2026-10-25T12:12:04.347812Z'
+  fetched_at: '2026-12-06T23:38:07.456726Z'
+indexed_at: '2026-12-06T23:38:07.456732Z'
 ---

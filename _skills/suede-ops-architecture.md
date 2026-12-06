@@ -1,19 +1,16 @@
 ---
 id: suede-ops-architecture
 slug: suede-ops-architecture
-name: Suede Ops Architecture
+name: Suede Operations Architecture Skills
 description: '- Need the current operation mapped and its friction costed before architecture'
-prompt_preview: '---
-
-  name: suede-ops-architecture
-
-  description: "Suede AI operations-architecture discipline that fixes the shape of
-  a system before anyone builds it: entity schema first, exactly one write path per
-  entity, every unit of work routed to a deterministic automation, an AI agent, or
-  a human decision, every existing tool marked absorb, keep, or kill, and the build
-  sequenced into phases whose completion is proved by a command. Use when scoping
-  an automation or agent build, deciding whether a workflow ne...'
-full_prompt_length: 12332
+prompt_preview: "---\nname: suede-ops-architecture\ndescription: \"Suede Operations\
+  \ Architecture Skills: simplify workflows, choose bounded automation, define ownership,\
+  \ rollout, and verification. Use when asked \\\"turn this ops assessment into a\
+  \ plan\\\" or to design a practical operating system. NOT FOR: discovering and quantifying\
+  \ current operations (suede-ops-assessment), code implementation, or production\
+  \ changes without authority.\"\nmetadata:\n  display-name: \"Suede Operations Architecture\
+  \ Skills\"\n  version: 1.0.0..."
+full_prompt_length: 12212
 tools_mentioned:
 - go
 category: community
@@ -21,26 +18,23 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-ops-architecture/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ops-architecture/SKILL.md
-fetched_at: '2026-10-25T07:15:37.057588+00:00'
+fetched_at: '2026-12-06T23:25:51.219305+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:32:41.217879Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.894955Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e264140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e264140 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.510191Z'
-indexed_at: '2026-10-25T12:12:04.510195Z'
+  fetched_at: '2026-12-06T23:38:07.894961Z'
+indexed_at: '2026-12-06T23:38:07.894967Z'
 ---

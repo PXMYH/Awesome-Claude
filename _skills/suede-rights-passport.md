@@ -1,46 +1,44 @@
 ---
 id: suede-rights-passport
 slug: suede-rights-passport
-name: Creator Rights Passport
+name: Suede Rights Passport Skills
 description: 'Family order: suede-release-linter (files) → suede-rights-passport (audit,
   then'
 prompt_preview: '---
 
   name: suede-rights-passport
 
-  description: "Suede AI rights skill for creator projects, in two modes. Audit mode
-  finds the rights gaps in a song, release, or catalog (ownership, contributors, splits,
-  samples, licenses, provenance, AI involvement, licensing and royalty-routing readiness)
-  and marks each confirmed or unknown in an evidence table. Package mode turns messy
-  materials into a local, offline transfer package for handoff: hashed assets, a normalized
-  suede-intake.json manifest, credits a...'
-full_prompt_length: 14919
-tools_mentioned: []
+  description: "Audit rights gaps in ownership, contributors, splits, samples, licenses,
+  provenance, and AI involvement, or assemble a hashed offline handoff package with
+  a validated manifest. Use when asked to \"prepare a rights handoff\" or assess release,
+  licensing, or royalty-routing evidence. Keeps confirmed facts separate from open
+  questions. NOT FOR: release file linting (use suede-release-linter), sync pitching
+  (use suede-sync-packaging), or rollout campaign...'
+full_prompt_length: 14784
+tools_mentioned:
+- Python
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-rights-passport/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-rights-passport/SKILL.md
-fetched_at: '2026-10-25T07:15:38.603759+00:00'
+fetched_at: '2026-12-06T23:25:53.841285+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:34:26.310411Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.950014Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7650 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7650 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.537046Z'
-indexed_at: '2026-10-25T12:12:04.537050Z'
+  fetched_at: '2026-12-06T23:38:07.950027Z'
+indexed_at: '2026-12-06T23:38:07.950033Z'
 ---

@@ -13,35 +13,32 @@ prompt_preview: "---\nname: benchling-integration\ndescription: Benchling Python
   \ \"1.7\"\n  last-reviewed: \"2..."
 full_prompt_length: 8533
 tools_mentioned:
-- Python
+- AWS
 - REST
 - python
-- AWS
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/benchling-integration/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/benchling-integration/SKILL.md
-fetched_at: '2026-10-25T07:15:45.350614+00:00'
+fetched_at: '2026-12-06T23:26:03.871705+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:38:46.209035Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.075924Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.609974Z'
-indexed_at: '2026-10-25T12:12:04.609979Z'
+  fetched_at: '2026-12-06T23:38:08.075930Z'
+indexed_at: '2026-12-06T23:38:08.075936Z'
 ---

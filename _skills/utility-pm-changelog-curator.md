@@ -10,33 +10,30 @@ prompt_preview: "---\nname: utility-pm-changelog-curator\ndescription: Draft CHA
   \ dirty working tree unless --committed-only is passed. Use when banking unreleased\
   \ changes or preparing a release.\nlicense: Apache-2.0\nmetadata:\n  classification:\
   \ utility\n  version: \"1.0.1\"..."
-full_prompt_length: 4312
+full_prompt_length: 4363
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/utility-pm-changelog-curator/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-changelog-curator/SKILL.md
-fetched_at: '2026-10-25T07:20:07.473607+00:00'
+fetched_at: '2026-12-06T23:35:33.272118+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:25:10.032668Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.307342Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e540 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e540 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.643545Z'
-indexed_at: '2026-10-25T12:12:08.643550Z'
+  fetched_at: '2026-12-06T23:38:17.307348Z'
+indexed_at: '2026-12-06T23:38:17.307353Z'
 ---

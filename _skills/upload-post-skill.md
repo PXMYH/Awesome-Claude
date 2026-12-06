@@ -9,51 +9,37 @@ prompt_preview: '---
 
   description: "Upload content to social media platforms via Upload-Post API. Use
   when posting videos, photos, text, or documents to TikTok, Instagram, YouTube, LinkedIn,
-  Facebook, X (Twitter), Threads, Pinterest, Reddit, or Bluesky. Supports scheduling,
-  analytics, FFmpeg processing, and upload history."
-
-  ---
-
-
-  # Upload-Post API
-
-
-  Post content to multiple social media platforms with a single API call.
-
-
-  ## Documentation
-
-
-  - Full API docs: https://docs.upload-post.com
-
-  - LLM-friendl...'
-full_prompt_length: 7796
-tools_mentioned: []
+  Facebook, X (Twitter), Threads, Pinterest, Reddit, Bluesky, Telegram, or Google
+  Business. Supports scheduling, a queue that can fill itself with the best times
+  to post, paid partnership labels, editing/reposting/deleting live posts, analytics,
+  FFmpeg processing, upload history, comments and replies, Instagra...'
+full_prompt_length: 53888
+tools_mentioned:
+- go
+- rest
+- react
 category: community
 category_display: Community
 source_repo: Upload-Post/upload-post-skill
 source_path: SKILL.md
 source_url: https://github.com/Upload-Post/upload-post-skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:16:18.838313+00:00'
+fetched_at: '2026-12-06T23:27:28.982395+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:10:26.070698Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.179201Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.162094Z'
-indexed_at: '2026-10-25T12:12:05.162099Z'
+  fetched_at: '2026-12-06T23:38:09.179207Z'
+indexed_at: '2026-12-06T23:38:09.179213Z'
 ---

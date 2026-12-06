@@ -10,7 +10,7 @@ prompt_preview: "---\nname: finance-based-pricing-advisor\nargument-hint: \"[pri
   \ increases, new tiers, add-ons, discounts) using ARPU/ARPA analysis, conversion\
   \ impact, churn risk, NRR effects, and CAC payback implications. Use this to make\
   \ data-driven go/no-go decisions on pr..."
-full_prompt_length: 23725
+full_prompt_length: 24132
 tools_mentioned:
 - go
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/finance-based-pricing-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/finance-based-pricing-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:37.478227+00:00'
+fetched_at: '2026-12-06T23:29:51.161655+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:19:02.623946Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.436009Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8fe0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8fe0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.368305Z'
-indexed_at: '2026-10-25T12:12:06.368310Z'
+  fetched_at: '2026-12-06T23:38:11.436015Z'
+indexed_at: '2026-12-06T23:38:11.436020Z'
 ---

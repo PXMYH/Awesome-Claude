@@ -21,26 +21,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-epistemology-limits/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-epistemology-limits/SKILL.md
-fetched_at: '2026-10-25T07:18:05.426393+00:00'
+fetched_at: '2026-12-06T23:30:34.995721+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:43:50.000153Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.134101Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.808665Z'
-indexed_at: '2026-10-25T12:12:06.808670Z'
+  fetched_at: '2026-12-06T23:38:12.134107Z'
+indexed_at: '2026-12-06T23:38:12.134113Z'
 ---

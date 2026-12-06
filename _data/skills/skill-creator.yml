@@ -1,60 +1,40 @@
 id: skill-creator
 slug: skill-creator
-name: Skill Creator
-description: Good luck!
+name: Skill Authoring
+description: '| Lint message | Fix |'
 prompt_preview: '---
 
   name: skill-creator
 
-  description: Create new skills, modify and improve existing skills, and measure
-  skill performance. Use when users want to create a skill from scratch, edit, or
-  optimize an existing skill, run evals to test a skill, benchmark skill performance
-  with variance analysis, or optimize a skill''s description for better triggering
-  accuracy.
-
-  ---
-
-
-  # Skill Creator
-
-
-  A skill for creating new skills and iteratively improving them.
-
-
-  At a high level, the process of creating a skill goes li...'
-full_prompt_length: 32987
-tools_mentioned:
-- go
-- aws
-- Python
-- gcp
-- azure
-- rest
-- python
-category: official
-category_display: Official Anthropic Skills
-source_repo: anthropics/skills
+  description: Guides authoring, reviewing, and validating agent skills (SKILL.md
+  + metadata.json + references/ + scripts/) in this Capgo skills repository and similar
+  ones. Covers trigger and negative-trigger design, lean SKILL.md with a when-to-load
+  reference index, traps over basics, verification and error-handling sections, version
+  tagging of facts, subagent-oriented skills (main-agent vs subagent split), optional
+  when_to_use frontmatter, explicit project inspection, sk...'
+full_prompt_length: 7954
+tools_mentioned: []
+category: community
+category_display: Community
+source_repo: Cap-go/capgo-skills
 source_path: skills/skill-creator/SKILL.md
-source_url: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
-fetched_at: '2026-12-05T10:11:39.017949Z'
+source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/skill-creator/SKILL.md
+fetched_at: '2026-12-06T23:25:31.516826+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:36:08.219307Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.647934Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f747e2330 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f747e2330 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 204536
-  forks: 23967
-  open_issues: 1603
-  last_commit: '2026-12-04'
-  fetched_at: '2026-12-05T10:11:47.507012Z'
-indexed_at: '2026-12-05T10:38:50.872160Z'
+  stars: 0
+  forks: 0
+  open_issues: 0
+  last_commit: null
+  fetched_at: '2026-12-06T23:38:07.647940Z'
+indexed_at: '2026-12-06T23:38:07.647945Z'

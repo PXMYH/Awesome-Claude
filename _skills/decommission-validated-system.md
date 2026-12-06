@@ -13,33 +13,30 @@ prompt_preview: "---\nname: decommission-validated-system\ndescription: >\n  Dec
   \ or reg..."
 full_prompt_length: 10559
 tools_mentioned:
-- GCP
 - go
+- GCP
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/decommission-validated-system/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/decommission-validated-system/SKILL.md
-fetched_at: '2026-10-25T07:19:23.702064+00:00'
+fetched_at: '2026-12-06T23:34:40.944419+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:40:37.092125Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.255859Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.816985Z'
-indexed_at: '2026-10-25T12:12:07.816990Z'
+  fetched_at: '2026-12-06T23:38:16.255865Z'
+indexed_at: '2026-12-06T23:38:16.255871Z'
 ---

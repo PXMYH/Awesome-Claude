@@ -15,7 +15,7 @@ prompt_preview: '---
   next validation step. Use after Magic Lenses is signed. Strict canonical template;
   paraphrase is not accepted in v0.1.0. The Founding Hypothesis is the spine artifact
   the sprint exists to produ...'
-full_prompt_length: 10204
+full_prompt_length: 10238
 tools_mentioned:
 - go
 category: community
@@ -23,26 +23,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-founding-hypothesis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-founding-hypothesis/SKILL.md
-fetched_at: '2026-10-25T07:20:06.794117+00:00'
+fetched_at: '2026-12-06T23:35:32.471505+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:24:29.566221Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.291621Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f1a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f1a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.630744Z'
-indexed_at: '2026-10-25T12:12:08.630748Z'
+  fetched_at: '2026-12-06T23:38:17.291627Z'
+indexed_at: '2026-12-06T23:38:17.291633Z'
 ---

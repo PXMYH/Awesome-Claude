@@ -33,30 +33,27 @@ full_prompt_length: 7841
 tools_mentioned:
 - python
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/slack-gif-creator/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md
-fetched_at: '2026-12-05T10:11:39.385238Z'
+fetched_at: '2026-12-06T23:28:12.556870+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-05T10:36:16.330869Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.839130Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5fd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x715f744d5fd0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
-  stars: 204536
-  forks: 23967
-  open_issues: 1603
+  stars: 205132
+  forks: 24041
+  open_issues: 1605
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-05T10:11:47.507012Z'
-indexed_at: '2026-12-05T10:38:50.874093Z'
+  fetched_at: '2026-12-06T23:37:25.405219Z'
+indexed_at: '2026-12-06T23:38:09.839141Z'
 ---

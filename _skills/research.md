@@ -17,26 +17,23 @@ category_display: Community
 source_repo: JuliusBrussee/blueprint
 source_path: skills/research/SKILL.md
 source_url: https://github.com/JuliusBrussee/blueprint/blob/main/skills/research/SKILL.md
-fetched_at: '2026-10-25T07:15:42.017583+00:00'
+fetched_at: '2026-12-06T23:25:59.998325+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:36:52.863517Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.029728Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e67f710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e67f710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.576955Z'
-indexed_at: '2026-10-25T12:12:04.576960Z'
+  fetched_at: '2026-12-06T23:38:08.029734Z'
+indexed_at: '2026-12-06T23:38:08.029740Z'
 ---

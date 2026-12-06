@@ -13,36 +13,33 @@ prompt_preview: "---\nname: repair-broken-references\ndescription: >\n  Find and
   \ in the project. Also u..."
 full_prompt_length: 19638
 tools_mentioned:
-- TypeScript
 - JavaScript
-- Python
-- Docker
+- TypeScript
 - javascript
+- Docker
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/repair-broken-references/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/repair-broken-references/SKILL.md
-fetched_at: '2026-10-25T07:19:45.960296+00:00'
+fetched_at: '2026-12-06T23:35:07.249734+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:04:21.308167Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.809966Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debae40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debae40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.259690Z'
-indexed_at: '2026-10-25T12:12:08.259696Z'
+  fetched_at: '2026-12-06T23:38:16.809972Z'
+indexed_at: '2026-12-06T23:38:16.809978Z'
 ---

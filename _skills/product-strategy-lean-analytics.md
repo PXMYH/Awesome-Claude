@@ -17,33 +17,30 @@ prompt_preview: '---
   setting metric targets and baselines, or instrumentin...'
 full_prompt_length: 16940
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-strategy/skills/lean-analytics/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-strategy/skills/lean-analytics/SKILL.md
-fetched_at: '2026-10-25T07:20:54.667772+00:00'
+fetched_at: '2026-12-06T23:36:48.310269+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:55:50.470122Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.104822Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e5e1f70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e5e1f70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.187609Z'
-indexed_at: '2026-10-25T12:12:09.187614Z'
+  fetched_at: '2026-12-06T23:38:18.104828Z'
+indexed_at: '2026-12-06T23:38:18.104838Z'
 ---

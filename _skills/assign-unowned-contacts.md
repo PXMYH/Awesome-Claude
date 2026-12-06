@@ -14,34 +14,31 @@ prompt_preview: "---\nname: assign-unowned-contacts\ndescription: \"Assign an ow
   \ gaps in reporting, prevent proper lead rout..."
 full_prompt_length: 8486
 tools_mentioned:
-- Python
 - python
 - Go
+- Python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/assign-unowned-contacts/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/assign-unowned-contacts/SKILL.md
-fetched_at: '2026-10-25T07:16:13.261368+00:00'
+fetched_at: '2026-12-06T23:27:22.309754+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:04:59.937583Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.047564Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.063097Z'
-indexed_at: '2026-10-25T12:12:05.063101Z'
+  fetched_at: '2026-12-06T23:38:09.047571Z'
+indexed_at: '2026-12-06T23:38:09.047576Z'
 ---

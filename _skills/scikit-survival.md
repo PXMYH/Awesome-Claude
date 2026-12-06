@@ -13,33 +13,30 @@ prompt_preview: "---\nname: scikit-survival\ndescription: Builds, evaluates, and
   \ \"1.4\"\n  last-rev..."
 full_prompt_length: 16465
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scikit-survival/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scikit-survival/SKILL.md
-fetched_at: '2026-10-25T07:16:02.278430+00:00'
+fetched_at: '2026-12-06T23:26:23.207373+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:57:45.153264Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.514093Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4e90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4e90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.940760Z'
-indexed_at: '2026-10-25T12:12:04.940765Z'
+  fetched_at: '2026-12-06T23:38:08.514099Z'
+indexed_at: '2026-12-06T23:38:08.514109Z'
 ---

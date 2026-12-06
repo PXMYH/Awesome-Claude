@@ -28,26 +28,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-decision-criteria-weighting/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-decision-criteria-weighting/SKILL.md
-fetched_at: '2026-10-25T07:18:01.722972+00:00'
+fetched_at: '2026-12-06T23:30:30.607440+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:39:53.537912Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.042306Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9d60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9d60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.737539Z'
-indexed_at: '2026-10-25T12:12:06.737544Z'
+  fetched_at: '2026-12-06T23:38:12.042312Z'
+indexed_at: '2026-12-06T23:38:12.042318Z'
 ---

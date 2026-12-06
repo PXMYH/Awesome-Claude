@@ -19,26 +19,23 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/submit-to-agentlaunch/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/submit-to-agentlaunch/SKILL.md
-fetched_at: '2026-10-25T07:17:19.450913+00:00'
+fetched_at: '2026-12-06T23:29:22.630544+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:01:08.892355Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.955249Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e8d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e8d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.066811Z'
-indexed_at: '2026-10-25T12:12:06.066821Z'
+  fetched_at: '2026-12-06T23:38:10.955255Z'
+indexed_at: '2026-12-06T23:38:10.955265Z'
 ---

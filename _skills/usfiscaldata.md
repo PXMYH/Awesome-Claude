@@ -20,34 +20,31 @@ prompt_preview: '---
   R with httr and jsonlite for R examp...'
 full_prompt_length: 9606
 tools_mentioned:
-- Python
 - REST
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/usfiscaldata/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/usfiscaldata/SKILL.md
-fetched_at: '2026-10-25T07:16:04.689388+00:00'
+fetched_at: '2026-12-06T23:26:25.958478+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:00:38.843239Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.578735Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f7c50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2f7c50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.990708Z'
-indexed_at: '2026-10-25T12:12:04.990713Z'
+  fetched_at: '2026-12-06T23:38:08.578741Z'
+indexed_at: '2026-12-06T23:38:08.578747Z'
 ---

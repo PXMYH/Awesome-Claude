@@ -12,8 +12,8 @@ prompt_preview: "---\nname: setup-uptime-checks\ndescription: >\n  Configure ext
   \ for uptime reporting.\nlicen..."
 full_prompt_length: 11545
 tools_mentioned:
-- Kubernetes
 - redis
+- Kubernetes
 - Docker
 - docker
 category: community
@@ -21,26 +21,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-uptime-checks/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-uptime-checks/SKILL.md
-fetched_at: '2026-10-25T07:19:51.340990+00:00'
+fetched_at: '2026-12-06T23:35:13.675626+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:09:54.928747Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.941670Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e600 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e600 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.364545Z'
-indexed_at: '2026-10-25T12:12:08.364555Z'
+  fetched_at: '2026-12-06T23:38:16.941676Z'
+indexed_at: '2026-12-06T23:38:16.941682Z'
 ---

@@ -13,34 +13,31 @@ prompt_preview: "---\nname: music-video\ndescription: \"Build a music video from
   \ a 24fps music video. The song is the mas..."
 full_prompt_length: 6147
 tools_mentioned:
-- Node.js
 - Python
+- Node.js
 - JavaScript
 category: community
 category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/music-video/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/music-video/SKILL.md
-fetched_at: '2026-10-25T07:16:09.065724+00:00'
+fetched_at: '2026-12-06T23:27:17.084435+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:03:28.721070Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:09.008156Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba9f0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba9f0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.037420Z'
-indexed_at: '2026-10-25T12:12:05.037425Z'
+  fetched_at: '2026-12-06T23:38:09.008163Z'
+indexed_at: '2026-12-06T23:38:09.008169Z'
 ---

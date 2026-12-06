@@ -1,19 +1,16 @@
 ---
 id: suede-analytics
 slug: suede-analytics
-name: Suede AI Analytics Tracking
+name: Suede Analytics Skills
 description: '- Need experiment design or result interpretation -> use `suede-ab-testing`.'
-prompt_preview: '---
-
-  name: suede-analytics
-
-  description: "Suede AI measurement discipline: tracking plans, event and key-event
-  instrumentation in GA4 and GTM, consent mode v2, UTM hygiene, AI assistant and organic
-  search channel grouping, and readback proof of what actually fires. Use when setting
-  up, auditing, or repairing analytics across web, product, paid, and lifecycle surfaces.
-  NOT FOR: experiment design or significance (use suede-ab-testing), campaign optimization
-  (use suede-ads), attribution models, model...'
-full_prompt_length: 12383
+prompt_preview: "---\nname: suede-analytics\ndescription: \"Suede Analytics Skills.\
+  \ Use when asked to \\\"fix our analytics events\\\" or set up GA4/GTM, key events,\
+  \ consent, UTMs and search/AI channels with readback proof. NOT FOR: experiment\
+  \ decisions (suede-ab-testing), campaign optimization (suede-ads), attribution reconciliation\
+  \ (suede-attribution), or revenue operations (suede-revops).\"\nmetadata:\n  display-name:\
+  \ \"Suede Analytics Skills\"\n  version: 2.1.1\n---\n\n# Suede Analytics Skills\n\
+  \nRead [the worked delivery con..."
+full_prompt_length: 12693
 tools_mentioned:
 - javascript
 category: community
@@ -21,26 +18,23 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-analytics/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-analytics/SKILL.md
-fetched_at: '2026-10-25T07:15:33.158971+00:00'
+fetched_at: '2026-12-06T23:25:45.025013+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:28:22.024441Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.771754Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e67f710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e67f710 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.443155Z'
-indexed_at: '2026-10-25T12:12:04.443160Z'
+  fetched_at: '2026-12-06T23:38:07.771761Z'
+indexed_at: '2026-12-06T23:38:07.771771Z'
 ---

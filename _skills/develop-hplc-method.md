@@ -18,26 +18,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/develop-hplc-method/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/develop-hplc-method/SKILL.md
-fetched_at: '2026-10-25T07:19:26.656759+00:00'
+fetched_at: '2026-12-06T23:34:44.505295+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:43:43.257287Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.330603Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.873711Z'
-indexed_at: '2026-10-25T12:12:07.873715Z'
+  fetched_at: '2026-12-06T23:38:16.330609Z'
+indexed_at: '2026-12-06T23:38:16.330614Z'
 ---

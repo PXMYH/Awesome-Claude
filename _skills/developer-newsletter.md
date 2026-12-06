@@ -12,38 +12,35 @@ prompt_preview: "---\nname: developer-newsletter\ndescription: When the user wan
   \ forward to receiving. Covers content strategy, w..."
 full_prompt_length: 10639
 tools_mentioned:
-- TypeScript
-- Kubernetes
-- JavaScript
-- Python
-- javascript
 - Node.js
+- JavaScript
+- TypeScript
+- javascript
+- Python
 - React
+- Kubernetes
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-newsletter/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-newsletter/SKILL.md
-fetched_at: '2026-10-25T07:18:44.336786+00:00'
+fetched_at: '2026-12-06T23:31:11.036076+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:12:47.435919Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.721706Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7290 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7290 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.329138Z'
-indexed_at: '2026-10-25T12:12:07.329142Z'
+  fetched_at: '2026-12-06T23:38:12.721712Z'
+indexed_at: '2026-12-06T23:38:12.721717Z'
 ---

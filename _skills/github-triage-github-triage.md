@@ -15,34 +15,31 @@ prompt_preview: '---
   local-only priority and change-size estimates for everything outst...'
 full_prompt_length: 23050
 tools_mentioned:
-- rest
 - Kubernetes
 - go
+- rest
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/github-triage/skills/github-triage/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/github-triage/skills/github-triage/SKILL.md
-fetched_at: '2026-10-25T07:20:35.547958+00:00'
+fetched_at: '2026-12-06T23:36:13.992446+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:41:51.839965Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.714909Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1cce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1cce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.945566Z'
-indexed_at: '2026-10-25T12:12:08.945571Z'
+  fetched_at: '2026-12-06T23:38:17.714916Z'
+indexed_at: '2026-12-06T23:38:17.714921Z'
 ---

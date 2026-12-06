@@ -1,45 +1,39 @@
 ---
 id: suede-paywalls
 slug: suede-paywalls
-name: Suede Paywalls and Upgrade Moments
+name: Suede Paywall Skills
 description: '- Use `suede-churn-prevention` for cancel and save flows.'
-prompt_preview: '---
-
-  name: suede-paywalls
-
-  description: "Suede AI in-product monetization: paywall screens, feature gates,
-  trial-expiry states, usage-limit prompts, and free-to-paid upgrade moments, with
-  trigger timing, frequency caps, screen copy, plan presentation, a dark-pattern self-check,
-  and subscription-law checks current to October 2026 (ROSCA and state auto-renewal
-  laws after the vacated FTC click-to-cancel rule, California''s click-to-cancel and
-  renewal notices, UK DMCC subscription rules, the EU withdra...'
-full_prompt_length: 7950
+prompt_preview: "---\nname: suede-paywalls\ndescription: \"Suede Paywall Skills: paywalls,\
+  \ entitlement gates, usage limits, trial expiry, screen copy, trigger rules, experiment\
+  \ plans, and mobile subscription-app paywalls. Use when asked \\\"improve this upgrade\
+  \ prompt\\\" after users experience value, or \\\"design our App Store subscription\
+  \ paywall.\\\" NOT FOR: public pricing-page or tier architecture (suede-pricing),\
+  \ cancellation and save flows (suede-churn-prevention), or unapproved billing changes.\"\
+  \nmetadata:\n  displa..."
+full_prompt_length: 8437
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-paywalls/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-paywalls/SKILL.md
-fetched_at: '2026-10-25T07:15:37.395275+00:00'
+fetched_at: '2026-12-06T23:25:51.815354+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:33:05.466117Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.907047Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4920 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4920 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.516416Z'
-indexed_at: '2026-10-25T12:12:04.516420Z'
+  fetched_at: '2026-12-06T23:38:07.907053Z'
+indexed_at: '2026-12-06T23:38:07.907059Z'
 ---

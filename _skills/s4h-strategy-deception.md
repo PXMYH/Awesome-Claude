@@ -27,26 +27,23 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-strategy-deception/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-strategy-deception/SKILL.md
-fetched_at: '2026-10-25T07:18:18.914730+00:00'
+fetched_at: '2026-12-06T23:30:50.735489+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:58:03.844821Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.460826Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5100 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5100 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.063790Z'
-indexed_at: '2026-10-25T12:12:07.063799Z'
+  fetched_at: '2026-12-06T23:38:12.460832Z'
+indexed_at: '2026-12-06T23:38:12.460838Z'
 ---

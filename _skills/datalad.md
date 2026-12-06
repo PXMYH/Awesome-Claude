@@ -15,34 +15,31 @@ prompt_preview: '---
   of how each output was produced so it can be re-executed; o...'
 full_prompt_length: 17431
 tools_mentioned:
-- Python
-- python
 - Docker
+- python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/datalad/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/datalad/SKILL.md
-fetched_at: '2026-10-25T07:15:47.486762+00:00'
+fetched_at: '2026-12-06T23:26:06.393571+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:41:04.569279Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.128814Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7260 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7260 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.650563Z'
-indexed_at: '2026-10-25T12:12:04.650567Z'
+  fetched_at: '2026-12-06T23:38:08.128821Z'
+indexed_at: '2026-12-06T23:38:08.128826Z'
 ---

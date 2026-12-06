@@ -4,18 +4,14 @@ slug: events
 name: Event Marketing
 description: '- **launch** — the event is a launch moment (announcement, Product Hunt,
   go-live)'
-prompt_preview: '---
-
-  name: events
-
-  description: "When the user wants to plan, run, sponsor, speak at, or get pipeline
-  from events — webinars, conferences, trade shows, meetups, dinners, workshops, virtual
-  summits, or user conferences. Also use when the user mentions ''event marketing,''
-  ''field marketing,'' ''run a webinar,'' ''webinar funnel,'' ''show-up rate,'' ''should
-  we sponsor,'' ''sponsor a conference,'' ''trade show booth,'' ''booth strategy,''
-  ''event ROI,'' ''badge scans,'' ''event follow-up,'' ''speaking slot,'' ''CFP,''
-  ''confere...'
-full_prompt_length: 12021
+prompt_preview: "---\nname: events\ndescription: \"When the user wants to plan, run,\
+  \ sponsor, or speak at events, or asks whether an event or booth is worth the money:\
+  \ webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline.\
+  \ For launches, see launch. For joint webinars, see co-marketing. For community\
+  \ programs, see community-marketing. For podcasts, see public-relations. For event\
+  \ emails, see emails.\"\nmetadata:\n  version: 1.0.4\n---\n\n# Event Marketing\n\
+  \nYou are an expert in event-driven mar..."
+full_prompt_length: 11974
 tools_mentioned:
 - go
 category: community
@@ -23,26 +19,23 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/events/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/events/SKILL.md
-fetched_at: '2026-10-25T07:17:23.825557+00:00'
+fetched_at: '2026-12-06T23:29:28.168705+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:05:04.388391Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.043930Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d4740 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.130312Z'
-indexed_at: '2026-10-25T12:12:06.130316Z'
+  fetched_at: '2026-12-06T23:38:11.043936Z'
+indexed_at: '2026-12-06T23:38:11.043942Z'
 ---

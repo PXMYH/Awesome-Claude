@@ -13,10 +13,10 @@ prompt_preview: '---
 
   user-invocable: true
 
-  allowed-tools: mcp__lsp__start_lsp mcp__lsp__create_simulation_session mcp__lsp__simulate_edit
-  mcp__lsp__simulate_chain mcp__lsp__evaluate_session mcp__lsp__commit_session mcp__lsp__discard_session
-  mcp__lsp__destroy_sessi...'
-full_prompt_length: 7246
+  allowed-tools: mcp__agent-lsp__start_lsp mcp__agent-lsp__create_simulation_session
+  mcp__agent-lsp__simulate_edit mcp__agent-lsp__simulate_chain mcp__agent-lsp__evaluate_session
+  mcp__agent-lsp__commit_session mcp__agent-ls...'
+full_prompt_length: 7384
 tools_mentioned:
 - go
 category: community
@@ -24,26 +24,23 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-simulate/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-simulate/SKILL.md
-fetched_at: '2026-10-25T07:17:09.817642+00:00'
+fetched_at: '2026-12-06T23:28:41.072427+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:52:52.750710Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.254858Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.918443Z'
-indexed_at: '2026-10-25T12:12:05.918448Z'
+  fetched_at: '2026-12-06T23:38:10.254865Z'
+indexed_at: '2026-12-06T23:38:10.254870Z'
 ---

@@ -43,25 +43,22 @@ category_display: Community
 source_repo: tanweai/pua
 source_path: skills/pro/SKILL.md
 source_url: https://github.com/tanweai/pua/blob/main/skills/pro/SKILL.md
-fetched_at: '2026-10-25T07:20:27.474575+00:00'
+fetched_at: '2026-12-06T23:36:02.163525+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:37:00.255222Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.598782Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4320 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.856360Z'
-indexed_at: '2026-10-25T12:12:08.856365Z'
+  fetched_at: '2026-12-06T23:38:17.598792Z'
+indexed_at: '2026-12-06T23:38:17.598798Z'

@@ -1,45 +1,39 @@
 ---
 id: suede-programmatic-seo
 slug: suede-programmatic-seo
-name: Suede Programmatic SEO
+name: Suede Programmatic SEO Skills
 description: '- Audit shipped pages and technical health: `suede-seo-audit`.'
-prompt_preview: '---
-
-  name: suede-programmatic-seo
-
-  description: "Suede AI programmatic SEO for data-backed page systems at scale: location,
-  persona, integration, comparison, template, glossary, and directory pages. Chooses
-  the playbook, defines the data model and template, and enforces index-worthiness
-  gates against thin, doorway, and scaled-content-abuse patterns, plus internal linking,
-  sitemaps, phased rollout, and the KPIs that decide whether to expand. Use when planning,
-  building, or rescuing many templated p...'
-full_prompt_length: 11642
+prompt_preview: "---\nname: suede-programmatic-seo\ndescription: \"Suede Programmatic\
+  \ SEO Skills: playbook, source model, templates, unique value, internal links, sitemaps,\
+  \ phased rollout, and KPIs. Use when asked \\\"build location pages at scale\\\"\
+  \ or to rescue thin templated pages. NOT FOR: site audits (suede-seo-audit), AI-answer\
+  \ measurement (suede-ai-seo), editorial planning (suede-content-strategy), or bulk\
+  \ publishing without approval.\"\nmetadata:\n  display-name: \"Suede Programmatic\
+  \ SEO Skills\"\n  version: 3.0.1\n-..."
+full_prompt_length: 11835
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-programmatic-seo/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-programmatic-seo/SKILL.md
-fetched_at: '2026-10-25T07:15:37.879489+00:00'
+fetched_at: '2026-12-06T23:25:52.454682+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:33:37.807972Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.919320Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb81a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb81a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.524639Z'
-indexed_at: '2026-10-25T12:12:04.524642Z'
+  fetched_at: '2026-12-06T23:38:07.919326Z'
+indexed_at: '2026-12-06T23:38:07.919331Z'
 ---

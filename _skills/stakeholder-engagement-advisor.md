@@ -19,26 +19,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/stakeholder-engagement-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/stakeholder-engagement-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:40.957167+00:00'
+fetched_at: '2026-12-06T23:29:57.511884+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:23:31.257941Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.574514Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.447618Z'
-indexed_at: '2026-10-25T12:12:06.447623Z'
+  fetched_at: '2026-12-06T23:38:11.574520Z'
+indexed_at: '2026-12-06T23:38:11.574526Z'
 ---

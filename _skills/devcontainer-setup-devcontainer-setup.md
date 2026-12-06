@@ -27,38 +27,35 @@ prompt_preview: '---
 full_prompt_length: 8040
 tools_mentioned:
 - TypeScript
-- go
 - rust
-- Python
 - python
+- Python
 - Docker
-- Go
+- go
 - Rust
+- Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/devcontainer-setup/skills/devcontainer-setup/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/devcontainer-setup/skills/devcontainer-setup/SKILL.md
-fetched_at: '2026-10-25T07:20:33.315264+00:00'
+fetched_at: '2026-12-06T23:36:10.760522+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:40:47.114290Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.690004Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c3e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c3e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.925688Z'
-indexed_at: '2026-10-25T12:12:08.925692Z'
+  fetched_at: '2026-12-06T23:38:17.690010Z'
+indexed_at: '2026-12-06T23:38:17.690015Z'
 ---

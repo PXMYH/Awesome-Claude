@@ -17,26 +17,23 @@ category_display: Community
 source_repo: jahro-console/unity-agent-skills
 source_path: skills/jahro-setup/SKILL.md
 source_url: https://github.com/jahro-console/unity-agent-skills/blob/main/skills/jahro-setup/SKILL.md
-fetched_at: '2026-10-25T07:18:31.521907+00:00'
+fetched_at: '2026-12-06T23:31:04.759541+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:06:10.532014Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.650152Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5850 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5850 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.209370Z'
-indexed_at: '2026-10-25T12:12:07.209379Z'
+  fetched_at: '2026-12-06T23:38:12.650158Z'
+indexed_at: '2026-12-06T23:38:12.650167Z'
 ---

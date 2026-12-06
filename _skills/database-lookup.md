@@ -13,37 +13,34 @@ prompt_preview: "---\nname: database-lookup\ndescription: Queries documented pub
   This skill catalogs 80 databases wit..."
 full_prompt_length: 27516
 tools_mentioned:
-- GraphQL
 - graphql
 - Python
+- GraphQL
+- REST
 - GO
 - rest
-- REST
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/database-lookup/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/database-lookup/SKILL.md
-fetched_at: '2026-10-25T07:15:47.359571+00:00'
+fetched_at: '2026-12-06T23:26:06.235481+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:40:56.073409Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.125691Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.648080Z'
-indexed_at: '2026-10-25T12:12:04.648085Z'
+  fetched_at: '2026-12-06T23:38:08.125697Z'
+indexed_at: '2026-12-06T23:38:08.125703Z'
 ---

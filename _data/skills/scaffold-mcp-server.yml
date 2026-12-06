@@ -12,36 +12,33 @@ prompt_preview: "---\nname: scaffold-mcp-server\ndescription: >\n  Scaffold a ne
   \ surface to test with Claude Code befo..."
 full_prompt_length: 13080
 tools_mentioned:
-- TypeScript
-- typescript
-- Python
-- python
-- Docker
 - Node.js
+- TypeScript
+- Docker
+- python
+- Python
+- typescript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/scaffold-mcp-server/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/scaffold-mcp-server/SKILL.md
-fetched_at: '2026-10-25T07:19:48.645839+00:00'
+fetched_at: '2026-12-06T23:35:10.317678+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:07:03.457130Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.876788Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb620 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb620 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.311864Z'
-indexed_at: '2026-10-25T12:12:08.311869Z'
+  fetched_at: '2026-12-06T23:38:16.876794Z'
+indexed_at: '2026-12-06T23:38:16.876800Z'

@@ -26,41 +26,38 @@ prompt_preview: '---
   Compile the code, inspect the emitted assembly or bytecode for var...'
 full_prompt_length: 13140
 tools_mentioned:
-- TypeScript
-- PHP
+- Node.js
 - Ruby
-- go
-- Java
 - JavaScript
-- ruby
-- Python
-- php
+- Java
+- TypeScript
+- javascript
 - python
+- Python
+- PHP
+- Rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md
-fetched_at: '2026-10-25T07:20:32.827136+00:00'
+fetched_at: '2026-12-06T23:36:09.615836+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:40:30.933454Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.680562Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c050 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c050 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.920512Z'
-indexed_at: '2026-10-25T12:12:08.920517Z'
+  fetched_at: '2026-12-06T23:38:17.680568Z'
+indexed_at: '2026-12-06T23:38:17.680574Z'
 ---

@@ -10,33 +10,30 @@ prompt_preview: "---\nname: terraform-policy\ndescription: \"Write, test, or con
   \ 2026\n  version: \"0.1.0\"\n---\n\n# terraform-policy\n\n**UTILITY SKILL** — INVOKES:\
   \ [tfpolicy-author](references/tfpolicy-author.md) | [tfpolicy-test](references/tfpolicy-test.md)\n\
   \n## USE FOR:\n\n- Writi..."
-full_prompt_length: 4020
+full_prompt_length: 6415
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/terraform-policy/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-policy/SKILL.md
-fetched_at: '2026-10-25T07:17:51.124361+00:00'
+fetched_at: '2026-12-06T23:30:17.970634+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:31:05.652685Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.834718Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e4e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e4e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.580333Z'
-indexed_at: '2026-10-25T12:12:06.580337Z'
+  fetched_at: '2026-12-06T23:38:11.834725Z'
+indexed_at: '2026-12-06T23:38:11.834735Z'
 ---

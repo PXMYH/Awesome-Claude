@@ -13,36 +13,33 @@ prompt_preview: "---\nname: deploy-to-kubernetes\ndescription: >\n  Deploy appli
   \ updates,\n  or setting..."
 full_prompt_length: 16887
 tools_mentioned:
-- postgresql
-- Kubernetes
-- docker
 - kubernetes
+- postgresql
 - Docker
+- docker
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-to-kubernetes/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-to-kubernetes/SKILL.md
-fetched_at: '2026-10-25T07:19:24.706108+00:00'
+fetched_at: '2026-12-06T23:34:42.276809+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:41:41.890698Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.283815Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cf80 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cf80 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.836446Z'
-indexed_at: '2026-10-25T12:12:07.836451Z'
+  fetched_at: '2026-12-06T23:38:16.283821Z'
+indexed_at: '2026-12-06T23:38:16.283826Z'
 ---

@@ -31,26 +31,23 @@ category_display: Community
 source_repo: JunsW/feature-track
 source_path: skills/feature-tracking/SKILL.md
 source_url: https://github.com/JunsW/feature-track/blob/main/skills/feature-tracking/SKILL.md
-fetched_at: '2026-10-25T07:15:43.221940+00:00'
+fetched_at: '2026-12-06T23:26:01.416934+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:37:17.221443Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.038649Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae660 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6ae660 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.584289Z'
-indexed_at: '2026-10-25T12:12:04.584293Z'
+  fetched_at: '2026-12-06T23:38:08.038655Z'
+indexed_at: '2026-12-06T23:38:08.038661Z'
 ---

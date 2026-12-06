@@ -12,9 +12,9 @@ prompt_preview: "---\nname: scaffold-nextjs-app\ndescription: >\n  Scaffold a ne
   \ Read Write Edit Bash Grep Glo..."
 full_prompt_length: 5877
 tools_mentioned:
+- Node.js
 - TypeScript
 - typescript
-- Node.js
 - React
 - react
 category: community
@@ -22,26 +22,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/scaffold-nextjs-app/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/scaffold-nextjs-app/SKILL.md
-fetched_at: '2026-10-25T07:19:48.791224+00:00'
+fetched_at: '2026-12-06T23:35:10.474944+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:07:11.572775Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.879917Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9f40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9f40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.314390Z'
-indexed_at: '2026-10-25T12:12:08.314395Z'
+  fetched_at: '2026-12-06T23:38:16.879923Z'
+indexed_at: '2026-12-06T23:38:16.879928Z'
 ---

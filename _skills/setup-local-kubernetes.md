@@ -13,39 +13,36 @@ prompt_preview: "---\nname: setup-local-kubernetes\ndescription: >\n  Set up a l
   \ wanting fast\n  automatic..."
 full_prompt_length: 15099
 tools_mentioned:
-- PostgreSQL
-- Redis
-- Kubernetes
-- docker
 - kubernetes
-- redis
-- python
+- Redis
 - Docker
+- python
+- PostgreSQL
+- redis
+- docker
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-local-kubernetes/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-local-kubernetes/SKILL.md
-fetched_at: '2026-10-25T07:19:50.697100+00:00'
+fetched_at: '2026-12-06T23:35:12.885728+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:09:14.017068Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.926127Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb91c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb91c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.351979Z'
-indexed_at: '2026-10-25T12:12:08.351985Z'
+  fetched_at: '2026-12-06T23:38:16.926134Z'
+indexed_at: '2026-12-06T23:38:16.926139Z'
 ---

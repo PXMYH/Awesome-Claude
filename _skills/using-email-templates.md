@@ -12,40 +12,37 @@ prompt_preview: "---\nname: using-email-templates\ndescription: >-\n  Use when c
   \ at send time. The same templ..."
 full_prompt_length: 5548
 tools_mentioned:
-- PHP
+- Node.js
 - Ruby
 - Java
-- ruby
-- Python
-- php
 - python
-- Node.js
+- Python
 - java
+- PHP
+- ruby
+- php
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/using-email-templates/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/using-email-templates/SKILL.md
-fetched_at: '2026-10-25T07:18:51.409122+00:00'
+fetched_at: '2026-12-06T23:31:26.816829+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:16:50.978262Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:12.904885Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbe60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debbe60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.403303Z'
-indexed_at: '2026-10-25T12:12:07.403307Z'
+  fetched_at: '2026-12-06T23:38:12.904892Z'
+indexed_at: '2026-12-06T23:38:12.904897Z'
 ---

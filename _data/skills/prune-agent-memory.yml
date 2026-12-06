@@ -10,34 +10,30 @@ prompt_preview: "---\nname: prune-agent-memory\ndescription: >\n  Audit, classif
   \ tombstoned deaccession so removed\n  content stays recoverable, counter-memory\
   \ inoculation for failed strategies\n  that would otherwise be re-derived, preemptive\
   \ filtering rules for what\n  s..."
-full_prompt_length: 35851
+full_prompt_length: 24057
 tools_mentioned:
 - rest
-- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/prune-agent-memory/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/prune-agent-memory/SKILL.md
-fetched_at: '2026-10-25T07:19:43.407343+00:00'
+fetched_at: '2026-12-06T23:35:04.128879+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:01:46.673857Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.747518Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c080 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c080 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.204738Z'
-indexed_at: '2026-10-25T12:12:08.204743Z'
+  fetched_at: '2026-12-06T23:38:16.747525Z'
+indexed_at: '2026-12-06T23:38:16.747530Z'

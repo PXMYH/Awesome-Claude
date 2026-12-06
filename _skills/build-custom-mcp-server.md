@@ -12,34 +12,31 @@ prompt_preview: "---\nname: build-custom-mcp-server\ndescription: >\n  Build a c
   \ or when wrapping existing APIs or ser..."
 full_prompt_length: 13638
 tools_mentioned:
+- javascript
 - Node.js
 - Docker
-- javascript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-custom-mcp-server/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-custom-mcp-server/SKILL.md
-fetched_at: '2026-10-25T07:19:15.912970+00:00'
+fetched_at: '2026-12-06T23:34:31.037896+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:32:02.248699Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.059549Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee56d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee56d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.663519Z'
-indexed_at: '2026-10-25T12:12:07.663524Z'
+  fetched_at: '2026-12-06T23:38:16.059555Z'
+indexed_at: '2026-12-06T23:38:16.059560Z'
 ---

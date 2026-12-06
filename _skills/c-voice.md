@@ -39,26 +39,23 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-voice/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-voice/SKILL.md
-fetched_at: '2026-10-25T07:17:33.446747+00:00'
+fetched_at: '2026-12-06T23:29:44.975875+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:14:43.615925Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.324154Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057a40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057a40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.289932Z'
-indexed_at: '2026-10-25T12:12:06.289941Z'
+  fetched_at: '2026-12-06T23:38:11.324160Z'
+indexed_at: '2026-12-06T23:38:11.324166Z'
 ---

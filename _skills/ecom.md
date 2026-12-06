@@ -1,16 +1,16 @@
 ---
 id: ecom
 slug: ecom
-name: ecom — Ecommerce Business Review Toolkit
-description: '- Never present numbers without interpretation — always explain why'
-prompt_preview: "---\nname: ecom\ndescription: >\n  Ecommerce business review for\
-  \ D2C stores from order transaction CSVs.\n  Runs the bundled Python engine (KPI\
-  \ trees, ~30 pass/watch/fail health\n  checks, 30d/90d/365d windows), then interprets\
-  \ the results: either a\n  full narrative business review written to REVIEW.md,\
-  \ or an inline\n  answer to a focused question.\nwhen_to_use: >\n  Use for \"ecommerce\
-  \ review\", \"store review\", \"store health\", \"business\n  review\", revenue/customer/product\
-  \ analysis of an online store, or..."
-full_prompt_length: 7850
+name: Ecommerce analysis
+description: '- A full narrative review written to a file: ecom-review.'
+prompt_preview: "---\nname: ecom\ndescription: >-\n  Answer questions about an online\
+  \ store's sales, customers and products from\n  its order data: revenue, orders,\
+  \ average order value, new vs returning\n  customers, repeat purchase, discounts,\
+  \ top products, and how any of these\n  changed over time. Use when the user asks\
+  \ things like \"how was last month?\",\n  \"why did revenue drop?\", \"how is retention?\"\
+  \ or \"what are our best sellers?\"\n  about a store's order export (Shopify or\
+  \ any order CSV or Parquet) or a\n  connecte..."
+full_prompt_length: 8192
 tools_mentioned:
 - Python
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: takechanman1228/claude-ecom
 source_path: skills/ecom/SKILL.md
 source_url: https://github.com/takechanman1228/claude-ecom/blob/main/skills/ecom/SKILL.md
-fetched_at: '2026-10-25T07:20:24.240222+00:00'
+fetched_at: '2026-12-06T23:35:58.582294+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:35:39.195899Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.568857Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5b50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5b50 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.831220Z'
-indexed_at: '2026-10-25T12:12:08.831225Z'
+  fetched_at: '2026-12-06T23:38:17.568862Z'
+indexed_at: '2026-12-06T23:38:17.568868Z'
 ---

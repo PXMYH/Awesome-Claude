@@ -12,8 +12,6 @@ prompt_preview: '---
   storage, and responsive layout. For routing and navigation, use the expo-router
   skill; for motion and animation, use the expo-animation skill.
 
-  version: 1.1.1
-
   license: MIT
 
   ---
@@ -23,39 +21,36 @@ prompt_preview: '---
 
 
   For routes, links, stacks, tabs, modals, sheets, and headers, use the `expo-router`
-  skill. For any motion...'
-full_prompt_length: 12580
+  skill. For any motion — entering/exi...'
+full_prompt_length: 13195
 tools_mentioned:
 - sqlite
-- Go
 - React
-- SQLite
 - react
+- Go
+- SQLite
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-native-ui/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-native-ui/SKILL.md
-fetched_at: '2026-10-25T07:17:46.505961+00:00'
+fetched_at: '2026-12-06T23:30:05.457184+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:27:51.378615Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.687807Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f2c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f2c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.525329Z'
-indexed_at: '2026-10-25T12:12:06.525335Z'
+  fetched_at: '2026-12-06T23:38:11.687813Z'
+indexed_at: '2026-12-06T23:38:11.687818Z'
 ---

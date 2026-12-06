@@ -20,26 +20,23 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/structured-data/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/structured-data/SKILL.md
-fetched_at: '2026-10-25T07:17:19.208749+00:00'
+fetched_at: '2026-12-06T23:29:22.304218+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:00:52.699642Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.949143Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9970 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9970 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.061773Z'
-indexed_at: '2026-10-25T12:12:06.061777Z'
+  fetched_at: '2026-12-06T23:38:10.949150Z'
+indexed_at: '2026-12-06T23:38:10.949155Z'
 ---

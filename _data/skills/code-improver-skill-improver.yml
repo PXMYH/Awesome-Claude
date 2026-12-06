@@ -13,32 +13,29 @@ prompt_preview: '---
   by the plugin-dev skill-reviewer agent. Use to fix skill quality issues, iteratively
   refine a skill, or resume a loop after an escalation (''fix my skill'', ''improve
   this skill until it passes review'', ''skill improvement loop'')...'
-full_prompt_length: 8248
+full_prompt_length: 7389
 tools_mentioned: []
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/code-improver/skills/skill-improver/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/code-improver/skills/skill-improver/SKILL.md
-fetched_at: '2026-10-25T07:20:32.594278+00:00'
+fetched_at: '2026-12-06T23:36:09.267908+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:40:22.848377Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.677487Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e570 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e570 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.918412Z'
-indexed_at: '2026-10-25T12:12:08.918416Z'
+  fetched_at: '2026-12-06T23:38:17.677493Z'
+indexed_at: '2026-12-06T23:38:17.677498Z'

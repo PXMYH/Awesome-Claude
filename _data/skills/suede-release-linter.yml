@@ -1,44 +1,42 @@
 id: suede-release-linter
 slug: suede-release-linter
-name: Release Metadata Linter
+name: Suede Release Linter Skills
 description: 'Family order: suede-release-linter (files) → suede-rights-passport (audit,
   then'
 prompt_preview: '---
 
   name: suede-release-linter
 
-  description: "Suede AI skill that lints a local music or media release folder and
-  scores it for release readiness: missing files, weak or malformed metadata, artwork
-  and stem problems, split gaps, sample and rights blockers, unstated AI involvement,
-  and platform-delivery issues, produced by a bundled offline script as a scored markdown
-  and JSON report. Use when a creator has one or more release folders of tracks, artwork,
-  and stems and wants to know what is missing...'
-full_prompt_length: 9124
-tools_mentioned: []
+  description: "Find missing files, malformed metadata, artwork and stem issues, split
+  gaps, AI involvement, and delivery blockers in local music or media release folders.
+  Use when asked to \"check this release folder\" or explain a delivery rejection.
+  Writes scored Markdown and JSON reports; unknown facts remain unknown. NOT FOR:
+  resolving rights or building a transfer package (use suede-rights-passport), sync
+  one-sheets (use suede-sync-packaging), or rollout campai...'
+full_prompt_length: 9028
+tools_mentioned:
+- Python
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-release-linter/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-release-linter/SKILL.md
-fetched_at: '2026-10-25T07:15:38.366690+00:00'
+fetched_at: '2026-12-06T23:25:53.235729+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:34:10.137841Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.938107Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8e60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8e60 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.532910Z'
-indexed_at: '2026-10-25T12:12:04.532914Z'
+  fetched_at: '2026-12-06T23:38:07.938113Z'
+indexed_at: '2026-12-06T23:38:07.938119Z'

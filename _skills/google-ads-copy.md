@@ -15,33 +15,30 @@ prompt_preview: '---
   "headlines", "descriptions", "RSA", "responsive search ad", "ad text", "ad creative",
   "improve CTR", "ad A/B test", "ad variants", "write me an ad", "ad variation experiment",
   or when the user wants to improve click-through ra...'
-full_prompt_length: 1177
+full_prompt_length: 1109
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-ads-copy/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-ads-copy/SKILL.md
-fetched_at: '2026-10-25T07:18:54.340861+00:00'
+fetched_at: '2026-12-06T23:34:04.186382+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:18:29.475334Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.751616Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2660c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.429609Z'
-indexed_at: '2026-10-25T12:12:07.429613Z'
+  fetched_at: '2026-12-06T23:38:15.751622Z'
+indexed_at: '2026-12-06T23:38:15.751628Z'
 ---

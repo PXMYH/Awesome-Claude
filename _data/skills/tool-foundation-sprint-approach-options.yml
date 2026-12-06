@@ -11,32 +11,29 @@ prompt_preview: "---\nname: tool-foundation-sprint-approach-options\ndescription
   \ of 3 approaches to prevent first-idea anchoring. Each approach summary names what\
   \ it is, why it serves the differentiators, and includes a simple visual.\nlicense:\
   \ Apache-2.0\nmetadata:\n  classifi..."
-full_prompt_length: 8029
+full_prompt_length: 8063
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-approach-options/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-approach-options/SKILL.md
-fetched_at: '2026-10-25T07:20:06.278599+00:00'
+fetched_at: '2026-12-06T23:35:31.829689+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:23:57.193405Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.278921Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c770 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c770 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.620425Z'
-indexed_at: '2026-10-25T12:12:08.620430Z'
+  fetched_at: '2026-12-06T23:38:17.278928Z'
+indexed_at: '2026-12-06T23:38:17.278933Z'

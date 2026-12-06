@@ -16,35 +16,32 @@ prompt_preview: '---
 full_prompt_length: 10696
 tools_mentioned:
 - TypeScript
-- AWS
 - aws
 - Python
+- AWS
 - Go
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-iac/skills/aws-sst-development/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-iac/skills/aws-sst-development/SKILL.md
-fetched_at: '2026-10-25T07:21:15.915542+00:00'
+fetched_at: '2026-12-06T23:37:22.328376+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:11:55.948857Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.576374Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057d70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057d70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.449300Z'
-indexed_at: '2026-10-25T12:12:09.449304Z'
+  fetched_at: '2026-12-06T23:38:18.576380Z'
+indexed_at: '2026-12-06T23:38:18.576386Z'
 ---

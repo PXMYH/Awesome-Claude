@@ -11,35 +11,32 @@ prompt_preview: "---\nname: consult-a-decision-oracle\ndescription: >\n  Add an 
   \ got wrong, choosing an operating point your data\n  licenses,\n  failing open\
   \ at the call site, and proving the whole arrangement offline with\n  no API key.\
   \ Applies to any service returning..."
-full_prompt_length: 26082
+full_prompt_length: 23870
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/consult-a-decision-oracle/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/consult-a-decision-oracle/SKILL.md
-fetched_at: '2026-10-25T07:19:20.072761+00:00'
+fetched_at: '2026-12-06T23:34:36.326065+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:36:42.199197Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.166511Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d7c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1d7c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.746462Z'
-indexed_at: '2026-10-25T12:12:07.746467Z'
+  fetched_at: '2026-12-06T23:38:16.166517Z'
+indexed_at: '2026-12-06T23:38:16.166523Z'
 ---

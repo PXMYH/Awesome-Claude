@@ -9,7 +9,7 @@ prompt_preview: "---\nname: roadmap-planning\nargument-hint: \"[product and plan
   \ strategic roadmap planning by orchestrating prioritization, epic definition, stakeholder\
   \ alignment, and release sequencing skills into a structured process. Use this to\
   \ move from disconnected fe..."
-full_prompt_length: 18972
+full_prompt_length: 19379
 tools_mentioned:
 - go
 category: community
@@ -17,25 +17,22 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/roadmap-planning/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/roadmap-planning/SKILL.md
-fetched_at: '2026-10-25T07:17:40.540052+00:00'
+fetched_at: '2026-12-06T23:29:56.656251+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:22:58.864991Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.556712Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba2d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deba2d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.438034Z'
-indexed_at: '2026-10-25T12:12:06.438039Z'
+  fetched_at: '2026-12-06T23:38:11.556717Z'
+indexed_at: '2026-12-06T23:38:11.556722Z'

@@ -2,7 +2,7 @@
 id: foundation-meeting-synthesize
 slug: foundation-meeting-synthesize
 name: Meeting Synthesize
-description: '- [Meeting Skills Family Contract](../../docs/reference/skill-families/meeting-skills-contract.md)'
+description: '- [Meeting Skills Family Contract](../../site/src/content/docs/reference/skill-families/meeting-skills-contract.md)'
 prompt_preview: '---
 
   name: foundation-meeting-synthesize
@@ -13,7 +13,7 @@ prompt_preview: '---
   and where contradictions have emerged. Produces a plain-text timeline, themes with
   confidence markers, stakeholder position tracking, consolidated decision list, contradiction
   flags, open items, narrative summary,...'
-full_prompt_length: 9535
+full_prompt_length: 9569
 tools_mentioned:
 - go
 category: community
@@ -21,26 +21,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-meeting-synthesize/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-synthesize/SKILL.md
-fetched_at: '2026-10-25T07:20:03.216143+00:00'
+fetched_at: '2026-12-06T23:35:28.337087+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:20:50.707286Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.202986Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4560 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.562945Z'
-indexed_at: '2026-10-25T12:12:08.562954Z'
+  fetched_at: '2026-12-06T23:38:17.202993Z'
+indexed_at: '2026-12-06T23:38:17.203003Z'
 ---

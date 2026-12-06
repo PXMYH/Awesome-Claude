@@ -9,32 +9,29 @@ prompt_preview: "---\nname: problem-framing-canvas\nargument-hint: \"[problem ar
   \ questions across three phases: Look Inward (examine your own assumptions and biases),\
   \ Look Outward (understand who experiences the problem and who doesn't), and Reframe\
   \ (synthesize insights..."
-full_prompt_length: 17956
+full_prompt_length: 18363
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/problem-framing-canvas/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/problem-framing-canvas/SKILL.md
-fetched_at: '2026-10-25T07:17:39.834206+00:00'
+fetched_at: '2026-12-06T23:29:55.270984+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:22:01.415628Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.527051Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debae70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debae70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.421423Z'
-indexed_at: '2026-10-25T12:12:06.421427Z'
+  fetched_at: '2026-12-06T23:38:11.527057Z'
+indexed_at: '2026-12-06T23:38:11.527062Z'

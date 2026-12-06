@@ -21,26 +21,23 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/narrate/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/narrate/SKILL.md
-fetched_at: '2026-10-25T07:16:07.153757+00:00'
+fetched_at: '2026-12-06T23:27:14.815191+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:02:07.823830Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.977272Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8860 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.015782Z'
-indexed_at: '2026-10-25T12:12:05.015786Z'
+  fetched_at: '2026-12-06T23:38:08.977292Z'
+indexed_at: '2026-12-06T23:38:08.977298Z'
 ---

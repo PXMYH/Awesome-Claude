@@ -23,26 +23,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/marketing-cro/skills/storybrand-messaging/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/marketing-cro/skills/storybrand-messaging/SKILL.md
-fetched_at: '2026-10-25T07:20:51.343331+00:00'
+fetched_at: '2026-12-06T23:36:44.034021+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:52:51.665780Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.034991Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee73e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee73e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.140546Z'
-indexed_at: '2026-10-25T12:12:09.140549Z'
+  fetched_at: '2026-12-06T23:38:18.034997Z'
+indexed_at: '2026-12-06T23:38:18.035002Z'
 ---

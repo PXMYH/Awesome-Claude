@@ -13,8 +13,8 @@ prompt_preview: "---\nname: deploy-shinyproxy\ndescription: >\n  Deploy ShinyPro
   \ beyond single-app\n  deployment wit..."
 full_prompt_length: 9124
 tools_mentioned:
-- WebSocket
 - Kubernetes
+- WebSocket
 - Docker
 - docker
 category: community
@@ -22,26 +22,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-shinyproxy/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-shinyproxy/SKILL.md
-fetched_at: '2026-10-25T07:19:24.579242+00:00'
+fetched_at: '2026-12-06T23:34:42.135716+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:41:33.810163Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.280752Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e4d3e30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e4d3e30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.834013Z'
-indexed_at: '2026-10-25T12:12:07.834018Z'
+  fetched_at: '2026-12-06T23:38:16.280758Z'
+indexed_at: '2026-12-06T23:38:16.280767Z'
 ---

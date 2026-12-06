@@ -1,47 +1,58 @@
 ---
 id: skill
 slug: skill
-name: AgentCard
-description: '**Warning**: Several CLI commands (`cards create`, `wallet fund`, `signup`,
-  `support`) use interactive prompts that crash or bail in non-interactive shells
-  (`wallet fund` prompts for the one-time veri...'
+name: Aria Icons
+description: '```json'
 prompt_preview: '---
 
-  name: agent-card
+  name: aria-icons
 
-  description: Manage virtual Visa cards for AI agents with AgentCard. Fund a wallet
-  with Apple Pay or Google Pay, create single-use or multi-use cards, check balances,
-  view credentials, pay for things, shop and check out at merchants like DoorDash,
-  close cards, manage plans, and get support. Use when the user wants to create or
-  manage virtual payment cards for AI agents, fund their AgentCard wallet, pay for
-  online purchases, shop on their behalf, set up agent spending, or con...'
-full_prompt_length: 20348
-tools_mentioned: []
+  description: "Use when working with icons in any project. Search 1.4M icons, add
+  them as source files (no giant dependency), migrate existing icon libraries, and
+  run as an MCP server. Commands: `aria-icons search`, `aria-icons add`, `aria-icons
+  get`, `aria-icons migrate`, `aria-icons doctor`."
+
+  ---
+
+
+  # Aria Icons
+
+
+  Find any icon. Put it directly into the codebase. Let AI use it.
+
+
+  The CLI is tiny — it talks to the Aria Icons API and only downloads the icons you
+  ask for.
+
+
+  ## Inst...'
+full_prompt_length: 2331
+tools_mentioned:
+- react
+- React
+- Vue
 category: community
 category_display: Community
-source_repo: agent-cards/skill
-source_path: SKILL.md
-source_url: https://github.com/agent-cards/skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:16:48.535706+00:00'
+source_repo: LeulAria/Aria-Icons
+source_path: skills/SKILL.md
+source_url: https://github.com/LeulAria/Aria-Icons/blob/main/skills/SKILL.md
+fetched_at: '2026-12-06T23:27:12.752262+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:35:15.996348Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.958365Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce90 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.601903Z'
-indexed_at: '2026-10-25T12:12:05.601908Z'
+  fetched_at: '2026-12-06T23:38:08.958371Z'
+indexed_at: '2026-12-06T23:38:08.958376Z'
 ---

@@ -22,25 +22,22 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/hundred-million-offers/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/hundred-million-offers/SKILL.md
-fetched_at: '2026-10-25T07:21:02.973760+00:00'
+fetched_at: '2026-12-06T23:36:59.156615+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:04:00.958158Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.305885Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6aeb40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e6aeb40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.317903Z'
-indexed_at: '2026-10-25T12:12:09.317906Z'
+  fetched_at: '2026-12-06T23:38:18.305891Z'
+indexed_at: '2026-12-06T23:38:18.305897Z'

@@ -11,35 +11,32 @@ prompt_preview: "---\nname: lyric-refiner\ndescription: Autonomous multi-pass ly
   allowed-tools:\n  - Read\n  - Edit\n  - Write\n  - Grep\n  - Glob\n  - bitwize-music-mcp\n\
   ---\n\n## Your Task\n\n**Input**: $ARGUMENTS\n\n### Parse Arguments\n\n1. **Identify\
   \ target scope**:\n   - I..."
-full_prompt_length: 15002
+full_prompt_length: 15547
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/lyric-refiner/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-refiner/SKILL.md
-fetched_at: '2026-10-25T07:17:01.989751+00:00'
+fetched_at: '2026-12-06T23:28:30.940879+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:45:17.609125Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.070402Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4680 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4680 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.779636Z'
-indexed_at: '2026-10-25T12:12:05.779641Z'
+  fetched_at: '2026-12-06T23:38:10.070408Z'
+indexed_at: '2026-12-06T23:38:10.070413Z'
 ---

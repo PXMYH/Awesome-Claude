@@ -32,32 +32,29 @@ prompt_preview: '---
   # Crea...'
 full_prompt_length: 4199
 tools_mentioned:
-- React
 - react
+- React
 category: community
 category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-video-edit/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-video-edit/SKILL.md
-fetched_at: '2026-10-25T07:17:33.204430+00:00'
+fetched_at: '2026-12-06T23:29:44.539965+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:14:27.313908Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.318137Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.284966Z'
-indexed_at: '2026-10-25T12:12:06.284971Z'
+  fetched_at: '2026-12-06T23:38:11.318143Z'
+indexed_at: '2026-12-06T23:38:11.318148Z'

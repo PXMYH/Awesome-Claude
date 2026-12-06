@@ -21,33 +21,30 @@ prompt_preview: '---
   its legacy pkg_resources runtime import. Network access and disk space are needed...'
 full_prompt_length: 14648
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pytdc/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pytdc/SKILL.md
-fetched_at: '2026-10-25T07:15:59.735798+00:00'
+fetched_at: '2026-12-06T23:26:20.320263+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:54:47.126197Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.443800Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee76b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee76b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.888711Z'
-indexed_at: '2026-10-25T12:12:04.888715Z'
+  fetched_at: '2026-12-06T23:38:08.443806Z'
+indexed_at: '2026-12-06T23:38:08.443811Z'
 ---

@@ -23,26 +23,23 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/define-prioritization-framework/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/define-prioritization-framework/SKILL.md
-fetched_at: '2026-10-25T07:20:00.456272+00:00'
+fetched_at: '2026-12-06T23:35:24.964793+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:17:49.902024Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.125779Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4050 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4050 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.508545Z'
-indexed_at: '2026-10-25T12:12:08.508550Z'
+  fetched_at: '2026-12-06T23:38:17.125785Z'
+indexed_at: '2026-12-06T23:38:17.125791Z'
 ---

@@ -20,26 +20,23 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md
-fetched_at: '2026-10-25T07:20:31.128489+00:00'
+fetched_at: '2026-12-06T23:36:07.298929+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:39:26.175181Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.655328Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1c4a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.901784Z'
-indexed_at: '2026-10-25T12:12:08.901788Z'
+  fetched_at: '2026-12-06T23:38:17.655334Z'
+indexed_at: '2026-12-06T23:38:17.655340Z'
 ---

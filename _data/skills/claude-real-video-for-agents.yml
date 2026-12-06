@@ -26,32 +26,29 @@ prompt_preview: '---
   from videos so AI agents can "see" and "r...'
 full_prompt_length: 7977
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: HUANGCHIHHUNGLeo/claude-real-video
 source_path: skills/claude-real-video-for-agents/SKILL.md
 source_url: https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/master/skills/claude-real-video-for-agents/SKILL.md
-fetched_at: '2026-10-25T07:15:28.384233+00:00'
+fetched_at: '2026-12-06T23:25:37.410364+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:25:31.622007Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.683426Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb470 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.389827Z'
-indexed_at: '2026-10-25T12:12:04.389832Z'
+  fetched_at: '2026-12-06T23:38:07.683432Z'
+indexed_at: '2026-12-06T23:38:07.683438Z'

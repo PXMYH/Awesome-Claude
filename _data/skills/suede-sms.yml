@@ -1,43 +1,40 @@
 id: suede-sms
 slug: suede-sms
-name: Suede AI SMS Programs
+name: Suede SMS Skills
 description: '- Use `suede-emails` for the email side of a coordinated lifecycle program.'
 prompt_preview: '---
 
   name: suede-sms
 
-  description: "Suede AI SMS and MMS marketing discipline: whether SMS fits, consent-aware
-  flows (welcome, cart recovery, post-purchase, win-back), exact message copy with
-  segment counts, cadence and quiet hours, number types and platforms, and measurement,
-  checked against current TCPA opt-out rules and A2P 10DLC registration. Use when
-  evaluating SMS as a channel, designing or auditing a text message program, or drafting
-  texts. NOT FOR: email campaigns (use suede-emails), phone...'
-full_prompt_length: 18145
+  description: "Design consent-aware SMS/MMS programs: channel fit, welcome, cart
+  recovery, post-purchase and win-back flows, exact copy, segment counts, cadence,
+  quiet hours, platform selection, and measurement. Use when asked to \"draft our
+  SMS welcome flow\" or audit a text program. Checks current consent, opt-out, and
+  registration requirements. NOT FOR: email (use suede-emails), capture UX (use suede-site-alchemy),
+  legal certification, or sending, scheduling, importing, or...'
+full_prompt_length: 19096
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-sms/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-sms/SKILL.md
-fetched_at: '2026-10-25T07:15:39.239004+00:00'
+fetched_at: '2026-12-06T23:25:55.190569+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:35:07.688465Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.976611Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6540 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee6540 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.547644Z'
-indexed_at: '2026-10-25T12:12:04.547649Z'
+  fetched_at: '2026-12-06T23:38:07.976617Z'
+indexed_at: '2026-12-06T23:38:07.976622Z'

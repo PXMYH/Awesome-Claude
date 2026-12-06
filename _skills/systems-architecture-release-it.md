@@ -23,26 +23,23 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/systems-architecture/skills/release-it/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/release-it/SKILL.md
-fetched_at: '2026-10-25T07:20:57.294895+00:00'
+fetched_at: '2026-12-06T23:36:51.713244+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:58:08.766238Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.160860Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9f40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb9f40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.224603Z'
-indexed_at: '2026-10-25T12:12:09.224607Z'
+  fetched_at: '2026-12-06T23:38:18.160866Z'
+indexed_at: '2026-12-06T23:38:18.160872Z'
 ---

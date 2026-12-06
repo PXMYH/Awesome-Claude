@@ -12,33 +12,30 @@ prompt_preview: "---\nname: google-chat\ndescription: |\n  Interact with Google 
   \ standalone OAuth authentication...."
 full_prompt_length: 4990
 tools_mentioned:
-- python
 - react
+- python
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/google-chat/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/google-chat/SKILL.md
-fetched_at: '2026-10-25T07:20:15.668595+00:00'
+fetched_at: '2026-12-06T23:35:44.495543+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:30:34.452101Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.441292Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d0d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d0d0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.743795Z'
-indexed_at: '2026-10-25T12:12:08.743800Z'
+  fetched_at: '2026-12-06T23:38:17.441299Z'
+indexed_at: '2026-12-06T23:38:17.441304Z'
 ---

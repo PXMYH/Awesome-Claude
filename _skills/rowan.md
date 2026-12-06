@@ -17,34 +17,31 @@ prompt_preview: '---
   multi-step chemistry pipelines, and workflows that would otherwise require...'
 full_prompt_length: 17301
 tools_mentioned:
-- Python
-- python
 - FastAPI
+- python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/rowan/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/rowan/SKILL.md
-fetched_at: '2026-10-25T07:16:01.021252+00:00'
+fetched_at: '2026-12-06T23:26:21.760302+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:56:16.151338Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:08.477425Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057d40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057d40 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.914276Z'
-indexed_at: '2026-10-25T12:12:04.914281Z'
+  fetched_at: '2026-12-06T23:38:08.477431Z'
+indexed_at: '2026-12-06T23:38:08.477437Z'
 ---

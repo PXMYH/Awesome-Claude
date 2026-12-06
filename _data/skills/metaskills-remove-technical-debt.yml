@@ -22,25 +22,22 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/remove-technical-debt/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/remove-technical-debt/SKILL.md
-fetched_at: '2026-10-25T07:20:53.271189+00:00'
+fetched_at: '2026-12-06T23:36:46.454438+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:54:45.580257Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.078996Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d9a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32d9a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.170085Z'
-indexed_at: '2026-10-25T12:12:09.170093Z'
+  fetched_at: '2026-12-06T23:38:18.079002Z'
+indexed_at: '2026-12-06T23:38:18.079007Z'

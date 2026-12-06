@@ -10,7 +10,7 @@ prompt_preview: "---\nname: positioning-workshop\nargument-hint: \"[product]\"\n
   \ product positioning by asking adaptive questions about target customers, unmet\
   \ needs, product category, benefits, and competitive differentiation. Use this to\
   \ align stakeholder..."
-full_prompt_length: 18297
+full_prompt_length: 18704
 tools_mentioned:
 - Go
 category: community
@@ -18,26 +18,23 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/positioning-workshop/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/positioning-workshop/SKILL.md
-fetched_at: '2026-10-25T07:17:39.325029+00:00'
+fetched_at: '2026-12-06T23:29:54.536822+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:21:20.996629Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.511854Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29b5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e29b5c0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.409403Z'
-indexed_at: '2026-10-25T12:12:06.409408Z'
+  fetched_at: '2026-12-06T23:38:11.511860Z'
+indexed_at: '2026-12-06T23:38:11.511865Z'
 ---

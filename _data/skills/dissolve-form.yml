@@ -17,25 +17,22 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/dissolve-form/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/dissolve-form/SKILL.md
-fetched_at: '2026-10-25T07:19:26.795855+00:00'
+fetched_at: '2026-12-06T23:34:44.652025+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:43:51.350709Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.333665Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5c10 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5c10 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.876114Z'
-indexed_at: '2026-10-25T12:12:07.876119Z'
+  fetched_at: '2026-12-06T23:38:16.333672Z'
+indexed_at: '2026-12-06T23:38:16.333677Z'

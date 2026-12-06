@@ -24,33 +24,30 @@ prompt_preview: '---
   Genera...'
 full_prompt_length: 6963
 tools_mentioned:
-- Go
 - go
+- Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md
-fetched_at: '2026-10-25T07:20:41.595679+00:00'
+fetched_at: '2026-12-06T23:36:23.107858+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:46:03.172761Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.816105Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debba70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debba70 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.017863Z'
-indexed_at: '2026-10-25T12:12:09.017868Z'
+  fetched_at: '2026-12-06T23:38:17.816111Z'
+indexed_at: '2026-12-06T23:38:17.816116Z'
 ---

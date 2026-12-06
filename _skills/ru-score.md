@@ -17,26 +17,23 @@ category_display: Community
 source_repo: talkstream/ru-text
 source_path: skills/ru-score/SKILL.md
 source_url: https://github.com/talkstream/ru-text/blob/main/skills/ru-score/SKILL.md
-fetched_at: '2026-10-25T07:20:25.955866+00:00'
+fetched_at: '2026-12-06T23:36:00.449427+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:36:03.483268Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.577757Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7ce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7ce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.838568Z'
-indexed_at: '2026-10-25T12:12:08.838572Z'
+  fetched_at: '2026-12-06T23:38:17.577763Z'
+indexed_at: '2026-12-06T23:38:17.577768Z'
 ---

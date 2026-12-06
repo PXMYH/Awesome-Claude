@@ -13,40 +13,37 @@ prompt_preview: "---\nname: build-feature-store\ndescription: >\n  Build a featu
 full_prompt_length: 11560
 tools_mentioned:
 - Redis
-- Kubernetes
-- gcp
 - aws
-- FastAPI
-- Python
-- fastapi
-- redis
 - python
+- Python
+- gcp
+- FastAPI
+- redis
+- fastapi
+- Kubernetes
 - SQLite
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-feature-store/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-feature-store/SKILL.md
-fetched_at: '2026-10-25T07:19:16.040031+00:00'
+fetched_at: '2026-12-06T23:34:31.191551+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:32:10.334848Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.062671Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4110 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee4110 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.665966Z'
-indexed_at: '2026-10-25T12:12:07.665971Z'
+  fetched_at: '2026-12-06T23:38:16.062677Z'
+indexed_at: '2026-12-06T23:38:16.062686Z'
 ---

@@ -11,36 +11,33 @@ prompt_preview: "---\nname: llm-wiki\ndescription: |\n  Build and maintain an LL
   \ capture verified task experience, consolidate success/failure patterns, and propose,\
   \ evaluate, apply or roll back evidence-linked skill improvements. Trigger on \"\
   add this to my wiki\", \"what does..."
-full_prompt_length: 22691
+full_prompt_length: 25072
 tools_mentioned:
-- rest
-- SQLite
-- python
 - sqlite
+- rest
+- python
+- SQLite
 category: community
 category_display: Community
 source_repo: praneybehl/llm-wiki-plugin
 source_path: skills/llm-wiki/SKILL.md
 source_url: https://github.com/praneybehl/llm-wiki-plugin/blob/main/skills/llm-wiki/SKILL.md
-fetched_at: '2026-10-25T07:19:59.314791+00:00'
+fetched_at: '2026-12-06T23:35:23.553037+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:17:17.191168Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:17.113604Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5ac0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.498611Z'
-indexed_at: '2026-10-25T12:12:08.498616Z'
+  fetched_at: '2026-12-06T23:38:17.113610Z'
+indexed_at: '2026-12-06T23:38:17.113620Z'

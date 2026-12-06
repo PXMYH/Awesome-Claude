@@ -9,42 +9,39 @@ prompt_preview: '---
 
   name: conversion-tracking
 
-  description: Set up, audit, verify, or fix website conversion tracking. Use when
-  the conversion is a form submission, booked meeting, chat, phone call, signup, or
-  purchase; when conversions must reach Google Ads, Meta, GA4, LinkedIn, TikTok, or
-  Microsoft Ads; when the work involves GTM tags and dataLayer events, pixels, the
-  Conversions API (CAPI), Enhanced Conversions, server-side tagging, or gclid and
-  fbclid capture; or when the user reports conversion problems lik...'
-full_prompt_length: 30743
+  description: "When the user wants to set up, audit, or fix conversion tracking to
+  Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing
+  or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed
+  success, not the submit click; verify a test conversion arrives; diagnose before
+  changing; offer free paths and disclose partner tools. For tracking plans, see analytics.
+  For attribution, see attribution. For bidding, s...'
+full_prompt_length: 30486
 tools_mentioned:
+- go
 - rest
 - Go
-- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/conversion-tracking/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/conversion-tracking/SKILL.md
-fetched_at: '2026-10-25T07:17:23.065945+00:00'
+fetched_at: '2026-12-06T23:29:27.231183+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:04:07.771384Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.022983Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7920 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee7920 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.115752Z'
-indexed_at: '2026-10-25T12:12:06.115756Z'
+  fetched_at: '2026-12-06T23:38:11.022989Z'
+indexed_at: '2026-12-06T23:38:11.022995Z'
 ---

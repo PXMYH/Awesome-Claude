@@ -19,26 +19,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/scaffold-shiny-app/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/scaffold-shiny-app/SKILL.md
-fetched_at: '2026-10-25T07:19:48.918077+00:00'
+fetched_at: '2026-12-06T23:35:10.624990+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T11:07:19.674981Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.883031Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057650 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057650 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:08.316935Z'
-indexed_at: '2026-10-25T12:12:08.316940Z'
+  fetched_at: '2026-12-06T23:38:16.883037Z'
+indexed_at: '2026-12-06T23:38:16.883046Z'
 ---

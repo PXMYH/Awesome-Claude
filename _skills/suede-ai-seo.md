@@ -1,19 +1,15 @@
 ---
 id: suede-ai-seo
 slug: suede-ai-seo
-name: Suede AI SEO
+name: Suede Answer Engine Optimization Skills
 description: '- Technical, on-page, and schema-validity audit with scored lanes: `suede-seo-audit`.'
-prompt_preview: '---
-
-  name: suede-ai-seo
-
-  description: "Suede AI answer-engine and generative-engine optimization (AEO/GEO)
-  program for getting a brand cited and recommended in Google AI Overviews and AI
-  Mode, ChatGPT search, Perplexity, Copilot, Gemini, and Claude. Sets AI crawler policy
-  (GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended),
-  entity and knowledge-graph consistency (Organization and Person schema, sameAs),
-  citation-worthy page patterns, off-site consensus, llms.txt an...'
-full_prompt_length: 15558
+prompt_preview: "---\nname: suede-ai-seo\ndescription: \"Suede Answer Engine Optimization\
+  \ Skills. Use when asked to \\\"improve our AI citations\\\" or optimize for ChatGPT/Perplexity:\
+  \ crawler policy, entity consistency, citation-ready pages, off-site evidence and\
+  \ prompt-panel measurement. NOT FOR: nine-lane technical SEO audits (suede-seo-audit),\
+  \ quick promotion grades (suede-visibility-grader), or funnel implementation (suede-site-alchemy).\"\
+  \nmetadata:\n  display-name: \"Suede Answer Engine Optimization Skills\"\n  versio..."
+full_prompt_length: 18415
 tools_mentioned:
 - rest
 - JavaScript
@@ -22,26 +18,23 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-ai-seo/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ai-seo/SKILL.md
-fetched_at: '2026-10-25T07:15:33.035092+00:00'
+fetched_at: '2026-12-06T23:25:44.881384+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:28:13.925742Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.768656Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d77a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d77a0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.441056Z'
-indexed_at: '2026-10-25T12:12:04.441061Z'
+  fetched_at: '2026-12-06T23:38:07.768662Z'
+indexed_at: '2026-12-06T23:38:07.768667Z'
 ---

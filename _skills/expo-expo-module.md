@@ -13,7 +13,7 @@ prompt_preview: '---
   type system. Use when building or modifying native modules for Expo. Not for migrating
   an existing Swift module from the definition DSL to the Expo Modules API 2.0 macros;
   use expo-migrate-module (from the expo-experiments plugin) for tha...'
-full_prompt_length: 6548
+full_prompt_length: 6691
 tools_mentioned:
 - TypeScript
 - typescript
@@ -23,26 +23,23 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-module/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-module/SKILL.md
-fetched_at: '2026-10-25T07:17:46.398784+00:00'
+fetched_at: '2026-12-06T23:30:05.321241+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:27:43.295823Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.684769Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057ec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e057ec0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.522579Z'
-indexed_at: '2026-10-25T12:12:06.522584Z'
+  fetched_at: '2026-12-06T23:38:11.684775Z'
+indexed_at: '2026-12-06T23:38:11.684785Z'
 ---

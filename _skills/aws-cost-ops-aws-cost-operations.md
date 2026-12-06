@@ -19,35 +19,32 @@ prompt_preview: '---
   s...'
 full_prompt_length: 9464
 tools_mentioned:
-- rest
 - Kubernetes
 - AWS
+- rest
 - aws
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-cost-ops/skills/aws-cost-operations/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-cost-ops/skills/aws-cost-operations/SKILL.md
-fetched_at: '2026-10-25T07:21:15.487883+00:00'
+fetched_at: '2026-12-06T23:37:21.770952+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:11:39.758665Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.569878Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cfe0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32cfe0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.444127Z'
-indexed_at: '2026-10-25T12:12:09.444132Z'
+  fetched_at: '2026-12-06T23:38:18.569885Z'
+indexed_at: '2026-12-06T23:38:18.569890Z'
 ---

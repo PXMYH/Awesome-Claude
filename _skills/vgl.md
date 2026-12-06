@@ -21,26 +21,23 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/vgl/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/vgl/SKILL.md
-fetched_at: '2026-10-25T07:15:23.992437+00:00'
+fetched_at: '2026-12-06T23:25:21.399242+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:23:36.536653Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.468887Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d43b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e2d43b0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.356223Z'
-indexed_at: '2026-10-25T12:12:04.356227Z'
+  fetched_at: '2026-12-06T23:38:07.468893Z'
+indexed_at: '2026-12-06T23:38:07.468898Z'
 ---

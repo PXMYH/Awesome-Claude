@@ -13,33 +13,30 @@ prompt_preview: "---\nname: dev-marketing-prospector\ndescription: >\n  Prospect
   give me leads for\", \"build a prospect list\", or..."
 full_prompt_length: 11325
 tools_mentioned:
-- Docker
 - go
+- Docker
 category: community
 category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/dev-marketing-prospector/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/dev-marketing-prospector/SKILL.md
-fetched_at: '2026-10-25T07:15:30.405151+00:00'
+fetched_at: '2026-12-06T23:25:39.843708+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T07:26:20.227090Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:07.702386Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb9e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8debb9e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:04.404071Z'
-indexed_at: '2026-10-25T12:12:04.404075Z'
+  fetched_at: '2026-12-06T23:38:07.702392Z'
+indexed_at: '2026-12-06T23:38:07.702398Z'
 ---

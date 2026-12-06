@@ -14,41 +14,38 @@ prompt_preview: "---\nname: aws-cdk-development\ndescription: AWS Cloud Developm
   skills:\n  - aws-mcp-setup\nallowe..."
 full_prompt_length: 9990
 tools_mentioned:
-- TypeScript
-- typescript
-- Java
 - JavaScript
+- Java
+- TypeScript
+- python
+- Python
 - aws
 - AWS
-- Python
-- python
-- Go
+- typescript
 - REST
+- Go
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-iac/skills/aws-cdk-development/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-iac/skills/aws-cdk-development/SKILL.md
-fetched_at: '2026-10-25T07:21:15.779104+00:00'
+fetched_at: '2026-12-06T23:37:22.170877+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:11:47.861591Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.572965Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e056f00 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.446601Z'
-indexed_at: '2026-10-25T12:12:09.446605Z'
+  fetched_at: '2026-12-06T23:38:18.572971Z'
+indexed_at: '2026-12-06T23:38:18.572976Z'
 ---

@@ -10,35 +10,32 @@ prompt_preview: "---\nname: eol-readiness-advisor\nargument-hint: \"[product or 
   \ call.\"\nintent: >-\n  Structured go/no-go assessment for sunsetting a product\
   \ or feature. Determines whether EOL is the\n  right call, how intense the sunset\
   \ effort needs to be, and which organizational f..."
-full_prompt_length: 21542
+full_prompt_length: 21957
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-readiness-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-readiness-advisor/SKILL.md
-fetched_at: '2026-10-25T07:17:36.863215+00:00'
+fetched_at: '2026-12-06T23:29:50.356716+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:18:14.119570Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.417948Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5220 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5220 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.354353Z'
-indexed_at: '2026-10-25T12:12:06.354357Z'
+  fetched_at: '2026-12-06T23:38:11.417954Z'
+indexed_at: '2026-12-06T23:38:11.417960Z'
 ---

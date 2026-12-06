@@ -20,8 +20,8 @@ prompt_preview: '---
   # D3.js Visualisation...'
 full_prompt_length: 21764
 tools_mentioned:
-- Vue
 - javascript
+- Vue
 - React
 - JavaScript
 category: community
@@ -29,25 +29,22 @@ category_display: Community
 source_repo: chrisvoncsefalvay/claude-d3js-skill
 source_path: SKILL.md
 source_url: https://github.com/chrisvoncsefalvay/claude-d3js-skill/blob/main/SKILL.md
-fetched_at: '2026-10-25T07:17:10.830862+00:00'
+fetched_at: '2026-12-06T23:29:11.767200+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T08:53:25.110452Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:10.777309Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e780 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1e780 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:05.928164Z'
-indexed_at: '2026-10-25T12:12:05.928170Z'
+  fetched_at: '2026-12-06T23:38:10.777315Z'
+indexed_at: '2026-12-06T23:38:10.777321Z'

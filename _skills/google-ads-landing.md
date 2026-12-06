@@ -15,33 +15,30 @@ prompt_preview: '---
   an ad group''s messaging against its landing page. Trigger on "landing page audit",
   "landing page score", "landing page quality", "why is my conversion rate low", "LPX",
   "landing page experience", "ad to page match", or whe...'
-full_prompt_length: 1222
+full_prompt_length: 1169
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-ads-landing/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-ads-landing/SKILL.md
-fetched_at: '2026-10-25T07:18:54.448179+00:00'
+fetched_at: '2026-12-06T23:34:04.335029+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:18:37.560129Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:15.754640Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8e32ce30 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.431707Z'
-indexed_at: '2026-10-25T12:12:07.431711Z'
+  fetched_at: '2026-12-06T23:38:15.754646Z'
+indexed_at: '2026-12-06T23:38:15.754651Z'
 ---

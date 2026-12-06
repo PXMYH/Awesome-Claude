@@ -9,9 +9,9 @@ prompt_preview: "---\nname: bootstrap-agent-identity\ndescription: >\n  Consiste
   \ reconstruction from persistent artifacts, fresh-vs-continuation\n  detection,\
   \ calibration through centering and attunement, and identity\n  verification for\
   \ coherence. Addresses the cold-start problem where an agent\n  must reconstruct\
-  \ who it is and what it was doing from evidence rather than\n  memory. Use at the\
-  \ start of every new session, after a session in..."
-full_prompt_length: 17512
+  \ who it is and what it was doing from evidence rather than\n  memory. Use after\
+  \ a session interruption\n  or crash, when agent b..."
+full_prompt_length: 17527
 tools_mentioned:
 - Python
 category: community
@@ -19,26 +19,23 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/bootstrap-agent-identity/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/bootstrap-agent-identity/SKILL.md
-fetched_at: '2026-10-25T07:19:15.077242+00:00'
+fetched_at: '2026-12-06T23:34:29.921208+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T10:31:05.325037Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:16.037608Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8dee5be0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:07.646451Z'
-indexed_at: '2026-10-25T12:12:07.646456Z'
+  fetched_at: '2026-12-06T23:38:16.037614Z'
+indexed_at: '2026-12-06T23:38:16.037620Z'
 ---

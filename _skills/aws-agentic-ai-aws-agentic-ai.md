@@ -12,37 +12,34 @@ prompt_preview: "---\nname: aws-agentic-ai\naliases:\n  - bedrock-agentcore\ndes
   \ when user mentions Agent..."
 full_prompt_length: 10059
 tools_mentioned:
-- FastAPI
-- AWS
-- aws
-- fastapi
 - Docker
+- FastAPI
+- aws
+- AWS
 - REST
+- fastapi
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-agentic-ai/skills/aws-agentic-ai/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/SKILL.md
-fetched_at: '2026-10-25T07:21:14.931667+00:00'
+fetched_at: '2026-12-06T23:37:20.998823+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T12:11:23.555217Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:18.563514Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8ce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8deb8ce0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:09.439082Z'
-indexed_at: '2026-10-25T12:12:09.439087Z'
+  fetched_at: '2026-12-06T23:38:18.563520Z'
+indexed_at: '2026-12-06T23:38:18.563525Z'
 ---

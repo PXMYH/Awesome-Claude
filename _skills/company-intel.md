@@ -12,34 +12,31 @@ prompt_preview: "---\nname: company-intel\nargument-hint: \"[company, industry, 
   \  product portfolio, competitive dynamics,..."
 full_prompt_length: 32391
 tools_mentioned:
-- Go
 - Azure
 - AWS
+- Go
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/company-intel/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/company-intel/SKILL.md
-fetched_at: '2026-10-25T07:17:35.153501+00:00'
+fetched_at: '2026-12-06T23:29:47.815065+00:00'
 evaluation:
-  model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-10-25T09:16:04.676695Z'
+  model: default
+  evaluated_at: '2026-12-06T23:38:11.364146Z'
   prompt_quality:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f6e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   usefulness:
     score: 3.0
-    reasoning: 'Evaluation error: RetryError[<Future at 0x7c3b8df1f6e0 state=finished
-      raised HTTPError>]'
+    reasoning: Not yet evaluated
   overall_rating: 3.0
-  summary: Evaluation failed
-  tags_suggested: []
+  summary: Pending evaluation
 github_metrics:
   stars: 0
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-10-25T12:12:06.314672Z'
-indexed_at: '2026-10-25T12:12:06.314682Z'
+  fetched_at: '2026-12-06T23:38:11.364151Z'
+indexed_at: '2026-12-06T23:38:11.364157Z'
 ---
