@@ -17,6 +17,8 @@ from config import (
     OPENROUTER_MODEL,
     OPENROUTER_API_KEY,
     EVALUATION_CACHE_DAYS,
+    EVALUATION_MAX_FAILURES_IN_A_ROW,
+    EVALUATION_TIME_BUDGET_MINUTES,
     FORCE_REEVALUATE,
 )
 
@@ -69,7 +71,8 @@ def is_cache_valid(cache_path: Path) -> bool:
     return datetime.now(evaluated_at.tzinfo) < expiry
 
 
-@retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=4, max=60))
+# reraise: the log then shows the HTTP error and not a bare RetryError
+@retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=4, max=60), reraise=True)
 def call_openrouter(prompt: str) -> dict:
     """Call OpenRouter API for evaluation."""
     if not OPENROUTER_API_KEY:
@@ -174,6 +177,15 @@ def evaluate_skill(skill: dict) -> dict:
         }
 
 
+def stop_reason(failures_in_a_row: int, deadline: float) -> str | None:
+    """Why no new evaluation may start in this run, or None."""
+    if failures_in_a_row >= EVALUATION_MAX_FAILURES_IN_A_ROW:
+        return f"{failures_in_a_row} evaluations failed in a row"
+    if time.monotonic() > deadline:
+        return f"the time budget of {EVALUATION_TIME_BUDGET_MINUTES} minutes is used"
+    return None
+
+
 def main():
     """Main entry point."""
     # Load raw skills
@@ -194,10 +206,22 @@ def main():
     evaluations = {}
     cached_count = 0
     new_count = 0
+    skipped_count = 0
+    failures_in_a_row = 0
+    deadline = time.monotonic() + EVALUATION_TIME_BUDGET_MINUTES * 60
 
     for skill in skills:
         cache_path = get_cache_path(skill["id"])
         was_cached = is_cache_valid(cache_path)
+
+        if not was_cached:
+            reason = stop_reason(failures_in_a_row, deadline)
+            if reason:
+                if skipped_count == 0:
+                    print(f"  No more new evaluations in this run: {reason}")
+                # No entry: generate_site_data.py marks the skill "Pending evaluation"
+                skipped_count += 1
+                continue
 
         evaluation = evaluate_skill(skill)
         evaluations[skill["id"]] = evaluation
@@ -206,6 +230,8 @@ def main():
             cached_count += 1
         else:
             new_count += 1
+            failed = evaluation["summary"] == "Evaluation failed"
+            failures_in_a_row = failures_in_a_row + 1 if failed else 0
 
     # Save evaluations
     output_file = DATA_DIR / "evaluations.json"
@@ -215,6 +241,7 @@ def main():
     print(f"\nEvaluation complete:")
     print(f"  - Cached: {cached_count}")
     print(f"  - New: {new_count}")
+    print(f"  - Skipped: {skipped_count}")
     print(f"Saved to {output_file}")
 
 
