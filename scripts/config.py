@@ -69,6 +69,10 @@ GITHUB_RPM = 30
 # Evaluation Settings
 FORCE_REEVALUATE = os.environ.get("FORCE_REEVALUATE", "").lower() == "true"
 EVALUATION_CACHE_DAYS = 30  # Re-evaluate after 30 days
+# A GitHub job is cancelled after 360 minutes. These two limits end the
+# evaluation step long before that; skills left over wait for a later run.
+EVALUATION_TIME_BUDGET_MINUTES = 180  # No new evaluation starts after this
+EVALUATION_MAX_FAILURES_IN_A_ROW = 5  # The model is down: stop calling it
 
 # Category mappings from folder names to display names
 CATEGORY_MAP = {
