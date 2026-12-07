@@ -12,17 +12,17 @@ prompt_preview: "---\nname: it-ops-orchestrator\ndescription: \"Use for orchestr
   \ the work\nto the most appropriate spe..."
 full_prompt_length: 2557
 tools_mentioned:
-- Azure
 - azure
-category: meta-orchestration
-category_display: Meta Orchestration
+- Azure
+category: 09-meta-orchestration
+category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/it-ops-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/it-ops-orchestrator.md
-fetched_at: '2026-12-06T23:27:52.866030+00:00'
+fetched_at: '2026-12-07T10:58:44.709661Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.653330Z'
+  evaluated_at: '2026-12-07T10:59:41.852275Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.653342Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.852287Z'
 ---

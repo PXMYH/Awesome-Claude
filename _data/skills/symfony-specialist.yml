@@ -22,21 +22,21 @@ prompt_preview: '---
   ORM, extensive ecosyst...'
 full_prompt_length: 10663
 tools_mentioned:
+- php
 - Redis
-- Docker
-- redis
 - PHP
 - docker
-- php
+- Docker
+- redis
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/symfony-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/symfony-specialist.md
-fetched_at: '2026-12-06T23:27:36.461569+00:00'
+fetched_at: '2026-12-07T10:58:23.824660Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.313074Z'
+  evaluated_at: '2026-12-07T10:59:41.514569Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,9 +46,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.313086Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.514581Z'

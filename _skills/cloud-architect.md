@@ -23,18 +23,18 @@ prompt_preview: '---
   secure, and cost-...'
 full_prompt_length: 7092
 tools_mentioned:
+- AWS
 - kubernetes
 - Azure
-- AWS
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/cloud-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/cloud-architect.md
-fetched_at: '2026-12-06T23:27:37.207601+00:00'
+fetched_at: '2026-12-07T10:58:24.741350Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.325725Z'
+  evaluated_at: '2026-12-07T10:59:41.527273Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.325737Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.527285Z'
 ---

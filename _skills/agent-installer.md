@@ -33,19 +33,19 @@ prompt_preview: '---
   3. Search for ag...'
 full_prompt_length: 3555
 tools_mentioned:
-- PHP
-- typescript
-- python
 - php
-category: meta-orchestration
-category_display: Meta Orchestration
+- python
+- typescript
+- PHP
+category: 09-meta-orchestration
+category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/agent-installer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/agent-installer.md
-fetched_at: '2026-12-06T23:27:52.177590+00:00'
+fetched_at: '2026-12-07T10:58:43.802710Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.637733Z'
+  evaluated_at: '2026-12-07T10:59:41.836617Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,10 +55,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.637744Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.836630Z'
 ---

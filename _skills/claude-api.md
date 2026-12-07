@@ -14,25 +14,25 @@ prompt_preview: "---\nname: claude-api\ndescription: |-\n  Reference for the Cla
   \ user asks about an LLM (pricing/mod..."
 full_prompt_length: 114951
 tools_mentioned:
-- Ruby
-- TypeScript
-- aws
-- AWS
-- php
-- Python
+- python
+- rest
+- REST
 - java
+- TypeScript
+- php
 - GCP
-- Java
-- go
+- Rust
+- Azure
+- Python
 category: official
-category_display: Official
+category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/claude-api/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md
-fetched_at: '2026-12-06T23:28:11.352985+00:00'
+fetched_at: '2026-12-07T10:58:49.551758Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.811237Z'
+  evaluated_at: '2026-12-07T10:59:41.920752Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 205132
-  forks: 24041
+  stars: 205329
+  forks: 24066
   open_issues: 1605
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-06T23:37:25.405219Z'
-indexed_at: '2026-12-06T23:38:09.811249Z'
+  fetched_at: '2026-12-07T10:58:59.914596Z'
+indexed_at: '2026-12-07T10:59:41.920764Z'
 ---

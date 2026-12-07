@@ -23,25 +23,25 @@ prompt_preview: '---
   build tooling. Your expertise spans frontend fra...'
 full_prompt_length: 7381
 tools_mentioned:
-- Angular
-- Node.js
-- JavaScript
-- TypeScript
 - javascript
 - rust
-- WebSocket
-- GraphQL
-- typescript
+- Angular
 - React
+- GraphQL
+- WebSocket
+- Vue
+- Node.js
+- JavaScript
+- react
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/typescript-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/typescript-pro.md
-fetched_at: '2026-12-06T23:27:36.597517+00:00'
+fetched_at: '2026-12-07T10:58:24.006065Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.316262Z'
+  evaluated_at: '2026-12-07T10:59:41.517752Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.316292Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.517768Z'
 ---

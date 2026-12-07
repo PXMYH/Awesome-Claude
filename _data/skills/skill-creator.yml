@@ -1,28 +1,45 @@
 id: skill-creator
 slug: skill-creator
-name: Skill Authoring
-description: '| Lint message | Fix |'
+name: Skill Creator
+description: Good luck!
 prompt_preview: '---
 
   name: skill-creator
 
-  description: Guides authoring, reviewing, and validating agent skills (SKILL.md
-  + metadata.json + references/ + scripts/) in this Capgo skills repository and similar
-  ones. Covers trigger and negative-trigger design, lean SKILL.md with a when-to-load
-  reference index, traps over basics, verification and error-handling sections, version
-  tagging of facts, subagent-oriented skills (main-agent vs subagent split), optional
-  when_to_use frontmatter, explicit project inspection, sk...'
-full_prompt_length: 7954
-tools_mentioned: []
-category: community
-category_display: Community
-source_repo: Cap-go/capgo-skills
+  description: Create new skills, modify and improve existing skills, and measure
+  skill performance. Use when users want to create a skill from scratch, edit, or
+  optimize an existing skill, run evals to test a skill, benchmark skill performance
+  with variance analysis, or optimize a skill''s description for better triggering
+  accuracy.
+
+  ---
+
+
+  # Skill Creator
+
+
+  A skill for creating new skills and iteratively improving them.
+
+
+  At a high level, the process of creating a skill goes li...'
+full_prompt_length: 32987
+tools_mentioned:
+- gcp
+- python
+- rest
+- go
+- aws
+- azure
+- Python
+category: official
+category_display: Official Anthropic Skills
+source_repo: anthropics/skills
 source_path: skills/skill-creator/SKILL.md
-source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/skill-creator/SKILL.md
-fetched_at: '2026-12-06T23:25:31.516826+00:00'
+source_url: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
+fetched_at: '2026-12-07T10:58:52.498900Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.647934Z'
+  evaluated_at: '2026-12-07T10:59:41.949273Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,9 +49,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 0
-  forks: 0
-  open_issues: 0
-  last_commit: null
-  fetched_at: '2026-12-06T23:38:07.647940Z'
-indexed_at: '2026-12-06T23:38:07.647945Z'
+  stars: 205329
+  forks: 24066
+  open_issues: 1605
+  last_commit: '2026-12-04'
+  fetched_at: '2026-12-07T10:58:59.914596Z'
+indexed_at: '2026-12-07T10:59:41.949290Z'

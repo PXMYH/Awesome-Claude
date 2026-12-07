@@ -34,15 +34,16 @@ prompt_preview: '---
 full_prompt_length: 7729
 tools_mentioned:
 - go
+- pytest
 category: community
-category_display: Community
+category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-06T23:34:18.609941+00:00'
+fetched_at: '2026-12-07T10:58:55.585881Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.870834Z'
+  evaluated_at: '2026-12-07T10:59:41.980019Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,10 +53,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 333884
-  forks: 29942
+  stars: 334178
+  forks: 29944
   open_issues: 390
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-06T23:37:26.070403Z'
-indexed_at: '2026-12-06T23:38:15.870850Z'
+  fetched_at: '2026-12-07T10:59:00.472768Z'
+indexed_at: '2026-12-07T10:59:41.980031Z'
 ---

@@ -22,15 +22,15 @@ prompt_preview: '---
   software licensing systems. Your focus spans architecture design, license selecti...'
 full_prompt_length: 8364
 tools_mentioned: []
-category: business-product
-category_display: Business Product
+category: 08-business-product
+category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/license-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/license-engineer.md
-fetched_at: '2026-12-06T23:27:50.654552+00:00'
+fetched_at: '2026-12-07T10:58:41.903128Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.606917Z'
+  evaluated_at: '2026-12-07T10:59:41.805734Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26980
+  stars: 26985
   forks: 3074
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-06T23:37:24.773674Z'
-indexed_at: '2026-12-06T23:38:09.606930Z'
+  fetched_at: '2026-12-07T10:58:59.154690Z'
+indexed_at: '2026-12-07T10:59:41.805746Z'
 ---
