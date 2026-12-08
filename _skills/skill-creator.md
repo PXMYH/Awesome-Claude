@@ -25,22 +25,22 @@ prompt_preview: '---
   At a high level, the process of creating a skill goes li...'
 full_prompt_length: 32987
 tools_mentioned:
-- gcp
-- python
-- rest
+- Python
 - go
 - aws
+- rest
 - azure
-- Python
+- python
+- gcp
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/skill-creator/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
-fetched_at: '2026-12-07T10:58:52.498900Z'
+fetched_at: '2026-12-08T12:49:49.506909Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-07T10:59:41.949273Z'
+  evaluated_at: '2026-12-08T12:50:41.376776Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,10 +50,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 205329
-  forks: 24066
-  open_issues: 1605
+  stars: 205758
+  forks: 24105
+  open_issues: 1606
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-07T10:58:59.914596Z'
-indexed_at: '2026-12-07T10:59:41.949290Z'
+  fetched_at: '2026-12-08T12:49:59.316816Z'
+indexed_at: '2026-12-08T12:50:41.376792Z'
 ---

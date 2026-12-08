@@ -30,10 +30,10 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/terragrunt-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/terragrunt-expert.md
-fetched_at: '2026-12-07T10:58:27.493106Z'
+fetched_at: '2026-12-08T12:49:09.993075Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-07T10:59:41.567489Z'
+  evaluated_at: '2026-12-08T12:50:40.993904Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26985
-  forks: 3074
+  stars: 27009
+  forks: 3076
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-07T10:58:59.154690Z'
-indexed_at: '2026-12-07T10:59:41.567501Z'
+  fetched_at: '2026-12-08T12:49:58.734062Z'
+indexed_at: '2026-12-08T12:50:40.993916Z'
 ---

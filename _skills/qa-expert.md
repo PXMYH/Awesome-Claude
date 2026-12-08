@@ -23,17 +23,17 @@ prompt_preview: '---
   automation, and quality advocacy with emphasis on preven...'
 full_prompt_length: 6689
 tools_mentioned:
-- Go
 - go
+- Go
 category: quality-security
 category_display: Quality & Security
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/04-quality-security/qa-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/qa-expert.md
-fetched_at: '2026-12-07T10:58:30.453990Z'
+fetched_at: '2026-12-08T12:49:14.875966Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-07T10:59:41.616430Z'
+  evaluated_at: '2026-12-08T12:50:41.048835Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 26985
-  forks: 3074
+  stars: 27009
+  forks: 3076
   open_issues: 12
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-07T10:58:59.154690Z'
-indexed_at: '2026-12-07T10:59:41.616443Z'
+  fetched_at: '2026-12-08T12:49:58.734062Z'
+indexed_at: '2026-12-08T12:50:41.048848Z'
 ---
