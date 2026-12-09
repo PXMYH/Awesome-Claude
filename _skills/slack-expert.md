@@ -21,17 +21,17 @@ prompt_preview: '---
   the Slack Web API, Events API, and the latest platform features....'
 full_prompt_length: 6608
 tools_mentioned:
-- typescript
 - TypeScript
+- typescript
 category: 06-developer-experience
 category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/slack-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/slack-expert.md
-fetched_at: '2026-12-08T12:49:24.752748Z'
+fetched_at: '2026-12-09T14:15:18.804568Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:41.143889Z'
+  evaluated_at: '2026-12-09T14:16:27.411025Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27009
-  forks: 3076
-  open_issues: 12
+  stars: 27051
+  forks: 3079
+  open_issues: 14
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-08T12:49:58.734062Z'
-indexed_at: '2026-12-08T12:50:41.143901Z'
+  fetched_at: '2026-12-09T14:15:44.982449Z'
+indexed_at: '2026-12-09T14:16:27.411034Z'
 ---

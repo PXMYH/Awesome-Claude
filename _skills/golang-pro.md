@@ -23,25 +23,25 @@ prompt_preview: '---
   spans microservices...'
 full_prompt_length: 7896
 tools_mentioned:
-- Kubernetes
-- Docker
-- java
-- go
-- rust
+- gRPC
+- python
 - REST
 - kubernetes
 - Go
-- python
-- gRPC
+- go
+- Docker
+- rust
+- java
+- Kubernetes
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/golang-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/golang-pro.md
-fetched_at: '2026-12-08T12:48:59.893127Z'
+fetched_at: '2026-12-09T14:15:02.806641Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:40.883690Z'
+  evaluated_at: '2026-12-09T14:16:27.223719Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27009
-  forks: 3076
-  open_issues: 12
+  stars: 27051
+  forks: 3079
+  open_issues: 14
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-08T12:49:58.734062Z'
-indexed_at: '2026-12-08T12:50:40.883706Z'
+  fetched_at: '2026-12-09T14:15:44.982449Z'
+indexed_at: '2026-12-09T14:16:27.223733Z'
 ---

@@ -25,10 +25,10 @@ category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/refactoring-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/refactoring-specialist.md
-fetched_at: '2026-12-08T12:49:24.457008Z'
+fetched_at: '2026-12-09T14:15:18.609730Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:41.140820Z'
+  evaluated_at: '2026-12-09T14:16:27.408739Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,9 +38,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27009
-  forks: 3076
-  open_issues: 12
+  stars: 27051
+  forks: 3079
+  open_issues: 14
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-08T12:49:58.734062Z'
-indexed_at: '2026-12-08T12:50:41.140832Z'
+  fetched_at: '2026-12-09T14:15:44.982449Z'
+indexed_at: '2026-12-09T14:16:27.408748Z'

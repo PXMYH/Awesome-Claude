@@ -25,17 +25,17 @@ full_prompt_length: 6553
 tools_mentioned:
 - GraphQL
 - graphql
-- WebSocket
 - REST
+- WebSocket
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/graphql-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/graphql-architect.md
-fetched_at: '2026-12-08T12:48:55.192830Z'
+fetched_at: '2026-12-09T14:14:59.704056Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:40.831083Z'
+  evaluated_at: '2026-12-09T14:16:27.186889Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27009
-  forks: 3076
-  open_issues: 12
+  stars: 27051
+  forks: 3079
+  open_issues: 14
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-08T12:49:58.734062Z'
-indexed_at: '2026-12-08T12:50:40.831109Z'
+  fetched_at: '2026-12-09T14:15:44.982449Z'
+indexed_at: '2026-12-09T14:16:27.186898Z'
 ---

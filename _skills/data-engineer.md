@@ -23,18 +23,18 @@ prompt_preview: '---
   data platforms. Your focus spans pipeline archit...'
 full_prompt_length: 6548
 tools_mentioned:
-- Kubernetes
 - AWS
 - Azure
+- Kubernetes
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/data-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/data-engineer.md
-fetched_at: '2026-12-08T12:49:17.120297Z'
+fetched_at: '2026-12-09T14:15:13.856109Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:41.070184Z'
+  evaluated_at: '2026-12-09T14:16:27.355748Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27009
-  forks: 3076
-  open_issues: 12
+  stars: 27051
+  forks: 3079
+  open_issues: 14
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-08T12:49:58.734062Z'
-indexed_at: '2026-12-08T12:50:41.070197Z'
+  fetched_at: '2026-12-09T14:15:44.982449Z'
+indexed_at: '2026-12-09T14:16:27.355758Z'
 ---

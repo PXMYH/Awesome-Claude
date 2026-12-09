@@ -35,10 +35,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/executing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
-fetched_at: '2026-12-08T12:49:53.443673Z'
+fetched_at: '2026-12-09T14:15:40.870036Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-08T12:50:41.412502Z'
+  evaluated_at: '2026-12-09T14:16:27.637947Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +48,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 334759
-  forks: 29908
-  open_issues: 382
+  stars: 335302
+  forks: 29937
+  open_issues: 381
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-08T12:49:59.837032Z'
-indexed_at: '2026-12-08T12:50:41.412517Z'
+  fetched_at: '2026-12-09T14:15:46.259044Z'
+indexed_at: '2026-12-09T14:16:27.637957Z'
 ---
