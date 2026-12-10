@@ -28,10 +28,10 @@ category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/quant-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/quant-analyst.md
-fetched_at: '2026-12-09T14:15:22.941390Z'
+fetched_at: '2026-12-10T16:21:37.517028Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-09T14:16:27.448069Z'
+  evaluated_at: '2026-12-10T16:22:57.674332Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27051
-  forks: 3079
-  open_issues: 14
+  stars: 27098
+  forks: 3084
+  open_issues: 16
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-09T14:15:44.982449Z'
-indexed_at: '2026-12-09T14:16:27.448080Z'
+  fetched_at: '2026-12-10T16:22:14.211603Z'
+indexed_at: '2026-12-10T16:22:57.674341Z'
 ---

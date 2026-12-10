@@ -23,17 +23,17 @@ prompt_preview: '---
   workflows with emphasis on reliability, s...'
 full_prompt_length: 6876
 tools_mentioned:
-- kubernetes
 - Azure
+- kubernetes
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/deployment-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/deployment-engineer.md
-fetched_at: '2026-12-09T14:15:07.156387Z'
+fetched_at: '2026-12-10T16:21:10.964563Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-09T14:16:27.277525Z'
+  evaluated_at: '2026-12-10T16:22:57.504562Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27051
-  forks: 3079
-  open_issues: 14
+  stars: 27098
+  forks: 3084
+  open_issues: 16
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-09T14:15:44.982449Z'
-indexed_at: '2026-12-09T14:16:27.277545Z'
+  fetched_at: '2026-12-10T16:22:14.211603Z'
+indexed_at: '2026-12-10T16:22:57.504572Z'
 ---

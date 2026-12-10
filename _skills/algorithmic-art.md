@@ -28,10 +28,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/algorithmic-art/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md
-fetched_at: '2026-12-09T14:15:34.426296Z'
+fetched_at: '2026-12-10T16:21:55.268895Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-09T14:16:27.557839Z'
+  evaluated_at: '2026-12-10T16:22:57.782446Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 206198
-  forks: 24145
-  open_issues: 1623
+  stars: 206642
+  forks: 24191
+  open_issues: 1626
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-09T14:15:45.629988Z'
-indexed_at: '2026-12-09T14:16:27.557848Z'
+  fetched_at: '2026-12-10T16:22:15.079175Z'
+indexed_at: '2026-12-10T16:22:57.782457Z'
 ---

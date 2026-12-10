@@ -27,10 +27,10 @@ category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/legacy-modernizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/legacy-modernizer.md
-fetched_at: '2026-12-09T14:15:17.560923Z'
+fetched_at: '2026-12-10T16:21:28.992272Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-09T14:16:27.397088Z'
+  evaluated_at: '2026-12-10T16:22:57.623559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27051
-  forks: 3079
-  open_issues: 14
+  stars: 27098
+  forks: 3084
+  open_issues: 16
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-09T14:15:44.982449Z'
-indexed_at: '2026-12-09T14:16:27.397097Z'
+  fetched_at: '2026-12-10T16:22:14.211603Z'
+indexed_at: '2026-12-10T16:22:57.623570Z'
 ---
