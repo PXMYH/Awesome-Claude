@@ -28,10 +28,10 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/flutter-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/flutter-expert.md
-fetched_at: '2026-12-10T16:21:02.285919Z'
+fetched_at: '2026-12-11T17:37:52.494753Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.447967Z'
+  evaluated_at: '2026-12-11T17:39:11.828858Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27098
-  forks: 3084
+  stars: 27155
+  forks: 3096
   open_issues: 16
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-10T16:22:14.211603Z'
-indexed_at: '2026-12-10T16:22:57.447977Z'
+  fetched_at: '2026-12-11T17:38:29.927218Z'
+indexed_at: '2026-12-11T17:39:11.828864Z'
 ---

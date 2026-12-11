@@ -33,10 +33,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/web-artifacts-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md
-fetched_at: '2026-12-10T16:22:03.829712Z'
+fetched_at: '2026-12-11T17:38:24.271523Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.816666Z'
+  evaluated_at: '2026-12-11T17:39:12.085557Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 206642
-  forks: 24191
-  open_issues: 1626
+  stars: 207043
+  forks: 24252
+  open_issues: 1625
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-10T16:22:15.079175Z'
-indexed_at: '2026-12-10T16:22:57.816676Z'
+  fetched_at: '2026-12-11T17:38:30.488130Z'
+indexed_at: '2026-12-11T17:39:12.085563Z'
 ---

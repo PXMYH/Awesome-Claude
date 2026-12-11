@@ -44,17 +44,17 @@ prompt_preview: '---
 full_prompt_length: 9556
 tools_mentioned:
 - jest
-- typescript
 - pytest
+- typescript
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/test-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md
-fetched_at: '2026-12-10T16:22:10.275556Z'
+fetched_at: '2026-12-11T17:38:27.766713Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.844117Z'
+  evaluated_at: '2026-12-11T17:39:12.104098Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -64,10 +64,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 335861
-  forks: 29995
-  open_issues: 231
+  stars: 336356
+  forks: 30039
+  open_issues: 233
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-10T16:22:16.042664Z'
-indexed_at: '2026-12-10T16:22:57.844127Z'
+  fetched_at: '2026-12-11T17:38:31.026829Z'
+indexed_at: '2026-12-11T17:39:12.104103Z'
 ---

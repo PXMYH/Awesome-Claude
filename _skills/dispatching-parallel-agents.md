@@ -30,10 +30,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/dispatching-parallel-agents/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md
-fetched_at: '2026-12-10T16:22:06.817783Z'
+fetched_at: '2026-12-11T17:38:25.732052Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.828377Z'
+  evaluated_at: '2026-12-11T17:39:12.093370Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 335861
-  forks: 29995
-  open_issues: 231
+  stars: 336356
+  forks: 30039
+  open_issues: 233
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-10T16:22:16.042664Z'
-indexed_at: '2026-12-10T16:22:57.828387Z'
+  fetched_at: '2026-12-11T17:38:31.026829Z'
+indexed_at: '2026-12-11T17:39:12.093376Z'
 ---

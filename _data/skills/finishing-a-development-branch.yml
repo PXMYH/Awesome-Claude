@@ -32,17 +32,17 @@ prompt_preview: '---
   Run the project''s full test suite (`npm test` / `cargo test` / `p...'
 full_prompt_length: 7729
 tools_mentioned:
-- go
 - pytest
+- go
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-10T16:22:07.759941Z'
+fetched_at: '2026-12-11T17:38:26.341812Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.832846Z'
+  evaluated_at: '2026-12-11T17:39:12.096425Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,9 +52,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 335861
-  forks: 29995
-  open_issues: 231
+  stars: 336356
+  forks: 30039
+  open_issues: 233
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-10T16:22:16.042664Z'
-indexed_at: '2026-12-10T16:22:57.832857Z'
+  fetched_at: '2026-12-11T17:38:31.026829Z'
+indexed_at: '2026-12-11T17:39:12.096431Z'

@@ -17,18 +17,18 @@ prompt_preview: '---
   especially when the user references a spreadsheet file by name or path —...'
 full_prompt_length: 9718
 tools_mentioned:
-- python
-- go
 - Python
+- go
+- python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/xlsx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md
-fetched_at: '2026-12-10T16:22:04.675642Z'
+fetched_at: '2026-12-11T17:38:24.749190Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.821196Z'
+  evaluated_at: '2026-12-11T17:39:12.088658Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,10 +38,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 206642
-  forks: 24191
-  open_issues: 1626
+  stars: 207043
+  forks: 24252
+  open_issues: 1625
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-10T16:22:15.079175Z'
-indexed_at: '2026-12-10T16:22:57.821206Z'
+  fetched_at: '2026-12-11T17:38:30.488130Z'
+indexed_at: '2026-12-11T17:39:12.088664Z'
 ---

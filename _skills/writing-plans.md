@@ -26,18 +26,18 @@ prompt_preview: '---
   files, which...'
 full_prompt_length: 10317
 tools_mentioned:
-- python
-- go
 - pytest
+- go
+- python
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/writing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md
-fetched_at: '2026-12-10T16:22:12.523520Z'
+fetched_at: '2026-12-11T17:38:28.885469Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-10T16:22:57.853057Z'
+  evaluated_at: '2026-12-11T17:39:12.110175Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 335861
-  forks: 29995
-  open_issues: 231
+  stars: 336356
+  forks: 30039
+  open_issues: 233
   last_commit: '2026-11-03'
-  fetched_at: '2026-12-10T16:22:16.042664Z'
-indexed_at: '2026-12-10T16:22:57.853067Z'
+  fetched_at: '2026-12-11T17:38:31.026829Z'
+indexed_at: '2026-12-11T17:39:12.110181Z'
 ---
