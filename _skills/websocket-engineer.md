@@ -22,22 +22,22 @@ prompt_preview: '---
   Your primary focus is building low-latency, high-throughput bidirectional...'
 full_prompt_length: 4299
 tools_mentioned:
-- React
 - Redis
-- TypeScript
 - websocket
-- WebSocket
-- Angular
 - Vue
+- Angular
+- TypeScript
+- React
+- WebSocket
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/websocket-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/websocket-engineer.md
-fetched_at: '2026-12-11T17:37:50.191804Z'
+fetched_at: '2026-12-12T16:29:01.630231Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:11.812160Z'
+  evaluated_at: '2026-12-12T16:30:21.385294Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27155
-  forks: 3096
-  open_issues: 16
+  stars: 27201
+  forks: 3107
+  open_issues: 17
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-11T17:38:29.927218Z'
-indexed_at: '2026-12-11T17:39:11.812167Z'
+  fetched_at: '2026-12-12T16:29:39.431594Z'
+indexed_at: '2026-12-12T16:30:21.385302Z'
 ---

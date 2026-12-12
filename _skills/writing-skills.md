@@ -23,23 +23,23 @@ prompt_preview: '---
 
 
   **Personal skills live in your runtime''s skills directory** (`~/.claude/skills/`
-  on Claude Code) — see [codex-tools.md](../using-superpowers/references/codex-tools.md)
-  or [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the p...'
-full_prompt_length: 16698
+  on Claude Code) — see [gemini-tools.md](../using-superpowers/references/gemini-tools.md)
+  for the path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recog...'
+full_prompt_length: 16720
 tools_mentioned:
-- TypeScript
 - Python
-- JavaScript
+- TypeScript
 - go
+- JavaScript
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/writing-skills/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md
-fetched_at: '2026-12-11T17:38:29.146320Z'
+fetched_at: '2026-12-12T16:29:38.692963Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.111686Z'
+  evaluated_at: '2026-12-12T16:30:21.805519Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.111692Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.805530Z'
 ---

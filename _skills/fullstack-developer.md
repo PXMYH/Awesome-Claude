@@ -25,22 +25,22 @@ prompt_preview: '---
   When i...'
 full_prompt_length: 7190
 tools_mentioned:
-- Docker
-- React
-- Node.js
-- GraphQL
 - TypeScript
+- Node.js
 - PostgreSQL
+- Docker
+- GraphQL
+- React
 - WebSocket
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/fullstack-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/fullstack-developer.md
-fetched_at: '2026-12-11T17:37:48.861212Z'
+fetched_at: '2026-12-12T16:29:00.634884Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:11.801808Z'
+  evaluated_at: '2026-12-12T16:30:21.372802Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,10 +50,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27155
-  forks: 3096
-  open_issues: 16
+  stars: 27201
+  forks: 3107
+  open_issues: 17
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-11T17:38:29.927218Z'
-indexed_at: '2026-12-11T17:39:11.801814Z'
+  fetched_at: '2026-12-12T16:29:39.431594Z'
+indexed_at: '2026-12-12T16:30:21.372811Z'
 ---

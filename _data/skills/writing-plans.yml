@@ -23,20 +23,20 @@ prompt_preview: '---
   the exact interface and the exact test, and that they will make a reasonable choice
   wherever the plan leaves one open. What they cannot know is what you decided: which
   files, which...'
-full_prompt_length: 10317
+full_prompt_length: 10289
 tools_mentioned:
-- pytest
 - go
 - python
+- pytest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/writing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md
-fetched_at: '2026-12-11T17:38:28.885469Z'
+fetched_at: '2026-12-12T16:29:38.407579Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.110175Z'
+  evaluated_at: '2026-12-12T16:30:21.803204Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,9 +46,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.110181Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.803215Z'

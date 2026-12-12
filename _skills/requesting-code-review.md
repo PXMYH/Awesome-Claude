@@ -28,20 +28,23 @@ prompt_preview: '---
 
   **Mandatory:**
 
-  - After each task in subagent-driven development
+  - After completing major feature
 
-  - After comp...'
-full_prompt_length: 2970
+  - Before merge to main
+
+
+  **Op...'
+full_prompt_length: 2518
 tools_mentioned: []
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/requesting-code-review/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md
-fetched_at: '2026-12-11T17:38:26.937788Z'
+fetched_at: '2026-12-12T16:29:36.421583Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.099540Z'
+  evaluated_at: '2026-12-12T16:30:21.786964Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.099548Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.786974Z'
 ---

@@ -24,20 +24,20 @@ prompt_preview: '---
   skill is for finding out what they actually want, and why, before
 
   anything gets built....'
-full_prompt_length: 15190
+full_prompt_length: 17707
 tools_mentioned:
+- go
 - react
 - rest
-- go
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/brainstorming/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-fetched_at: '2026-12-11T17:38:25.185786Z'
+fetched_at: '2026-12-12T16:29:34.548931Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.090278Z'
+  evaluated_at: '2026-12-12T16:30:21.773048Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.090284Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.773058Z'
 ---

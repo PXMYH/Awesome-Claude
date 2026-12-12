@@ -25,10 +25,10 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/content-quality-editor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-quality-editor.md
-fetched_at: '2026-12-11T17:38:12.612774Z'
+fetched_at: '2026-12-12T16:29:21.932038Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.001242Z'
+  evaluated_at: '2026-12-12T16:30:21.638477Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,9 +38,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27155
-  forks: 3096
-  open_issues: 16
+  stars: 27201
+  forks: 3107
+  open_issues: 17
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-11T17:38:29.927218Z'
-indexed_at: '2026-12-11T17:39:12.001248Z'
+  fetched_at: '2026-12-12T16:29:39.431594Z'
+indexed_at: '2026-12-12T16:30:21.638487Z'

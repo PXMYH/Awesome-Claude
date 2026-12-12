@@ -35,10 +35,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/brand-guidelines/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md
-fetched_at: '2026-12-11T17:38:20.415987Z'
+fetched_at: '2026-12-12T16:29:29.484955Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.063774Z'
+  evaluated_at: '2026-12-12T16:30:21.731920Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +48,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207043
-  forks: 24252
-  open_issues: 1625
+  stars: 207327
+  forks: 24283
+  open_issues: 1631
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-11T17:38:30.488130Z'
-indexed_at: '2026-12-11T17:39:12.063780Z'
+  fetched_at: '2026-12-12T16:29:40.036741Z'
+indexed_at: '2026-12-12T16:30:21.731930Z'
 ---

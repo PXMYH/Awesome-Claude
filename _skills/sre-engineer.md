@@ -23,18 +23,18 @@ prompt_preview: '---
 full_prompt_length: 6943
 tools_mentioned:
 - Python
-- kubernetes
-- Go
 - Kubernetes
+- Go
+- kubernetes
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/sre-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/sre-engineer.md
-fetched_at: '2026-12-11T17:37:59.028211Z'
+fetched_at: '2026-12-12T16:29:09.084352Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:11.881642Z'
+  evaluated_at: '2026-12-12T16:30:21.477631Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27155
-  forks: 3096
-  open_issues: 16
+  stars: 27201
+  forks: 3107
+  open_issues: 17
   last_commit: '2026-11-02'
-  fetched_at: '2026-12-11T17:38:29.927218Z'
-indexed_at: '2026-12-11T17:39:11.881647Z'
+  fetched_at: '2026-12-12T16:29:39.431594Z'
+indexed_at: '2026-12-12T16:30:21.477640Z'
 ---

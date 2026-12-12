@@ -27,18 +27,19 @@ prompt_preview: '---
   **Why inline:** Subagent-driven development pays for a fresh implementer
 
   and a fresh reviewer...'
-full_prompt_length: 18258
+full_prompt_length: 19820
 tools_mentioned:
+- go
 - rest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/executing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
-fetched_at: '2026-12-11T17:38:26.029315Z'
+fetched_at: '2026-12-12T16:29:35.554196Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.094883Z'
+  evaluated_at: '2026-12-12T16:30:21.779950Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.094890Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.779961Z'
 ---

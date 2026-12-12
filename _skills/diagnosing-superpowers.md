@@ -23,17 +23,17 @@ prompt_preview: '---
 
 
   Pin down with your human partner w...'
-full_prompt_length: 6920
+full_prompt_length: 6937
 tools_mentioned: []
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/diagnosing-superpowers/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md
-fetched_at: '2026-12-11T17:38:25.457119Z'
+fetched_at: '2026-12-12T16:29:34.951468Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.091825Z'
+  evaluated_at: '2026-12-12T16:30:21.775355Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.091830Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.775366Z'
 ---

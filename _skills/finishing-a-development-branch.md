@@ -27,23 +27,24 @@ prompt_preview: '---
   this work."
 
 
-  ## Step 1: Verify Tests
+  ## Never-committed files are not yours to delete
 
 
-  Run the project''s full test suite (`npm test` / `cargo test` / `p...'
-full_prompt_length: 7729
+  A file in a worktree that was never comm...'
+full_prompt_length: 11324
 tools_mentioned:
-- pytest
 - go
+- rest
+- pytest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-11T17:38:26.341812Z'
+fetched_at: '2026-12-12T16:29:35.859325Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-11T17:39:12.096425Z'
+  evaluated_at: '2026-12-12T16:30:21.782210Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 336356
-  forks: 30039
-  open_issues: 233
-  last_commit: '2026-11-03'
-  fetched_at: '2026-12-11T17:38:31.026829Z'
-indexed_at: '2026-12-11T17:39:12.096431Z'
+  stars: 336754
+  forks: 30056
+  open_issues: 235
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-12T16:29:40.574978Z'
+indexed_at: '2026-12-12T16:30:21.782221Z'
 ---
