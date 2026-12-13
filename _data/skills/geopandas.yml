@@ -20,10 +20,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/geopandas/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/geopandas/SKILL.md
-fetched_at: '2026-12-06T23:26:09.826757+00:00'
+fetched_at: '2026-12-13T15:30:04.396081+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.204185Z'
+  evaluated_at: '2026-12-13T15:40:10.759322Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.204191Z'
-indexed_at: '2026-12-06T23:38:08.204196Z'
+  fetched_at: '2026-12-13T15:40:10.759326Z'
+indexed_at: '2026-12-13T15:40:10.759330Z'

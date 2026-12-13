@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/run-puzzle-tests/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/run-puzzle-tests/SKILL.md
-fetched_at: '2026-12-06T23:35:10.014391+00:00'
+fetched_at: '2026-12-13T15:37:36.037822+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.870672Z'
+  evaluated_at: '2026-12-13T15:40:16.058220Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.870678Z'
-indexed_at: '2026-12-06T23:38:16.870687Z'
+  fetched_at: '2026-12-13T15:40:16.058225Z'
+indexed_at: '2026-12-13T15:40:16.058242Z'
 ---

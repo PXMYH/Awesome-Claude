@@ -15,18 +15,18 @@ full_prompt_length: 11003
 tools_mentioned:
 - aws
 - python
-- Python
 - AWS
 - Azure
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/version-ml-data/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/version-ml-data/SKILL.md
-fetched_at: '2026-12-06T23:35:20.493167+00:00'
+fetched_at: '2026-12-13T15:37:44.188116+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.077017Z'
+  evaluated_at: '2026-12-13T15:40:16.179766Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.077023Z'
-indexed_at: '2026-12-06T23:38:17.077029Z'
+  fetched_at: '2026-12-13T15:40:16.179770Z'
+indexed_at: '2026-12-13T15:40:16.179791Z'
 ---

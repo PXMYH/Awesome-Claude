@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/design-compliance-architecture/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/design-compliance-architecture/SKILL.md
-fetched_at: '2026-12-06T23:34:43.162185+00:00'
+fetched_at: '2026-12-13T15:37:13.671759+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.302410Z'
+  evaluated_at: '2026-12-13T15:40:15.734031Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.302416Z'
-indexed_at: '2026-12-06T23:38:16.302421Z'
+  fetched_at: '2026-12-13T15:40:15.734036Z'
+indexed_at: '2026-12-13T15:40:15.734054Z'
 ---

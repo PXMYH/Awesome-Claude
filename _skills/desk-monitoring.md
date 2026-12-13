@@ -14,18 +14,18 @@ prompt_preview: "---\nname: desk-monitoring\ndescription: How the desk watches m
 full_prompt_length: 6965
 tools_mentioned:
 - rest
-- go
 - WebSocket
 - websocket
+- go
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-monitoring/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-monitoring/SKILL.md
-fetched_at: '2026-12-06T23:30:07.572117+00:00'
+fetched_at: '2026-12-13T15:33:24.212813+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.715318Z'
+  evaluated_at: '2026-12-13T15:40:12.893866Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.715324Z'
-indexed_at: '2026-12-06T23:38:11.715339Z'
+  fetched_at: '2026-12-13T15:40:12.893870Z'
+indexed_at: '2026-12-13T15:40:12.893880Z'
 ---

@@ -12,25 +12,25 @@ prompt_preview: "---\nname: build-feature-store\ndescription: >\n  Build a featu
   \ projects, or building..."
 full_prompt_length: 11560
 tools_mentioned:
-- Redis
 - aws
 - python
-- Python
-- gcp
-- FastAPI
 - redis
+- FastAPI
+- gcp
 - fastapi
 - Kubernetes
 - SQLite
+- Redis
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-feature-store/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-feature-store/SKILL.md
-fetched_at: '2026-12-06T23:34:31.191551+00:00'
+fetched_at: '2026-12-13T15:37:03.430217+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.062671Z'
+  evaluated_at: '2026-12-13T15:40:15.592251Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.062677Z'
-indexed_at: '2026-12-06T23:38:16.062686Z'
+  fetched_at: '2026-12-13T15:40:15.592255Z'
+indexed_at: '2026-12-13T15:40:15.592274Z'
 ---

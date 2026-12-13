@@ -21,18 +21,18 @@ prompt_preview: '---
   no compression. Hand...'
 full_prompt_length: 24446
 tools_mentioned:
-- rest
 - graphql
+- rest
 - python
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/instagram-post-downloader/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/instagram-post-downloader/SKILL.md
-fetched_at: '2026-12-06T23:33:16.949626+00:00'
+fetched_at: '2026-12-13T15:36:31.873043+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.871069Z'
+  evaluated_at: '2026-12-13T15:40:15.304630Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.871074Z'
-indexed_at: '2026-12-06T23:38:14.871079Z'
+  fetched_at: '2026-12-13T15:40:15.304634Z'
+indexed_at: '2026-12-13T15:40:15.304638Z'

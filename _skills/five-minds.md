@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/five-minds/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/five-minds/SKILL.md
-fetched_at: '2026-12-06T23:32:58.124442+00:00'
+fetched_at: '2026-12-13T15:36:13.081350+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.521146Z'
+  evaluated_at: '2026-12-13T15:40:15.039993Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.521152Z'
-indexed_at: '2026-12-06T23:38:14.521157Z'
+  fetched_at: '2026-12-13T15:40:15.039997Z'
+indexed_at: '2026-12-13T15:40:15.040001Z'
 ---

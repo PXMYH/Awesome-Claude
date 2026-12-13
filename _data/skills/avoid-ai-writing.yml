@@ -14,17 +14,17 @@ prompt_preview: '---
   Supports a detect-only mode, an edit-in-place mode for files, a structure mode that
   audits a piece''s skeleton, an optional voice profile (casual / professional / technical
   / warm / blunt), and an iterate-to-convergence pass....'
-full_prompt_length: 36697
+full_prompt_length: 40334
 tools_mentioned: []
 category: documentation
 category_display: Documentation
 source_repo: conorbronsdon/avoid-ai-writing
 source_path: SKILL.md
 source_url: https://github.com/conorbronsdon/avoid-ai-writing/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:29:24.333965+00:00'
+fetched_at: '2026-12-13T15:32:50.686953+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.976530Z'
+  evaluated_at: '2026-12-13T15:40:12.446944Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.976536Z'
-indexed_at: '2026-12-06T23:38:10.976542Z'
+  fetched_at: '2026-12-13T15:40:12.446949Z'
+indexed_at: '2026-12-13T15:40:12.446967Z'

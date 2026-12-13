@@ -23,10 +23,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-ios-security-hardening/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-ios-security-hardening/SKILL.md
-fetched_at: '2026-12-06T23:25:24.799773+00:00'
+fetched_at: '2026-12-13T15:29:26.823914+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.516976Z'
+  evaluated_at: '2026-12-13T15:40:10.354322Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.516982Z'
-indexed_at: '2026-12-06T23:38:07.516987Z'
+  fetched_at: '2026-12-13T15:40:10.354326Z'
+indexed_at: '2026-12-13T15:40:10.354331Z'
 ---

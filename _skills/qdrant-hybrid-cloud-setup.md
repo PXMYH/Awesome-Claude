@@ -16,18 +16,18 @@ prompt_preview: '---
   own EKS, GKE, AKS, OpenShift, or other Kubernete...'
 full_prompt_length: 6830
 tools_mentioned:
+- Kubernetes
 - gRPC
 - grpc
-- Kubernetes
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-hybrid-cloud-setup/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-hybrid-cloud-setup/SKILL.md
-fetched_at: '2026-12-06T23:35:36.222632+00:00'
+fetched_at: '2026-12-13T15:37:58.284239+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.355487Z'
+  evaluated_at: '2026-12-13T15:40:16.334116Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.355493Z'
-indexed_at: '2026-12-06T23:38:17.355499Z'
+  fetched_at: '2026-12-13T15:40:16.334123Z'
+indexed_at: '2026-12-13T15:40:16.334158Z'
 ---

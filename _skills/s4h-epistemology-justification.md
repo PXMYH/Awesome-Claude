@@ -21,10 +21,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-epistemology-justification/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-epistemology-justification/SKILL.md
-fetched_at: '2026-12-06T23:30:34.694194+00:00'
+fetched_at: '2026-12-13T15:33:46.291909+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.127955Z'
+  evaluated_at: '2026-12-13T15:40:13.135671Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.127961Z'
-indexed_at: '2026-12-06T23:38:12.127966Z'
+  fetched_at: '2026-12-13T15:40:13.135676Z'
+indexed_at: '2026-12-13T15:40:13.135687Z'
 ---

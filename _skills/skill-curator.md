@@ -47,10 +47,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/skill-curator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/skill-curator/SKILL.md
-fetched_at: '2026-12-06T23:31:22.097152+00:00'
+fetched_at: '2026-12-13T15:34:30.383851+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.853211Z'
+  evaluated_at: '2026-12-13T15:40:13.594344Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -64,6 +64,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.853216Z'
-indexed_at: '2026-12-06T23:38:12.853221Z'
+  fetched_at: '2026-12-13T15:40:13.594348Z'
+indexed_at: '2026-12-13T15:40:13.594364Z'
 ---

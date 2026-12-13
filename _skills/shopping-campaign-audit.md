@@ -18,10 +18,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/shopping-campaign-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/shopping-campaign-audit/SKILL.md
-fetched_at: '2026-12-06T23:29:21.939998+00:00'
+fetched_at: '2026-12-13T15:32:48.746925+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.943009Z'
+  evaluated_at: '2026-12-13T15:40:12.426522Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.943015Z'
-indexed_at: '2026-12-06T23:38:10.943021Z'
+  fetched_at: '2026-12-13T15:40:12.426527Z'
+indexed_at: '2026-12-13T15:40:12.426538Z'
 ---

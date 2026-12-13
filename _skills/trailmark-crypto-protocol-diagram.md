@@ -22,10 +22,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/crypto-protocol-diagram/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/crypto-protocol-diagram/SKILL.md
-fetched_at: '2026-12-06T23:36:26.092264+00:00'
+fetched_at: '2026-12-13T15:38:39.064105+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.878607Z'
+  evaluated_at: '2026-12-13T15:40:16.637708Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.878613Z'
-indexed_at: '2026-12-06T23:38:17.878619Z'
+  fetched_at: '2026-12-13T15:40:16.637713Z'
+indexed_at: '2026-12-13T15:40:16.637733Z'
 ---

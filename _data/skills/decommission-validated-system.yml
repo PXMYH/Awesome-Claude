@@ -12,17 +12,17 @@ prompt_preview: "---\nname: decommission-validated-system\ndescription: >\n  Dec
   \ or reg..."
 full_prompt_length: 10559
 tools_mentioned:
-- go
 - GCP
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/decommission-validated-system/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/decommission-validated-system/SKILL.md
-fetched_at: '2026-12-06T23:34:40.944419+00:00'
+fetched_at: '2026-12-13T15:37:11.705734+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.255859Z'
+  evaluated_at: '2026-12-13T15:40:15.706927Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.255865Z'
-indexed_at: '2026-12-06T23:38:16.255871Z'
+  fetched_at: '2026-12-13T15:40:15.706932Z'
+indexed_at: '2026-12-13T15:40:15.706951Z'

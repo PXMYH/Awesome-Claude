@@ -19,17 +19,17 @@ prompt_preview: '---
   # Agent Observab...'
 full_prompt_length: 5930
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-observability-spec/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-observability-spec/SKILL.md
-fetched_at: '2026-12-06T23:31:32.689786+00:00'
+fetched_at: '2026-12-13T15:34:40.813244+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.976075Z'
+  evaluated_at: '2026-12-13T15:40:13.691127Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.976080Z'
-indexed_at: '2026-12-06T23:38:12.976086Z'
+  fetched_at: '2026-12-13T15:40:13.691131Z'
+indexed_at: '2026-12-13T15:40:13.691151Z'

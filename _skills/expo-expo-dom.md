@@ -24,19 +24,19 @@ prompt_preview: '---
   or any React web librar...'
 full_prompt_length: 10491
 tools_mentioned:
-- javascript
-- react
-- React
 - JavaScript
+- React
+- react
+- javascript
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-dom/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-dom/SKILL.md
-fetched_at: '2026-12-06T23:30:05.055207+00:00'
+fetched_at: '2026-12-13T15:33:22.252802+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.678690Z'
+  evaluated_at: '2026-12-13T15:40:12.872372Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.678697Z'
-indexed_at: '2026-12-06T23:38:11.678702Z'
+  fetched_at: '2026-12-13T15:40:12.872376Z'
+indexed_at: '2026-12-13T15:40:12.872392Z'
 ---

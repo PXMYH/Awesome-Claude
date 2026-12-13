@@ -29,10 +29,10 @@ category_display: Community
 source_repo: jnMetaCode/shellward
 source_path: skills/china-ai-compliance-audit/SKILL.md
 source_url: https://github.com/jnMetaCode/shellward/blob/main/skills/china-ai-compliance-audit/SKILL.md
-fetched_at: '2026-12-06T23:31:07.768396+00:00'
+fetched_at: '2026-12-13T15:34:18.104118+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.672319Z'
+  evaluated_at: '2026-12-13T15:40:13.484690Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.672326Z'
-indexed_at: '2026-12-06T23:38:12.672331Z'
+  fetched_at: '2026-12-13T15:40:13.484717Z'
+indexed_at: '2026-12-13T15:40:13.484723Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/director-readiness-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/director-readiness-advisor/SKILL.md
-fetched_at: '2026-12-06T23:29:49.218204+00:00'
+fetched_at: '2026-12-13T15:33:09.642553+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.394335Z'
+  evaluated_at: '2026-12-13T15:40:12.704456Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.394341Z'
-indexed_at: '2026-12-06T23:38:11.394346Z'
+  fetched_at: '2026-12-13T15:40:12.704461Z'
+indexed_at: '2026-12-13T15:40:12.704479Z'

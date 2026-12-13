@@ -21,10 +21,10 @@ category_display: Community
 source_repo: ZeKaiNie/universal-examprep-skill
 source_path: skills/universal-exam-cram-coach/SKILL.md
 source_url: https://github.com/ZeKaiNie/universal-examprep-skill/blob/main/skills/universal-exam-cram-coach/SKILL.md
-fetched_at: '2026-12-06T23:27:57.986387+00:00'
+fetched_at: '2026-12-13T15:31:36.592474+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.721121Z'
+  evaluated_at: '2026-12-13T15:40:11.663383Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.721127Z'
-indexed_at: '2026-12-06T23:38:09.721132Z'
+  fetched_at: '2026-12-13T15:40:11.663387Z'
+indexed_at: '2026-12-13T15:40:11.663403Z'

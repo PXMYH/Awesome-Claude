@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/recommendation-canvas/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/recommendation-canvas/SKILL.md
-fetched_at: '2026-12-06T23:29:56.076037+00:00'
+fetched_at: '2026-12-13T15:33:15.085273+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.545338Z'
+  evaluated_at: '2026-12-13T15:40:12.795435Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.545344Z'
-indexed_at: '2026-12-06T23:38:11.545350Z'
+  fetched_at: '2026-12-13T15:40:12.795439Z'
+indexed_at: '2026-12-13T15:40:12.795458Z'
 ---

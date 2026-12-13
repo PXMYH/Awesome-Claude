@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ip-lookup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ip-lookup/SKILL.md
-fetched_at: '2026-12-06T23:33:19.704628+00:00'
+fetched_at: '2026-12-13T15:36:34.615496+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.925481Z'
+  evaluated_at: '2026-12-13T15:40:15.343813Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.925487Z'
-indexed_at: '2026-12-06T23:38:14.925492Z'
+  fetched_at: '2026-12-13T15:40:15.343817Z'
+indexed_at: '2026-12-13T15:40:15.343835Z'
 ---

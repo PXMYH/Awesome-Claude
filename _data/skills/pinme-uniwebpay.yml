@@ -22,18 +22,18 @@ prompt_preview: '---
   that call UniwebPay directly thr...'
 full_prompt_length: 29024
 tools_mentioned:
+- typescript
 - TypeScript
 - go
-- typescript
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-uniwebpay/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-uniwebpay/SKILL.md
-fetched_at: '2026-12-06T23:30:13.171726+00:00'
+fetched_at: '2026-12-13T15:33:28.636239+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.778927Z'
+  evaluated_at: '2026-12-13T15:40:12.934530Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.778932Z'
-indexed_at: '2026-12-06T23:38:11.778938Z'
+  fetched_at: '2026-12-13T15:40:12.934535Z'
+indexed_at: '2026-12-13T15:40:12.934555Z'

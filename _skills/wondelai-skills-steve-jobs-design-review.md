@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/steve-jobs-design-review/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/steve-jobs-design-review/SKILL.md
-fetched_at: '2026-12-06T23:37:03.437857+00:00'
+fetched_at: '2026-12-13T15:39:08.027443+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.396207Z'
+  evaluated_at: '2026-12-13T15:40:16.937900Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.396213Z'
-indexed_at: '2026-12-06T23:38:18.396219Z'
+  fetched_at: '2026-12-13T15:40:16.937905Z'
+indexed_at: '2026-12-13T15:40:16.937925Z'
 ---

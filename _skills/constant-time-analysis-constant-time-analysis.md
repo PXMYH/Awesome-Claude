@@ -26,25 +26,25 @@ prompt_preview: '---
   Compile the code, inspect the emitted assembly or bytecode for var...'
 full_prompt_length: 13140
 tools_mentioned:
-- Node.js
-- Ruby
-- JavaScript
-- Java
-- TypeScript
 - javascript
 - python
-- Python
+- JavaScript
+- Go
+- ruby
 - PHP
+- go
+- TypeScript
 - Rust
+- Ruby
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md
-fetched_at: '2026-12-06T23:36:09.615836+00:00'
+fetched_at: '2026-12-13T15:38:26.930081+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.680562Z'
+  evaluated_at: '2026-12-13T15:40:16.527389Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,6 +58,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.680568Z'
-indexed_at: '2026-12-06T23:38:17.680574Z'
+  fetched_at: '2026-12-13T15:40:16.527393Z'
+indexed_at: '2026-12-13T15:40:16.527408Z'
 ---

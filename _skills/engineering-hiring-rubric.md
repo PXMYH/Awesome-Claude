@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/engineering-hiring-rubric/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/engineering-hiring-rubric/SKILL.md
-fetched_at: '2026-12-06T23:32:43.095110+00:00'
+fetched_at: '2026-12-13T15:36:00.042073+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.246480Z'
+  evaluated_at: '2026-12-13T15:40:14.842144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.246486Z'
-indexed_at: '2026-12-06T23:38:14.246491Z'
+  fetched_at: '2026-12-13T15:40:14.842148Z'
+indexed_at: '2026-12-13T15:40:14.842165Z'
 ---

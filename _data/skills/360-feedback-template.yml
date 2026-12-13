@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/360-feedback-template/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/360-feedback-template/SKILL.md
-fetched_at: '2026-12-06T23:31:29.216171+00:00'
+fetched_at: '2026-12-13T15:34:36.737493+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.914131Z'
+  evaluated_at: '2026-12-13T15:40:13.629032Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.914137Z'
-indexed_at: '2026-12-06T23:38:12.914143Z'
+  fetched_at: '2026-12-13T15:40:13.629037Z'
+indexed_at: '2026-12-13T15:40:13.629054Z'

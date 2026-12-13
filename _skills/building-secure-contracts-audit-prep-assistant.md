@@ -16,18 +16,18 @@ prompt_preview: '---
   deciding what to fix before auditors start, or asking w...'
 full_prompt_length: 9966
 tools_mentioned:
-- Rust
 - Go
 - Node.js
+- Rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/building-secure-contracts/skills/audit-prep-assistant/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/building-secure-contracts/skills/audit-prep-assistant/SKILL.md
-fetched_at: '2026-12-06T23:36:05.814799+00:00'
+fetched_at: '2026-12-13T15:38:24.165414+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.629616Z'
+  evaluated_at: '2026-12-13T15:40:16.497956Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.629622Z'
-indexed_at: '2026-12-06T23:38:17.629628Z'
+  fetched_at: '2026-12-13T15:40:16.497962Z'
+indexed_at: '2026-12-13T15:40:16.497983Z'
 ---

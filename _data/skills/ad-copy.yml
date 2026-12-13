@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ad-copy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ad-copy/SKILL.md
-fetched_at: '2026-12-06T23:31:31.169823+00:00'
+fetched_at: '2026-12-13T15:34:38.471509+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.947854Z'
+  evaluated_at: '2026-12-13T15:40:13.656498Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.947860Z'
-indexed_at: '2026-12-06T23:38:12.947865Z'
+  fetched_at: '2026-12-13T15:40:13.656502Z'
+indexed_at: '2026-12-13T15:40:13.656524Z'

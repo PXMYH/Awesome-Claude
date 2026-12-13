@@ -12,17 +12,17 @@ prompt_preview: "---\nname: ga4-events\ndescription: GA4 Event Implementation Re
   \  - mcp__cogny__refresh_mcp_dis..."
 full_prompt_length: 23998
 tools_mentioned:
-- javascript
 - python
+- javascript
 category: community
 category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/ga4-events/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/ga4-events/SKILL.md
-fetched_at: '2026-12-06T23:29:17.012616+00:00'
+fetched_at: '2026-12-13T15:32:44.653484+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.849074Z'
+  evaluated_at: '2026-12-13T15:40:12.371586Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.849080Z'
-indexed_at: '2026-12-06T23:38:10.849085Z'
+  fetched_at: '2026-12-13T15:40:12.371607Z'
+indexed_at: '2026-12-13T15:40:12.371613Z'
 ---

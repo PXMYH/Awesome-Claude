@@ -12,18 +12,18 @@ prompt_preview: "---\nname: refactor-module\ndescription: Transform monolithic T
   \ HashiCorp's module design principles an..."
 full_prompt_length: 14683
 tools_mentioned:
-- Azure
-- azure
 - aws
+- azure
+- Azure
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/refactor-module/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/refactor-module/SKILL.md
-fetched_at: '2026-12-06T23:30:17.652900+00:00'
+fetched_at: '2026-12-13T15:33:32.061413+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.828432Z'
+  evaluated_at: '2026-12-13T15:40:12.963244Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.828438Z'
-indexed_at: '2026-12-06T23:38:11.828443Z'
+  fetched_at: '2026-12-13T15:40:12.963249Z'
+indexed_at: '2026-12-13T15:40:12.963255Z'
 ---

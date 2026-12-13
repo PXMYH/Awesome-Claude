@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/unslop-academic-writing/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/unslop-academic-writing/SKILL.md
-fetched_at: '2026-12-06T23:27:09.656880+00:00'
+fetched_at: '2026-12-13T15:30:53.813366+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.941083Z'
+  evaluated_at: '2026-12-13T15:40:11.207596Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.941089Z'
-indexed_at: '2026-12-06T23:38:08.941094Z'
+  fetched_at: '2026-12-13T15:40:11.207601Z'
+indexed_at: '2026-12-13T15:40:11.207606Z'
 ---

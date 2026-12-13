@@ -21,17 +21,17 @@ prompt_preview: '---
   on what investors need to see, not what founders...'
 full_prompt_length: 3615
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/investor-pitch-deck/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/investor-pitch-deck/SKILL.md
-fetched_at: '2026-12-06T23:33:19.285235+00:00'
+fetched_at: '2026-12-13T15:36:34.221538+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.917049Z'
+  evaluated_at: '2026-12-13T15:40:15.338509Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.917055Z'
-indexed_at: '2026-12-06T23:38:14.917061Z'
+  fetched_at: '2026-12-13T15:40:15.338514Z'
+indexed_at: '2026-12-13T15:40:15.338529Z'

@@ -13,25 +13,25 @@ prompt_preview: "---\nname: autogpt-agents\ndescription: Autonomous AI agent pla
   ---\n\n# AutoGPT - Auton..."
 full_prompt_length: 11328
 tools_mentioned:
-- javascript
-- Redis
-- postgresql
-- WebSocket
+- REST
+- docker
 - Docker
 - python
-- FastAPI
+- javascript
 - PostgreSQL
+- WebSocket
+- FastAPI
 - redis
-- REST
+- postgresql
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/autogpt-agents/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/autogpt-agents/SKILL.md
-fetched_at: '2026-12-06T23:26:30.327516+00:00'
+fetched_at: '2026-12-13T15:30:22.737780+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.622857Z'
+  evaluated_at: '2026-12-13T15:40:11.004339Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.622863Z'
-indexed_at: '2026-12-06T23:38:08.622868Z'
+  fetched_at: '2026-12-13T15:40:11.004344Z'
+indexed_at: '2026-12-13T15:40:11.004364Z'
 ---

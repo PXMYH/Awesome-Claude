@@ -17,10 +17,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/linkedin-launch-video/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/linkedin-launch-video/SKILL.md
-fetched_at: '2026-12-06T23:29:19.312602+00:00'
+fetched_at: '2026-12-13T15:32:46.544449+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.891886Z'
+  evaluated_at: '2026-12-13T15:40:12.397726Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.891892Z'
-indexed_at: '2026-12-06T23:38:10.891903Z'
+  fetched_at: '2026-12-13T15:40:12.397731Z'
+indexed_at: '2026-12-13T15:40:12.397754Z'
 ---

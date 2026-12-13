@@ -21,10 +21,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-plan-travel/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-plan-travel/SKILL.md
-fetched_at: '2026-12-06T23:28:18.225055+00:00'
+fetched_at: '2026-12-13T15:31:53.984845+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.929509Z'
+  evaluated_at: '2026-12-13T15:40:11.788903Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.929514Z'
-indexed_at: '2026-12-06T23:38:09.929520Z'
+  fetched_at: '2026-12-13T15:40:11.788908Z'
+indexed_at: '2026-12-13T15:40:11.788928Z'
 ---

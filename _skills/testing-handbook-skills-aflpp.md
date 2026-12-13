@@ -25,20 +25,20 @@ prompt_preview: '---
   AFL++ is a fork of the original AFL fuzzer that offers bet...'
 full_prompt_length: 22378
 tools_mentioned:
-- Docker
-- Python
-- Rust
 - docker
+- Docker
 - rest
+- Rust
+- Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/aflpp/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/aflpp/SKILL.md
-fetched_at: '2026-12-06T23:36:23.616983+00:00'
+fetched_at: '2026-12-13T15:38:37.150328+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.822351Z'
+  evaluated_at: '2026-12-13T15:40:16.610329Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.822357Z'
-indexed_at: '2026-12-06T23:38:17.822362Z'
+  fetched_at: '2026-12-13T15:40:16.610334Z'
+indexed_at: '2026-12-13T15:40:16.610354Z'
 ---

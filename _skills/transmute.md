@@ -13,21 +13,21 @@ prompt_preview: "---\nname: transmute\ndescription: >\n  Transform a single func
   \ a dependency — when the\n  trans..."
 full_prompt_length: 7817
 tools_mentioned:
-- JavaScript
-- Java
-- TypeScript
-- Python
 - GraphQL
 - REST
+- JavaScript
+- TypeScript
+- Java
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/transmute/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/transmute/SKILL.md
-fetched_at: '2026-12-06T23:35:18.199225+00:00'
+fetched_at: '2026-12-13T15:37:42.266163+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.029755Z'
+  evaluated_at: '2026-12-13T15:40:16.152277Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.029761Z'
-indexed_at: '2026-12-06T23:38:17.029767Z'
+  fetched_at: '2026-12-13T15:40:16.152282Z'
+indexed_at: '2026-12-13T15:40:16.152296Z'
 ---

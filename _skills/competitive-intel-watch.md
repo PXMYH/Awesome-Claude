@@ -19,10 +19,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/competitive-intel-watch/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/competitive-intel-watch/SKILL.md
-fetched_at: '2026-12-06T23:29:48.246546+00:00'
+fetched_at: '2026-12-13T15:33:08.744589+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.373207Z'
+  evaluated_at: '2026-12-13T15:40:12.689648Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.373213Z'
-indexed_at: '2026-12-06T23:38:11.373223Z'
+  fetched_at: '2026-12-13T15:40:12.689676Z'
+indexed_at: '2026-12-13T15:40:12.689682Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-constraint-rule-inversion/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-constraint-rule-inversion/SKILL.md
-fetched_at: '2026-12-06T23:30:28.096580+00:00'
+fetched_at: '2026-12-13T15:33:40.413775+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.989148Z'
+  evaluated_at: '2026-12-13T15:40:13.054488Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.989154Z'
-indexed_at: '2026-12-06T23:38:11.989159Z'
+  fetched_at: '2026-12-13T15:40:13.054493Z'
+indexed_at: '2026-12-13T15:40:13.054513Z'

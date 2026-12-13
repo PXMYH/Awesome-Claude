@@ -19,10 +19,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/submit-to-agentlaunch/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/submit-to-agentlaunch/SKILL.md
-fetched_at: '2026-12-06T23:29:22.630544+00:00'
+fetched_at: '2026-12-13T15:32:49.294216+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.955249Z'
+  evaluated_at: '2026-12-13T15:40:12.434056Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.955255Z'
-indexed_at: '2026-12-06T23:38:10.955265Z'
+  fetched_at: '2026-12-13T15:40:12.434061Z'
+indexed_at: '2026-12-13T15:40:12.434083Z'
 ---

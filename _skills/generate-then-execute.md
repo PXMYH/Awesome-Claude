@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/generate-then-execute/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/generate-then-execute/SKILL.md
-fetched_at: '2026-12-06T23:33:03.534789+00:00'
+fetched_at: '2026-12-13T15:36:18.961825+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.616998Z'
+  evaluated_at: '2026-12-13T15:40:15.122788Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.617003Z'
-indexed_at: '2026-12-06T23:38:14.617008Z'
+  fetched_at: '2026-12-13T15:40:15.122794Z'
+indexed_at: '2026-12-13T15:40:15.122799Z'
 ---

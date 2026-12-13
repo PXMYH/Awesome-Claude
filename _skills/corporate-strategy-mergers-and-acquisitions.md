@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/corporate-strategy/skills/mergers-and-acquisitions/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/corporate-strategy/skills/mergers-and-acquisitions/SKILL.md
-fetched_at: '2026-12-06T23:28:42.846991+00:00'
+fetched_at: '2026-12-13T15:32:16.431484+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.272895Z'
+  evaluated_at: '2026-12-13T15:40:12.004042Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.272901Z'
-indexed_at: '2026-12-06T23:38:10.272906Z'
+  fetched_at: '2026-12-13T15:40:12.004046Z'
+indexed_at: '2026-12-13T15:40:12.004066Z'
 ---

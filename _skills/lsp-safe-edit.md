@@ -24,10 +24,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-safe-edit/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-safe-edit/SKILL.md
-fetched_at: '2026-12-06T23:28:40.932564+00:00'
+fetched_at: '2026-12-13T15:32:14.786571+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.251900Z'
+  evaluated_at: '2026-12-13T15:40:11.991632Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.251906Z'
-indexed_at: '2026-12-06T23:38:10.251913Z'
+  fetched_at: '2026-12-13T15:40:11.991636Z'
+indexed_at: '2026-12-13T15:40:11.991653Z'
 ---

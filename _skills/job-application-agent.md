@@ -15,17 +15,17 @@ prompt_preview: '---
   task, such as onboarding or migrating their job-search p...'
 full_prompt_length: 34011
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: vaibhavarora14/job-application-agent
 source_path: skills/job-application-agent/SKILL.md
 source_url: https://github.com/vaibhavarora14/job-application-agent/blob/main/skills/job-application-agent/SKILL.md
-fetched_at: '2026-12-06T23:36:35.060786+00:00'
+fetched_at: '2026-12-13T15:38:46.440198+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.967349Z'
+  evaluated_at: '2026-12-13T15:40:16.689948Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.967355Z'
-indexed_at: '2026-12-06T23:38:17.967360Z'
+  fetched_at: '2026-12-13T15:40:16.689953Z'
+indexed_at: '2026-12-13T15:40:16.689973Z'
 ---

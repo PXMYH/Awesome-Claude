@@ -15,7 +15,7 @@ prompt_preview: '---
   utm_source, невидимые символы) и латинские и греческие буквы-двойники внутри русских
   слов. Снижает риск срабатывания ИИ-детекторов и отметки «Подозрительный документ»
   в Антиплагиате без потери смысла и без гарантий об...'
-full_prompt_length: 16377
+full_prompt_length: 17044
 tools_mentioned:
 - Redis
 - python
@@ -24,10 +24,10 @@ category_display: Community
 source_repo: Vladimir-Human/humanizer-ru
 source_path: skills/humanizer-ru/SKILL.md
 source_url: https://github.com/Vladimir-Human/humanizer-ru/blob/main/skills/humanizer-ru/SKILL.md
-fetched_at: '2026-12-06T23:27:29.753739+00:00'
+fetched_at: '2026-12-13T15:31:12.473912+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.182261Z'
+  evaluated_at: '2026-12-13T15:40:11.344658Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.182267Z'
-indexed_at: '2026-12-06T23:38:09.182274Z'
+  fetched_at: '2026-12-13T15:40:11.344685Z'
+indexed_at: '2026-12-13T15:40:11.344698Z'
 ---

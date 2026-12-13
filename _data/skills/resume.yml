@@ -10,7 +10,7 @@ prompt_preview: "---\nname: resume\ndescription: Finds an album by name and show
   \n# Resume Album Work\n\n**Purpose**: Find an album and resume work where you left\
   \ off.\n\n**Usage**:\n```\n/bitwize-music:resume <album-name>\n/bitwize-music:resume\
   \ my-album\n/bitwize-music:resume \"demo album\"\n```..."
-full_prompt_length: 10807
+full_prompt_length: 11270
 tools_mentioned:
 - go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/resume/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/resume/SKILL.md
-fetched_at: '2026-12-06T23:28:35.352476+00:00'
+fetched_at: '2026-12-13T15:32:09.979378+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.159881Z'
+  evaluated_at: '2026-12-13T15:40:11.937343Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.159887Z'
-indexed_at: '2026-12-06T23:38:10.159893Z'
+  fetched_at: '2026-12-13T15:40:11.937348Z'
+indexed_at: '2026-12-13T15:40:11.937366Z'

@@ -15,19 +15,19 @@ prompt_preview: '---
   `k-md-vibrant`/`k-md-monochrome`, and migrating from Konsta v3/v4...'
 full_prompt_length: 7551
 tools_mentioned:
+- React
 - vue
 - react
-- React
 - Vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/konsta-ui/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/konsta-ui/SKILL.md
-fetched_at: '2026-12-06T23:25:31.191699+00:00'
+fetched_at: '2026-12-13T15:29:32.325341+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.642477Z'
+  evaluated_at: '2026-12-13T15:40:10.428583Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.642483Z'
-indexed_at: '2026-12-06T23:38:07.642488Z'
+  fetched_at: '2026-12-13T15:40:10.428588Z'
+indexed_at: '2026-12-13T15:40:10.428592Z'
 ---

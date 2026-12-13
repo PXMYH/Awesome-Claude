@@ -23,10 +23,10 @@ category_display: Community
 source_repo: shenysun/skills-manager
 source_path: skills/skills-manager/SKILL.md
 source_url: https://github.com/shenysun/skills-manager/blob/main/skills/skills-manager/SKILL.md
-fetched_at: '2026-12-06T23:35:48.580593+00:00'
+fetched_at: '2026-12-13T15:38:08.928283+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.494583Z'
+  evaluated_at: '2026-12-13T15:40:16.416559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.494589Z'
-indexed_at: '2026-12-06T23:38:17.494594Z'
+  fetched_at: '2026-12-13T15:40:16.416564Z'
+indexed_at: '2026-12-13T15:40:16.416581Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/behavior-intervention-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/behavior-intervention-plan/SKILL.md
-fetched_at: '2026-12-06T23:31:43.664061+00:00'
+fetched_at: '2026-12-13T15:34:52.371922+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.170809Z'
+  evaluated_at: '2026-12-13T15:40:13.859227Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.170814Z'
-indexed_at: '2026-12-06T23:38:13.170819Z'
+  fetched_at: '2026-12-13T15:40:13.859252Z'
+indexed_at: '2026-12-13T15:40:13.859258Z'
 ---

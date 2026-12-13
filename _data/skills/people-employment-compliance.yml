@@ -16,17 +16,17 @@ prompt_preview: '---
   and for how long, or sanity-check a practice you inher...'
 full_prompt_length: 5863
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/people/skills/employment-compliance/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/people/skills/employment-compliance/SKILL.md
-fetched_at: '2026-12-06T23:29:00.634938+00:00'
+fetched_at: '2026-12-13T15:32:31.538309+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.586291Z'
+  evaluated_at: '2026-12-13T15:40:12.206801Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.586297Z'
-indexed_at: '2026-12-06T23:38:10.586302Z'
+  fetched_at: '2026-12-13T15:40:12.206806Z'
+indexed_at: '2026-12-13T15:40:12.206828Z'

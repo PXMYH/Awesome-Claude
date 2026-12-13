@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-analytics/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-analytics/SKILL.md
-fetched_at: '2026-12-06T23:34:04.626944+00:00'
+fetched_at: '2026-12-13T15:36:40.913875+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.760745Z'
+  evaluated_at: '2026-12-13T15:40:15.421670Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.760751Z'
-indexed_at: '2026-12-06T23:38:15.760756Z'
+  fetched_at: '2026-12-13T15:40:15.421675Z'
+indexed_at: '2026-12-13T15:40:15.421680Z'
 ---

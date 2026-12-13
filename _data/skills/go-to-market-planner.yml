@@ -22,17 +22,17 @@ prompt_preview: '---
   Prod...'
 full_prompt_length: 5908
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/go-to-market-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/go-to-market-planner/SKILL.md
-fetched_at: '2026-12-06T23:33:05.187043+00:00'
+fetched_at: '2026-12-13T15:36:20.327014+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.648101Z'
+  evaluated_at: '2026-12-13T15:40:15.142727Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.648107Z'
-indexed_at: '2026-12-06T23:38:14.648113Z'
+  fetched_at: '2026-12-13T15:40:15.142731Z'
+indexed_at: '2026-12-13T15:40:15.142754Z'

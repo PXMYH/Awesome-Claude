@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/optimizing-attention-flash/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/optimizing-attention-flash/SKILL.md
-fetched_at: '2026-12-06T23:26:53.022500+00:00'
+fetched_at: '2026-12-13T15:30:40.166664+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.814583Z'
+  evaluated_at: '2026-12-13T15:40:11.125878Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.814589Z'
-indexed_at: '2026-12-06T23:38:08.814594Z'
+  fetched_at: '2026-12-13T15:40:11.125885Z'
+indexed_at: '2026-12-13T15:40:11.125917Z'

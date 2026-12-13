@@ -23,15 +23,15 @@ prompt_preview: '---
   relatio...'
 full_prompt_length: 6908
 tools_mentioned: []
-category: 08-business-product
-category_display: 08 Business Product
+category: business-product
+category_display: Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/customer-success-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/customer-success-manager.md
-fetched_at: '2026-12-12T16:29:22.087492Z'
+fetched_at: '2026-12-13T15:31:29.640469+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.640613Z'
+  evaluated_at: '2026-12-13T15:40:11.588025Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27201
-  forks: 3107
-  open_issues: 17
-  last_commit: '2026-11-02'
-  fetched_at: '2026-12-12T16:29:39.431594Z'
-indexed_at: '2026-12-12T16:30:21.640623Z'
+  stars: 27240
+  forks: 3115
+  open_issues: 0
+  last_commit: '2026-12-13'
+  fetched_at: '2026-12-13T15:39:26.357060Z'
+indexed_at: '2026-12-13T15:40:11.588048Z'
 ---

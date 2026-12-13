@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/committee-handover-pack/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/committee-handover-pack/SKILL.md
-fetched_at: '2026-12-06T23:32:11.740535+00:00'
+fetched_at: '2026-12-13T15:35:33.460912+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.674645Z'
+  evaluated_at: '2026-12-13T15:40:14.437513Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.674651Z'
-indexed_at: '2026-12-06T23:38:13.674656Z'
+  fetched_at: '2026-12-13T15:40:14.437518Z'
+indexed_at: '2026-12-13T15:40:14.437531Z'
 ---

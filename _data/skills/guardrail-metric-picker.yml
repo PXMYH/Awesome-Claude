@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/guardrail-metric-picker/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/guardrail-metric-picker/SKILL.md
-fetched_at: '2026-12-06T23:33:06.968912+00:00'
+fetched_at: '2026-12-13T15:36:22.062559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.682035Z'
+  evaluated_at: '2026-12-13T15:40:15.167728Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.682041Z'
-indexed_at: '2026-12-06T23:38:14.682046Z'
+  fetched_at: '2026-12-13T15:40:15.167733Z'
+indexed_at: '2026-12-13T15:40:15.167752Z'

@@ -43,10 +43,10 @@ category_display: Community
 source_repo: tanweai/pua
 source_path: skills/shot/SKILL.md
 source_url: https://github.com/tanweai/pua/blob/main/skills/shot/SKILL.md
-fetched_at: '2026-12-06T23:36:02.952364+00:00'
+fetched_at: '2026-12-13T15:38:21.861958+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.613905Z'
+  evaluated_at: '2026-12-13T15:40:16.488660Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -60,6 +60,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.613912Z'
-indexed_at: '2026-12-06T23:38:17.613917Z'
+  fetched_at: '2026-12-13T15:40:16.488667Z'
+indexed_at: '2026-12-13T15:40:16.488673Z'
 ---

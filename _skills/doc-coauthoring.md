@@ -22,14 +22,14 @@ full_prompt_length: 15815
 tools_mentioned:
 - rest
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/doc-coauthoring/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md
-fetched_at: '2026-12-12T16:29:30.634333Z'
+fetched_at: '2026-12-13T15:31:48.557023+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.741918Z'
+  evaluated_at: '2026-12-13T15:40:11.719051Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,10 +39,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207327
-  forks: 24283
-  open_issues: 1631
+  stars: 207657
+  forks: 24322
+  open_issues: 1630
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-12T16:29:40.036741Z'
-indexed_at: '2026-12-12T16:30:21.741930Z'
+  fetched_at: '2026-12-13T15:39:26.925323Z'
+indexed_at: '2026-12-13T15:40:11.719069Z'
 ---

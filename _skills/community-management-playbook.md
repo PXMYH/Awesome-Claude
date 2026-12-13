@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/community-management-playbook/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/community-management-playbook/SKILL.md
-fetched_at: '2026-12-06T23:32:11.889978+00:00'
+fetched_at: '2026-12-13T15:35:33.790255+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.677521Z'
+  evaluated_at: '2026-12-13T15:40:14.442682Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.677526Z'
-indexed_at: '2026-12-06T23:38:13.677531Z'
+  fetched_at: '2026-12-13T15:40:14.442686Z'
+indexed_at: '2026-12-13T15:40:14.442691Z'
 ---

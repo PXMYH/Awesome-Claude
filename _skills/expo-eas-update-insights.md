@@ -29,10 +29,10 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/eas-update-insights/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-update-insights/SKILL.md
-fetched_at: '2026-12-06T23:30:03.772154+00:00'
+fetched_at: '2026-12-13T15:33:21.302401+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.647360Z'
+  evaluated_at: '2026-12-13T15:40:12.856422Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.647367Z'
-indexed_at: '2026-12-06T23:38:11.647373Z'
+  fetched_at: '2026-12-13T15:40:12.856427Z'
+indexed_at: '2026-12-13T15:40:12.856450Z'
 ---

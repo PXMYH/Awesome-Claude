@@ -17,18 +17,18 @@ prompt_preview: '---
   to buying, or decide what corporate workloads belo...'
 full_prompt_length: 7274
 tools_mentioned:
-- Azure
-- AWS
 - rest
+- AWS
+- Azure
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/it-operations/skills/cloud-administration/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/it-operations/skills/cloud-administration/SKILL.md
-fetched_at: '2026-12-06T23:28:52.024351+00:00'
+fetched_at: '2026-12-13T15:32:24.515643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.429490Z'
+  evaluated_at: '2026-12-13T15:40:12.105470Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.429495Z'
-indexed_at: '2026-12-06T23:38:10.429501Z'
+  fetched_at: '2026-12-13T15:40:12.105475Z'
+indexed_at: '2026-12-13T15:40:12.105491Z'
 ---

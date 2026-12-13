@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/release-announcement/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/release-announcement/SKILL.md
-fetched_at: '2026-12-06T23:27:14.987113+00:00'
+fetched_at: '2026-12-13T15:30:58.527738+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.980504Z'
+  evaluated_at: '2026-12-13T15:40:11.230900Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.980511Z'
-indexed_at: '2026-12-06T23:38:08.980516Z'
+  fetched_at: '2026-12-13T15:40:11.230905Z'
+indexed_at: '2026-12-13T15:40:11.230909Z'
 ---

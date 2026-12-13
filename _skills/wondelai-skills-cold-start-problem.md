@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/cold-start-problem/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/cold-start-problem/SKILL.md
-fetched_at: '2026-12-06T23:36:55.657957+00:00'
+fetched_at: '2026-12-13T15:39:01.653240+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.229202Z'
+  evaluated_at: '2026-12-13T15:40:16.842572Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.229208Z'
-indexed_at: '2026-12-06T23:38:18.229214Z'
+  fetched_at: '2026-12-13T15:40:16.842577Z'
+indexed_at: '2026-12-13T15:40:16.842592Z'
 ---

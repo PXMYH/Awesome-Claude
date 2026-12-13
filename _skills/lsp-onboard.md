@@ -19,18 +19,18 @@ prompt_preview: '---
   mcp__agent-lsp__find_symbol mcp__agent-lsp__blast_radius mcp__agent-...'
 full_prompt_length: 4901
 tools_mentioned:
+- Go
 - TypeScript
 - go
-- Go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-onboard/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-onboard/SKILL.md
-fetched_at: '2026-12-06T23:28:40.412971+00:00'
+fetched_at: '2026-12-13T15:32:14.410030+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.242147Z'
+  evaluated_at: '2026-12-13T15:40:11.986145Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.242154Z'
-indexed_at: '2026-12-06T23:38:10.242160Z'
+  fetched_at: '2026-12-13T15:40:11.986150Z'
+indexed_at: '2026-12-13T15:40:11.986172Z'
 ---

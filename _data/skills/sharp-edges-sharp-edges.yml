@@ -23,25 +23,25 @@ prompt_preview: '---
   Evaluates whether APIs, con...'
 full_prompt_length: 11812
 tools_mentioned:
-- Ruby
-- JavaScript
-- Java
-- TypeScript
-- javascript
-- rust
 - python
-- Python
-- java
+- javascript
+- JavaScript
+- Go
+- ruby
 - PHP
+- rust
+- TypeScript
+- Rust
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/sharp-edges/skills/sharp-edges/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/sharp-edges/skills/sharp-edges/SKILL.md
-fetched_at: '2026-12-06T23:36:21.722353+00:00'
+fetched_at: '2026-12-13T15:38:35.715814+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.799869Z'
+  evaluated_at: '2026-12-13T15:40:16.596854Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,5 +55,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.799875Z'
-indexed_at: '2026-12-06T23:38:17.799880Z'
+  fetched_at: '2026-12-13T15:40:16.596859Z'
+indexed_at: '2026-12-13T15:40:16.596876Z'

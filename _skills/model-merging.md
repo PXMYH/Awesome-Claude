@@ -13,17 +13,17 @@ prompt_preview: "---\nname: model-merging\ndescription: Merge multiple fine-tune
   \  category: multimodal-and-emerging..."
 full_prompt_length: 12215
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/model-merging/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/model-merging/SKILL.md
-fetched_at: '2026-12-06T23:26:49.382921+00:00'
+fetched_at: '2026-12-13T15:30:37.282926+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.785765Z'
+  evaluated_at: '2026-12-13T15:40:11.107303Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.785771Z'
-indexed_at: '2026-12-06T23:38:08.785776Z'
+  fetched_at: '2026-12-13T15:40:11.107308Z'
+indexed_at: '2026-12-13T15:40:11.107327Z'
 ---

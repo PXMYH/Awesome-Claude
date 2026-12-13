@@ -23,22 +23,21 @@ prompt_preview: '---
   development. Y...'
 full_prompt_length: 7369
 tools_mentioned:
-- Jest
+- javascript
 - JavaScript
-- Node.js
+- WebSocket
 - react
 - typescript
-- javascript
-- WebSocket
+- Node.js
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/javascript-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/javascript-pro.md
-fetched_at: '2026-12-12T16:29:03.922527Z'
+fetched_at: '2026-12-13T15:31:16.207989+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.412094Z'
+  evaluated_at: '2026-12-13T15:40:11.392315Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27201
-  forks: 3107
-  open_issues: 17
-  last_commit: '2026-11-02'
-  fetched_at: '2026-12-12T16:29:39.431594Z'
-indexed_at: '2026-12-12T16:30:21.412103Z'
+  stars: 27240
+  forks: 3115
+  open_issues: 0
+  last_commit: '2026-12-13'
+  fetched_at: '2026-12-13T15:39:26.357060Z'
+indexed_at: '2026-12-13T15:40:11.392339Z'
 ---

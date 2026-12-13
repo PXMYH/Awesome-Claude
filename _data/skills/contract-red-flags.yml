@@ -12,17 +12,17 @@ prompt_preview: '---
   there red flags in this agreement, or explain this contract''s risky bits. Produces
   a plain-English flag list of the risky/unusual clauses (auto-renewal, lock-in, liability,
   IP, termination, fees), what each means for you, ques...'
-full_prompt_length: 4404
+full_prompt_length: 4553
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/contract-red-flags/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/contract-red-flags/SKILL.md
-fetched_at: '2026-12-06T23:32:16.996843+00:00'
+fetched_at: '2026-12-13T15:35:38.188279+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.770513Z'
+  evaluated_at: '2026-12-13T15:40:14.508169Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.770518Z'
-indexed_at: '2026-12-06T23:38:13.770523Z'
+  fetched_at: '2026-12-13T15:40:14.508222Z'
+indexed_at: '2026-12-13T15:40:14.508229Z'

@@ -52,10 +52,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-music/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-music/SKILL.md
-fetched_at: '2026-12-06T23:29:41.983965+00:00'
+fetched_at: '2026-12-13T15:33:03.734828+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.267804Z'
+  evaluated_at: '2026-12-13T15:40:12.627799Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -69,6 +69,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.267810Z'
-indexed_at: '2026-12-06T23:38:11.267815Z'
+  fetched_at: '2026-12-13T15:40:12.627826Z'
+indexed_at: '2026-12-13T15:40:12.627837Z'
 ---

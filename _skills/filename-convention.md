@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/filename-convention/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/filename-convention/SKILL.md
-fetched_at: '2026-12-06T23:32:55.763270+00:00'
+fetched_at: '2026-12-13T15:36:10.799297+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.478723Z'
+  evaluated_at: '2026-12-13T15:40:15.006371Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.478728Z'
-indexed_at: '2026-12-06T23:38:14.478737Z'
+  fetched_at: '2026-12-13T15:40:15.006376Z'
+indexed_at: '2026-12-13T15:40:15.006395Z'
 ---

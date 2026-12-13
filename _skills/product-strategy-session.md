@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/product-strategy-session/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/product-strategy-session/SKILL.md
-fetched_at: '2026-12-06T23:29:55.821369+00:00'
+fetched_at: '2026-12-13T15:33:14.884916+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.539303Z'
+  evaluated_at: '2026-12-13T15:40:12.791921Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.539309Z'
-indexed_at: '2026-12-06T23:38:11.539314Z'
+  fetched_at: '2026-12-13T15:40:12.791929Z'
+indexed_at: '2026-12-13T15:40:12.791953Z'
 ---

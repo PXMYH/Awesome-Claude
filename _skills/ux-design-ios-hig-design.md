@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/ux-design/skills/ios-hig-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/ux-design/skills/ios-hig-design/SKILL.md
-fetched_at: '2026-12-06T23:36:53.409676+00:00'
+fetched_at: '2026-12-13T15:38:59.946003+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.187376Z'
+  evaluated_at: '2026-12-13T15:40:16.819018Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.187382Z'
-indexed_at: '2026-12-06T23:38:18.187388Z'
+  fetched_at: '2026-12-13T15:40:16.819023Z'
+indexed_at: '2026-12-13T15:40:16.819039Z'
 ---

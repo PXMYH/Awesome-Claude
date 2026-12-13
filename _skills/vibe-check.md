@@ -12,19 +12,19 @@ prompt_preview: "---\nname: vibe-check\ndescription: >-\n  Turn a complete begin
   \ this\n  idea\"), and a plan-only path for so..."
 full_prompt_length: 96576
 tools_mentioned:
-- go
 - rest
-- Go
 - PostgreSQL
+- Go
+- go
 category: community
 category_display: Community
 source_repo: TexasBedouin/vibe-check
 source_path: SKILL.md
 source_url: https://github.com/TexasBedouin/vibe-check/blob/master/SKILL.md
-fetched_at: '2026-12-06T23:27:20.592918+00:00'
+fetched_at: '2026-12-13T15:31:03.700109+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.041372Z'
+  evaluated_at: '2026-12-13T15:40:11.264973Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.041378Z'
-indexed_at: '2026-12-06T23:38:09.041384Z'
+  fetched_at: '2026-12-13T15:40:11.264978Z'
+indexed_at: '2026-12-13T15:40:11.264983Z'
 ---

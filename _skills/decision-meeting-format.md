@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/decision-meeting-format/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/decision-meeting-format/SKILL.md
-fetched_at: '2026-12-06T23:32:27.835533+00:00'
+fetched_at: '2026-12-13T15:35:47.680411+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.967558Z'
+  evaluated_at: '2026-12-13T15:40:14.647328Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.967563Z'
-indexed_at: '2026-12-06T23:38:13.967569Z'
+  fetched_at: '2026-12-13T15:40:14.647333Z'
+indexed_at: '2026-12-13T15:40:14.647352Z'
 ---

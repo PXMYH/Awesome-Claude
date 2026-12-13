@@ -13,19 +13,19 @@ prompt_preview: "---\nname: email-marketing-bible\ndescription: >\n  Email marke
   \ am I in spam (bounces, co..."
 full_prompt_length: 17175
 tools_mentioned:
-- React
-- go
 - rest
 - Go
+- React
+- go
 category: community
 category_display: Community
 source_repo: CosmoBlk/email-marketing-bible
 source_path: SKILL.md
 source_url: https://github.com/CosmoBlk/email-marketing-bible/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:25:35.295874+00:00'
+fetched_at: '2026-12-13T15:29:35.991579+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.674336Z'
+  evaluated_at: '2026-12-13T15:40:10.448403Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.674342Z'
-indexed_at: '2026-12-06T23:38:07.674347Z'
+  fetched_at: '2026-12-13T15:40:10.448407Z'
+indexed_at: '2026-12-13T15:40:10.448412Z'

@@ -15,17 +15,18 @@ prompt_preview: '---
   domains, verify lists first, turn off open tracking, stop every channel when a prospect
   replies. No AI tells like ''it''s not X, it''s Y''. For the list, see prospecting.
   For lifecycle email, see emails. For call scripts, see sale...'
-full_prompt_length: 13680
-tools_mentioned: []
+full_prompt_length: 20195
+tools_mentioned:
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/cold-email/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md
-fetched_at: '2026-12-06T23:29:26.508868+00:00'
+fetched_at: '2026-12-13T15:32:52.232927+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.007126Z'
+  evaluated_at: '2026-12-13T15:40:12.464305Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.007132Z'
-indexed_at: '2026-12-06T23:38:11.007137Z'
+  fetched_at: '2026-12-13T15:40:12.464309Z'
+indexed_at: '2026-12-13T15:40:12.464325Z'
 ---

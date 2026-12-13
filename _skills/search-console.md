@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/search-console/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/search-console/SKILL.md
-fetched_at: '2026-12-06T23:34:09.075664+00:00'
+fetched_at: '2026-12-13T15:36:44.332657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.838175Z'
+  evaluated_at: '2026-12-13T15:40:15.467082Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.838181Z'
-indexed_at: '2026-12-06T23:38:15.838186Z'
+  fetched_at: '2026-12-13T15:40:15.467088Z'
+indexed_at: '2026-12-13T15:40:15.467108Z'
 ---

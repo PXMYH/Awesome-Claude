@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/refactoring-patterns/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/refactoring-patterns/SKILL.md
-fetched_at: '2026-12-06T23:37:02.559559+00:00'
+fetched_at: '2026-12-13T15:39:07.353040+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.376172Z'
+  evaluated_at: '2026-12-13T15:40:16.926527Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.376178Z'
-indexed_at: '2026-12-06T23:38:18.376184Z'
+  fetched_at: '2026-12-13T15:40:16.926532Z'
+indexed_at: '2026-12-13T15:40:16.926551Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/expense-sheet-design/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/expense-sheet-design/SKILL.md
-fetched_at: '2026-12-06T23:32:49.647983+00:00'
+fetched_at: '2026-12-13T15:36:05.309304+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.365788Z'
+  evaluated_at: '2026-12-13T15:40:14.924074Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.365793Z'
-indexed_at: '2026-12-06T23:38:14.365798Z'
+  fetched_at: '2026-12-13T15:40:14.924079Z'
+indexed_at: '2026-12-13T15:40:14.924099Z'
 ---

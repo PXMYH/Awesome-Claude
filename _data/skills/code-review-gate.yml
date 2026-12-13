@@ -35,10 +35,10 @@ category_display: Community
 source_repo: kyy-logs/code-review-skill
 source_path: skills/code-review-gate/SKILL.md
 source_url: https://github.com/kyy-logs/code-review-skill/blob/main/skills/code-review-gate/SKILL.md
-fetched_at: '2026-12-06T23:31:18.263907+00:00'
+fetched_at: '2026-12-13T15:34:26.878192+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.801249Z'
+  evaluated_at: '2026-12-13T15:40:13.560461Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,5 +52,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.801255Z'
-indexed_at: '2026-12-06T23:38:12.801261Z'
+  fetched_at: '2026-12-13T15:40:13.560466Z'
+indexed_at: '2026-12-13T15:40:13.560486Z'

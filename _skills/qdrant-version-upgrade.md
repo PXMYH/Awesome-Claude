@@ -28,10 +28,10 @@ category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-version-upgrade/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-version-upgrade/SKILL.md
-fetched_at: '2026-12-06T23:35:37.745725+00:00'
+fetched_at: '2026-12-13T15:37:59.673878+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.387899Z'
+  evaluated_at: '2026-12-13T15:40:16.352508Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.387907Z'
-indexed_at: '2026-12-06T23:38:17.387914Z'
+  fetched_at: '2026-12-13T15:40:16.352530Z'
+indexed_at: '2026-12-13T15:40:16.352536Z'
 ---

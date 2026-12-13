@@ -19,10 +19,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/google-docs/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/google-docs/SKILL.md
-fetched_at: '2026-12-06T23:35:44.650324+00:00'
+fetched_at: '2026-12-13T15:38:05.785002+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.444347Z'
+  evaluated_at: '2026-12-13T15:40:16.385775Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.444353Z'
-indexed_at: '2026-12-06T23:38:17.444359Z'
+  fetched_at: '2026-12-13T15:40:16.385780Z'
+indexed_at: '2026-12-13T15:40:16.385799Z'
 ---

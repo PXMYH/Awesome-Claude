@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/write-continue-here/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/write-continue-here/SKILL.md
-fetched_at: '2026-12-06T23:35:20.974555+00:00'
+fetched_at: '2026-12-13T15:37:44.561501+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.086178Z'
+  evaluated_at: '2026-12-13T15:40:16.185362Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.086184Z'
-indexed_at: '2026-12-06T23:38:17.086190Z'
+  fetched_at: '2026-12-13T15:40:16.185367Z'
+indexed_at: '2026-12-13T15:40:16.185388Z'
 ---

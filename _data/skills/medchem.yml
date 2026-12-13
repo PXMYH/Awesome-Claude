@@ -20,18 +20,18 @@ prompt_preview: '---
   make, zli...'
 full_prompt_length: 15698
 tools_mentioned:
-- python
 - Ruby
+- python
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/medchem/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/medchem/SKILL.md
-fetched_at: '2026-12-06T23:26:13.783829+00:00'
+fetched_at: '2026-12-13T15:30:07.768986+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.291529Z'
+  evaluated_at: '2026-12-13T15:40:10.809638Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.291535Z'
-indexed_at: '2026-12-06T23:38:08.291540Z'
+  fetched_at: '2026-12-13T15:40:10.809643Z'
+indexed_at: '2026-12-13T15:40:10.809647Z'

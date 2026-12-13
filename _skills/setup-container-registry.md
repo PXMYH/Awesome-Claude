@@ -12,23 +12,23 @@ prompt_preview: "---\nname: setup-container-registry\ndescription: >\n  Configur
   \  images, enforcing im..."
 full_prompt_length: 16247
 tools_mentioned:
-- kubernetes
-- Redis
+- docker
 - Docker
+- kubernetes
 - PostgreSQL
 - redis
-- docker
-- Kubernetes
 - Go
+- Kubernetes
+- Redis
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-container-registry/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-container-registry/SKILL.md
-fetched_at: '2026-12-06T23:35:12.258373+00:00'
+fetched_at: '2026-12-13T15:37:37.741782+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.913786Z'
+  evaluated_at: '2026-12-13T15:40:16.083665Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.913792Z'
-indexed_at: '2026-12-06T23:38:16.913802Z'
+  fetched_at: '2026-12-13T15:40:16.083670Z'
+indexed_at: '2026-12-13T15:40:16.083685Z'
 ---

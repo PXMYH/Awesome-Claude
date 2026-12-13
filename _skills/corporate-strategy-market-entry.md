@@ -22,10 +22,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/corporate-strategy/skills/market-entry/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/corporate-strategy/skills/market-entry/SKILL.md
-fetched_at: '2026-12-06T23:28:42.669536+00:00'
+fetched_at: '2026-12-13T15:32:16.312374+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.269941Z'
+  evaluated_at: '2026-12-13T15:40:12.002240Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.269947Z'
-indexed_at: '2026-12-06T23:38:10.269953Z'
+  fetched_at: '2026-12-13T15:40:12.002245Z'
+indexed_at: '2026-12-13T15:40:12.002264Z'
 ---

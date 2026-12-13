@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hn-digest/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hn-digest/SKILL.md
-fetched_at: '2026-12-06T23:33:09.933224+00:00'
+fetched_at: '2026-12-13T15:36:25.052908+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.732496Z'
+  evaluated_at: '2026-12-13T15:40:15.208861Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.732502Z'
-indexed_at: '2026-12-06T23:38:14.732507Z'
+  fetched_at: '2026-12-13T15:40:15.208866Z'
+indexed_at: '2026-12-13T15:40:15.208875Z'
 ---

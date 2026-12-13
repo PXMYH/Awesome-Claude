@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ai-eval-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ai-eval-plan/SKILL.md
-fetched_at: '2026-12-06T23:31:35.407992+00:00'
+fetched_at: '2026-12-13T15:34:44.209850+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.027067Z'
+  evaluated_at: '2026-12-13T15:40:13.740624Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.027073Z'
-indexed_at: '2026-12-06T23:38:13.027079Z'
+  fetched_at: '2026-12-13T15:40:13.740629Z'
+indexed_at: '2026-12-13T15:40:13.740649Z'

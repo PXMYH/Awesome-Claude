@@ -12,17 +12,17 @@ prompt_preview: '---
   or how do I hire for my small business. Produces a readiness and role read (what
   to hand off first), a contractor-vs-employee decision for your situation, a lightweight
   hiring process (role definition, sourcing, a fair...'
-full_prompt_length: 4991
+full_prompt_length: 5120
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/first-hire-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/first-hire-plan/SKILL.md
-fetched_at: '2026-12-06T23:32:57.691030+00:00'
+fetched_at: '2026-12-13T15:36:12.511790+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.512648Z'
+  evaluated_at: '2026-12-13T15:40:15.031445Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.512653Z'
-indexed_at: '2026-12-06T23:38:14.512658Z'
+  fetched_at: '2026-12-13T15:40:15.031449Z'
+indexed_at: '2026-12-13T15:40:15.031456Z'

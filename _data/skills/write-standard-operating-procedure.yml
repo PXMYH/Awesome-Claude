@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/write-standard-operating-procedure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/write-standard-operating-procedure/SKILL.md
-fetched_at: '2026-12-06T23:35:21.622367+00:00'
+fetched_at: '2026-12-13T15:37:45.049730+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.098457Z'
+  evaluated_at: '2026-12-13T15:40:16.192486Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.098463Z'
-indexed_at: '2026-12-06T23:38:17.098469Z'
+  fetched_at: '2026-12-13T15:40:16.192491Z'
+indexed_at: '2026-12-13T15:40:16.192501Z'

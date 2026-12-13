@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/finance-based-pricing-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/finance-based-pricing-advisor/SKILL.md
-fetched_at: '2026-12-06T23:29:51.161655+00:00'
+fetched_at: '2026-12-13T15:33:11.227806+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.436009Z'
+  evaluated_at: '2026-12-13T15:40:12.729020Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.436015Z'
-indexed_at: '2026-12-06T23:38:11.436020Z'
+  fetched_at: '2026-12-13T15:40:12.729024Z'
+indexed_at: '2026-12-13T15:40:12.729043Z'

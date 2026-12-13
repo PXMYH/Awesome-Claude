@@ -11,25 +11,25 @@ prompt_preview: "---\nname: sending-emails\ndescription: >-\n  Use when integrat
   \ **Batch** is not a third st..."
 full_prompt_length: 11006
 tools_mentioned:
-- Node.js
-- Ruby
-- Java
-- python
-- Python
-- java
-- PHP
-- ruby
 - REST
+- python
+- Node.js
+- Java
+- PHP
+- Ruby
+- java
 - php
+- ruby
+- Python
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/sending-emails/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/sending-emails/SKILL.md
-fetched_at: '2026-12-06T23:31:26.345530+00:00'
+fetched_at: '2026-12-13T15:34:34.235372+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.895034Z'
+  evaluated_at: '2026-12-13T15:40:13.617830Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.895040Z'
-indexed_at: '2026-12-06T23:38:12.895045Z'
+  fetched_at: '2026-12-13T15:40:13.617834Z'
+indexed_at: '2026-12-13T15:40:13.617853Z'

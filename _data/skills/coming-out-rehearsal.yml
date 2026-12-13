@@ -14,17 +14,17 @@ prompt_preview: '---
   Produces an opener, a rehearsal against realistic reactio...'
 full_prompt_length: 6976
 tools_mentioned:
-- go
 - react
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/coming-out-rehearsal/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/coming-out-rehearsal/SKILL.md
-fetched_at: '2026-12-06T23:32:11.590457+00:00'
+fetched_at: '2026-12-13T15:35:33.332453+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.671777Z'
+  evaluated_at: '2026-12-13T15:40:14.435674Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.671783Z'
-indexed_at: '2026-12-06T23:38:13.671788Z'
+  fetched_at: '2026-12-13T15:40:14.435678Z'
+indexed_at: '2026-12-13T15:40:14.435698Z'

@@ -11,18 +11,18 @@ prompt_preview: "---\nname: windows-builder\ndescription: Build Windows images w
   \n> **Note:** Windows builds incur significant costs and time. Expect 45-120..."
 full_prompt_length: 4601
 tools_mentioned:
+- azure
 - AWS
 - Azure
-- azure
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/packer/skills/windows-builder/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/windows-builder/SKILL.md
-fetched_at: '2026-12-06T23:30:15.838189+00:00'
+fetched_at: '2026-12-13T15:33:30.729426+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.796850Z'
+  evaluated_at: '2026-12-13T15:40:12.945275Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.796856Z'
-indexed_at: '2026-12-06T23:38:11.796862Z'
+  fetched_at: '2026-12-13T15:40:12.945280Z'
+indexed_at: '2026-12-13T15:40:12.945298Z'
 ---

@@ -12,21 +12,21 @@ prompt_preview: "---\nname: x-devs\ndescription: When the user wants to build a 
   \ thread structure, code screenshots..."
 full_prompt_length: 11125
 tools_mentioned:
-- TypeScript
-- javascript
 - python
+- javascript
 - AWS
-- React
+- TypeScript
 - Kubernetes
+- React
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/x-devs/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/x-devs/SKILL.md
-fetched_at: '2026-12-06T23:31:13.807663+00:00'
+fetched_at: '2026-12-13T15:34:22.778784+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.779944Z'
+  evaluated_at: '2026-12-13T15:40:13.547401Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.779951Z'
-indexed_at: '2026-12-06T23:38:12.779960Z'
+  fetched_at: '2026-12-13T15:40:13.547405Z'
+indexed_at: '2026-12-13T15:40:13.547426Z'
 ---

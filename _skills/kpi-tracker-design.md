@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/kpi-tracker-design/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/kpi-tracker-design/SKILL.md
-fetched_at: '2026-12-06T23:33:23.385051+00:00'
+fetched_at: '2026-12-13T15:36:38.397889+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.998244Z'
+  evaluated_at: '2026-12-13T15:40:15.397416Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.998249Z'
-indexed_at: '2026-12-06T23:38:14.998254Z'
+  fetched_at: '2026-12-13T15:40:15.397421Z'
+indexed_at: '2026-12-13T15:40:15.397441Z'
 ---

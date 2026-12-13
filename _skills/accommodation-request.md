@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/accommodation-request/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/accommodation-request/SKILL.md
-fetched_at: '2026-12-06T23:31:30.370307+00:00'
+fetched_at: '2026-12-13T15:34:37.528128+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.933821Z'
+  evaluated_at: '2026-12-13T15:40:13.641969Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.933827Z'
-indexed_at: '2026-12-06T23:38:12.933832Z'
+  fetched_at: '2026-12-13T15:40:13.641975Z'
+indexed_at: '2026-12-13T15:40:13.641997Z'
 ---

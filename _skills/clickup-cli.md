@@ -1,7 +1,7 @@
 ---
 id: clickup-cli
 slug: clickup-cli
-name: ClickUp CLI (`cup`) - skill version 1.46.2
+name: ClickUp CLI (`cup`) - skill version 1.47.0
 description: 'IMPORTANT: Always confirm with the user before running `cup delete`,
   `cup list-delete`, `cup folder-delete`, `cup space-delete`, `cup merge`, or `cup
   webhook delete`. These are destructive, irreversib...'
@@ -15,20 +15,20 @@ prompt_preview: '---
   comments, threaded replies, standup summaries, searching tasks, checking overdue
   items, assigning tasks, ClickUp Docs and doc pages (read, create, edit), ClickUp
   Chat channels and messages, views and view tasks, webhooks, exporting or a...'
-full_prompt_length: 32791
+full_prompt_length: 33039
 tools_mentioned:
-- go
 - Node.js
 - react
+- go
 category: community
 category_display: Community
 source_repo: krodak/clickup-cli
 source_path: skills/clickup-cli/SKILL.md
 source_url: https://github.com/krodak/clickup-cli/blob/main/skills/clickup-cli/SKILL.md
-fetched_at: '2026-12-06T23:31:17.110135+00:00'
+fetched_at: '2026-12-13T15:34:25.872019+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.795107Z'
+  evaluated_at: '2026-12-13T15:40:13.556639Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.795112Z'
-indexed_at: '2026-12-06T23:38:12.795118Z'
+  fetched_at: '2026-12-13T15:40:13.556692Z'
+indexed_at: '2026-12-13T15:40:13.556701Z'
 ---

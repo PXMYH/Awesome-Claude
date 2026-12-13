@@ -22,10 +22,10 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-examples/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-examples/SKILL.md
-fetched_at: '2026-12-06T23:30:05.191613+00:00'
+fetched_at: '2026-12-13T15:33:22.360566+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.681794Z'
+  evaluated_at: '2026-12-13T15:40:12.874087Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.681800Z'
-indexed_at: '2026-12-06T23:38:11.681805Z'
+  fetched_at: '2026-12-13T15:40:12.874091Z'
+indexed_at: '2026-12-13T15:40:12.874114Z'
 ---

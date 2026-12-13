@@ -21,10 +21,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/deliver-acceptance-criteria/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-acceptance-criteria/SKILL.md
-fetched_at: '2026-12-06T23:35:25.301013+00:00'
+fetched_at: '2026-12-13T15:37:48.390029+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.131904Z'
+  evaluated_at: '2026-12-13T15:40:16.212239Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.131910Z'
-indexed_at: '2026-12-06T23:38:17.131920Z'
+  fetched_at: '2026-12-13T15:40:16.212244Z'
+indexed_at: '2026-12-13T15:40:16.212264Z'
 ---

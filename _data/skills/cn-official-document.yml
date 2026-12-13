@@ -14,17 +14,17 @@ prompt_preview: '---
   rules such as one matter per 请示."
 
   version: 1.0...'
-full_prompt_length: 3878
+full_prompt_length: 4175
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-official-document/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-official-document/SKILL.md
-fetched_at: '2026-12-06T23:32:04.981931+00:00'
+fetched_at: '2026-12-13T15:35:22.112828+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.558271Z'
+  evaluated_at: '2026-12-13T15:40:14.280008Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.558290Z'
-indexed_at: '2026-12-06T23:38:13.558296Z'
+  fetched_at: '2026-12-13T15:40:14.280012Z'
+indexed_at: '2026-12-13T15:40:14.280020Z'

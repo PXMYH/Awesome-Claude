@@ -27,17 +27,17 @@ prompt_preview: '---
   Skipping to content when the problem is tec...'
 full_prompt_length: 6461
 tools_mentioned:
-- react
 - JavaScript
+- react
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/demand-generation/skills/seo-strategy/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/demand-generation/skills/seo-strategy/SKILL.md
-fetched_at: '2026-12-06T23:28:47.754242+00:00'
+fetched_at: '2026-12-13T15:32:20.212992+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.359177Z'
+  evaluated_at: '2026-12-13T15:40:12.059152Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.359183Z'
-indexed_at: '2026-12-06T23:38:10.359188Z'
+  fetched_at: '2026-12-13T15:40:12.059158Z'
+indexed_at: '2026-12-13T15:40:12.059179Z'
 ---

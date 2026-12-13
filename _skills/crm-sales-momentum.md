@@ -18,10 +18,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/crm-sales-momentum/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/crm-sales-momentum/SKILL.md
-fetched_at: '2026-12-06T23:29:15.353139+00:00'
+fetched_at: '2026-12-13T15:32:43.426147+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.821502Z'
+  evaluated_at: '2026-12-13T15:40:12.355435Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.821508Z'
-indexed_at: '2026-12-06T23:38:10.821513Z'
+  fetched_at: '2026-12-13T15:40:12.355440Z'
+indexed_at: '2026-12-13T15:40:12.355456Z'
 ---

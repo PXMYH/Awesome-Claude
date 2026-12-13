@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/seaborn/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/seaborn/SKILL.md
-fetched_at: '2026-12-06T23:26:23.608653+00:00'
+fetched_at: '2026-12-13T15:30:16.826927+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.523313Z'
+  evaluated_at: '2026-12-13T15:40:10.944838Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.523320Z'
-indexed_at: '2026-12-06T23:38:08.523329Z'
+  fetched_at: '2026-12-13T15:40:10.944843Z'
+indexed_at: '2026-12-13T15:40:10.944847Z'
 ---

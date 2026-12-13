@@ -12,19 +12,19 @@ prompt_preview: '---
   or file and asks anything about its contents — what''s in it, what happens, what''s
   said, what''s on screen, a summary, a transcript, or a specific moment — and whenever
   they say "watch this", "watch the video", "what''s in this video", or si...'
-full_prompt_length: 19998
+full_prompt_length: 19953
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: abe238/claude-video-plus
 source_path: skills/watch/SKILL.md
 source_url: https://github.com/abe238/claude-video-plus/blob/main/skills/watch/SKILL.md
-fetched_at: '2026-12-06T23:28:01.227846+00:00'
+fetched_at: '2026-12-13T15:31:39.535025+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.760338Z'
+  evaluated_at: '2026-12-13T15:40:11.686290Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.760344Z'
-indexed_at: '2026-12-06T23:38:09.760350Z'
+  fetched_at: '2026-12-13T15:40:11.686295Z'
+indexed_at: '2026-12-13T15:40:11.686305Z'

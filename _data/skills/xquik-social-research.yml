@@ -1,8 +1,7 @@
 id: xquik-social-research
 slug: xquik-social-research
 name: Xquik social research
-description: Return the requested records, the source route, the next cursor & the
-  limits
+description: The REST `Idempotency-Key` header is optional.
 prompt_preview: '---
 
   name: xquik-social-research
@@ -13,18 +12,19 @@ prompt_preview: '---
   profile timelines, threads, followers, trends, exports, or monitoring plans. Do
   not use for generic posts, other networks, or local dataset analysis that needs
   no X retrieval. Keep reads bounded. Require explicit con...'
-full_prompt_length: 3894
+full_prompt_length: 5263
 tools_mentioned:
+- REST
 - go
 category: community
 category_display: Community
 source_repo: Xquik-dev/x-twitter-scraper
 source_path: skills/xquik-social-research/SKILL.md
 source_url: https://github.com/Xquik-dev/x-twitter-scraper/blob/master/skills/xquik-social-research/SKILL.md
-fetched_at: '2026-12-06T23:27:57.195892+00:00'
+fetched_at: '2026-12-13T15:31:35.850723+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.718129Z'
+  evaluated_at: '2026-12-13T15:40:11.661644Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.718136Z'
-indexed_at: '2026-12-06T23:38:09.718141Z'
+  fetched_at: '2026-12-13T15:40:11.661649Z'
+indexed_at: '2026-12-13T15:40:11.661667Z'

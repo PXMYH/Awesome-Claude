@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/ml-training-recipes/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/ml-training-recipes/SKILL.md
-fetched_at: '2026-12-06T23:26:48.773437+00:00'
+fetched_at: '2026-12-13T15:30:36.812654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.777029Z'
+  evaluated_at: '2026-12-13T15:40:11.101742Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.777035Z'
-indexed_at: '2026-12-06T23:38:08.777040Z'
+  fetched_at: '2026-12-13T15:40:11.101747Z'
+indexed_at: '2026-12-13T15:40:11.101767Z'
 ---

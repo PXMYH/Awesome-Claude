@@ -28,10 +28,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/dask/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/dask/SKILL.md
-fetched_at: '2026-12-06T23:26:06.092418+00:00'
+fetched_at: '2026-12-13T15:30:00.962388+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.122708Z'
+  evaluated_at: '2026-12-13T15:40:10.712388Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.122714Z'
-indexed_at: '2026-12-06T23:38:08.122720Z'
+  fetched_at: '2026-12-13T15:40:10.712392Z'
+indexed_at: '2026-12-13T15:40:10.712415Z'
 ---

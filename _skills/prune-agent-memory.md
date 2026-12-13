@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/prune-agent-memory/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/prune-agent-memory/SKILL.md
-fetched_at: '2026-12-06T23:35:04.128879+00:00'
+fetched_at: '2026-12-13T15:37:31.514577+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.747518Z'
+  evaluated_at: '2026-12-13T15:40:15.988135Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.747525Z'
-indexed_at: '2026-12-06T23:38:16.747530Z'
+  fetched_at: '2026-12-13T15:40:15.988139Z'
+indexed_at: '2026-12-13T15:40:15.988158Z'
 ---

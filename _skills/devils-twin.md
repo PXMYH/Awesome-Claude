@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/devils-twin/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/devils-twin/SKILL.md
-fetched_at: '2026-12-06T23:32:34.548753+00:00'
+fetched_at: '2026-12-13T15:35:53.095699+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.092209Z'
+  evaluated_at: '2026-12-13T15:40:14.732037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.092215Z'
-indexed_at: '2026-12-06T23:38:14.092226Z'
+  fetched_at: '2026-12-13T15:40:14.732041Z'
+indexed_at: '2026-12-13T15:40:14.732059Z'
 ---

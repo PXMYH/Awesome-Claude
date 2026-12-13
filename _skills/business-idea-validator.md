@@ -15,17 +15,17 @@ prompt_preview: '---
   cheapest experiments to test demand before...'
 full_prompt_length: 4871
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/business-idea-validator/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/business-idea-validator/SKILL.md
-fetched_at: '2026-12-06T23:31:50.130536+00:00'
+fetched_at: '2026-12-13T15:34:59.340900+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.283657Z'
+  evaluated_at: '2026-12-13T15:40:13.956593Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.283665Z'
-indexed_at: '2026-12-06T23:38:13.283670Z'
+  fetched_at: '2026-12-13T15:40:13.956596Z'
+indexed_at: '2026-12-13T15:40:13.956601Z'
 ---

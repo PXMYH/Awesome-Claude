@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/creator-deal-decoder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/creator-deal-decoder/SKILL.md
-fetched_at: '2026-12-06T23:32:19.068257+00:00'
+fetched_at: '2026-12-13T15:35:40.411623+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.809980Z'
+  evaluated_at: '2026-12-13T15:40:14.540635Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.809986Z'
-indexed_at: '2026-12-06T23:38:13.809991Z'
+  fetched_at: '2026-12-13T15:40:14.540639Z'
+indexed_at: '2026-12-13T15:40:14.540656Z'
 ---

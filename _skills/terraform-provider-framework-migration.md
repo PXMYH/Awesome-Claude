@@ -12,17 +12,17 @@ prompt_preview: "---\nname: provider-framework-migration\ndescription: >-\n  Mig
   \ or translating SDKv2 resour..."
 full_prompt_length: 8784
 tools_mentioned:
-- go
 - aws
+- go
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/provider-framework-migration/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-framework-migration/SKILL.md
-fetched_at: '2026-12-06T23:30:17.175537+00:00'
+fetched_at: '2026-12-13T15:33:31.712619+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.818999Z'
+  evaluated_at: '2026-12-13T15:40:12.957874Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.819005Z'
-indexed_at: '2026-12-06T23:38:11.819011Z'
+  fetched_at: '2026-12-13T15:40:12.957879Z'
+indexed_at: '2026-12-13T15:40:12.957902Z'
 ---

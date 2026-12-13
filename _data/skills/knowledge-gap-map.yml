@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/knowledge-gap-map/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/knowledge-gap-map/SKILL.md
-fetched_at: '2026-12-06T23:33:23.105703+00:00'
+fetched_at: '2026-12-13T15:36:38.161877+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.992726Z'
+  evaluated_at: '2026-12-13T15:40:15.393841Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.992731Z'
-indexed_at: '2026-12-06T23:38:14.992737Z'
+  fetched_at: '2026-12-13T15:40:15.393846Z'
+indexed_at: '2026-12-13T15:40:15.393866Z'

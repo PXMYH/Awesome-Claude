@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-uiscene-migration/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-uiscene-migration/SKILL.md
-fetched_at: '2026-12-06T23:25:27.573412+00:00'
+fetched_at: '2026-12-13T15:29:29.206888+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.574428Z'
+  evaluated_at: '2026-12-13T15:40:10.386897Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.574436Z'
-indexed_at: '2026-12-06T23:38:07.574444Z'
+  fetched_at: '2026-12-13T15:40:10.386901Z'
+indexed_at: '2026-12-13T15:40:10.386906Z'

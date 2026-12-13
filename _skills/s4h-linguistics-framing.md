@@ -28,10 +28,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-linguistics-framing/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-linguistics-framing/SKILL.md
-fetched_at: '2026-12-06T23:30:41.975185+00:00'
+fetched_at: '2026-12-13T15:33:52.535479+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.277249Z'
+  evaluated_at: '2026-12-13T15:40:13.222322Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.277255Z'
-indexed_at: '2026-12-06T23:38:12.277265Z'
+  fetched_at: '2026-12-13T15:40:13.222326Z'
+indexed_at: '2026-12-13T15:40:13.222345Z'
 ---

@@ -41,10 +41,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-briefing/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-briefing/SKILL.md
-fetched_at: '2026-12-06T23:29:39.182858+00:00'
+fetched_at: '2026-12-13T15:33:01.463919+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.215036Z'
+  evaluated_at: '2026-12-13T15:40:12.592980Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,6 +58,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.215042Z'
-indexed_at: '2026-12-06T23:38:11.215048Z'
+  fetched_at: '2026-12-13T15:40:12.592985Z'
+indexed_at: '2026-12-13T15:40:12.593006Z'
 ---

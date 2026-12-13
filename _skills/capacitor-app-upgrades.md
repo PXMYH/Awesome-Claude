@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-app-upgrades/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-app-upgrades/SKILL.md
-fetched_at: '2026-12-06T23:25:23.818286+00:00'
+fetched_at: '2026-12-13T15:29:26.024567+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.500316Z'
+  evaluated_at: '2026-12-13T15:40:10.343550Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.500322Z'
-indexed_at: '2026-12-06T23:38:07.500331Z'
+  fetched_at: '2026-12-13T15:40:10.343555Z'
+indexed_at: '2026-12-13T15:40:10.343571Z'
 ---

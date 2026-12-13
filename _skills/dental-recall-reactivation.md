@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dental-recall-reactivation/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dental-recall-reactivation/SKILL.md
-fetched_at: '2026-12-06T23:32:32.107816+00:00'
+fetched_at: '2026-12-13T15:35:51.029955+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.046712Z'
+  evaluated_at: '2026-12-13T15:40:14.699445Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.046718Z'
-indexed_at: '2026-12-06T23:38:14.046723Z'
+  fetched_at: '2026-12-13T15:40:14.699450Z'
+indexed_at: '2026-12-13T15:40:14.699471Z'
 ---

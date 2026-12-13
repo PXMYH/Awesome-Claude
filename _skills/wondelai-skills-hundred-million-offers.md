@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/hundred-million-offers/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/hundred-million-offers/SKILL.md
-fetched_at: '2026-12-06T23:36:59.156615+00:00'
+fetched_at: '2026-12-13T15:39:04.695858+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.305885Z'
+  evaluated_at: '2026-12-13T15:40:16.885156Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.305891Z'
-indexed_at: '2026-12-06T23:38:18.305897Z'
+  fetched_at: '2026-12-13T15:40:16.885160Z'
+indexed_at: '2026-12-13T15:40:16.885183Z'
 ---

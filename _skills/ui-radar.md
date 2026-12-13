@@ -33,10 +33,10 @@ category_display: Community
 source_repo: uizze/uizze
 source_path: skills/ui-radar/SKILL.md
 source_url: https://github.com/uizze/uizze/blob/main/skills/ui-radar/SKILL.md
-fetched_at: '2026-12-06T23:36:32.900223+00:00'
+fetched_at: '2026-12-13T15:38:44.567986+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.953271Z'
+  evaluated_at: '2026-12-13T15:40:16.681118Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.953295Z'
-indexed_at: '2026-12-06T23:38:17.953303Z'
+  fetched_at: '2026-12-13T15:40:16.681122Z'
+indexed_at: '2026-12-13T15:40:16.681141Z'
 ---

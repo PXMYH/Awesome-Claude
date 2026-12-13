@@ -16,17 +16,17 @@ prompt_preview: '---
   "we have too many meetings", "how do we ship faster", or "sto...'
 full_prompt_length: 14839
 tools_mentioned:
-- go
 - Ruby
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-innovation/skills/37signals-way/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-innovation/skills/37signals-way/SKILL.md
-fetched_at: '2026-12-06T23:36:46.929049+00:00'
+fetched_at: '2026-12-13T15:38:55.050024+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.082224Z'
+  evaluated_at: '2026-12-13T15:40:16.758559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.082230Z'
-indexed_at: '2026-12-06T23:38:18.082236Z'
+  fetched_at: '2026-12-13T15:40:16.758596Z'
+indexed_at: '2026-12-13T15:40:16.758610Z'

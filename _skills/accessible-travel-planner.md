@@ -15,17 +15,17 @@ prompt_preview: '---
   hotel actually work for me''. Produces an access-verified i...'
 full_prompt_length: 6705
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/accessible-travel-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/accessible-travel-planner/SKILL.md
-fetched_at: '2026-12-06T23:31:30.229773+00:00'
+fetched_at: '2026-12-13T15:34:37.402082+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.930932Z'
+  evaluated_at: '2026-12-13T15:40:13.640015Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.930937Z'
-indexed_at: '2026-12-06T23:38:12.930948Z'
+  fetched_at: '2026-12-13T15:40:13.640019Z'
+indexed_at: '2026-12-13T15:40:13.640039Z'
 ---

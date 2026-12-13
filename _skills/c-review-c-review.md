@@ -26,17 +26,17 @@ full_prompt_length: 12542
 tools_mentioned:
 - Rust
 - Go
-- Python
 - Java
+- Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/c-review/skills/c-review/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/c-review/skills/c-review/SKILL.md
-fetched_at: '2026-12-06T23:36:08.190351+00:00'
+fetched_at: '2026-12-13T15:38:25.805360+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.664860Z'
+  evaluated_at: '2026-12-13T15:40:16.518486Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.664866Z'
-indexed_at: '2026-12-06T23:38:17.664876Z'
+  fetched_at: '2026-12-13T15:40:16.518491Z'
+indexed_at: '2026-12-13T15:40:16.518509Z'
 ---

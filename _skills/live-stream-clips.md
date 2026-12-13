@@ -33,10 +33,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/live-stream-clips/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/live-stream-clips/SKILL.md
-fetched_at: '2026-12-06T23:37:10.440901+00:00'
+fetched_at: '2026-12-13T15:39:13.856401+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.484019Z'
+  evaluated_at: '2026-12-13T15:40:16.991723Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.484025Z'
-indexed_at: '2026-12-06T23:38:18.484030Z'
+  fetched_at: '2026-12-13T15:40:16.991728Z'
+indexed_at: '2026-12-13T15:40:16.991751Z'
 ---

@@ -12,19 +12,19 @@ prompt_preview: "---\nname: azure-devops\ndescription: |\n  Manage Azure DevOps 
   \ 13 domains with 99 tools via REST A..."
 full_prompt_length: 16785
 tools_mentioned:
-- Azure
-- azure
 - REST
+- azure
+- Azure
 - python
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/azure-devops/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/azure-devops/SKILL.md
-fetched_at: '2026-12-06T23:35:43.593822+00:00'
+fetched_at: '2026-12-13T15:38:04.909379+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.423659Z'
+  evaluated_at: '2026-12-13T15:40:16.373572Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.423665Z'
-indexed_at: '2026-12-06T23:38:17.423671Z'
+  fetched_at: '2026-12-13T15:40:16.373576Z'
+indexed_at: '2026-12-13T15:40:16.373597Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/ad-copy-writer/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/ad-copy-writer/SKILL.md
-fetched_at: '2026-12-06T23:29:13.246369+00:00'
+fetched_at: '2026-12-13T15:32:41.815101+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.783600Z'
+  evaluated_at: '2026-12-13T15:40:12.332814Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.783606Z'
-indexed_at: '2026-12-06T23:38:10.783611Z'
+  fetched_at: '2026-12-13T15:40:12.332820Z'
+indexed_at: '2026-12-13T15:40:12.332842Z'
 ---

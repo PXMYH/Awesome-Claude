@@ -2,7 +2,7 @@
 id: x-twitter-scraper
 slug: x-twitter-scraper
 name: Xquik X (Twitter) data API
-description: '| Status | Meaning |'
+description: The REST `Idempotency-Key` header is optional.
 prompt_preview: '---
 
   name: x-twitter-scraper
@@ -13,19 +13,19 @@ prompt_preview: '---
   and AI analysis of posts (sentiment, brand mentions, news, market signals, viral
   score, custom labels). Also use for hashtag or @handle tracking when no other network
   is named, Xquik MCP setup, pricing, and X API comp...'
-full_prompt_length: 10450
+full_prompt_length: 11819
 tools_mentioned:
-- go
 - REST
+- go
 category: community
 category_display: Community
 source_repo: Xquik-dev/x-twitter-scraper
 source_path: skills/x-twitter-scraper/SKILL.md
 source_url: https://github.com/Xquik-dev/x-twitter-scraper/blob/master/skills/x-twitter-scraper/SKILL.md
-fetched_at: '2026-12-06T23:27:56.929848+00:00'
+fetched_at: '2026-12-13T15:31:35.627737+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.712136Z'
+  evaluated_at: '2026-12-13T15:40:11.658098Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.712142Z'
-indexed_at: '2026-12-06T23:38:09.712148Z'
+  fetched_at: '2026-12-13T15:40:11.658102Z'
+indexed_at: '2026-12-13T15:40:11.658124Z'
 ---

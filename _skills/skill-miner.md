@@ -38,10 +38,10 @@ category_display: Community
 source_repo: hqhq1025/skill-optimizer
 source_path: skills/skill-miner/SKILL.md
 source_url: https://github.com/hqhq1025/skill-optimizer/blob/main/skills/skill-miner/SKILL.md
-fetched_at: '2026-12-06T23:30:19.556915+00:00'
+fetched_at: '2026-12-13T15:33:33.635940+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.853449Z'
+  evaluated_at: '2026-12-13T15:40:12.977460Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.853456Z'
-indexed_at: '2026-12-06T23:38:11.853462Z'
+  fetched_at: '2026-12-13T15:40:12.977465Z'
+indexed_at: '2026-12-13T15:40:12.977487Z'
 ---

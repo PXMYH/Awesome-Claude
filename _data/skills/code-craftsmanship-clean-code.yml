@@ -16,17 +16,17 @@ prompt_preview: '---
   improving error-handling patterns. Covers SRP, comment discip...'
 full_prompt_length: 14859
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/code-craftsmanship/skills/clean-code/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/clean-code/SKILL.md
-fetched_at: '2026-12-06T23:36:41.865922+00:00'
+fetched_at: '2026-12-13T15:38:51.403354+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.996082Z'
+  evaluated_at: '2026-12-13T15:40:16.707707Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.996088Z'
-indexed_at: '2026-12-06T23:38:17.996094Z'
+  fetched_at: '2026-12-13T15:40:16.707711Z'
+indexed_at: '2026-12-13T15:40:16.707730Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bug-triage-pack/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bug-triage-pack/SKILL.md
-fetched_at: '2026-12-06T23:31:49.655318+00:00'
+fetched_at: '2026-12-13T15:34:58.701087+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.275223Z'
+  evaluated_at: '2026-12-13T15:40:13.947262Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.275228Z'
-indexed_at: '2026-12-06T23:38:13.275233Z'
+  fetched_at: '2026-12-13T15:40:13.947267Z'
+indexed_at: '2026-12-13T15:40:13.947286Z'
 ---

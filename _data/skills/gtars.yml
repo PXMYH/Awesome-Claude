@@ -18,20 +18,20 @@ prompt_preview: '---
   declares no rust-version. Bundled audit CLIs use only Python 3.10+ stand...'
 full_prompt_length: 15059
 tools_mentioned:
-- rust
 - python
-- Python
-- Rust
 - rest
+- rust
+- Rust
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/gtars/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/gtars/SKILL.md
-fetched_at: '2026-12-06T23:26:10.593270+00:00'
+fetched_at: '2026-12-13T15:30:04.993599+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.219371Z'
+  evaluated_at: '2026-12-13T15:40:10.768045Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.219377Z'
-indexed_at: '2026-12-06T23:38:08.219382Z'
+  fetched_at: '2026-12-13T15:40:10.768049Z'
+indexed_at: '2026-12-13T15:40:10.768053Z'

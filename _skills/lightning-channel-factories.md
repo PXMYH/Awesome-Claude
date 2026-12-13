@@ -31,10 +31,10 @@ category_display: Community
 source_repo: 8144225309/superscalar-mcp
 source_path: skills/lightning-channel-factories/SKILL.md
 source_url: https://github.com/8144225309/superscalar-mcp/blob/master/skills/lightning-channel-factories/SKILL.md
-fetched_at: '2026-12-06T23:25:11.257470+00:00'
+fetched_at: '2026-12-13T15:29:15.110011+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.406297Z'
+  evaluated_at: '2026-12-13T15:40:10.284710Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.406303Z'
-indexed_at: '2026-12-06T23:38:07.406309Z'
+  fetched_at: '2026-12-13T15:40:10.284714Z'
+indexed_at: '2026-12-13T15:40:10.284735Z'
 ---

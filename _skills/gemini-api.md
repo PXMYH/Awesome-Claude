@@ -16,17 +16,17 @@ prompt_preview: '---
   image/voiceover/soundtrack/clip, an answer out of a PDF or recordi...'
 full_prompt_length: 7648
 tools_mentioned:
-- go
 - REST
+- go
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/gemini-api/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/gemini-api/SKILL.md
-fetched_at: '2026-12-06T23:35:44.042882+00:00'
+fetched_at: '2026-12-13T15:38:05.255443+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.432577Z'
+  evaluated_at: '2026-12-13T15:40:16.378813Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.432583Z'
-indexed_at: '2026-12-06T23:38:17.432589Z'
+  fetched_at: '2026-12-13T15:40:16.378818Z'
+indexed_at: '2026-12-13T15:40:16.378836Z'
 ---

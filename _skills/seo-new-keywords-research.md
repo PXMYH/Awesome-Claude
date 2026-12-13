@@ -23,10 +23,10 @@ category_display: Community
 source_repo: zhuyansen/new-term-radar
 source_path: skills/seo-new-keywords-research/SKILL.md
 source_url: https://github.com/zhuyansen/new-term-radar/blob/main/skills/seo-new-keywords-research/SKILL.md
-fetched_at: '2026-12-06T23:37:19.949305+00:00'
+fetched_at: '2026-12-13T15:39:22.597306+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.560635Z'
+  evaluated_at: '2026-12-13T15:40:17.037574Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.560641Z'
-indexed_at: '2026-12-06T23:38:18.560649Z'
+  fetched_at: '2026-12-13T15:40:17.037579Z'
+indexed_at: '2026-12-13T15:40:17.037597Z'
 ---

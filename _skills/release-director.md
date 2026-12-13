@@ -10,19 +10,19 @@ prompt_preview: "---\nname: release-director\ndescription: Coordinates album rel
   allowed-tools:\n  - Read\n  - Edit\n  - Write\n  - Grep\n  - Glob\n  - Bash\n  -\
   \ bitwize-music-mcp\n  - mcp__suno__audio-settings\n  - mcp__suno__playlists-add-clips\n\
   \  - mcp__suno__playlists-c..."
-full_prompt_length: 13851
+full_prompt_length: 14111
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/release-director/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/release-director/SKILL.md
-fetched_at: '2026-12-06T23:28:33.324663+00:00'
+fetched_at: '2026-12-13T15:32:08.077431+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.117041Z'
+  evaluated_at: '2026-12-13T15:40:11.912240Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.117048Z'
-indexed_at: '2026-12-06T23:38:10.117053Z'
+  fetched_at: '2026-12-13T15:40:11.912245Z'
+indexed_at: '2026-12-13T15:40:11.912260Z'
 ---

@@ -17,18 +17,18 @@ prompt_preview: '---
   across replicas". Also trigger when choosing a datast...'
 full_prompt_length: 16784
 tools_mentioned:
-- go
-- MongoDB
 - PostgreSQL
+- MongoDB
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/systems-architecture/skills/ddia-systems/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/ddia-systems/SKILL.md
-fetched_at: '2026-12-06T23:36:51.346007+00:00'
+fetched_at: '2026-12-13T15:38:58.434537+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.154396Z'
+  evaluated_at: '2026-12-13T15:40:16.800449Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.154402Z'
-indexed_at: '2026-12-06T23:38:18.154408Z'
+  fetched_at: '2026-12-13T15:40:16.800454Z'
+indexed_at: '2026-12-13T15:40:16.800471Z'
 ---

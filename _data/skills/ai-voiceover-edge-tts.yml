@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/ai-voiceover-edge-tts/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/ai-voiceover-edge-tts/SKILL.md
-fetched_at: '2026-12-06T23:37:09.719469+00:00'
+fetched_at: '2026-12-13T15:39:13.271891+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.469372Z'
+  evaluated_at: '2026-12-13T15:40:16.982565Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.469380Z'
-indexed_at: '2026-12-06T23:38:18.469387Z'
+  fetched_at: '2026-12-13T15:40:16.982591Z'
+indexed_at: '2026-12-13T15:40:16.982601Z'

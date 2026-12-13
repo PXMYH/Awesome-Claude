@@ -17,10 +17,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/llava/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/llava/SKILL.md
-fetched_at: '2026-12-06T23:26:46.999303+00:00'
+fetched_at: '2026-12-13T15:30:35.387442+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.762718Z'
+  evaluated_at: '2026-12-13T15:40:11.092657Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.762724Z'
-indexed_at: '2026-12-06T23:38:08.762729Z'
+  fetched_at: '2026-12-13T15:40:11.092662Z'
+indexed_at: '2026-12-13T15:40:11.092680Z'

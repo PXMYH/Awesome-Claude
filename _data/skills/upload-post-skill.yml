@@ -12,20 +12,20 @@ prompt_preview: '---
   Business. Supports scheduling, a queue that can fill itself with the best times
   to post, paid partnership labels, editing/reposting/deleting live posts, analytics,
   FFmpeg processing, upload history, comments and replies, Instagra...'
-full_prompt_length: 53888
+full_prompt_length: 58349
 tools_mentioned:
-- go
 - rest
 - react
+- go
 category: community
 category_display: Community
 source_repo: Upload-Post/upload-post-skill
 source_path: SKILL.md
 source_url: https://github.com/Upload-Post/upload-post-skill/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:27:28.982395+00:00'
+fetched_at: '2026-12-13T15:31:11.757458+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.179201Z'
+  evaluated_at: '2026-12-13T15:40:11.342582Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.179207Z'
-indexed_at: '2026-12-06T23:38:09.179213Z'
+  fetched_at: '2026-12-13T15:40:11.342588Z'
+indexed_at: '2026-12-13T15:40:11.342610Z'

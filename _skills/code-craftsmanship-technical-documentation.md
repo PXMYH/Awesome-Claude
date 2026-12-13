@@ -17,18 +17,18 @@ prompt_preview: '---
   notes", "migration guide", or "our docs are confusing". Also...'
 full_prompt_length: 21560
 tools_mentioned:
+- rest
 - GCP
 - go
-- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/code-craftsmanship/skills/technical-documentation/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/technical-documentation/SKILL.md
-fetched_at: '2026-12-06T23:36:42.786607+00:00'
+fetched_at: '2026-12-13T15:38:52.126547+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.015524Z'
+  evaluated_at: '2026-12-13T15:40:16.719740Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.015530Z'
-indexed_at: '2026-12-06T23:38:18.015535Z'
+  fetched_at: '2026-12-13T15:40:16.719764Z'
+indexed_at: '2026-12-13T15:40:16.719770Z'
 ---

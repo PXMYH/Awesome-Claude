@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ev-vs-gas/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ev-vs-gas/SKILL.md
-fetched_at: '2026-12-06T23:32:45.993947+00:00'
+fetched_at: '2026-12-13T15:36:02.340525+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.297573Z'
+  evaluated_at: '2026-12-13T15:40:14.876972Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.297578Z'
-indexed_at: '2026-12-06T23:38:14.297584Z'
+  fetched_at: '2026-12-13T15:40:14.876976Z'
+indexed_at: '2026-12-13T15:40:14.876996Z'
 ---

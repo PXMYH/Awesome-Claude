@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-study-abroad-essay/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-study-abroad-essay/SKILL.md
-fetched_at: '2026-12-06T23:32:07.259972+00:00'
+fetched_at: '2026-12-13T15:35:27.076556+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.600809Z'
+  evaluated_at: '2026-12-13T15:40:14.348742Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.600815Z'
-indexed_at: '2026-12-06T23:38:13.600820Z'
+  fetched_at: '2026-12-13T15:40:14.348746Z'
+indexed_at: '2026-12-13T15:40:14.348764Z'

@@ -15,18 +15,18 @@ prompt_preview: "---\nname: desk-incident-response\ndescription: What the desk d
 full_prompt_length: 9125
 tools_mentioned:
 - rest
-- WebSocket
 - Go
+- WebSocket
 - websocket
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-incident-response/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-incident-response/SKILL.md
-fetched_at: '2026-12-06T23:30:07.422208+00:00'
+fetched_at: '2026-12-13T15:33:24.099806+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.712338Z'
+  evaluated_at: '2026-12-13T15:40:12.891937Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.712344Z'
-indexed_at: '2026-12-06T23:38:11.712349Z'
+  fetched_at: '2026-12-13T15:40:12.891964Z'
+indexed_at: '2026-12-13T15:40:12.891975Z'
 ---

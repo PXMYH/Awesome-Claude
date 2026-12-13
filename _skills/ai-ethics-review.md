@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ai-ethics-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ai-ethics-review/SKILL.md
-fetched_at: '2026-12-06T23:31:35.264130+00:00'
+fetched_at: '2026-12-13T15:34:44.093546+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.024239Z'
+  evaluated_at: '2026-12-13T15:40:13.738865Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.024245Z'
-indexed_at: '2026-12-06T23:38:13.024250Z'
+  fetched_at: '2026-12-13T15:40:13.738870Z'
+indexed_at: '2026-12-13T15:40:13.738891Z'
 ---

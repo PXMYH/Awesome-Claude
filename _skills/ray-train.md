@@ -12,20 +12,20 @@ prompt_preview: "---\nname: ray-train\ndescription: Distributed training orchest
   \ Training, Orchestration, Ray, Hyperparam..."
 full_prompt_length: 13002
 tools_mentioned:
-- GCP
 - python
-- Azure
+- GCP
 - AWS
 - Kubernetes
+- Azure
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/ray-train/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/ray-train/SKILL.md
-fetched_at: '2026-12-06T23:27:00.008146+00:00'
+fetched_at: '2026-12-13T15:30:45.834044+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.860788Z'
+  evaluated_at: '2026-12-13T15:40:11.156269Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.860793Z'
-indexed_at: '2026-12-06T23:38:08.860798Z'
+  fetched_at: '2026-12-13T15:40:11.156274Z'
+indexed_at: '2026-12-13T15:40:11.156279Z'
 ---

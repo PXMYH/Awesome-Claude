@@ -14,17 +14,17 @@ prompt_preview: '---
   actually happen. Produces the process map, the parent-input...'
 full_prompt_length: 7060
 tools_mentioned:
-- go
 - react
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/iep-504-meeting-kit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/iep-504-meeting-kit/SKILL.md
-fetched_at: '2026-12-06T23:33:13.208210+00:00'
+fetched_at: '2026-12-13T15:36:28.193381+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.797485Z'
+  evaluated_at: '2026-12-13T15:40:15.252174Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.797491Z'
-indexed_at: '2026-12-06T23:38:14.797496Z'
+  fetched_at: '2026-12-13T15:40:15.252179Z'
+indexed_at: '2026-12-13T15:40:15.252197Z'

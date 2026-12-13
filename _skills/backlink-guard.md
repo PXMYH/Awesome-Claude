@@ -17,18 +17,18 @@ prompt_preview: '---
   audit or spam check after a Google spam update, asks whi...'
 full_prompt_length: 29348
 tools_mentioned:
-- go
 - rest
+- go
 - Python
 category: community
 category_display: Community
 source_repo: zhuyansen/backlink-guard
 source_path: skills/backlink-guard/SKILL.md
 source_url: https://github.com/zhuyansen/backlink-guard/blob/main/skills/backlink-guard/SKILL.md
-fetched_at: '2026-12-06T23:37:18.839522+00:00'
+fetched_at: '2026-12-13T15:39:21.528694+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.552104Z'
+  evaluated_at: '2026-12-13T15:40:17.032156Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.552110Z'
-indexed_at: '2026-12-06T23:38:18.552116Z'
+  fetched_at: '2026-12-13T15:40:17.032161Z'
+indexed_at: '2026-12-13T15:40:17.032181Z'
 ---

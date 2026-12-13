@@ -24,10 +24,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/whisper/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/whisper/SKILL.md
-fetched_at: '2026-12-06T23:27:10.822748+00:00'
+fetched_at: '2026-12-13T15:30:54.876128+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.952657Z'
+  evaluated_at: '2026-12-13T15:40:11.214912Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.952662Z'
-indexed_at: '2026-12-06T23:38:08.952668Z'
+  fetched_at: '2026-12-13T15:40:11.214917Z'
+indexed_at: '2026-12-13T15:40:11.214937Z'
 ---

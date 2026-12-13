@@ -12,17 +12,17 @@ prompt_preview: "---\nname: ray-data\ndescription: Scalable data processing for 
   \ Ray Data, Distributed Computing,..."
 full_prompt_length: 9330
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/ray-data/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/ray-data/SKILL.md
-fetched_at: '2026-12-06T23:26:59.865444+00:00'
+fetched_at: '2026-12-13T15:30:45.715726+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.857973Z'
+  evaluated_at: '2026-12-13T15:40:11.154512Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.857979Z'
-indexed_at: '2026-12-06T23:38:08.857988Z'
+  fetched_at: '2026-12-13T15:40:11.154516Z'
+indexed_at: '2026-12-13T15:40:11.154535Z'
 ---

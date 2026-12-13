@@ -14,21 +14,21 @@ prompt_preview: "---\nname: hyperliquid-setup\ndescription: Prepare the desk com
   1.0.4\"\n  author:..."
 full_prompt_length: 10745
 tools_mentioned:
-- TypeScript
-- WebSocket
-- python
-- Python
-- go
 - REST
+- python
+- WebSocket
+- TypeScript
+- go
+- Python
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-setup/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-setup/SKILL.md
-fetched_at: '2026-12-06T23:30:09.832588+00:00'
+fetched_at: '2026-12-13T15:33:25.785414+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.753121Z'
+  evaluated_at: '2026-12-13T15:40:12.918026Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.753126Z'
-indexed_at: '2026-12-06T23:38:11.753132Z'
+  fetched_at: '2026-12-13T15:40:12.918031Z'
+indexed_at: '2026-12-13T15:40:12.918049Z'
 ---

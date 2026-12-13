@@ -25,10 +25,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/image-utils/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/image-utils/SKILL.md
-fetched_at: '2026-12-06T23:25:21.061590+00:00'
+fetched_at: '2026-12-13T15:29:23.652091+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.462750Z'
+  evaluated_at: '2026-12-13T15:40:10.319774Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.462756Z'
-indexed_at: '2026-12-06T23:38:07.462761Z'
+  fetched_at: '2026-12-13T15:40:10.319807Z'
+indexed_at: '2026-12-13T15:40:10.319815Z'
 ---

@@ -15,17 +15,17 @@ prompt_preview: '---
   or severe pain. Produces the urgency banding, t...'
 full_prompt_length: 6039
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dental-emergency-triage/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dental-emergency-triage/SKILL.md
-fetched_at: '2026-12-06T23:32:31.780465+00:00'
+fetched_at: '2026-12-13T15:35:50.805285+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.041002Z'
+  evaluated_at: '2026-12-13T15:40:14.695720Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.041008Z'
-indexed_at: '2026-12-06T23:38:14.041013Z'
+  fetched_at: '2026-12-13T15:40:14.695724Z'
+indexed_at: '2026-12-13T15:40:14.695744Z'
 ---

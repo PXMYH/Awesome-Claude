@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/channel-hygiene/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/channel-hygiene/SKILL.md
-fetched_at: '2026-12-06T23:31:54.997921+00:00'
+fetched_at: '2026-12-13T15:35:04.800097+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.370866Z'
+  evaluated_at: '2026-12-13T15:40:14.038571Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.370872Z'
-indexed_at: '2026-12-06T23:38:13.370880Z'
+  fetched_at: '2026-12-13T15:40:14.038576Z'
+indexed_at: '2026-12-13T15:40:14.038581Z'
 ---

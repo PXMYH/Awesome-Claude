@@ -48,10 +48,10 @@ category_display: Community
 source_repo: ykdojo/gh-star-history
 source_path: skills/gh-star-region-breakdown/SKILL.md
 source_url: https://github.com/ykdojo/gh-star-history/blob/main/skills/gh-star-region-breakdown/SKILL.md
-fetched_at: '2026-12-06T23:37:15.189822+00:00'
+fetched_at: '2026-12-13T15:39:18.045005+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.536754Z'
+  evaluated_at: '2026-12-13T15:40:17.023338Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -65,6 +65,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.536760Z'
-indexed_at: '2026-12-06T23:38:18.536770Z'
+  fetched_at: '2026-12-13T15:40:17.023343Z'
+indexed_at: '2026-12-13T15:40:17.023365Z'
 ---

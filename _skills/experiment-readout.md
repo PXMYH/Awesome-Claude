@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/experiment-readout/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/experiment-readout/SKILL.md
-fetched_at: '2026-12-06T23:32:49.966868+00:00'
+fetched_at: '2026-12-13T15:36:05.656657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.371371Z'
+  evaluated_at: '2026-12-13T15:40:14.929540Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.371376Z'
-indexed_at: '2026-12-06T23:38:14.371381Z'
+  fetched_at: '2026-12-13T15:40:14.929544Z'
+indexed_at: '2026-12-13T15:40:14.929549Z'
 ---

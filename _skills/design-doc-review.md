@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/design-doc-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/design-doc-review/SKILL.md
-fetched_at: '2026-12-06T23:32:33.195938+00:00'
+fetched_at: '2026-12-13T15:35:51.830804+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.066578Z'
+  evaluated_at: '2026-12-13T15:40:14.712241Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.066584Z'
-indexed_at: '2026-12-06T23:38:14.066589Z'
+  fetched_at: '2026-12-13T15:40:14.712255Z'
+indexed_at: '2026-12-13T15:40:14.712261Z'
 ---

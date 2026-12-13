@@ -12,18 +12,18 @@ prompt_preview: "---\nname: aws-mcp-setup\ndescription: Configure AWS MCP server
   \  - Bash(claude mcp *)\n  - Bash(c..."
 full_prompt_length: 5183
 tools_mentioned:
-- AWS
 - aws
+- AWS
 - Python
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-common/skills/aws-mcp-setup/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-common/skills/aws-mcp-setup/SKILL.md
-fetched_at: '2026-12-06T23:37:21.382038+00:00'
+fetched_at: '2026-12-13T15:39:23.740611+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.566788Z'
+  evaluated_at: '2026-12-13T15:40:17.041149Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.566794Z'
-indexed_at: '2026-12-06T23:38:18.566800Z'
+  fetched_at: '2026-12-13T15:40:17.041153Z'
+indexed_at: '2026-12-13T15:40:17.041171Z'
 ---

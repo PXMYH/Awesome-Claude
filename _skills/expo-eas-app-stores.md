@@ -30,10 +30,10 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/eas-app-stores/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-app-stores/SKILL.md
-fetched_at: '2026-12-06T23:30:03.200777+00:00'
+fetched_at: '2026-12-13T15:33:20.876276+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.635223Z'
+  evaluated_at: '2026-12-13T15:40:12.849021Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.635229Z'
-indexed_at: '2026-12-06T23:38:11.635235Z'
+  fetched_at: '2026-12-13T15:40:12.849025Z'
+indexed_at: '2026-12-13T15:40:12.849043Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/docs-auditor/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/docs-auditor/SKILL.md
-fetched_at: '2026-12-06T23:25:39.978391+00:00'
+fetched_at: '2026-12-13T15:29:40.089555+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.705507Z'
+  evaluated_at: '2026-12-13T15:40:10.467066Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.705514Z'
-indexed_at: '2026-12-06T23:38:07.705520Z'
+  fetched_at: '2026-12-13T15:40:10.467071Z'
+indexed_at: '2026-12-13T15:40:10.467090Z'
 ---

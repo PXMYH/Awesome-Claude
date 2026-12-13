@@ -15,18 +15,18 @@ prompt_preview: '---
   ls verification, and errors like ''"Camera" plugin...'
 full_prompt_length: 14188
 tools_mentioned:
-- go
-- sqlite
 - SQLite
+- sqlite
+- go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-plugins/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-plugins/SKILL.md
-fetched_at: '2026-12-06T23:25:26.799225+00:00'
+fetched_at: '2026-12-13T15:29:28.522819+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.554014Z'
+  evaluated_at: '2026-12-13T15:40:10.378023Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.554020Z'
-indexed_at: '2026-12-06T23:38:07.554025Z'
+  fetched_at: '2026-12-13T15:40:10.378064Z'
+indexed_at: '2026-12-13T15:40:10.378071Z'
 ---

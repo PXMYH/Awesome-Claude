@@ -13,23 +13,23 @@ prompt_preview: "---\nname: qdrant-vector-search\ndescription: High-performance 
   \ HNSW, Production, Distribute..."
 full_prompt_length: 13459
 tools_mentioned:
-- python
-- Python
-- Docker
-- gRPC
-- GraphQL
-- Rust
 - REST
 - docker
+- gRPC
+- Docker
+- python
+- Rust
+- GraphQL
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/qdrant-vector-search/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/qdrant-vector-search/SKILL.md
-fetched_at: '2026-12-06T23:26:59.276841+00:00'
+fetched_at: '2026-12-13T15:30:45.230437+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.852027Z'
+  evaluated_at: '2026-12-13T15:40:11.150545Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.852032Z'
-indexed_at: '2026-12-06T23:38:08.852038Z'
+  fetched_at: '2026-12-13T15:40:11.150549Z'
+indexed_at: '2026-12-13T15:40:11.150557Z'
 ---

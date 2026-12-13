@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/design-sprint/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/design-sprint/SKILL.md
-fetched_at: '2026-12-06T23:36:57.470563+00:00'
+fetched_at: '2026-12-13T15:39:03.323339+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.267422Z'
+  evaluated_at: '2026-12-13T15:40:16.864563Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.267429Z'
-indexed_at: '2026-12-06T23:38:18.267435Z'
+  fetched_at: '2026-12-13T15:40:16.864568Z'
+indexed_at: '2026-12-13T15:40:16.864586Z'
 ---

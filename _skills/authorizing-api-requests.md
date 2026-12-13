@@ -12,18 +12,18 @@ prompt_preview: "---\nname: authorizing-api-requests\ndescription: >-\n  Use whe
   \ API request needs **two things**:\n\n1. A..."
 full_prompt_length: 8592
 tools_mentioned:
-- Azure
-- AWS
 - GCP
+- AWS
+- Azure
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/authorizing-api-requests/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/authorizing-api-requests/SKILL.md
-fetched_at: '2026-12-06T23:31:25.714497+00:00'
+fetched_at: '2026-12-13T15:34:33.679177+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.882240Z'
+  evaluated_at: '2026-12-13T15:40:13.610512Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.882247Z'
-indexed_at: '2026-12-06T23:38:12.882262Z'
+  fetched_at: '2026-12-13T15:40:13.610518Z'
+indexed_at: '2026-12-13T15:40:13.610538Z'
 ---

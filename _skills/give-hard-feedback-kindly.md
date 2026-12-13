@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/give-hard-feedback-kindly/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/give-hard-feedback-kindly/SKILL.md
-fetched_at: '2026-12-06T23:33:04.446511+00:00'
+fetched_at: '2026-12-13T15:36:19.731115+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.633898Z'
+  evaluated_at: '2026-12-13T15:40:15.133578Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.633903Z'
-indexed_at: '2026-12-06T23:38:14.633908Z'
+  fetched_at: '2026-12-13T15:40:15.133583Z'
+indexed_at: '2026-12-13T15:40:15.133602Z'
 ---

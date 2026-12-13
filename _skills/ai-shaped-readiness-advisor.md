@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/ai-shaped-readiness-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/ai-shaped-readiness-advisor/SKILL.md
-fetched_at: '2026-12-06T23:29:46.397067+00:00'
+fetched_at: '2026-12-13T15:33:07.359904+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.340196Z'
+  evaluated_at: '2026-12-13T15:40:12.669707Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.340203Z'
-indexed_at: '2026-12-06T23:38:11.340208Z'
+  fetched_at: '2026-12-13T15:40:12.669712Z'
+indexed_at: '2026-12-13T15:40:12.669732Z'
 ---

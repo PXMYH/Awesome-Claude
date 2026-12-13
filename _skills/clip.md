@@ -18,10 +18,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/clip/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/clip/SKILL.md
-fetched_at: '2026-12-06T23:26:33.729934+00:00'
+fetched_at: '2026-12-13T15:30:25.413152+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.652190Z'
+  evaluated_at: '2026-12-13T15:40:11.022596Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.652195Z'
-indexed_at: '2026-12-06T23:38:08.652201Z'
+  fetched_at: '2026-12-13T15:40:11.022602Z'
+indexed_at: '2026-12-13T15:40:11.022625Z'
 ---

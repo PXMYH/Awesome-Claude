@@ -12,17 +12,17 @@ prompt_preview: "---\nname: dev-marketing-prospector\ndescription: >\n  Prospect
   give me leads for\", \"build a prospect list\", or..."
 full_prompt_length: 11325
 tools_mentioned:
-- go
 - Docker
+- go
 category: community
 category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/dev-marketing-prospector/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/dev-marketing-prospector/SKILL.md
-fetched_at: '2026-12-06T23:25:39.843708+00:00'
+fetched_at: '2026-12-13T15:29:39.944004+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.702386Z'
+  evaluated_at: '2026-12-13T15:40:10.465237Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.702392Z'
-indexed_at: '2026-12-06T23:38:07.702398Z'
+  fetched_at: '2026-12-13T15:40:10.465242Z'
+indexed_at: '2026-12-13T15:40:10.465266Z'

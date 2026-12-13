@@ -31,10 +31,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/jp-tax-return/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/jp-tax-return/SKILL.md
-fetched_at: '2026-12-06T23:33:21.680795+00:00'
+fetched_at: '2026-12-13T15:36:36.766218+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.964710Z'
+  evaluated_at: '2026-12-13T15:40:15.373504Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.964715Z'
-indexed_at: '2026-12-06T23:38:14.964721Z'
+  fetched_at: '2026-12-13T15:40:15.373509Z'
+indexed_at: '2026-12-13T15:40:15.373531Z'
 ---

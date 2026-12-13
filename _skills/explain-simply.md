@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/explain-simply/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/explain-simply/SKILL.md
-fetched_at: '2026-12-06T23:32:50.434301+00:00'
+fetched_at: '2026-12-13T15:36:06.007749+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.379892Z'
+  evaluated_at: '2026-12-13T15:40:14.934937Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.379898Z'
-indexed_at: '2026-12-06T23:38:14.379903Z'
+  fetched_at: '2026-12-13T15:40:14.934942Z'
+indexed_at: '2026-12-13T15:40:14.934965Z'
 ---

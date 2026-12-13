@@ -36,10 +36,10 @@ category_display: Community
 source_repo: JanYork/llm-wiki-cli
 source_path: skills/using-book/SKILL.md
 source_url: https://github.com/JanYork/llm-wiki-cli/blob/main/skills/using-book/SKILL.md
-fetched_at: '2026-12-06T23:25:41.757405+00:00'
+fetched_at: '2026-12-13T15:29:41.703422+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.724212Z'
+  evaluated_at: '2026-12-13T15:40:10.478525Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.724218Z'
-indexed_at: '2026-12-06T23:38:07.724228Z'
+  fetched_at: '2026-12-13T15:40:10.478530Z'
+indexed_at: '2026-12-13T15:40:10.478551Z'
 ---

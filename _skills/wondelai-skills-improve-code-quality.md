@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/improve-code-quality/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/improve-code-quality/SKILL.md
-fetched_at: '2026-12-06T23:36:59.633252+00:00'
+fetched_at: '2026-12-13T15:39:05.077894+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.315204Z'
+  evaluated_at: '2026-12-13T15:40:16.890647Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.315210Z'
-indexed_at: '2026-12-06T23:38:18.315220Z'
+  fetched_at: '2026-12-13T15:40:16.890670Z'
+indexed_at: '2026-12-13T15:40:16.890676Z'
 ---

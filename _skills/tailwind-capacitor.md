@@ -15,18 +15,18 @@ prompt_preview: '---
   platform variants (`ios:`/`android:` via a...'
 full_prompt_length: 8447
 tools_mentioned:
+- Vue
 - Angular
 - React
-- Vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/tailwind-capacitor/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/tailwind-capacitor/SKILL.md
-fetched_at: '2026-12-06T23:25:32.000378+00:00'
+fetched_at: '2026-12-13T15:29:32.996264+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.656581Z'
+  evaluated_at: '2026-12-13T15:40:10.437290Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.656586Z'
-indexed_at: '2026-12-06T23:38:07.656591Z'
+  fetched_at: '2026-12-13T15:40:10.437294Z'
+indexed_at: '2026-12-13T15:40:10.437302Z'
 ---

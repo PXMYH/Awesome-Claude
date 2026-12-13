@@ -9,19 +9,19 @@ prompt_preview: "---\nname: cro\ndescription: \"When the user wants more convers
   \ or whether to add or remove a field or element: landing and pricing pages, lead\
   \ forms, or a URL shared for feedback. For signup flows, see signup. For activation,\
   \ see onboarding. For popups, see popups. For running the test, see ab-testing.\"\
-  \nmetadata:\n  version: 2.0.6\n---\n\n# Conversion Rate Optimization (CRO)\n\nYou\
+  \nmetadata:\n  version: 2.2.1\n---\n\n# Conversion Rate Optimization (CRO)\n\nYou\
   \ are a conversion rate optimization expe..."
-full_prompt_length: 6811
+full_prompt_length: 7669
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/cro/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/cro/SKILL.md
-fetched_at: '2026-12-06T23:29:27.619124+00:00'
+fetched_at: '2026-12-13T15:32:52.905681+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.031924Z'
+  evaluated_at: '2026-12-13T15:40:12.478427Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.031930Z'
-indexed_at: '2026-12-06T23:38:11.031936Z'
+  fetched_at: '2026-12-13T15:40:12.478432Z'
+indexed_at: '2026-12-13T15:40:12.478454Z'
 ---

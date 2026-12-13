@@ -23,20 +23,20 @@ prompt_preview: '---
 full_prompt_length: 10410
 tools_mentioned:
 - javascript
-- rust
 - python
+- rest
+- rust
 - go
 - ruby
-- rest
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/open-sourcing/skills/open-sourcing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/open-sourcing/skills/open-sourcing/SKILL.md
-fetched_at: '2026-12-06T23:36:16.576166+00:00'
+fetched_at: '2026-12-13T15:38:32.101277+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.737654Z'
+  evaluated_at: '2026-12-13T15:40:16.560600Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.737661Z'
-indexed_at: '2026-12-06T23:38:17.737666Z'
+  fetched_at: '2026-12-13T15:40:16.560605Z'
+indexed_at: '2026-12-13T15:40:16.560623Z'
 ---

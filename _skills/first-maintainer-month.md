@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/first-maintainer-month/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/first-maintainer-month/SKILL.md
-fetched_at: '2026-12-06T23:32:57.992578+00:00'
+fetched_at: '2026-12-13T15:36:12.758014+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.518289Z'
+  evaluated_at: '2026-12-13T15:40:15.034938Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.518295Z'
-indexed_at: '2026-12-06T23:38:14.518304Z'
+  fetched_at: '2026-12-13T15:40:15.034943Z'
+indexed_at: '2026-12-13T15:40:15.034962Z'
 ---

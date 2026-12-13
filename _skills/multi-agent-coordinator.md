@@ -24,15 +24,15 @@ prompt_preview: '---
 full_prompt_length: 5435
 tools_mentioned:
 - WebSocket
-category: 09-meta-orchestration
-category_display: 09 Meta Orchestration
+category: meta-orchestration
+category_display: Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/multi-agent-coordinator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/multi-agent-coordinator.md
-fetched_at: '2026-12-12T16:29:26.024848Z'
+fetched_at: '2026-12-13T15:31:32.423755+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.689341Z'
+  evaluated_at: '2026-12-13T15:40:11.629600Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27201
-  forks: 3107
-  open_issues: 17
-  last_commit: '2026-11-02'
-  fetched_at: '2026-12-12T16:29:39.431594Z'
-indexed_at: '2026-12-12T16:30:21.689352Z'
+  stars: 27240
+  forks: 3115
+  open_issues: 0
+  last_commit: '2026-12-13'
+  fetched_at: '2026-12-13T15:39:26.357060Z'
+indexed_at: '2026-12-13T15:40:11.629624Z'
 ---

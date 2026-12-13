@@ -18,10 +18,10 @@ category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-trade-lifecycle/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-trade-lifecycle/SKILL.md
-fetched_at: '2026-12-06T23:30:08.407541+00:00'
+fetched_at: '2026-12-13T15:33:24.805381+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.729809Z'
+  evaluated_at: '2026-12-13T15:40:12.903055Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.729815Z'
-indexed_at: '2026-12-06T23:38:11.729820Z'
+  fetched_at: '2026-12-13T15:40:12.903059Z'
+indexed_at: '2026-12-13T15:40:12.903078Z'
 ---

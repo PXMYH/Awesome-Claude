@@ -15,18 +15,18 @@ prompt_preview: '---
   screen transitions, press feedback or haptics, or fixing mot...'
 full_prompt_length: 19049
 tools_mentioned:
-- react
-- React
 - Go
+- React
+- react
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-animation/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-animation/SKILL.md
-fetched_at: '2026-12-06T23:30:04.201930+00:00'
+fetched_at: '2026-12-13T15:33:21.604388+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.656367Z'
+  evaluated_at: '2026-12-13T15:40:12.861629Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.656373Z'
-indexed_at: '2026-12-06T23:38:11.656378Z'
+  fetched_at: '2026-12-13T15:40:12.861633Z'
+indexed_at: '2026-12-13T15:40:12.861637Z'
 ---

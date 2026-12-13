@@ -19,10 +19,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/outline/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/outline/SKILL.md
-fetched_at: '2026-12-06T23:35:46.687892+00:00'
+fetched_at: '2026-12-13T15:38:07.246628+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.479928Z'
+  evaluated_at: '2026-12-13T15:40:16.407862Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.479934Z'
-indexed_at: '2026-12-06T23:38:17.479939Z'
+  fetched_at: '2026-12-13T15:40:16.407866Z'
+indexed_at: '2026-12-13T15:40:16.407879Z'
 ---

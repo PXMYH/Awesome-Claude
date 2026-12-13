@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/career-ladder-map/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/career-ladder-map/SKILL.md
-fetched_at: '2026-12-06T23:31:52.509716+00:00'
+fetched_at: '2026-12-13T15:35:02.319141+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.325745Z'
+  evaluated_at: '2026-12-13T15:40:14.000638Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.325750Z'
-indexed_at: '2026-12-06T23:38:13.325760Z'
+  fetched_at: '2026-12-13T15:40:14.000676Z'
+indexed_at: '2026-12-13T15:40:14.000688Z'
 ---

@@ -29,10 +29,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/polars-bio/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/polars-bio/SKILL.md
-fetched_at: '2026-12-06T23:26:17.982066+00:00'
+fetched_at: '2026-12-13T15:30:11.700636+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.388820Z'
+  evaluated_at: '2026-12-13T15:40:10.865180Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.388826Z'
-indexed_at: '2026-12-06T23:38:08.388832Z'
+  fetched_at: '2026-12-13T15:40:10.865185Z'
+indexed_at: '2026-12-13T15:40:10.865218Z'
 ---

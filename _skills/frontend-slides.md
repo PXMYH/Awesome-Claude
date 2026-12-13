@@ -29,22 +29,22 @@ prompt_preview: '---
   1. **Zero De...'
 full_prompt_length: 28057
 tools_mentioned:
-- Node.js
 - python
-- Python
+- Go
+- react
 - go
 - React
-- react
-- Go
+- Node.js
+- Python
 category: community
 category_display: Community
 source_repo: zarazhangrui/frontend-slides
 source_path: SKILL.md
 source_url: https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:37:18.066851+00:00'
+fetched_at: '2026-12-13T15:39:20.753881+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.548870Z'
+  evaluated_at: '2026-12-13T15:40:17.030327Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,6 +58,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.548877Z'
-indexed_at: '2026-12-06T23:38:18.548882Z'
+  fetched_at: '2026-12-13T15:40:17.030349Z'
+indexed_at: '2026-12-13T15:40:17.030355Z'
 ---

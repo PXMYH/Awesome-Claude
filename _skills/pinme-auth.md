@@ -12,17 +12,17 @@ prompt_preview: "---\nname: pinme-auth\ndescription: Use when a PinMe project (W
   \ Env {\n  DB: D1Database;..."
 full_prompt_length: 10241
 tools_mentioned:
-- TypeScript
 - typescript
+- TypeScript
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-auth/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-auth/SKILL.md
-fetched_at: '2026-12-06T23:30:12.347149+00:00'
+fetched_at: '2026-12-13T15:33:28.032744+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.765145Z'
+  evaluated_at: '2026-12-13T15:40:12.925591Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.765151Z'
-indexed_at: '2026-12-06T23:38:11.765157Z'
+  fetched_at: '2026-12-13T15:40:12.925595Z'
+indexed_at: '2026-12-13T15:40:12.925617Z'
 ---

@@ -37,10 +37,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md
-fetched_at: '2026-12-06T23:36:07.821026+00:00'
+fetched_at: '2026-12-13T15:38:25.539793+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.661676Z'
+  evaluated_at: '2026-12-13T15:40:16.516622Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.661682Z'
-indexed_at: '2026-12-06T23:38:17.661687Z'
+  fetched_at: '2026-12-13T15:40:16.516627Z'
+indexed_at: '2026-12-13T15:40:16.516655Z'
 ---

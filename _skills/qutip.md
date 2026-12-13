@@ -28,10 +28,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/qutip/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/qutip/SKILL.md
-fetched_at: '2026-12-06T23:26:20.979452+00:00'
+fetched_at: '2026-12-13T15:30:14.490017+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.459128Z'
+  evaluated_at: '2026-12-13T15:40:10.906895Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.459134Z'
-indexed_at: '2026-12-06T23:38:08.459144Z'
+  fetched_at: '2026-12-13T15:40:10.906900Z'
+indexed_at: '2026-12-13T15:40:10.906904Z'
 ---

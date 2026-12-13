@@ -12,17 +12,17 @@ prompt_preview: '---
   clear rules for what interrupts you and what waits for the morning brief. Use when
   asked to have my agent keep an eye on cash, daily cash check for Duet, alert me
   about failed payments or disputes, watch my runway, or monitor Stripe...'
-full_prompt_length: 4235
+full_prompt_length: 4256
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cash-watch/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cash-watch/SKILL.md
-fetched_at: '2026-12-06T23:31:53.625371+00:00'
+fetched_at: '2026-12-13T15:35:03.460834+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.345568Z'
+  evaluated_at: '2026-12-13T15:40:14.018779Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.345574Z'
-indexed_at: '2026-12-06T23:38:13.345579Z'
+  fetched_at: '2026-12-13T15:40:14.018784Z'
+indexed_at: '2026-12-13T15:40:14.018804Z'

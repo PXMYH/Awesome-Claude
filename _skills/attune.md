@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/attune/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/attune/SKILL.md
-fetched_at: '2026-12-06T23:34:28.662893+00:00'
+fetched_at: '2026-12-13T15:37:01.240386+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.012665Z'
+  evaluated_at: '2026-12-13T15:40:15.562896Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.012671Z'
-indexed_at: '2026-12-06T23:38:16.012676Z'
+  fetched_at: '2026-12-13T15:40:15.562901Z'
+indexed_at: '2026-12-13T15:40:15.562920Z'
 ---

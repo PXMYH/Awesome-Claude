@@ -30,10 +30,10 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/eas-workflows/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-workflows/SKILL.md
-fetched_at: '2026-12-06T23:30:04.053113+00:00'
+fetched_at: '2026-12-13T15:33:21.500450+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.653362Z'
+  evaluated_at: '2026-12-13T15:40:12.859929Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.653369Z'
-indexed_at: '2026-12-06T23:38:11.653378Z'
+  fetched_at: '2026-12-13T15:40:12.859933Z'
+indexed_at: '2026-12-13T15:40:12.859953Z'

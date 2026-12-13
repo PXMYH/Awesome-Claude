@@ -12,17 +12,17 @@ prompt_preview: "---\nname: create-r-dockerfile\ndescription: >\n  Create a Dock
   license: MIT\nallowed-tools: Read Writ..."
 full_prompt_length: 6285
 tools_mentioned:
-- Docker
 - docker
+- Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-r-dockerfile/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-r-dockerfile/SKILL.md
-fetched_at: '2026-12-06T23:34:39.159446+00:00'
+fetched_at: '2026-12-13T15:37:10.061487+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.218847Z'
+  evaluated_at: '2026-12-13T15:40:15.685518Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.218853Z'
-indexed_at: '2026-12-06T23:38:16.218862Z'
+  fetched_at: '2026-12-13T15:40:15.685522Z'
+indexed_at: '2026-12-13T15:40:15.685543Z'
 ---

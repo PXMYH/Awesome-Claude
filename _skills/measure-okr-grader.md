@@ -22,10 +22,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/measure-okr-grader/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/measure-okr-grader/SKILL.md
-fetched_at: '2026-12-06T23:35:30.467886+00:00'
+fetched_at: '2026-12-13T15:37:52.991910+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.249889Z'
+  evaluated_at: '2026-12-13T15:40:16.272946Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.249895Z'
-indexed_at: '2026-12-06T23:38:17.249901Z'
+  fetched_at: '2026-12-13T15:40:16.272951Z'
+indexed_at: '2026-12-13T15:40:16.272971Z'
 ---

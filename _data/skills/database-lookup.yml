@@ -12,21 +12,21 @@ prompt_preview: "---\nname: database-lookup\ndescription: Queries documented pub
   This skill catalogs 80 databases wit..."
 full_prompt_length: 27516
 tools_mentioned:
-- graphql
-- Python
-- GraphQL
 - REST
-- GO
+- graphql
 - rest
+- GO
+- GraphQL
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/database-lookup/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/database-lookup/SKILL.md
-fetched_at: '2026-12-06T23:26:06.235481+00:00'
+fetched_at: '2026-12-13T15:30:01.082521+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.125691Z'
+  evaluated_at: '2026-12-13T15:40:10.714170Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.125697Z'
-indexed_at: '2026-12-06T23:38:08.125703Z'
+  fetched_at: '2026-12-13T15:40:10.714176Z'
+indexed_at: '2026-12-13T15:40:10.714225Z'

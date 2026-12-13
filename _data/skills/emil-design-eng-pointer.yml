@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/emil-design-eng-pointer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/emil-design-eng-pointer/SKILL.md
-fetched_at: '2026-12-06T23:32:42.034851+00:00'
+fetched_at: '2026-12-13T15:35:59.228827+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.226709Z'
+  evaluated_at: '2026-12-13T15:40:14.829830Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.226715Z'
-indexed_at: '2026-12-06T23:38:14.226720Z'
+  fetched_at: '2026-12-13T15:40:14.829835Z'
+indexed_at: '2026-12-13T15:40:14.829856Z'

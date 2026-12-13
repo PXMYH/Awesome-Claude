@@ -17,18 +17,18 @@ prompt_preview: '---
   entering a crowded market, or diagnosing why...'
 full_prompt_length: 18594
 tools_mentioned:
-- go
 - rest
 - Go
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/strategy-growth/skills/obviously-awesome/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/strategy-growth/skills/obviously-awesome/SKILL.md
-fetched_at: '2026-12-06T23:36:50.638586+00:00'
+fetched_at: '2026-12-13T15:38:57.891681+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.144667Z'
+  evaluated_at: '2026-12-13T15:40:16.794563Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.144673Z'
-indexed_at: '2026-12-06T23:38:18.144679Z'
+  fetched_at: '2026-12-13T15:40:16.794568Z'
+indexed_at: '2026-12-13T15:40:16.794577Z'
 ---

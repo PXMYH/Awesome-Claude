@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hk-cantonese-copy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hk-cantonese-copy/SKILL.md
-fetched_at: '2026-12-06T23:33:09.544300+00:00'
+fetched_at: '2026-12-13T15:36:24.396383+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.726903Z'
+  evaluated_at: '2026-12-13T15:40:15.199945Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.726908Z'
-indexed_at: '2026-12-06T23:38:14.726914Z'
+  fetched_at: '2026-12-13T15:40:15.199950Z'
+indexed_at: '2026-12-13T15:40:15.199968Z'
 ---

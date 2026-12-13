@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/houseplant-care/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/houseplant-care/SKILL.md
-fetched_at: '2026-12-06T23:33:11.913421+00:00'
+fetched_at: '2026-12-13T15:36:26.918971+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.772135Z'
+  evaluated_at: '2026-12-13T15:40:15.234376Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.772141Z'
-indexed_at: '2026-12-06T23:38:14.772146Z'
+  fetched_at: '2026-12-13T15:40:15.234381Z'
+indexed_at: '2026-12-13T15:40:15.234401Z'
 ---

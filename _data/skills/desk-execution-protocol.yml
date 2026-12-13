@@ -12,18 +12,18 @@ prompt_preview: "---\nname: desk-execution-protocol\ndescription: The Execution 
   \nThis is the only skill on the de..."
 full_prompt_length: 11881
 tools_mentioned:
-- go
 - rest
 - websocket
+- go
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-execution-protocol/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-execution-protocol/SKILL.md
-fetched_at: '2026-12-06T23:30:07.268966+00:00'
+fetched_at: '2026-12-13T15:33:23.982774+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.709361Z'
+  evaluated_at: '2026-12-13T15:40:12.889866Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.709368Z'
-indexed_at: '2026-12-06T23:38:11.709373Z'
+  fetched_at: '2026-12-13T15:40:12.889870Z'
+indexed_at: '2026-12-13T15:40:12.889890Z'

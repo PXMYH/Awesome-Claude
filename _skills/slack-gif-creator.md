@@ -33,14 +33,14 @@ full_prompt_length: 7841
 tools_mentioned:
 - python
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/slack-gif-creator/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md
-fetched_at: '2026-12-12T16:29:32.984841Z'
+fetched_at: '2026-12-13T15:31:49.276439+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.761433Z'
+  evaluated_at: '2026-12-13T15:40:11.731535Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,10 +50,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207327
-  forks: 24283
-  open_issues: 1631
+  stars: 207657
+  forks: 24322
+  open_issues: 1630
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-12T16:29:40.036741Z'
-indexed_at: '2026-12-12T16:30:21.761444Z'
+  fetched_at: '2026-12-13T15:39:26.925323Z'
+indexed_at: '2026-12-13T15:40:11.731561Z'
 ---

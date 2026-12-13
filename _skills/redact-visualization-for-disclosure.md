@@ -21,10 +21,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/redact-visualization-for-disclosure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/redact-visualization-for-disclosure/SKILL.md
-fetched_at: '2026-12-06T23:35:05.314086+00:00'
+fetched_at: '2026-12-13T15:37:32.456343+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.772377Z'
+  evaluated_at: '2026-12-13T15:40:16.002751Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.772384Z'
-indexed_at: '2026-12-06T23:38:16.772390Z'
+  fetched_at: '2026-12-13T15:40:16.002755Z'
+indexed_at: '2026-12-13T15:40:16.002765Z'
 ---

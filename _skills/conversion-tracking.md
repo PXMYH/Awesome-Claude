@@ -15,20 +15,20 @@ prompt_preview: '---
   success, not the submit click; verify a test conversion arrives; diagnose before
   changing; offer free paths and disclose partner tools. For tracking plans, see analytics.
   For attribution, see attribution. For bidding, s...'
-full_prompt_length: 30486
+full_prompt_length: 30926
 tools_mentioned:
-- go
 - rest
 - Go
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/conversion-tracking/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/conversion-tracking/SKILL.md
-fetched_at: '2026-12-06T23:29:27.231183+00:00'
+fetched_at: '2026-12-13T15:32:52.671256+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.022983Z'
+  evaluated_at: '2026-12-13T15:40:12.473022Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.022989Z'
-indexed_at: '2026-12-06T23:38:11.022995Z'
+  fetched_at: '2026-12-13T15:40:12.473029Z'
+indexed_at: '2026-12-13T15:40:12.473061Z'
 ---

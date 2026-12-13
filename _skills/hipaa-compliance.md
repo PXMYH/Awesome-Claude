@@ -21,18 +21,18 @@ prompt_preview: '---
   Your job is to help product and engineering teams understand their obligati...'
 full_prompt_length: 4975
 tools_mentioned:
-- Azure
-- AWS
 - GCP
-category: 07-specialized-domains
-category_display: 07 Specialized Domains
+- AWS
+- Azure
+category: specialized-domains
+category_display: Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/hipaa-compliance.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/hipaa-compliance.md
-fetched_at: '2026-12-12T16:29:19.360760Z'
+fetched_at: '2026-12-13T15:31:27.674297+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.602246Z'
+  evaluated_at: '2026-12-13T15:40:11.559822Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27201
-  forks: 3107
-  open_issues: 17
-  last_commit: '2026-11-02'
-  fetched_at: '2026-12-12T16:29:39.431594Z'
-indexed_at: '2026-12-12T16:30:21.602271Z'
+  stars: 27240
+  forks: 3115
+  open_issues: 0
+  last_commit: '2026-12-13'
+  fetched_at: '2026-12-13T15:39:26.357060Z'
+indexed_at: '2026-12-13T15:40:11.559846Z'
 ---

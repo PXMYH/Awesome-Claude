@@ -14,8 +14,8 @@ prompt_preview: '---
   ad concepts (use suede-ad-creative), still images (use sued...'
 full_prompt_length: 21825
 tools_mentioned:
-- React
 - rest
+- React
 - Node.js
 - Python
 category: community
@@ -23,10 +23,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-video/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-video/SKILL.md
-fetched_at: '2026-12-06T23:25:55.814646+00:00'
+fetched_at: '2026-12-13T15:29:52.529332+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.988608Z'
+  evaluated_at: '2026-12-13T15:40:10.635550Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.988614Z'
-indexed_at: '2026-12-06T23:38:07.988620Z'
+  fetched_at: '2026-12-13T15:40:10.635555Z'
+indexed_at: '2026-12-13T15:40:10.635560Z'

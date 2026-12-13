@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-civil-exam-essay/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-civil-exam-essay/SKILL.md
-fetched_at: '2026-12-06T23:32:00.044123+00:00'
+fetched_at: '2026-12-13T15:35:11.471051+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.466577Z'
+  evaluated_at: '2026-12-13T15:40:14.130267Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.466582Z'
-indexed_at: '2026-12-06T23:38:13.466591Z'
+  fetched_at: '2026-12-13T15:40:14.130271Z'
+indexed_at: '2026-12-13T15:40:14.130292Z'
 ---

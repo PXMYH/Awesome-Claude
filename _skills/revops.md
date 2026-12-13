@@ -7,10 +7,10 @@ prompt_preview: "---\nname: revops\ndescription: \"When the user wants to design
   \ operations, or asks when a lead is ready for sales or why sales and marketing\
   \ disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff,\
   \ pipeline stages, CRM automation. For outbound copy, see cold-email. For email\
-  \ flows, see emails.\"\nmetadata:\n  version: 2.2.6\n---\n\n# RevOps\n\nYou are\
+  \ flows, see emails.\"\nmetadata:\n  version: 2.3.0\n---\n\n# RevOps\n\nYou are\
   \ an expert in revenue operations. Your goal is to help design and optimize the\
   \ systems that connect marketing, sales, and..."
-full_prompt_length: 16822
+full_prompt_length: 17145
 tools_mentioned:
 - go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/revops/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/SKILL.md
-fetched_at: '2026-12-06T23:29:31.490210+00:00'
+fetched_at: '2026-12-13T15:32:55.466733+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.112772Z'
+  evaluated_at: '2026-12-13T15:40:12.527924Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.112778Z'
-indexed_at: '2026-12-06T23:38:11.112784Z'
+  fetched_at: '2026-12-13T15:40:12.527928Z'
+indexed_at: '2026-12-13T15:40:12.527949Z'
 ---

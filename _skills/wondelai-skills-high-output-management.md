@@ -17,17 +17,17 @@ prompt_preview: '---
   manager". Also trigger when structuring a manage...'
 full_prompt_length: 20538
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/high-output-management/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/high-output-management/SKILL.md
-fetched_at: '2026-12-06T23:36:58.661605+00:00'
+fetched_at: '2026-12-13T15:39:04.337054+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.296197Z'
+  evaluated_at: '2026-12-13T15:40:16.879236Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.296203Z'
-indexed_at: '2026-12-06T23:38:18.296212Z'
+  fetched_at: '2026-12-13T15:40:16.879241Z'
+indexed_at: '2026-12-13T15:40:16.879258Z'
 ---

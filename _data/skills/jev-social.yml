@@ -18,10 +18,10 @@ category_display: Community
 source_repo: socai-io/jev-social
 source_path: skills/jev-social/SKILL.md
 source_url: https://github.com/socai-io/jev-social/blob/main/skills/jev-social/SKILL.md
-fetched_at: '2026-12-06T23:35:52.531761+00:00'
+fetched_at: '2026-12-13T15:38:12.502619+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.527020Z'
+  evaluated_at: '2026-12-13T15:40:16.435675Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.527025Z'
-indexed_at: '2026-12-06T23:38:17.527031Z'
+  fetched_at: '2026-12-13T15:40:16.435679Z'
+indexed_at: '2026-12-13T15:40:16.435696Z'

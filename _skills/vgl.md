@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/vgl/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/vgl/SKILL.md
-fetched_at: '2026-12-06T23:25:21.399242+00:00'
+fetched_at: '2026-12-13T15:29:23.932671+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.468887Z'
+  evaluated_at: '2026-12-13T15:40:10.323515Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.468893Z'
-indexed_at: '2026-12-06T23:38:07.468898Z'
+  fetched_at: '2026-12-13T15:40:10.323521Z'
+indexed_at: '2026-12-13T15:40:10.323537Z'
 ---

@@ -18,10 +18,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/define-jtbd-canvas/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/define-jtbd-canvas/SKILL.md
-fetched_at: '2026-12-06T23:35:24.565711+00:00'
+fetched_at: '2026-12-13T15:37:47.898262+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.119764Z'
+  evaluated_at: '2026-12-13T15:40:16.205252Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.119770Z'
-indexed_at: '2026-12-06T23:38:17.119776Z'
+  fetched_at: '2026-12-13T15:40:16.205278Z'
+indexed_at: '2026-12-13T15:40:16.205283Z'
 ---

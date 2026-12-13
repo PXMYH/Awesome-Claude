@@ -25,18 +25,18 @@ prompt_preview: '---
   1. Initialize the frontend re...'
 full_prompt_length: 3073
 tools_mentioned:
-- TypeScript
-- React
 - JavaScript
+- React
+- TypeScript
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/web-artifacts-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md
-fetched_at: '2026-12-12T16:29:33.556144Z'
+fetched_at: '2026-12-13T15:31:49.473684+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-12T16:30:21.765966Z'
+  evaluated_at: '2026-12-13T15:40:11.735124Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207327
-  forks: 24283
-  open_issues: 1631
+  stars: 207657
+  forks: 24322
+  open_issues: 1630
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-12T16:29:40.036741Z'
-indexed_at: '2026-12-12T16:30:21.765977Z'
+  fetched_at: '2026-12-13T15:39:26.925323Z'
+indexed_at: '2026-12-13T15:40:11.735153Z'
 ---

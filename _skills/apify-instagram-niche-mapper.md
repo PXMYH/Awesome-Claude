@@ -16,19 +16,19 @@ prompt_preview: '---
   into patterns, and rewrites the user''s own...'
 full_prompt_length: 16389
 tools_mentioned:
-- go
 - rest
-- python
 - Python
+- python
+- go
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-instagram-niche-mapper/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-instagram-niche-mapper/SKILL.md
-fetched_at: '2026-12-06T23:28:16.613064+00:00'
+fetched_at: '2026-12-13T15:31:52.602233+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.900549Z'
+  evaluated_at: '2026-12-13T15:40:11.770443Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.900555Z'
-indexed_at: '2026-12-06T23:38:09.900560Z'
+  fetched_at: '2026-12-13T15:40:11.770449Z'
+indexed_at: '2026-12-13T15:40:11.770470Z'
 ---

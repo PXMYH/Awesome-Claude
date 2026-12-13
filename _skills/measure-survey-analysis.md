@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/measure-survey-analysis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/measure-survey-analysis/SKILL.md
-fetched_at: '2026-12-06T23:35:30.627682+00:00'
+fetched_at: '2026-12-13T15:37:53.109962+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.253488Z'
+  evaluated_at: '2026-12-13T15:40:16.274768Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.253494Z'
-indexed_at: '2026-12-06T23:38:17.253500Z'
+  fetched_at: '2026-12-13T15:40:16.274773Z'
+indexed_at: '2026-12-13T15:40:16.274798Z'
 ---

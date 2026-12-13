@@ -12,22 +12,22 @@ prompt_preview: '---
   description: "Plan future work, investigate before building, research a topic, or
   compare the alternatives for a choice. Takes optional free text. The skill reads
   the request, open drafts, accepted canon, branch, and code, then creates only the
-  documents a later reader needs — none for a small fix. Use for ''plan the X redesign'',
+  documents a later reader needs — none by default. Use for ''plan the X redesign'',
   ''create a roadmap'', ''plan a new feature'', ''plan the onboarding journey'', ''investigate
-  X before we plan'', ''compare the alternative...'
-full_prompt_length: 12329
+  X before we plan'', ''compare the alternatives for...'
+full_prompt_length: 12642
 tools_mentioned:
-- go
 - REST
+- go
 category: community
 category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore/skills/plan/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore/skills/plan/SKILL.md
-fetched_at: '2026-12-06T23:28:20.791585+00:00'
+fetched_at: '2026-12-13T15:31:56.885513+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.957944Z'
+  evaluated_at: '2026-12-13T15:40:11.814626Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.957950Z'
-indexed_at: '2026-12-06T23:38:09.957955Z'
+  fetched_at: '2026-12-13T15:40:11.814631Z'
+indexed_at: '2026-12-13T15:40:11.814650Z'
 ---

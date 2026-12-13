@@ -41,10 +41,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/regression-hunt/skills/prepare-regression/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/regression-hunt/skills/prepare-regression/SKILL.md
-fetched_at: '2026-12-06T23:36:18.979045+00:00'
+fetched_at: '2026-12-13T15:38:33.842771+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.768576Z'
+  evaluated_at: '2026-12-13T15:40:16.578619Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,5 +58,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.768587Z'
-indexed_at: '2026-12-06T23:38:17.768595Z'
+  fetched_at: '2026-12-13T15:40:16.578623Z'
+indexed_at: '2026-12-13T15:40:16.578641Z'

@@ -18,10 +18,10 @@ category_display: Community
 source_repo: alexyc9381/court-skill
 source_path: skills/court/SKILL.md
 source_url: https://github.com/alexyc9381/court-skill/blob/main/skills/court/SKILL.md
-fetched_at: '2026-12-06T23:28:09.140749+00:00'
+fetched_at: '2026-12-13T15:31:46.477839+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.789038Z'
+  evaluated_at: '2026-12-13T15:40:11.703873Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.789044Z'
-indexed_at: '2026-12-06T23:38:09.789049Z'
+  fetched_at: '2026-12-13T15:40:11.703879Z'
+indexed_at: '2026-12-13T15:40:11.703901Z'
 ---

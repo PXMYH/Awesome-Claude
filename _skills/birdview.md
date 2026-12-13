@@ -32,10 +32,10 @@ category_display: Community
 source_repo: Qiuner/birdview
 source_path: SKILL.md
 source_url: https://github.com/Qiuner/birdview/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:27:19.327577+00:00'
+fetched_at: '2026-12-13T15:31:02.477953+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.033182Z'
+  evaluated_at: '2026-12-13T15:40:11.261383Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.033188Z'
-indexed_at: '2026-12-06T23:38:09.033194Z'
+  fetched_at: '2026-12-13T15:40:11.261389Z'
+indexed_at: '2026-12-13T15:40:11.261414Z'
 ---

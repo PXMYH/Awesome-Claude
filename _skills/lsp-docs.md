@@ -23,18 +23,18 @@ prompt_preview: '---
   compatibility: Requires the agent-lsp MCP server (github.co...'
 full_prompt_length: 4842
 tools_mentioned:
-- go
-- Rust
 - Go
+- Rust
+- go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-docs/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-docs/SKILL.md
-fetched_at: '2026-12-06T23:28:38.543677+00:00'
+fetched_at: '2026-12-13T15:32:12.846178+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.205157Z'
+  evaluated_at: '2026-12-13T15:40:11.964277Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.205163Z'
-indexed_at: '2026-12-06T23:38:10.205173Z'
+  fetched_at: '2026-12-13T15:40:11.964282Z'
+indexed_at: '2026-12-13T15:40:11.964301Z'
 ---

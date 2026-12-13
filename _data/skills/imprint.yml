@@ -11,19 +11,19 @@ prompt_preview: "---\nname: imprint\ndescription: \"Your habits, imprinted on AI
   \ code-review, portable-profile, ilang-v5]..."
 full_prompt_length: 7703
 tools_mentioned:
-- react
-- go
 - typescript
+- react
 - python
+- go
 category: community
 category_display: Community
 source_repo: ilang-ai/Imprint
 source_path: skills/imprint/SKILL.md
 source_url: https://github.com/ilang-ai/Imprint/blob/main/skills/imprint/SKILL.md
-fetched_at: '2026-12-06T23:30:57.791875+00:00'
+fetched_at: '2026-12-13T15:34:08.412069+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.588493Z'
+  evaluated_at: '2026-12-13T15:40:13.422427Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.588498Z'
-indexed_at: '2026-12-06T23:38:12.588504Z'
+  fetched_at: '2026-12-13T15:40:13.422431Z'
+indexed_at: '2026-12-13T15:40:13.422435Z'

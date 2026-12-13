@@ -25,10 +25,10 @@ category_display: Community
 source_repo: csthink/dashmotion
 source_path: skills/dashmotion/SKILL.md
 source_url: https://github.com/csthink/dashmotion/blob/main/skills/dashmotion/SKILL.md
-fetched_at: '2026-12-06T23:29:33.426296+00:00'
+fetched_at: '2026-12-13T15:32:56.989908+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.137784Z'
+  evaluated_at: '2026-12-13T15:40:12.542646Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.137790Z'
-indexed_at: '2026-12-06T23:38:11.137800Z'
+  fetched_at: '2026-12-13T15:40:12.542651Z'
+indexed_at: '2026-12-13T15:40:12.542670Z'
 ---

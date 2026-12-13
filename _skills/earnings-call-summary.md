@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/earnings-call-summary/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/earnings-call-summary/SKILL.md
-fetched_at: '2026-12-06T23:32:40.070345+00:00'
+fetched_at: '2026-12-13T15:35:57.663745+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.189978Z'
+  evaluated_at: '2026-12-13T15:40:14.804729Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.189984Z'
-indexed_at: '2026-12-06T23:38:14.189989Z'
+  fetched_at: '2026-12-13T15:40:14.804734Z'
+indexed_at: '2026-12-13T15:40:14.804758Z'
 ---

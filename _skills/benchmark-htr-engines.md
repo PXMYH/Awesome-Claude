@@ -22,10 +22,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/benchmark-htr-engines/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/benchmark-htr-engines/SKILL.md
-fetched_at: '2026-12-06T23:34:29.767510+00:00'
+fetched_at: '2026-12-13T15:37:02.241435+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.034453Z'
+  evaluated_at: '2026-12-13T15:40:15.575785Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.034459Z'
-indexed_at: '2026-12-06T23:38:16.034464Z'
+  fetched_at: '2026-12-13T15:40:15.575791Z'
+indexed_at: '2026-12-13T15:40:15.575814Z'
 ---

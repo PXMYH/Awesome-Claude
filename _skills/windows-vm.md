@@ -27,18 +27,18 @@ prompt_preview: '---
   in Docker with KVM acceleration. The VM is accessible via SSH only — no RDP or GUI...'
 full_prompt_length: 9988
 tools_mentioned:
+- docker
 - Node.js
 - Docker
-- docker
 category: community
 category_display: Community
 source_repo: obra/superpowers-lab
 source_path: skills/windows-vm/SKILL.md
 source_url: https://github.com/obra/superpowers-lab/blob/main/skills/windows-vm/SKILL.md
-fetched_at: '2026-12-06T23:34:21.108975+00:00'
+fetched_at: '2026-12-13T15:36:54.586384+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.914089Z'
+  evaluated_at: '2026-12-13T15:40:15.508582Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.914095Z'
-indexed_at: '2026-12-06T23:38:15.914101Z'
+  fetched_at: '2026-12-13T15:40:15.508586Z'
+indexed_at: '2026-12-13T15:40:15.508605Z'
 ---

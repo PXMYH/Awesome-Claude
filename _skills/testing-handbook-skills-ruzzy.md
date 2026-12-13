@@ -25,17 +25,17 @@ prompt_preview: '---
   both pure Ruby co...'
 full_prompt_length: 12164
 tools_mentioned:
-- ruby
 - Ruby
+- ruby
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/ruzzy/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/ruzzy/SKILL.md
-fetched_at: '2026-12-06T23:36:25.262913+00:00'
+fetched_at: '2026-12-13T15:38:38.430188+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.861072Z'
+  evaluated_at: '2026-12-13T15:40:16.630385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.861080Z'
-indexed_at: '2026-12-06T23:38:17.861088Z'
+  fetched_at: '2026-12-13T15:40:16.630390Z'
+indexed_at: '2026-12-13T15:40:16.630411Z'
 ---

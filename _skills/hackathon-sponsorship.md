@@ -17,10 +17,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/hackathon-sponsorship/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hackathon-sponsorship/SKILL.md
-fetched_at: '2026-12-06T23:31:12.412226+00:00'
+fetched_at: '2026-12-13T15:34:21.714018+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.750348Z'
+  evaluated_at: '2026-12-13T15:40:13.530795Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.750355Z'
-indexed_at: '2026-12-06T23:38:12.750360Z'
+  fetched_at: '2026-12-13T15:40:13.530800Z'
+indexed_at: '2026-12-13T15:40:13.530819Z'
 ---

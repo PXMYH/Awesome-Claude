@@ -8,9 +8,9 @@ prompt_preview: "---\nname: measure-experiment-design\ndescription: Designs an A
   \ an existing hypothesis. Use when planning an experiment to validate a product\
   \ change or test an assumption you have already framed. To articulate the hypothesis\
   \ itself first, use define-hypothesis.\nlicense: Apache-2.0\nmetadata:\n  phase:\
-  \ measure\n  version: \"2.1.0\"\n  updated: 2026-06-10\n  category: validation\n\
+  \ measure\n  version: \"2.2.0\"\n  updated: 2026-12-08\n  category: validation\n\
   \  frameworks: [triple-diamond, lean-startup, d..."
-full_prompt_length: 4329
+full_prompt_length: 4365
 tools_mentioned:
 - go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/measure-experiment-design/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/measure-experiment-design/SKILL.md
-fetched_at: '2026-12-06T23:35:30.012107+00:00'
+fetched_at: '2026-12-13T15:37:52.575718+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.240931Z'
+  evaluated_at: '2026-12-13T15:40:16.267351Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.240937Z'
-indexed_at: '2026-12-06T23:38:17.240943Z'
+  fetched_at: '2026-12-13T15:40:16.267355Z'
+indexed_at: '2026-12-13T15:40:16.267373Z'
 ---

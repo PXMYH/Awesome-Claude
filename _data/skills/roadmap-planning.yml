@@ -9,7 +9,7 @@ prompt_preview: "---\nname: roadmap-planning\nargument-hint: \"[product and plan
   \ strategic roadmap planning by orchestrating prioritization, epic definition, stakeholder\
   \ alignment, and release sequencing skills into a structured process. Use this to\
   \ move from disconnected fe..."
-full_prompt_length: 19379
+full_prompt_length: 20012
 tools_mentioned:
 - go
 category: community
@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/roadmap-planning/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/roadmap-planning/SKILL.md
-fetched_at: '2026-12-06T23:29:56.656251+00:00'
+fetched_at: '2026-12-13T15:33:15.547554+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.556712Z'
+  evaluated_at: '2026-12-13T15:40:12.802402Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.556717Z'
-indexed_at: '2026-12-06T23:38:11.556722Z'
+  fetched_at: '2026-12-13T15:40:12.802406Z'
+indexed_at: '2026-12-13T15:40:12.802428Z'

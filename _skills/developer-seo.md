@@ -13,18 +13,18 @@ prompt_preview: "---\nname: developer-seo\ndescription: |\n  SEO strategy for te
   \  - Technical keyword research\n  - Developer..."
 full_prompt_length: 8959
 tools_mentioned:
-- react
-- Node.js
 - JavaScript
+- Node.js
+- react
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-seo/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-seo/SKILL.md
-fetched_at: '2026-12-06T23:31:11.550638+00:00'
+fetched_at: '2026-12-13T15:34:21.023060+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.731198Z'
+  evaluated_at: '2026-12-13T15:40:13.519717Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.731204Z'
-indexed_at: '2026-12-06T23:38:12.731210Z'
+  fetched_at: '2026-12-13T15:40:13.519721Z'
+indexed_at: '2026-12-13T15:40:13.519738Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-persona/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-persona/SKILL.md
-fetched_at: '2026-12-06T23:35:28.625748+00:00'
+fetched_at: '2026-12-13T15:37:51.302166+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.212322Z'
+  evaluated_at: '2026-12-13T15:40:16.251312Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.212330Z'
-indexed_at: '2026-12-06T23:38:17.212337Z'
+  fetched_at: '2026-12-13T15:40:16.251316Z'
+indexed_at: '2026-12-13T15:40:16.251334Z'
 ---

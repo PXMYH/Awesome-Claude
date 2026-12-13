@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/web-typography/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/web-typography/SKILL.md
-fetched_at: '2026-12-06T23:37:04.659928+00:00'
+fetched_at: '2026-12-13T15:39:08.957389+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.421956Z'
+  evaluated_at: '2026-12-13T15:40:16.952631Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.421962Z'
-indexed_at: '2026-12-06T23:38:18.421973Z'
+  fetched_at: '2026-12-13T15:40:16.952635Z'
+indexed_at: '2026-12-13T15:40:16.952650Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/explorer-interface-brief/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/explorer-interface-brief/SKILL.md
-fetched_at: '2026-12-06T23:32:50.741537+00:00'
+fetched_at: '2026-12-13T15:36:06.243064+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.385563Z'
+  evaluated_at: '2026-12-13T15:40:14.938498Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.385569Z'
-indexed_at: '2026-12-06T23:38:14.385574Z'
+  fetched_at: '2026-12-13T15:40:14.938503Z'
+indexed_at: '2026-12-13T15:40:14.938519Z'
 ---

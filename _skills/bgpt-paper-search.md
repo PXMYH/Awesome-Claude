@@ -24,10 +24,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/bgpt-paper-search/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/bgpt-paper-search/SKILL.md
-fetched_at: '2026-12-06T23:26:04.014059+00:00'
+fetched_at: '2026-12-13T15:29:59.185239+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.079081Z'
+  evaluated_at: '2026-12-13T15:40:10.687037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.079088Z'
-indexed_at: '2026-12-06T23:38:08.079093Z'
+  fetched_at: '2026-12-13T15:40:10.687041Z'
+indexed_at: '2026-12-13T15:40:10.687062Z'
 ---

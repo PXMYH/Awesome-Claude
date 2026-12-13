@@ -25,10 +25,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-linguistics-semantic-drift/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-linguistics-semantic-drift/SKILL.md
-fetched_at: '2026-12-06T23:30:42.277936+00:00'
+fetched_at: '2026-12-13T15:33:52.794893+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.283513Z'
+  evaluated_at: '2026-12-13T15:40:13.225889Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.283519Z'
-indexed_at: '2026-12-06T23:38:12.283525Z'
+  fetched_at: '2026-12-13T15:40:13.225894Z'
+indexed_at: '2026-12-13T15:40:13.225914Z'
 ---

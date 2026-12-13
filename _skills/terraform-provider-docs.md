@@ -19,10 +19,10 @@ category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/provider-docs/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-docs/SKILL.md
-fetched_at: '2026-12-06T23:30:16.893927+00:00'
+fetched_at: '2026-12-13T15:33:31.465875+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.812745Z'
+  evaluated_at: '2026-12-13T15:40:12.954276Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.812751Z'
-indexed_at: '2026-12-06T23:38:11.812757Z'
+  fetched_at: '2026-12-13T15:40:12.954281Z'
+indexed_at: '2026-12-13T15:40:12.954299Z'
 ---

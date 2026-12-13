@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/define-problem-statement/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/define-problem-statement/SKILL.md
-fetched_at: '2026-12-06T23:35:25.125736+00:00'
+fetched_at: '2026-12-13T15:37:48.259034+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.128889Z'
+  evaluated_at: '2026-12-13T15:40:16.210484Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.128895Z'
-indexed_at: '2026-12-06T23:38:17.128900Z'
+  fetched_at: '2026-12-13T15:40:16.210488Z'
+indexed_at: '2026-12-13T15:40:16.210502Z'
 ---

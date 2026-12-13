@@ -18,10 +18,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/researchers-historical/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-historical/SKILL.md
-fetched_at: '2026-12-06T23:28:34.345822+00:00'
+fetched_at: '2026-12-13T15:32:09.028386+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.138262Z'
+  evaluated_at: '2026-12-13T15:40:11.924835Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.138269Z'
-indexed_at: '2026-12-06T23:38:10.138274Z'
+  fetched_at: '2026-12-13T15:40:11.924839Z'
+indexed_at: '2026-12-13T15:40:11.924857Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/pricing-packaging-tracker/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/pricing-packaging-tracker/SKILL.md
-fetched_at: '2026-12-06T23:29:54.969138+00:00'
+fetched_at: '2026-12-13T15:33:14.238057+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.520819Z'
+  evaluated_at: '2026-12-13T15:40:12.781076Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.520826Z'
-indexed_at: '2026-12-06T23:38:11.520831Z'
+  fetched_at: '2026-12-13T15:40:12.781080Z'
+indexed_at: '2026-12-13T15:40:12.781097Z'
 ---

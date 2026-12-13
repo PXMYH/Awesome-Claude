@@ -17,10 +17,10 @@ category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/nano-banana-pro/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/nano-banana-pro/SKILL.md
-fetched_at: '2026-12-06T23:35:54.718801+00:00'
+fetched_at: '2026-12-13T15:38:14.449785+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.541891Z'
+  evaluated_at: '2026-12-13T15:40:16.444935Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.541897Z'
-indexed_at: '2026-12-06T23:38:17.541902Z'
+  fetched_at: '2026-12-13T15:40:16.444940Z'
+indexed_at: '2026-12-13T15:40:16.444961Z'
 ---

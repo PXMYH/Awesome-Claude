@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/it-operations/skills/endpoint-management/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/it-operations/skills/endpoint-management/SKILL.md
-fetched_at: '2026-12-06T23:28:52.286203+00:00'
+fetched_at: '2026-12-13T15:32:24.736252+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.435482Z'
+  evaluated_at: '2026-12-13T15:40:12.109344Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.435488Z'
-indexed_at: '2026-12-06T23:38:10.435493Z'
+  fetched_at: '2026-12-13T15:40:12.109349Z'
+indexed_at: '2026-12-13T15:40:12.109361Z'
 ---

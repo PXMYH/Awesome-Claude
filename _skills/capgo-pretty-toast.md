@@ -15,18 +15,18 @@ prompt_preview: '---
   warning, loading, update, promise, dismiss, dismissAll...'
 full_prompt_length: 12326
 tools_mentioned:
-- go
-- react
 - JavaScript
+- react
+- go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-pretty-toast/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-pretty-toast/SKILL.md
-fetched_at: '2026-12-06T23:25:29.066415+00:00'
+fetched_at: '2026-12-13T15:29:30.441519+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.603302Z'
+  evaluated_at: '2026-12-13T15:40:10.403274Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.603308Z'
-indexed_at: '2026-12-06T23:38:07.603313Z'
+  fetched_at: '2026-12-13T15:40:10.403279Z'
+indexed_at: '2026-12-13T15:40:10.403298Z'
 ---

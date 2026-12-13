@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-ota-native-compatibility/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-ota-native-compatibility/SKILL.md
-fetched_at: '2026-12-06T23:25:28.915205+00:00'
+fetched_at: '2026-12-13T15:29:30.310087+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.600465Z'
+  evaluated_at: '2026-12-13T15:40:10.401506Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.600471Z'
-indexed_at: '2026-12-06T23:38:07.600477Z'
+  fetched_at: '2026-12-13T15:40:10.401510Z'
+indexed_at: '2026-12-13T15:40:10.401515Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-small-business-tax/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-small-business-tax/SKILL.md
-fetched_at: '2026-12-06T23:32:06.664440+00:00'
+fetched_at: '2026-12-13T15:35:26.542066+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.589395Z'
+  evaluated_at: '2026-12-13T15:40:14.341684Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.589400Z'
-indexed_at: '2026-12-06T23:38:13.589406Z'
+  fetched_at: '2026-12-13T15:40:14.341689Z'
+indexed_at: '2026-12-13T15:40:14.341693Z'
 ---

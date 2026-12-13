@@ -21,18 +21,18 @@ prompt_preview: '---
 full_prompt_length: 13139
 tools_mentioned:
 - Azure
-- Rust
 - python
+- Rust
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/polars/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/polars/SKILL.md
-fetched_at: '2026-12-06T23:26:18.103890+00:00'
+fetched_at: '2026-12-13T15:30:11.822400+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.392357Z'
+  evaluated_at: '2026-12-13T15:40:10.867063Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.392363Z'
-indexed_at: '2026-12-06T23:38:08.392372Z'
+  fetched_at: '2026-12-13T15:40:10.867069Z'
+indexed_at: '2026-12-13T15:40:10.867074Z'

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/broken-link-checker/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/broken-link-checker/SKILL.md
-fetched_at: '2026-12-06T23:34:02.875393+00:00'
+fetched_at: '2026-12-13T15:36:39.383538+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.724375Z'
+  evaluated_at: '2026-12-13T15:40:15.400952Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.724382Z'
-indexed_at: '2026-12-06T23:38:15.724387Z'
+  fetched_at: '2026-12-13T15:40:15.400957Z'
+indexed_at: '2026-12-13T15:40:15.400979Z'
 ---

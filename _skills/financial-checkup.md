@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/financial-checkup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/financial-checkup/SKILL.md
-fetched_at: '2026-12-06T23:32:56.042762+00:00'
+fetched_at: '2026-12-13T15:36:11.016579+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.484401Z'
+  evaluated_at: '2026-12-13T15:40:15.009877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.484406Z'
-indexed_at: '2026-12-06T23:38:14.484412Z'
+  fetched_at: '2026-12-13T15:40:15.009881Z'
+indexed_at: '2026-12-13T15:40:15.009899Z'
 ---

@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/scale-colony/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/scale-colony/SKILL.md
-fetched_at: '2026-12-06T23:35:10.773518+00:00'
+fetched_at: '2026-12-13T15:37:36.637429+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.886118Z'
+  evaluated_at: '2026-12-13T15:40:16.067343Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.886124Z'
-indexed_at: '2026-12-06T23:38:16.886130Z'
+  fetched_at: '2026-12-13T15:40:16.067348Z'
+indexed_at: '2026-12-13T15:40:16.067364Z'
 ---

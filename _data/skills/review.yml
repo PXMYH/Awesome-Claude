@@ -11,17 +11,17 @@ prompt_preview: "---\nname: review\ndescription: |\n  Adversarial senior review 
   \ high-blast-radius, when the user says \"revie..."
 full_prompt_length: 3833
 tools_mentioned:
-- go
 - GO
+- go
 category: community
 category_display: Community
 source_repo: JuliusBrussee/blueprint
 source_path: skills/review/SKILL.md
 source_url: https://github.com/JuliusBrussee/blueprint/blob/main/skills/review/SKILL.md
-fetched_at: '2026-12-06T23:26:00.135848+00:00'
+fetched_at: '2026-12-13T15:29:56.065760+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.032701Z'
+  evaluated_at: '2026-12-13T15:40:10.662211Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.032707Z'
-indexed_at: '2026-12-06T23:38:08.032713Z'
+  fetched_at: '2026-12-13T15:40:10.662230Z'
+indexed_at: '2026-12-13T15:40:10.662236Z'

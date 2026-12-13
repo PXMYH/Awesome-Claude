@@ -26,18 +26,18 @@ prompt_preview: '---
   <id> -f json` before any live browser action....'
 full_prompt_length: 16451
 tools_mentioned:
-- Node.js
-- React
 - JavaScript
+- React
+- Node.js
 category: community
 category_display: Community
 source_repo: agentrhq/webcmd
 source_path: skills/webcmd-browser/SKILL.md
 source_url: https://github.com/agentrhq/webcmd/blob/main/skills/webcmd-browser/SKILL.md
-fetched_at: '2026-12-06T23:28:04.953268+00:00'
+fetched_at: '2026-12-13T15:31:42.762302+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.772362Z'
+  evaluated_at: '2026-12-13T15:40:11.693310Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.772368Z'
-indexed_at: '2026-12-06T23:38:09.772374Z'
+  fetched_at: '2026-12-13T15:40:11.693314Z'
+indexed_at: '2026-12-13T15:40:11.693337Z'
 ---

@@ -24,10 +24,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/grpo-rl-training/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/grpo-rl-training/SKILL.md
-fetched_at: '2026-12-06T23:26:42.228101+00:00'
+fetched_at: '2026-12-13T15:30:31.726657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.716080Z'
+  evaluated_at: '2026-12-13T15:40:11.063652Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.716086Z'
-indexed_at: '2026-12-06T23:38:08.716091Z'
+  fetched_at: '2026-12-13T15:40:11.063656Z'
+indexed_at: '2026-12-13T15:40:11.063661Z'
 ---

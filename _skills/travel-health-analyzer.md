@@ -69,10 +69,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/travel-health-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/travel-health-analyzer/SKILL.md
-fetched_at: '2026-12-06T23:30:23.437291+00:00'
+fetched_at: '2026-12-13T15:33:36.633379+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.914396Z'
+  evaluated_at: '2026-12-13T15:40:13.010450Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -86,6 +86,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.914402Z'
-indexed_at: '2026-12-06T23:38:11.914408Z'
+  fetched_at: '2026-12-13T15:40:13.010456Z'
+indexed_at: '2026-12-13T15:40:13.010478Z'
 ---

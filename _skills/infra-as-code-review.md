@@ -22,22 +22,22 @@ prompt_preview: '---
   Produce a stru...'
 full_prompt_length: 13395
 tools_mentioned:
-- rest
 - aws
 - Rest
+- GCP
 - AWS
+- rest
 - go
 - Azure
-- GCP
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/infra-as-code-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/infra-as-code-review/SKILL.md
-fetched_at: '2026-12-06T23:33:16.516651+00:00'
+fetched_at: '2026-12-13T15:36:31.233677+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.862492Z'
+  evaluated_at: '2026-12-13T15:40:15.295679Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.862497Z'
-indexed_at: '2026-12-06T23:38:14.862503Z'
+  fetched_at: '2026-12-13T15:40:15.295683Z'
+indexed_at: '2026-12-13T15:40:15.295702Z'
 ---

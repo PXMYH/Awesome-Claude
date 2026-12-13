@@ -17,17 +17,17 @@ prompt_preview: '---
 full_prompt_length: 16004
 tools_mentioned:
 - Kubernetes
-- Redis
 - WebSocket
+- Redis
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/systems-architecture/skills/system-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/system-design/SKILL.md
-fetched_at: '2026-12-06T23:36:51.862290+00:00'
+fetched_at: '2026-12-13T15:38:58.800152+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.164031Z'
+  evaluated_at: '2026-12-13T15:40:16.806025Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.164037Z'
-indexed_at: '2026-12-06T23:38:18.164043Z'
+  fetched_at: '2026-12-13T15:40:16.806029Z'
+indexed_at: '2026-12-13T15:40:16.806048Z'

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/expand-awareness/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/expand-awareness/SKILL.md
-fetched_at: '2026-12-06T23:34:47.106508+00:00'
+fetched_at: '2026-12-13T15:37:16.946468+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.383644Z'
+  evaluated_at: '2026-12-13T15:40:15.780844Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.383651Z'
-indexed_at: '2026-12-06T23:38:16.383656Z'
+  fetched_at: '2026-12-13T15:40:15.780848Z'
+indexed_at: '2026-12-13T15:40:15.780867Z'

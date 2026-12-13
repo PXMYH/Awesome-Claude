@@ -21,10 +21,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/reproducibility-statement/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/reproducibility-statement/SKILL.md
-fetched_at: '2026-12-06T23:27:00.745847+00:00'
+fetched_at: '2026-12-13T15:30:46.428522+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.869317Z'
+  evaluated_at: '2026-12-13T15:40:11.161622Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.869323Z'
-indexed_at: '2026-12-06T23:38:08.869328Z'
+  fetched_at: '2026-12-13T15:40:11.161627Z'
+indexed_at: '2026-12-13T15:40:11.161632Z'
 ---

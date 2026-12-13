@@ -17,10 +17,10 @@ category_display: Community
 source_repo: ykdojo/paper-search
 source_path: skills/paper-search/SKILL.md
 source_url: https://github.com/ykdojo/paper-search/blob/main/skills/paper-search/SKILL.md
-fetched_at: '2026-12-06T23:37:16.023435+00:00'
+fetched_at: '2026-12-13T15:39:18.826263+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.539809Z'
+  evaluated_at: '2026-12-13T15:40:17.025073Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.539815Z'
-indexed_at: '2026-12-06T23:38:18.539820Z'
+  fetched_at: '2026-12-13T15:40:17.025078Z'
+indexed_at: '2026-12-13T15:40:17.025096Z'
 ---

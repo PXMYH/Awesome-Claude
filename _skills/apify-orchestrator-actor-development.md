@@ -12,20 +12,20 @@ prompt_preview: "---\nname: apify-orchestrator-actor-development\ndescription: B
   \ actor-development\n  keywor..."
 full_prompt_length: 11995
 tools_mentioned:
+- REST
 - JavaScript
 - TypeScript
-- Python
 - typescript
-- REST
+- Python
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-orchestrator-actor-development/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-orchestrator-actor-development/SKILL.md
-fetched_at: '2026-12-06T23:28:17.896618+00:00'
+fetched_at: '2026-12-13T15:31:53.712252+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.923665Z'
+  evaluated_at: '2026-12-13T15:40:11.785164Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.923671Z'
-indexed_at: '2026-12-06T23:38:09.923676Z'
+  fetched_at: '2026-12-13T15:40:11.785189Z'
+indexed_at: '2026-12-13T15:40:11.785217Z'
 ---

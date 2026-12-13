@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/epic-progress-report/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/epic-progress-report/SKILL.md
-fetched_at: '2026-12-06T23:32:43.543072+00:00'
+fetched_at: '2026-12-13T15:36:00.362335+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.255075Z'
+  evaluated_at: '2026-12-13T15:40:14.847350Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.255081Z'
-indexed_at: '2026-12-06T23:38:14.255086Z'
+  fetched_at: '2026-12-13T15:40:14.847354Z'
+indexed_at: '2026-12-13T15:40:14.847367Z'
 ---

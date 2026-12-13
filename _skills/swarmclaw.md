@@ -14,17 +14,17 @@ prompt_preview: "---\nname: swarmclaw\ndescription: AI agent runtime and multi-a
   \ files, and session data are stored on t..."
 full_prompt_length: 7828
 tools_mentioned:
-- REST
 - JavaScript
+- REST
 category: community
 category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/swarmclaw/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/swarmclaw/SKILL.md
-fetched_at: '2026-12-06T23:35:55.674863+00:00'
+fetched_at: '2026-12-13T15:38:15.323637+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.557069Z'
+  evaluated_at: '2026-12-13T15:40:16.454001Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.557075Z'
-indexed_at: '2026-12-06T23:38:17.557080Z'
+  fetched_at: '2026-12-13T15:40:16.454005Z'
+indexed_at: '2026-12-13T15:40:16.454022Z'
 ---

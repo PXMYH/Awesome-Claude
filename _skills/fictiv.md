@@ -15,18 +15,18 @@ prompt_preview: '---
   when the user mentions Fictiv, wants a part CNC machined, 3D print...'
 full_prompt_length: 14217
 tools_mentioned:
-- Python
-- Go
 - JavaScript
+- Go
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/fictiv/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/fictiv/SKILL.md
-fetched_at: '2026-12-06T23:26:08.446481+00:00'
+fetched_at: '2026-12-13T15:30:02.908019+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.172309Z'
+  evaluated_at: '2026-12-13T15:40:10.740846Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.172315Z'
-indexed_at: '2026-12-06T23:38:08.172321Z'
+  fetched_at: '2026-12-13T15:40:10.740852Z'
+indexed_at: '2026-12-13T15:40:10.740859Z'
 ---

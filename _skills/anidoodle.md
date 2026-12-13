@@ -19,10 +19,10 @@ category_display: Community
 source_repo: alexgreensh/anidoodle
 source_path: skills/anidoodle/SKILL.md
 source_url: https://github.com/alexgreensh/anidoodle/blob/main/skills/anidoodle/SKILL.md
-fetched_at: '2026-12-06T23:28:07.211369+00:00'
+fetched_at: '2026-12-13T15:31:44.845151+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.780471Z'
+  evaluated_at: '2026-12-13T15:40:11.698424Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.780477Z'
-indexed_at: '2026-12-06T23:38:09.780483Z'
+  fetched_at: '2026-12-13T15:40:11.698428Z'
+indexed_at: '2026-12-13T15:40:11.698446Z'
 ---

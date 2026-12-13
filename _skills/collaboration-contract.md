@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/collaboration-contract/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/collaboration-contract/SKILL.md
-fetched_at: '2026-12-06T23:32:10.861929+00:00'
+fetched_at: '2026-12-13T15:35:32.750704+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.660380Z'
+  evaluated_at: '2026-12-13T15:40:14.426754Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.660386Z'
-indexed_at: '2026-12-06T23:38:13.660391Z'
+  fetched_at: '2026-12-13T15:40:14.426758Z'
+indexed_at: '2026-12-13T15:40:14.426776Z'
 ---

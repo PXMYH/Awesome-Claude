@@ -17,10 +17,10 @@ category_display: Community
 source_repo: jahro-console/unity-agent-skills
 source_path: skills/jahro-logging/SKILL.md
 source_url: https://github.com/jahro-console/unity-agent-skills/blob/main/skills/jahro-logging/SKILL.md
-fetched_at: '2026-12-06T23:31:04.297381+00:00'
+fetched_at: '2026-12-13T15:34:15.047296+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.641081Z'
+  evaluated_at: '2026-12-13T15:40:13.468405Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.641087Z'
-indexed_at: '2026-12-06T23:38:12.641093Z'
+  fetched_at: '2026-12-13T15:40:13.468435Z'
+indexed_at: '2026-12-13T15:40:13.468441Z'

@@ -33,10 +33,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/subject-line-lab/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/subject-line-lab/SKILL.md
-fetched_at: '2026-12-06T23:29:22.467643+00:00'
+fetched_at: '2026-12-13T15:32:49.155608+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.952265Z'
+  evaluated_at: '2026-12-13T15:40:12.432294Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.952271Z'
-indexed_at: '2026-12-06T23:38:10.952290Z'
+  fetched_at: '2026-12-13T15:40:12.432299Z'
+indexed_at: '2026-12-13T15:40:12.432316Z'
 ---

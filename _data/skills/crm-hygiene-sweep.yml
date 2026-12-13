@@ -12,7 +12,7 @@ prompt_preview: '---
   duplicate records, reported per owner with suggested fixes a human approves. Use
   when asked to clean up my CRM, find stale deals, have Duet check HubSpot every week,
   which deals have no next step, or pipeline hygiene check. Pro...'
-full_prompt_length: 3600
+full_prompt_length: 3620
 tools_mentioned:
 - go
 category: community
@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/crm-hygiene-sweep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/crm-hygiene-sweep/SKILL.md
-fetched_at: '2026-12-06T23:32:19.865092+00:00'
+fetched_at: '2026-12-13T15:35:41.380609+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.824152Z'
+  evaluated_at: '2026-12-13T15:40:14.554550Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.824157Z'
-indexed_at: '2026-12-06T23:38:13.824163Z'
+  fetched_at: '2026-12-13T15:40:14.554554Z'
+indexed_at: '2026-12-13T15:40:14.554559Z'

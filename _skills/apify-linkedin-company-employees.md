@@ -22,10 +22,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-linkedin-company-employees/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-linkedin-company-employees/SKILL.md
-fetched_at: '2026-12-06T23:28:17.436412+00:00'
+fetched_at: '2026-12-13T15:31:53.285870+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.914942Z'
+  evaluated_at: '2026-12-13T15:40:11.779508Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.914948Z'
-indexed_at: '2026-12-06T23:38:09.914954Z'
+  fetched_at: '2026-12-13T15:40:11.779514Z'
+indexed_at: '2026-12-13T15:40:11.779535Z'
 ---

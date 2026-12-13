@@ -15,17 +15,17 @@ prompt_preview: '---
   — for expert review. (For non-clinical/UX rese...'
 full_prompt_length: 4966
 tools_mentioned:
-- GCP
 - rest
+- GCP
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/clinical-trial-protocol/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/clinical-trial-protocol/SKILL.md
-fetched_at: '2026-12-06T23:31:58.728725+00:00'
+fetched_at: '2026-12-13T15:35:08.283597+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.441053Z'
+  evaluated_at: '2026-12-13T15:40:14.091305Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.441058Z'
-indexed_at: '2026-12-06T23:38:13.441064Z'
+  fetched_at: '2026-12-13T15:40:14.091309Z'
+indexed_at: '2026-12-13T15:40:14.091314Z'
 ---

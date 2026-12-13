@@ -39,10 +39,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-notify/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-notify/SKILL.md
-fetched_at: '2026-12-06T23:29:42.478258+00:00'
+fetched_at: '2026-12-13T15:33:04.143293+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.276740Z'
+  evaluated_at: '2026-12-13T15:40:12.632926Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,5 +56,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.276746Z'
-indexed_at: '2026-12-06T23:38:11.276751Z'
+  fetched_at: '2026-12-13T15:40:12.632929Z'
+indexed_at: '2026-12-13T15:40:12.632933Z'

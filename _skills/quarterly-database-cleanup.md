@@ -18,10 +18,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/quarterly-database-cleanup/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/quarterly-database-cleanup/SKILL.md
-fetched_at: '2026-12-06T23:27:26.836738+00:00'
+fetched_at: '2026-12-13T15:31:09.068570+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.144322Z'
+  evaluated_at: '2026-12-13T15:40:11.322700Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.144329Z'
-indexed_at: '2026-12-06T23:38:09.144334Z'
+  fetched_at: '2026-12-13T15:40:11.322705Z'
+indexed_at: '2026-12-13T15:40:11.322710Z'
 ---

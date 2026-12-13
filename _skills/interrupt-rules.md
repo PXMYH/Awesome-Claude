@@ -15,17 +15,17 @@ prompt_preview: '---
   quiet hours, and the three-line alert format."
 
   d...'
-full_prompt_length: 3814
+full_prompt_length: 3835
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/interrupt-rules/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/interrupt-rules/SKILL.md
-fetched_at: '2026-12-06T23:33:17.596750+00:00'
+fetched_at: '2026-12-13T15:36:32.759567+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.882994Z'
+  evaluated_at: '2026-12-13T15:40:15.317268Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.883000Z'
-indexed_at: '2026-12-06T23:38:14.883006Z'
+  fetched_at: '2026-12-13T15:40:15.317272Z'
+indexed_at: '2026-12-13T15:40:15.317280Z'
 ---

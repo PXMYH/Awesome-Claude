@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/blast-radius-drill/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/blast-radius-drill/SKILL.md
-fetched_at: '2026-12-06T23:31:45.288418+00:00'
+fetched_at: '2026-12-13T15:34:53.905157+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.199114Z'
+  evaluated_at: '2026-12-13T15:40:13.880511Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.199119Z'
-indexed_at: '2026-12-06T23:38:13.199125Z'
+  fetched_at: '2026-12-13T15:40:13.880516Z'
+indexed_at: '2026-12-13T15:40:13.880535Z'
 ---

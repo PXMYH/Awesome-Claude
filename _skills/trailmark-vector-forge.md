@@ -16,21 +16,21 @@ prompt_preview: '---
   escaped mutants via mutation testing, creating cross-imple...'
 full_prompt_length: 19285
 tools_mentioned:
-- rust
 - python
-- Python
-- go
-- Rust
 - Go
+- rust
+- Rust
+- go
+- Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/vector-forge/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/vector-forge/SKILL.md
-fetched_at: '2026-12-06T23:36:28.102068+00:00'
+fetched_at: '2026-12-13T15:38:40.659261+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.918687Z'
+  evaluated_at: '2026-12-13T15:40:16.661085Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.918694Z'
-indexed_at: '2026-12-06T23:38:17.918699Z'
+  fetched_at: '2026-12-13T15:40:16.661123Z'
+indexed_at: '2026-12-13T15:40:16.661131Z'
 ---

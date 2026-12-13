@@ -33,10 +33,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/job-description-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/job-description-writer/SKILL.md
-fetched_at: '2026-12-06T23:33:20.838796+00:00'
+fetched_at: '2026-12-13T15:36:36.016189+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.947788Z'
+  evaluated_at: '2026-12-13T15:40:15.362937Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,5 +50,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.947793Z'
-indexed_at: '2026-12-06T23:38:14.947799Z'
+  fetched_at: '2026-12-13T15:40:15.362941Z'
+indexed_at: '2026-12-13T15:40:15.362946Z'

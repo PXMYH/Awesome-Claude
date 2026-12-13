@@ -25,10 +25,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pptx-posters/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pptx-posters/SKILL.md
-fetched_at: '2026-12-06T23:26:18.241904+00:00'
+fetched_at: '2026-12-13T15:30:11.934133+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.395500Z'
+  evaluated_at: '2026-12-13T15:40:10.868929Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.395506Z'
-indexed_at: '2026-12-06T23:38:08.395512Z'
+  fetched_at: '2026-12-13T15:40:10.868934Z'
+indexed_at: '2026-12-13T15:40:10.868939Z'

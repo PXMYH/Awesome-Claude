@@ -1,8 +1,8 @@
 ---
 id: claudeskill-loki-mode
 slug: claudeskill-loki-mode
-name: Loki Mode v11.200.0
-description: '**v11.200.0 | [Autonomi](https://www.autonomi.dev/) flagship product
+name: Loki Mode v11.245.0
+description: '**v11.245.0 | [Autonomi](https://www.autonomi.dev/) flagship product
   | core skill**'
 prompt_preview: '---
 
@@ -15,28 +15,24 @@ prompt_preview: '---
   ---
 
 
-  # Loki Mode v11.200.0
+  # Loki Mode v11.245.0
 
 
-  **Current entry points (Loki 10 engine):** `loki "<task>"`, `loki owner/repo#N`
-  and `loki quick "<task>"` run the Loki 10 engine and end with a signed receipt (`loki
-  verify`). `loki backlog owner/repo --all` runs many issues in par...'
-full_prompt_length: 28038
+  **What this skill does.** It hands the user''s task to the Loki 10 engine, follows
+  the run until it ends, and tells the user the outcome, the pull request (if any)
+  and the signed receipt in plain words. The engine does the work: it...'
+full_prompt_length: 8328
 tools_mentioned:
-- TypeScript
-- Docker
-- GraphQL
 - docker
-- rest
 category: community
 category_display: Community
 source_repo: asklokesh/claudeskill-loki-mode
 source_path: SKILL.md
 source_url: https://github.com/asklokesh/claudeskill-loki-mode/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:28:24.281705+00:00'
+fetched_at: '2026-12-13T15:31:59.969891+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.994840Z'
+  evaluated_at: '2026-12-13T15:40:11.839105Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.994845Z'
-indexed_at: '2026-12-06T23:38:09.994851Z'
+  fetched_at: '2026-12-13T15:40:11.839142Z'
+indexed_at: '2026-12-13T15:40:11.839154Z'
 ---

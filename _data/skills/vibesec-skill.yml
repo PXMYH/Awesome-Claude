@@ -28,10 +28,10 @@ category_display: Community
 source_repo: BehiSecc/VibeSec-Skill
 source_path: SKILL.md
 source_url: https://github.com/BehiSecc/VibeSec-Skill/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:25:19.543552+00:00'
+fetched_at: '2026-12-13T15:29:22.444454+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.447600Z'
+  evaluated_at: '2026-12-13T15:40:10.310420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.447606Z'
-indexed_at: '2026-12-06T23:38:07.447611Z'
+  fetched_at: '2026-12-13T15:40:10.310426Z'
+indexed_at: '2026-12-13T15:40:10.310450Z'

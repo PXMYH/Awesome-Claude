@@ -17,17 +17,17 @@ prompt_preview: '---
   (Google Search Scraper → AI Web Scraper → B...'
 full_prompt_length: 17655
 tools_mentioned:
-- Node.js
 - REST
+- Node.js
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-lead-scoring-enrichment/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-lead-scoring-enrichment/SKILL.md
-fetched_at: '2026-12-06T23:28:17.108038+00:00'
+fetched_at: '2026-12-13T15:31:53.008656+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.909109Z'
+  evaluated_at: '2026-12-13T15:40:11.775818Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.909115Z'
-indexed_at: '2026-12-06T23:38:09.909120Z'
+  fetched_at: '2026-12-13T15:40:11.775823Z'
+indexed_at: '2026-12-13T15:40:11.775844Z'
 ---

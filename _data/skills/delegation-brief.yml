@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/delegation-brief/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/delegation-brief/SKILL.md
-fetched_at: '2026-12-06T23:32:30.251635+00:00'
+fetched_at: '2026-12-13T15:35:49.641789+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.012985Z'
+  evaluated_at: '2026-12-13T15:40:14.677592Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.012991Z'
-indexed_at: '2026-12-06T23:38:14.012996Z'
+  fetched_at: '2026-12-13T15:40:14.677597Z'
+indexed_at: '2026-12-13T15:40:14.677617Z'

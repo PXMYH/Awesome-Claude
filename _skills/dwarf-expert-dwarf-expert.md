@@ -25,18 +25,18 @@ prompt_preview: '---
   Expertise for DWARF debug info: parsing...'
 full_prompt_length: 5988
 tools_mentioned:
-- Rust
 - Go
+- Rust
 - Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/dwarf-expert/skills/dwarf-expert/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/dwarf-expert/skills/dwarf-expert/SKILL.md
-fetched_at: '2026-12-06T23:36:11.937808+00:00'
+fetched_at: '2026-12-13T15:38:28.517545+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.699567Z'
+  evaluated_at: '2026-12-13T15:40:16.538929Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.699574Z'
-indexed_at: '2026-12-06T23:38:17.699579Z'
+  fetched_at: '2026-12-13T15:40:16.538956Z'
+indexed_at: '2026-12-13T15:40:16.538962Z'
 ---

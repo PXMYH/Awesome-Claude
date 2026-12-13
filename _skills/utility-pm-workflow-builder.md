@@ -20,10 +20,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/utility-pm-workflow-builder/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-workflow-builder/SKILL.md
-fetched_at: '2026-12-06T23:35:34.343029+00:00'
+fetched_at: '2026-12-13T15:37:56.515930+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.330999Z'
+  evaluated_at: '2026-12-13T15:40:16.319592Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.331005Z'
-indexed_at: '2026-12-06T23:38:17.331011Z'
+  fetched_at: '2026-12-13T15:40:16.319596Z'
+indexed_at: '2026-12-13T15:40:16.319612Z'
 ---

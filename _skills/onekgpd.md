@@ -13,8 +13,8 @@ prompt_preview: "---\nname: onekgpd\ndescription: >\n  Queries the 1000 Genomes 
   \ individuals\n  in a gene or region,..."
 full_prompt_length: 22492
 tools_mentioned:
-- gRPC
 - REST
+- gRPC
 - python
 - Python
 category: scientific
@@ -22,10 +22,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/onekgpd/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/onekgpd/SKILL.md
-fetched_at: '2026-12-06T23:26:15.515927+00:00'
+fetched_at: '2026-12-13T15:30:09.410291+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.328575Z'
+  evaluated_at: '2026-12-13T15:40:10.830918Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.328581Z'
-indexed_at: '2026-12-06T23:38:08.328587Z'
+  fetched_at: '2026-12-13T15:40:10.830923Z'
+indexed_at: '2026-12-13T15:40:10.830928Z'
 ---

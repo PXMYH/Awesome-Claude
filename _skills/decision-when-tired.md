@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/decision-when-tired/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/decision-when-tired/SKILL.md
-fetched_at: '2026-12-06T23:32:28.423768+00:00'
+fetched_at: '2026-12-13T15:35:48.120631+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.978763Z'
+  evaluated_at: '2026-12-13T15:40:14.654457Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.978783Z'
-indexed_at: '2026-12-06T23:38:13.978792Z'
+  fetched_at: '2026-12-13T15:40:14.654462Z'
+indexed_at: '2026-12-13T15:40:14.654483Z'
 ---

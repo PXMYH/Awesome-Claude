@@ -23,10 +23,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/rwkv-architecture/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/rwkv-architecture/SKILL.md
-fetched_at: '2026-12-06T23:27:01.758072+00:00'
+fetched_at: '2026-12-13T15:30:47.287695+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.880538Z'
+  evaluated_at: '2026-12-13T15:40:11.168976Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.880544Z'
-indexed_at: '2026-12-06T23:38:08.880549Z'
+  fetched_at: '2026-12-13T15:40:11.168980Z'
+indexed_at: '2026-12-13T15:40:11.169004Z'
 ---

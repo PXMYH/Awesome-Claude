@@ -13,7 +13,7 @@ prompt_preview: '---
   newcomers. Use when someone says ''I just moved to a new country'', ''what do I
   do first after arriving'', ''set up my life in [country]'', or ''I can''t open a
   bank account without an address but can''t rent without a bank''. Produces a s...'
-full_prompt_length: 6285
+full_prompt_length: 6436
 tools_mentioned:
 - rest
 category: community
@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/arrival-setup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/arrival-setup/SKILL.md
-fetched_at: '2026-12-06T23:31:40.695158+00:00'
+fetched_at: '2026-12-13T15:34:48.647783+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.117451Z'
+  evaluated_at: '2026-12-13T15:40:13.806628Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.117457Z'
-indexed_at: '2026-12-06T23:38:13.117462Z'
+  fetched_at: '2026-12-13T15:40:13.806632Z'
+indexed_at: '2026-12-13T15:40:13.806651Z'
 ---

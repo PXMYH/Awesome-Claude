@@ -32,10 +32,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/demand-generation/skills/lifecycle-messaging/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/demand-generation/skills/lifecycle-messaging/SKILL.md
-fetched_at: '2026-12-06T23:28:46.982115+00:00'
+fetched_at: '2026-12-13T15:32:19.613130+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.344452Z'
+  evaluated_at: '2026-12-13T15:40:12.049787Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.344457Z'
-indexed_at: '2026-12-06T23:38:10.344463Z'
+  fetched_at: '2026-12-13T15:40:12.049793Z'
+indexed_at: '2026-12-13T15:40:12.049813Z'
 ---

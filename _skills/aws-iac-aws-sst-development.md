@@ -15,20 +15,20 @@ prompt_preview: '---
   sst.config.ts, $config, $transform, $interpolate, sst.aws.*, sst.Secret, Pulumi/...'
 full_prompt_length: 10696
 tools_mentioned:
-- TypeScript
 - aws
-- Python
-- AWS
 - Go
+- AWS
+- TypeScript
+- Python
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-iac/skills/aws-sst-development/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-iac/skills/aws-sst-development/SKILL.md
-fetched_at: '2026-12-06T23:37:22.328376+00:00'
+fetched_at: '2026-12-13T15:39:24.423908+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.576374Z'
+  evaluated_at: '2026-12-13T15:40:17.046689Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.576380Z'
-indexed_at: '2026-12-06T23:38:18.576386Z'
+  fetched_at: '2026-12-13T15:40:17.046693Z'
+indexed_at: '2026-12-13T15:40:17.046711Z'
 ---

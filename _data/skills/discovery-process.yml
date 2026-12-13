@@ -11,18 +11,18 @@ prompt_preview: "---\nname: discovery-process\nargument-hint: \"[problem hypothe
   \ process. Use t..."
 full_prompt_length: 19810
 tools_mentioned:
-- go
 - Go
 - GO
+- go
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/discovery-process/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/discovery-process/SKILL.md
-fetched_at: '2026-12-06T23:29:49.654306+00:00'
+fetched_at: '2026-12-13T15:33:09.978239+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.403097Z'
+  evaluated_at: '2026-12-13T15:40:12.709678Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.403103Z'
-indexed_at: '2026-12-06T23:38:11.403113Z'
+  fetched_at: '2026-12-13T15:40:12.709683Z'
+indexed_at: '2026-12-13T15:40:12.709706Z'

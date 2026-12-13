@@ -21,10 +21,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/backfill-geo-data/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/backfill-geo-data/SKILL.md
-fetched_at: '2026-12-06T23:27:22.609979+00:00'
+fetched_at: '2026-12-13T15:31:05.482230+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.055887Z'
+  evaluated_at: '2026-12-13T15:40:11.272472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.055896Z'
-indexed_at: '2026-12-06T23:38:09.055903Z'
+  fetched_at: '2026-12-13T15:40:11.272478Z'
+indexed_at: '2026-12-13T15:40:11.272501Z'
 ---

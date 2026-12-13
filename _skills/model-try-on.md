@@ -32,10 +32,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/model-try-on/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/model-try-on/SKILL.md
-fetched_at: '2026-12-06T23:37:07.930079+00:00'
+fetched_at: '2026-12-13T15:39:11.756146+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.449085Z'
+  evaluated_at: '2026-12-13T15:40:16.969494Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.449091Z'
-indexed_at: '2026-12-06T23:38:18.449096Z'
+  fetched_at: '2026-12-13T15:40:16.969498Z'
+indexed_at: '2026-12-13T15:40:16.969503Z'
 ---

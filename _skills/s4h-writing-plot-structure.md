@@ -29,10 +29,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-writing-plot-structure/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-writing-plot-structure/SKILL.md
-fetched_at: '2026-12-06T23:30:54.539206+00:00'
+fetched_at: '2026-12-13T15:34:04.032175+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.542351Z'
+  evaluated_at: '2026-12-13T15:40:13.378909Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.542357Z'
-indexed_at: '2026-12-06T23:38:12.542362Z'
+  fetched_at: '2026-12-13T15:40:13.378950Z'
+indexed_at: '2026-12-13T15:40:13.378963Z'
 ---

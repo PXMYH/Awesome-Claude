@@ -13,8 +13,8 @@ prompt_preview: "---\nname: sentencepiece\ndescription: Language-independent tok
   \ Tokenization, SentencePie..."
 full_prompt_length: 7761
 tools_mentioned:
-- Node.js
 - Rust
+- Node.js
 - python
 - Python
 category: community
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/sentencepiece/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/sentencepiece/SKILL.md
-fetched_at: '2026-12-06T23:27:04.421514+00:00'
+fetched_at: '2026-12-13T15:30:49.489985+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.891726Z'
+  evaluated_at: '2026-12-13T15:40:11.176349Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.891731Z'
-indexed_at: '2026-12-06T23:38:08.891737Z'
+  fetched_at: '2026-12-13T15:40:11.176354Z'
+indexed_at: '2026-12-13T15:40:11.176378Z'

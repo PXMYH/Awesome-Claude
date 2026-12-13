@@ -20,10 +20,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/building-secure-contracts/skills/token-integration-analyzer/SKILL.md
-fetched_at: '2026-12-06T23:36:07.298929+00:00'
+fetched_at: '2026-12-13T15:38:25.144051+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.655328Z'
+  evaluated_at: '2026-12-13T15:40:16.512945Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.655334Z'
-indexed_at: '2026-12-06T23:38:17.655340Z'
+  fetched_at: '2026-12-13T15:40:16.512949Z'
+indexed_at: '2026-12-13T15:40:16.512968Z'
 ---

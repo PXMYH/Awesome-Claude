@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Alisa0808/vibe-creating-skill
 source_path: skills/vibe-creating-prompt/SKILL.md
 source_url: https://github.com/Alisa0808/vibe-creating-skill/blob/main/skills/vibe-creating-prompt/SKILL.md
-fetched_at: '2026-12-06T23:25:15.015375+00:00'
+fetched_at: '2026-12-13T15:29:18.378997+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.426092Z'
+  evaluated_at: '2026-12-13T15:40:10.297535Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.426098Z'
-indexed_at: '2026-12-06T23:38:07.426103Z'
+  fetched_at: '2026-12-13T15:40:10.297541Z'
+indexed_at: '2026-12-13T15:40:10.297559Z'
 ---

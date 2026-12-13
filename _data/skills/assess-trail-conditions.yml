@@ -12,17 +12,17 @@ prompt_preview: "---\nname: assess-trail-conditions\ndescription: >\n  Evaluate 
   \ trail damage or closures, or bef..."
 full_prompt_length: 15749
 tools_mentioned:
-- go
 - GO
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/assess-trail-conditions/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/assess-trail-conditions/SKILL.md
-fetched_at: '2026-12-06T23:34:28.359048+00:00'
+fetched_at: '2026-12-13T15:37:00.964593+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.006523Z'
+  evaluated_at: '2026-12-13T15:40:15.559376Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.006529Z'
-indexed_at: '2026-12-06T23:38:16.006535Z'
+  fetched_at: '2026-12-13T15:40:15.559380Z'
+indexed_at: '2026-12-13T15:40:15.559394Z'

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/lean-ux/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/lean-ux/SKILL.md
-fetched_at: '2026-12-06T23:37:01.025062+00:00'
+fetched_at: '2026-12-13T15:39:06.112444+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.344367Z'
+  evaluated_at: '2026-12-13T15:40:16.907877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.344373Z'
-indexed_at: '2026-12-06T23:38:18.344379Z'
+  fetched_at: '2026-12-13T15:40:16.907882Z'
+indexed_at: '2026-12-13T15:40:16.907900Z'
 ---

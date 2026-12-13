@@ -23,10 +23,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/paper-card/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/paper-card/SKILL.md
-fetched_at: '2026-12-06T23:26:53.464338+00:00'
+fetched_at: '2026-12-13T15:30:40.528056+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.820368Z'
+  evaluated_at: '2026-12-13T15:40:11.129963Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.820374Z'
-indexed_at: '2026-12-06T23:38:08.820379Z'
+  fetched_at: '2026-12-13T15:40:11.129968Z'
+indexed_at: '2026-12-13T15:40:11.129972Z'
 ---

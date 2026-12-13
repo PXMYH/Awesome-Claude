@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/case-for-support/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/case-for-support/SKILL.md
-fetched_at: '2026-12-06T23:31:53.143065+00:00'
+fetched_at: '2026-12-13T15:35:03.112654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.337093Z'
+  evaluated_at: '2026-12-13T15:40:14.013321Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.337099Z'
-indexed_at: '2026-12-06T23:38:13.337104Z'
+  fetched_at: '2026-12-13T15:40:14.013328Z'
+indexed_at: '2026-12-13T15:40:14.013334Z'
 ---

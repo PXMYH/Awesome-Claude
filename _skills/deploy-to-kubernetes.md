@@ -13,20 +13,20 @@ prompt_preview: "---\nname: deploy-to-kubernetes\ndescription: >\n  Deploy appli
   \ updates,\n  or setting..."
 full_prompt_length: 16887
 tools_mentioned:
+- docker
+- Docker
 - kubernetes
 - postgresql
-- Docker
-- docker
 - Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-to-kubernetes/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-to-kubernetes/SKILL.md
-fetched_at: '2026-12-06T23:34:42.276809+00:00'
+fetched_at: '2026-12-13T15:37:12.890473+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.283815Z'
+  evaluated_at: '2026-12-13T15:40:15.723523Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.283821Z'
-indexed_at: '2026-12-06T23:38:16.283826Z'
+  fetched_at: '2026-12-13T15:40:15.723528Z'
+indexed_at: '2026-12-13T15:40:15.723546Z'
 ---

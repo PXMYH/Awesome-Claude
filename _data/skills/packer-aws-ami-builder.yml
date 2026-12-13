@@ -10,17 +10,17 @@ prompt_preview: "---\nname: aws-ami-builder\ndescription: Build Amazon Machine I
   \n> **Note:** Building AMIs incurs AWS costs (EC2 instances, EBS s..."
 full_prompt_length: 3700
 tools_mentioned:
-- AWS
 - aws
+- AWS
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/packer/skills/aws-ami-builder/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/aws-ami-builder/SKILL.md
-fetched_at: '2026-12-06T23:30:15.345563+00:00'
+fetched_at: '2026-12-13T15:33:30.400068+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.787360Z'
+  evaluated_at: '2026-12-13T15:40:12.939907Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.787365Z'
-indexed_at: '2026-12-06T23:38:11.787371Z'
+  fetched_at: '2026-12-13T15:40:12.939913Z'
+indexed_at: '2026-12-13T15:40:12.939937Z'

@@ -21,17 +21,17 @@ prompt_preview: '---
   "How does the system fit together?" is best answered...'
 full_prompt_length: 3470
 tools_mentioned:
-- Redis
 - gRPC
+- Redis
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/architecture-diagram/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/architecture-diagram/SKILL.md
-fetched_at: '2026-12-06T23:31:40.364951+00:00'
+fetched_at: '2026-12-13T15:34:48.258446+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.111814Z'
+  evaluated_at: '2026-12-13T15:40:13.801428Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.111820Z'
-indexed_at: '2026-12-06T23:38:13.111825Z'
+  fetched_at: '2026-12-13T15:40:13.801433Z'
+indexed_at: '2026-12-13T15:40:13.801452Z'

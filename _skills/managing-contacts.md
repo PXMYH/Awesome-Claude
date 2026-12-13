@@ -17,10 +17,10 @@ category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/managing-contacts/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/managing-contacts/SKILL.md
-fetched_at: '2026-12-06T23:31:26.022117+00:00'
+fetched_at: '2026-12-13T15:34:33.973155+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.888869Z'
+  evaluated_at: '2026-12-13T15:40:13.614175Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.888875Z'
-indexed_at: '2026-12-06T23:38:12.888881Z'
+  fetched_at: '2026-12-13T15:40:13.614180Z'
+indexed_at: '2026-12-13T15:40:13.614198Z'
 ---

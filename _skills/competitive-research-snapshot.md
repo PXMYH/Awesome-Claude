@@ -19,10 +19,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/competitive-research-snapshot/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/competitive-research-snapshot/SKILL.md
-fetched_at: '2026-12-06T23:29:48.394490+00:00'
+fetched_at: '2026-12-13T15:33:08.973063+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.376296Z'
+  evaluated_at: '2026-12-13T15:40:12.693303Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.376303Z'
-indexed_at: '2026-12-06T23:38:11.376308Z'
+  fetched_at: '2026-12-13T15:40:12.693307Z'
+indexed_at: '2026-12-13T15:40:12.693312Z'
 ---

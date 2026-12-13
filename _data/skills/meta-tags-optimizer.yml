@@ -18,10 +18,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/meta-tags-optimizer/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/meta-tags-optimizer/SKILL.md
-fetched_at: '2026-12-06T23:34:06.105093+00:00'
+fetched_at: '2026-12-13T15:36:42.129346+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.788374Z'
+  evaluated_at: '2026-12-13T15:40:15.438436Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.788380Z'
-indexed_at: '2026-12-06T23:38:15.788386Z'
+  fetched_at: '2026-12-13T15:40:15.438441Z'
+indexed_at: '2026-12-13T15:40:15.438461Z'

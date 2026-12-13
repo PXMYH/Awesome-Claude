@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ai-context-primer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ai-context-primer/SKILL.md
-fetched_at: '2026-12-06T23:31:34.956078+00:00'
+fetched_at: '2026-12-13T15:34:43.863460+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.018659Z'
+  evaluated_at: '2026-12-13T15:40:13.735155Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.018665Z'
-indexed_at: '2026-12-06T23:38:13.018670Z'
+  fetched_at: '2026-12-13T15:40:13.735160Z'
+indexed_at: '2026-12-13T15:40:13.735181Z'
 ---

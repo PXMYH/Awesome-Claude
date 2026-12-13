@@ -28,10 +28,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-cognition-attention/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-cognition-attention/SKILL.md
-fetched_at: '2026-12-06T23:30:26.334803+00:00'
+fetched_at: '2026-12-13T15:33:38.951504+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.954805Z'
+  evaluated_at: '2026-12-13T15:40:13.033772Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.954811Z'
-indexed_at: '2026-12-06T23:38:11.954817Z'
+  fetched_at: '2026-12-13T15:40:13.033777Z'
+indexed_at: '2026-12-13T15:40:13.033797Z'
 ---

@@ -13,19 +13,19 @@ prompt_preview: "---\nname: terraform-stacks\ndescription: Comprehensive guide f
 full_prompt_length: 17214
 tools_mentioned:
 - aws
-- Azure
+- GCP
 - AWS
 - azure
-- GCP
+- Azure
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/terraform-stacks/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-stacks/SKILL.md
-fetched_at: '2026-12-06T23:30:18.221393+00:00'
+fetched_at: '2026-12-13T15:33:32.529743+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.840956Z'
+  evaluated_at: '2026-12-13T15:40:12.970338Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.840962Z'
-indexed_at: '2026-12-06T23:38:11.840967Z'
+  fetched_at: '2026-12-13T15:40:12.970342Z'
+indexed_at: '2026-12-13T15:40:12.970361Z'
 ---

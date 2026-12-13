@@ -18,10 +18,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/rename/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/rename/SKILL.md
-fetched_at: '2026-12-06T23:28:33.638560+00:00'
+fetched_at: '2026-12-13T15:32:08.334232+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.123039Z'
+  evaluated_at: '2026-12-13T15:40:11.915871Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.123045Z'
-indexed_at: '2026-12-06T23:38:10.123051Z'
+  fetched_at: '2026-12-13T15:40:11.915897Z'
+indexed_at: '2026-12-13T15:40:11.915903Z'
 ---

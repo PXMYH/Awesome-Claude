@@ -32,10 +32,10 @@ category_display: Community
 source_repo: 8144225309/superscalar-mcp
 source_path: skills/lightning-factory-explainer/SKILL.md
 source_url: https://github.com/8144225309/superscalar-mcp/blob/master/skills/lightning-factory-explainer/SKILL.md
-fetched_at: '2026-12-06T23:25:11.415461+00:00'
+fetched_at: '2026-12-13T15:29:15.243122+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.409232Z'
+  evaluated_at: '2026-12-13T15:40:10.286753Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.409238Z'
-indexed_at: '2026-12-06T23:38:07.409243Z'
+  fetched_at: '2026-12-13T15:40:10.286787Z'
+indexed_at: '2026-12-13T15:40:10.286796Z'
 ---

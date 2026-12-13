@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dns-lookup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dns-lookup/SKILL.md
-fetched_at: '2026-12-06T23:32:37.530549+00:00'
+fetched_at: '2026-12-13T15:35:55.517311+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.144190Z'
+  evaluated_at: '2026-12-13T15:40:14.770450Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.144195Z'
-indexed_at: '2026-12-06T23:38:14.144200Z'
+  fetched_at: '2026-12-13T15:40:14.770455Z'
+indexed_at: '2026-12-13T15:40:14.770477Z'
 ---

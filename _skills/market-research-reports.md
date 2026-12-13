@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/market-research-reports/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/market-research-reports/SKILL.md
-fetched_at: '2026-12-06T23:26:13.098301+00:00'
+fetched_at: '2026-12-13T15:30:07.175854+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.276369Z'
+  evaluated_at: '2026-12-13T15:40:10.800877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.276376Z'
-indexed_at: '2026-12-06T23:38:08.276381Z'
+  fetched_at: '2026-12-13T15:40:10.800885Z'
+indexed_at: '2026-12-13T15:40:10.800897Z'
 ---

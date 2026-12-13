@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/candidate-scorecard/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/candidate-scorecard/SKILL.md
-fetched_at: '2026-12-06T23:31:50.440130+00:00'
+fetched_at: '2026-12-13T15:35:00.730446+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.289333Z'
+  evaluated_at: '2026-12-13T15:40:13.976711Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.289339Z'
-indexed_at: '2026-12-06T23:38:13.289345Z'
+  fetched_at: '2026-12-13T15:40:13.976716Z'
+indexed_at: '2026-12-13T15:40:13.976737Z'

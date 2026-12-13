@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 7687
 tools_mentioned:
 - java
-- Node.js
 - Java
+- Node.js
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-app-upgrade-v4-to-v5/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-app-upgrade-v4-to-v5/SKILL.md
-fetched_at: '2026-12-06T23:25:23.038023+00:00'
+fetched_at: '2026-12-13T15:29:25.357878+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.486368Z'
+  evaluated_at: '2026-12-13T15:40:10.334321Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.486373Z'
-indexed_at: '2026-12-06T23:38:07.486379Z'
+  fetched_at: '2026-12-13T15:40:10.334326Z'
+indexed_at: '2026-12-13T15:40:10.334331Z'
 ---

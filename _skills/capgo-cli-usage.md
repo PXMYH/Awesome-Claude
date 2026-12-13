@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-cli-usage/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-cli-usage/SKILL.md
-fetched_at: '2026-12-06T23:25:27.896046+00:00'
+fetched_at: '2026-12-13T15:29:29.480737+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.582560Z'
+  evaluated_at: '2026-12-13T15:40:10.390626Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.582567Z'
-indexed_at: '2026-12-06T23:38:07.582572Z'
+  fetched_at: '2026-12-13T15:40:10.390632Z'
+indexed_at: '2026-12-13T15:40:10.390658Z'
 ---

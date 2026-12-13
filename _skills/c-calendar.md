@@ -33,10 +33,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-calendar/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-calendar/SKILL.md
-fetched_at: '2026-12-06T23:29:39.553652+00:00'
+fetched_at: '2026-12-13T15:33:01.728115+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.220904Z'
+  evaluated_at: '2026-12-13T15:40:12.596529Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.220910Z'
-indexed_at: '2026-12-06T23:38:11.220916Z'
+  fetched_at: '2026-12-13T15:40:12.596533Z'
+indexed_at: '2026-12-13T15:40:12.596552Z'
 ---

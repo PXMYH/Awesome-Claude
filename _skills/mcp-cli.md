@@ -30,19 +30,19 @@ prompt_preview: '---
   - Make one-off...'
 full_prompt_length: 9217
 tools_mentioned:
-- TypeScript
-- go
-- Docker
 - docker
+- TypeScript
+- Docker
+- go
 category: community
 category_display: Community
 source_repo: obra/superpowers-lab
 source_path: skills/mcp-cli/SKILL.md
 source_url: https://github.com/obra/superpowers-lab/blob/main/skills/mcp-cli/SKILL.md
-fetched_at: '2026-12-06T23:34:20.836698+00:00'
+fetched_at: '2026-12-13T15:36:54.364762+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.907886Z'
+  evaluated_at: '2026-12-13T15:40:15.504986Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,6 +56,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.907893Z'
-indexed_at: '2026-12-06T23:38:15.907898Z'
+  fetched_at: '2026-12-13T15:40:15.504990Z'
+indexed_at: '2026-12-13T15:40:15.505009Z'
 ---

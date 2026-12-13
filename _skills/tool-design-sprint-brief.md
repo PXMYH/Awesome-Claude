@@ -14,17 +14,17 @@ prompt_preview: "---\nname: tool-design-sprint-brief\ndescription: Pre-sprint br
   \  version: \"1.0.0\"..."
 full_prompt_length: 10505
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-design-sprint-brief/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-design-sprint-brief/SKILL.md
-fetched_at: '2026-12-06T23:35:30.786332+00:00'
+fetched_at: '2026-12-13T15:37:53.246678+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.256493Z'
+  evaluated_at: '2026-12-13T15:40:16.276516Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.256499Z'
-indexed_at: '2026-12-06T23:38:17.256505Z'
+  fetched_at: '2026-12-13T15:40:16.276521Z'
+indexed_at: '2026-12-13T15:40:16.276541Z'
 ---

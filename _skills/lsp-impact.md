@@ -25,10 +25,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-impact/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-impact/SKILL.md
-fetched_at: '2026-12-06T23:28:39.823217+00:00'
+fetched_at: '2026-12-13T15:32:13.887517+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.229741Z'
+  evaluated_at: '2026-12-13T15:40:11.978959Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.229747Z'
-indexed_at: '2026-12-06T23:38:10.229754Z'
+  fetched_at: '2026-12-13T15:40:11.978965Z'
+indexed_at: '2026-12-13T15:40:11.978994Z'
 ---

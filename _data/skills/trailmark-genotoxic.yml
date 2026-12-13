@@ -15,21 +15,21 @@ prompt_preview: '---
   mutation frameworks (including circomvent and cairo-mutants),...'
 full_prompt_length: 12901
 tools_mentioned:
-- TypeScript
-- rust
 - python
-- Python
-- Rust
 - Go
+- rust
+- TypeScript
+- Rust
+- Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/genotoxic/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/genotoxic/SKILL.md
-fetched_at: '2026-12-06T23:36:26.402814+00:00'
+fetched_at: '2026-12-13T15:38:39.280684+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.884863Z'
+  evaluated_at: '2026-12-13T15:40:16.641319Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.884870Z'
-indexed_at: '2026-12-06T23:38:17.884876Z'
+  fetched_at: '2026-12-13T15:40:16.641323Z'
+indexed_at: '2026-12-13T15:40:16.641342Z'

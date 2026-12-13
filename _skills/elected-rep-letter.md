@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/elected-rep-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/elected-rep-letter/SKILL.md
-fetched_at: '2026-12-06T23:32:40.536401+00:00'
+fetched_at: '2026-12-13T15:35:58.127481+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.198437Z'
+  evaluated_at: '2026-12-13T15:40:14.812039Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.198443Z'
-indexed_at: '2026-12-06T23:38:14.198448Z'
+  fetched_at: '2026-12-13T15:40:14.812075Z'
+indexed_at: '2026-12-13T15:40:14.812081Z'
 ---

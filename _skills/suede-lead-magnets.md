@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-lead-magnets/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-lead-magnets/SKILL.md
-fetched_at: '2026-12-06T23:25:49.814816+00:00'
+fetched_at: '2026-12-13T15:29:47.832009+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.867895Z'
+  evaluated_at: '2026-12-13T15:40:10.562913Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.867902Z'
-indexed_at: '2026-12-06T23:38:07.867911Z'
+  fetched_at: '2026-12-13T15:40:10.562918Z'
+indexed_at: '2026-12-13T15:40:10.562927Z'
 ---

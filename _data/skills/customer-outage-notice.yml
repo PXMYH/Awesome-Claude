@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/customer-outage-notice/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/customer-outage-notice/SKILL.md
-fetched_at: '2026-12-06T23:32:22.362605+00:00'
+fetched_at: '2026-12-13T15:35:43.296922+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.866319Z'
+  evaluated_at: '2026-12-13T15:40:14.581049Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.866324Z'
-indexed_at: '2026-12-06T23:38:13.866330Z'
+  fetched_at: '2026-12-13T15:40:14.581053Z'
+indexed_at: '2026-12-13T15:40:14.581073Z'

@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/currency-rates/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/currency-rates/SKILL.md
-fetched_at: '2026-12-06T23:32:21.440160+00:00'
+fetched_at: '2026-12-13T15:35:42.563948+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.852296Z'
+  evaluated_at: '2026-12-13T15:40:14.572105Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.852302Z'
-indexed_at: '2026-12-06T23:38:13.852307Z'
+  fetched_at: '2026-12-13T15:40:14.572109Z'
+indexed_at: '2026-12-13T15:40:14.572127Z'
 ---

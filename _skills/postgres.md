@@ -12,17 +12,17 @@ prompt_preview: "---\nname: postgres\ndescription: \"Execute read-only SQL queri
   \  version: \"1.0\"\n-..."
 full_prompt_length: 3900
 tools_mentioned:
-- Python
 - PostgreSQL
+- Python
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/postgres/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/postgres/SKILL.md
-fetched_at: '2026-12-06T23:35:46.844199+00:00'
+fetched_at: '2026-12-13T15:38:07.350926+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.482869Z'
+  evaluated_at: '2026-12-13T15:40:16.409582Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.482875Z'
-indexed_at: '2026-12-06T23:38:17.482881Z'
+  fetched_at: '2026-12-13T15:40:16.409587Z'
+indexed_at: '2026-12-13T15:40:16.409610Z'
 ---

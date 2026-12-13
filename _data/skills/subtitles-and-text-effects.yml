@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/subtitles-and-text-effects/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/subtitles-and-text-effects/SKILL.md
-fetched_at: '2026-12-06T23:37:11.185977+00:00'
+fetched_at: '2026-12-13T15:39:14.458668+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.498168Z'
+  evaluated_at: '2026-12-13T15:40:17.000609Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.498174Z'
-indexed_at: '2026-12-06T23:38:18.498179Z'
+  fetched_at: '2026-12-13T15:40:17.000614Z'
+indexed_at: '2026-12-13T15:40:17.000632Z'

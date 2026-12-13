@@ -12,21 +12,21 @@ prompt_preview: "---\nname: register-ml-model\ndescription: >\n  Register traine
   \ rolling back to previous version..."
 full_prompt_length: 9684
 tools_mentioned:
+- python
+- PostgreSQL
 - postgresql
 - MySQL
-- python
-- Python
-- PostgreSQL
 - SQLite
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/register-ml-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/register-ml-model/SKILL.md
-fetched_at: '2026-12-06T23:35:06.000589+00:00'
+fetched_at: '2026-12-13T15:37:32.950536+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.785132Z'
+  evaluated_at: '2026-12-13T15:40:16.010297Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.785138Z'
-indexed_at: '2026-12-06T23:38:16.785148Z'
+  fetched_at: '2026-12-13T15:40:16.010318Z'
+indexed_at: '2026-12-13T15:40:16.010324Z'
 ---

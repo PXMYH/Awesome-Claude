@@ -14,18 +14,18 @@ prompt_preview: "---\nname: nemo-evaluator-sdk\ndescription: Evaluates LLMs acro
 full_prompt_length: 13668
 tools_mentioned:
 - Docker
+- docker
 - python
 - Python
-- docker
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/nemo-evaluator-sdk/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/nemo-evaluator-sdk/SKILL.md
-fetched_at: '2026-12-06T23:26:50.685330+00:00'
+fetched_at: '2026-12-13T15:30:38.371065+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.802698Z'
+  evaluated_at: '2026-12-13T15:40:11.118064Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.802704Z'
-indexed_at: '2026-12-06T23:38:08.802713Z'
+  fetched_at: '2026-12-13T15:40:11.118069Z'
+indexed_at: '2026-12-13T15:40:11.118073Z'
 ---

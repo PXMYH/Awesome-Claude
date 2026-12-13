@@ -12,8 +12,8 @@ prompt_preview: "---\nname: itr-wala\ndescription: >-\n  File Indian income tax 
   \ sections\n  80C/80..."
 full_prompt_length: 20145
 tools_mentioned:
-- go
 - rest
+- go
 - python
 - Python
 category: community
@@ -21,10 +21,10 @@ category_display: Community
 source_repo: karanb192/itr-wala
 source_path: skills/itr-wala/SKILL.md
 source_url: https://github.com/karanb192/itr-wala/blob/main/skills/itr-wala/SKILL.md
-fetched_at: '2026-12-06T23:31:15.409876+00:00'
+fetched_at: '2026-12-13T15:34:24.297383+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.789474Z'
+  evaluated_at: '2026-12-13T15:40:13.552800Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.789480Z'
-indexed_at: '2026-12-06T23:38:12.789486Z'
+  fetched_at: '2026-12-13T15:40:13.552804Z'
+indexed_at: '2026-12-13T15:40:13.552822Z'

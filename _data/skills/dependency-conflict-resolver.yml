@@ -21,17 +21,17 @@ prompt_preview: '---
   Untangle "could not resolve dependency" hell into...'
 full_prompt_length: 2958
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dependency-conflict-resolver/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dependency-conflict-resolver/SKILL.md
-fetched_at: '2026-12-06T23:32:32.725792+00:00'
+fetched_at: '2026-12-13T15:35:51.493430+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.058020Z'
+  evaluated_at: '2026-12-13T15:40:14.706812Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.058026Z'
-indexed_at: '2026-12-06T23:38:14.058032Z'
+  fetched_at: '2026-12-13T15:40:14.706826Z'
+indexed_at: '2026-12-13T15:40:14.706833Z'

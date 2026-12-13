@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/experiment-tracking-swanlab/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/experiment-tracking-swanlab/SKILL.md
-fetched_at: '2026-12-06T23:26:38.304820+00:00'
+fetched_at: '2026-12-13T15:30:28.824746+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.690036Z'
+  evaluated_at: '2026-12-13T15:40:11.047103Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.690042Z'
-indexed_at: '2026-12-06T23:38:08.690051Z'
+  fetched_at: '2026-12-13T15:40:11.047108Z'
+indexed_at: '2026-12-13T15:40:11.047129Z'
 ---

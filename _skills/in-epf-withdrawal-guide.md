@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/in-epf-withdrawal-guide/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/in-epf-withdrawal-guide/SKILL.md
-fetched_at: '2026-12-06T23:33:14.178723+00:00'
+fetched_at: '2026-12-13T15:36:29.219358+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.817218Z'
+  evaluated_at: '2026-12-13T15:40:15.266854Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.817224Z'
-indexed_at: '2026-12-06T23:38:14.817229Z'
+  fetched_at: '2026-12-13T15:40:15.266859Z'
+indexed_at: '2026-12-13T15:40:15.266876Z'
 ---

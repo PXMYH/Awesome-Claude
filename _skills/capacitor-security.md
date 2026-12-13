@@ -15,17 +15,17 @@ prompt_preview: '---
   root/jailbreak detection; or sees `server.c...'
 full_prompt_length: 10162
 tools_mentioned:
-- go
 - SQLite
+- go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-security/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-security/SKILL.md
-fetched_at: '2026-12-06T23:25:27.119330+00:00'
+fetched_at: '2026-12-13T15:29:28.808163+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.559518Z'
+  evaluated_at: '2026-12-13T15:40:10.381620Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.559524Z'
-indexed_at: '2026-12-06T23:38:07.559528Z'
+  fetched_at: '2026-12-13T15:40:10.381625Z'
+indexed_at: '2026-12-13T15:40:10.381643Z'
 ---

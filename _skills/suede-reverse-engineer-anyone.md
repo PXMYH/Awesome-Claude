@@ -16,17 +16,17 @@ prompt_preview: '---
   one. NOT FOR: a current-state comp...'
 full_prompt_length: 20199
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-reverse-engineer-anyone/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-reverse-engineer-anyone/SKILL.md
-fetched_at: '2026-12-06T23:25:53.535383+00:00'
+fetched_at: '2026-12-13T15:29:50.624979+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.944112Z'
+  evaluated_at: '2026-12-13T15:40:10.606077Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.944118Z'
-indexed_at: '2026-12-06T23:38:07.944124Z'
+  fetched_at: '2026-12-13T15:40:10.606107Z'
+indexed_at: '2026-12-13T15:40:10.606120Z'
 ---

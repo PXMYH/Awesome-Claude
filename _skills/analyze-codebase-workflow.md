@@ -12,20 +12,20 @@ prompt_preview: "---\nname: analyze-codebase-workflow\ndescription: >\n  Analyze
   \ auditing a\n  project's d..."
 full_prompt_length: 8567
 tools_mentioned:
-- JavaScript
 - javascript
 - python
-- Python
+- JavaScript
 - rest
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/analyze-codebase-workflow/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/analyze-codebase-workflow/SKILL.md
-fetched_at: '2026-12-06T23:34:25.559519+00:00'
+fetched_at: '2026-12-13T15:36:58.487728+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.945546Z'
+  evaluated_at: '2026-12-13T15:40:15.526787Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.945553Z'
-indexed_at: '2026-12-06T23:38:15.945558Z'
+  fetched_at: '2026-12-13T15:40:15.526792Z'
+indexed_at: '2026-12-13T15:40:15.526812Z'
 ---

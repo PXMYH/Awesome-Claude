@@ -31,10 +31,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/amazon-a-plus/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/amazon-a-plus/SKILL.md
-fetched_at: '2026-12-06T23:37:07.143495+00:00'
+fetched_at: '2026-12-13T15:39:11.146727+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.434579Z'
+  evaluated_at: '2026-12-13T15:40:16.959895Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.434585Z'
-indexed_at: '2026-12-06T23:38:18.434591Z'
+  fetched_at: '2026-12-13T15:40:16.959899Z'
+indexed_at: '2026-12-13T15:40:16.959921Z'

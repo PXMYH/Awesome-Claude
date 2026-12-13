@@ -13,19 +13,19 @@ prompt_preview: "---\nname: assess-holistic-health\ndescription: >\n  Conduct te
   \ fog) needing holistic guida..."
 full_prompt_length: 17704
 tools_mentioned:
-- Rest
-- go
 - rest
 - Go
+- Rest
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/assess-holistic-health/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/assess-holistic-health/SKILL.md
-fetched_at: '2026-12-06T23:34:28.050996+00:00'
+fetched_at: '2026-12-13T15:37:00.694443+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.000212Z'
+  evaluated_at: '2026-12-13T15:40:15.555848Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.000219Z'
-indexed_at: '2026-12-06T23:38:16.000228Z'
+  fetched_at: '2026-12-13T15:40:15.555852Z'
+indexed_at: '2026-12-13T15:40:15.555869Z'
 ---

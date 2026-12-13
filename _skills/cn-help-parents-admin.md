@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-help-parents-admin/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-help-parents-admin/SKILL.md
-fetched_at: '2026-12-06T23:32:02.357042+00:00'
+fetched_at: '2026-12-13T15:35:17.940595+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.509761Z'
+  evaluated_at: '2026-12-13T15:40:14.219809Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.509767Z'
-indexed_at: '2026-12-06T23:38:13.509772Z'
+  fetched_at: '2026-12-13T15:40:14.219814Z'
+indexed_at: '2026-12-13T15:40:14.219818Z'
 ---

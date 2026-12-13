@@ -14,7 +14,7 @@ prompt_preview: '---
   calls for. Claims must be supportable; a declined claim names the evidence that
   would unlock it. No AI tells like ''it''s not X, it''s Y'' or ''no X, no Y, no Z''.
   For editing, see copy-editing. For emails, see emails. For the offe...'
-full_prompt_length: 15218
+full_prompt_length: 18593
 tools_mentioned:
 - rest
 category: community
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/copywriting/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md
-fetched_at: '2026-12-06T23:29:27.495126+00:00'
+fetched_at: '2026-12-13T15:32:52.835071+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.028992Z'
+  evaluated_at: '2026-12-13T15:40:12.476632Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.028998Z'
-indexed_at: '2026-12-06T23:38:11.029003Z'
+  fetched_at: '2026-12-13T15:40:12.476637Z'
+indexed_at: '2026-12-13T15:40:12.476658Z'
 ---

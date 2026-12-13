@@ -18,10 +18,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-ad-creative/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ad-creative/SKILL.md
-fetched_at: '2026-12-06T23:25:44.270297+00:00'
+fetched_at: '2026-12-13T15:29:43.696468+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.756392Z'
+  evaluated_at: '2026-12-13T15:40:10.498255Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.756398Z'
-indexed_at: '2026-12-06T23:38:07.756404Z'
+  fetched_at: '2026-12-13T15:40:10.498260Z'
+indexed_at: '2026-12-13T15:40:10.498285Z'
 ---

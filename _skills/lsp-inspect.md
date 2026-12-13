@@ -17,21 +17,21 @@ prompt_preview: '---
 full_prompt_length: 16883
 tools_mentioned:
 - JavaScript
-- Java
-- TypeScript
-- Python
-- go
-- Rust
 - Go
+- TypeScript
+- Rust
+- go
+- Java
+- Python
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-inspect/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-inspect/SKILL.md
-fetched_at: '2026-12-06T23:28:40.115471+00:00'
+fetched_at: '2026-12-13T15:32:14.141277+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.235881Z'
+  evaluated_at: '2026-12-13T15:40:11.982506Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.235888Z'
-indexed_at: '2026-12-06T23:38:10.235898Z'
+  fetched_at: '2026-12-13T15:40:11.982511Z'
+indexed_at: '2026-12-13T15:40:11.982530Z'
 ---

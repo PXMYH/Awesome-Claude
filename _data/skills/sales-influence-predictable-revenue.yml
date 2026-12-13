@@ -21,10 +21,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/sales-influence/skills/predictable-revenue/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/sales-influence/skills/predictable-revenue/SKILL.md
-fetched_at: '2026-12-06T23:36:49.653349+00:00'
+fetched_at: '2026-12-13T15:38:57.178428+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.127323Z'
+  evaluated_at: '2026-12-13T15:40:16.785264Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.127329Z'
-indexed_at: '2026-12-06T23:38:18.127335Z'
+  fetched_at: '2026-12-13T15:40:16.785281Z'
+indexed_at: '2026-12-13T15:40:16.785286Z'

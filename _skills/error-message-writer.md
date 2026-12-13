@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/error-message-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/error-message-writer/SKILL.md
-fetched_at: '2026-12-06T23:32:44.018419+00:00'
+fetched_at: '2026-12-13T15:36:00.903659+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.263577Z'
+  evaluated_at: '2026-12-13T15:40:14.855872Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.263583Z'
-indexed_at: '2026-12-06T23:38:14.263592Z'
+  fetched_at: '2026-12-13T15:40:14.855876Z'
+indexed_at: '2026-12-13T15:40:14.855894Z'
 ---

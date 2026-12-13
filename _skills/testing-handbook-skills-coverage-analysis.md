@@ -31,10 +31,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/coverage-analysis/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/coverage-analysis/SKILL.md
-fetched_at: '2026-12-06T23:36:24.249625+00:00'
+fetched_at: '2026-12-13T15:38:37.622898+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.834971Z'
+  evaluated_at: '2026-12-13T15:40:16.617594Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.834977Z'
-indexed_at: '2026-12-06T23:38:17.834983Z'
+  fetched_at: '2026-12-13T15:40:16.617600Z'
+indexed_at: '2026-12-13T15:40:16.617619Z'
 ---

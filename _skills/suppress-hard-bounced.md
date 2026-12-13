@@ -19,10 +19,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/suppress-hard-bounced/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/suppress-hard-bounced/SKILL.md
-fetched_at: '2026-12-06T23:27:27.858123+00:00'
+fetched_at: '2026-12-13T15:31:10.728309+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.166503Z'
+  evaluated_at: '2026-12-13T15:40:11.335297Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.166509Z'
-indexed_at: '2026-12-06T23:38:09.166515Z'
+  fetched_at: '2026-12-13T15:40:11.335302Z'
+indexed_at: '2026-12-13T15:40:11.335320Z'
 ---

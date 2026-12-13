@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/technology/skills/prompt-optimizer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/technology/skills/prompt-optimizer/SKILL.md
-fetched_at: '2026-12-06T23:29:10.145063+00:00'
+fetched_at: '2026-12-13T15:32:39.035310+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.753834Z'
+  evaluated_at: '2026-12-13T15:40:12.313917Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.753840Z'
-indexed_at: '2026-12-06T23:38:10.753845Z'
+  fetched_at: '2026-12-13T15:40:12.313922Z'
+indexed_at: '2026-12-13T15:40:12.313942Z'
 ---

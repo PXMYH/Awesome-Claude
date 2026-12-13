@@ -19,10 +19,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/seo-drift/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/seo-drift/SKILL.md
-fetched_at: '2026-12-06T23:34:09.449191+00:00'
+fetched_at: '2026-12-13T15:36:44.789046+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.844237Z'
+  evaluated_at: '2026-12-13T15:40:15.470954Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.844243Z'
-indexed_at: '2026-12-06T23:38:15.844248Z'
+  fetched_at: '2026-12-13T15:40:15.470958Z'
+indexed_at: '2026-12-13T15:40:15.470979Z'
 ---

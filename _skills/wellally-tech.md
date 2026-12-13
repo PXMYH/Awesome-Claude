@@ -21,18 +21,18 @@ prompt_preview: '---
   # WellAlly Digital Health...'
 full_prompt_length: 19261
 tools_mentioned:
-- javascript
-- python
 - Python
+- python
+- javascript
 category: community
 category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/wellally-tech/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/wellally-tech/SKILL.md
-fetched_at: '2026-12-06T23:30:23.773943+00:00'
+fetched_at: '2026-12-13T15:33:36.864749+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.920608Z'
+  evaluated_at: '2026-12-13T15:40:13.014117Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.920615Z'
-indexed_at: '2026-12-06T23:38:11.920621Z'
+  fetched_at: '2026-12-13T15:40:13.014122Z'
+indexed_at: '2026-12-13T15:40:13.014146Z'
 ---

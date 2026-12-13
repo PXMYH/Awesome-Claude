@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/finance-metrics-quickref/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/finance-metrics-quickref/SKILL.md
-fetched_at: '2026-12-06T23:29:51.296389+00:00'
+fetched_at: '2026-12-13T15:33:11.325217+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.439011Z'
+  evaluated_at: '2026-12-13T15:40:12.731045Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.439017Z'
-indexed_at: '2026-12-06T23:38:11.439022Z'
+  fetched_at: '2026-12-13T15:40:12.731088Z'
+indexed_at: '2026-12-13T15:40:12.731100Z'
 ---

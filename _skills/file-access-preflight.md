@@ -15,17 +15,17 @@ prompt_preview: '---
   down my coding agent''s reach. Produces the scope boun...'
 full_prompt_length: 6946
 tools_mentioned:
-- go
 - aws
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/file-access-preflight/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/file-access-preflight/SKILL.md
-fetched_at: '2026-12-06T23:32:55.605295+00:00'
+fetched_at: '2026-12-13T15:36:10.688941+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.475860Z'
+  evaluated_at: '2026-12-13T15:40:15.004564Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.475866Z'
-indexed_at: '2026-12-06T23:38:14.475871Z'
+  fetched_at: '2026-12-13T15:40:15.004569Z'
+indexed_at: '2026-12-13T15:40:15.004592Z'
 ---

@@ -22,17 +22,17 @@ prompt_preview: '---
   go into raw/...'
 full_prompt_length: 14254
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: Astro-Han/karpathy-llm-wiki
 source_path: SKILL.md
 source_url: https://github.com/Astro-Han/karpathy-llm-wiki/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:25:17.897307+00:00'
+fetched_at: '2026-12-13T15:29:20.976042+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.438891Z'
+  evaluated_at: '2026-12-13T15:40:10.304966Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.438898Z'
-indexed_at: '2026-12-06T23:38:07.438903Z'
+  fetched_at: '2026-12-13T15:40:10.304971Z'
+indexed_at: '2026-12-13T15:40:10.304981Z'

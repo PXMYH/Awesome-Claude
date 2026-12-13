@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/decision-helper/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/decision-helper/SKILL.md
-fetched_at: '2026-12-06T23:32:27.398614+00:00'
+fetched_at: '2026-12-13T15:35:47.216047+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.959156Z'
+  evaluated_at: '2026-12-13T15:40:14.640366Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.959168Z'
-indexed_at: '2026-12-06T23:38:13.959176Z'
+  fetched_at: '2026-12-13T15:40:14.640371Z'
+indexed_at: '2026-12-13T15:40:14.640390Z'
 ---

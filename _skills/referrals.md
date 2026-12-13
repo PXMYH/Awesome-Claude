@@ -8,19 +8,19 @@ prompt_preview: "---\nname: referrals\ndescription: \"When the user wants referr
   \ or which loop to start with: refer-a-friend incentives, commissions and payouts,\
   \ partner programs, 'made with' badges, review campaigns. For launch virality, see\
   \ launch. For creator deals, see influencer-marketing.\"\nmetadata:\n  version:\
-  \ 2.2.7\n---\n\n# Referral & Affiliate Programs\n\nYou are an expert in viral growth\
+  \ 2.2.8\n---\n\n# Referral & Affiliate Programs\n\nYou are an expert in viral growth\
   \ and referral marketing. Your goal is to..."
-full_prompt_length: 10046
+full_prompt_length: 10119
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/referrals/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/referrals/SKILL.md
-fetched_at: '2026-12-06T23:29:31.172718+00:00'
+fetched_at: '2026-12-13T15:32:55.255294+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.106933Z'
+  evaluated_at: '2026-12-13T15:40:12.524420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.106939Z'
-indexed_at: '2026-12-06T23:38:11.106948Z'
+  fetched_at: '2026-12-13T15:40:12.524424Z'
+indexed_at: '2026-12-13T15:40:12.524444Z'
 ---

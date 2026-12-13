@@ -6,24 +6,24 @@ prompt_preview: "---\nname: video\ndescription: \"When the user wants to create 
   \ with AI tools or code, or asks which approach to use (screen recording, AI avatar,\
   \ generated, or templated) or how to make videos repeatably: product demos, AI generation\
   \ (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social.\
-  \ For video ads, see ad-creative.\"\nmetadata:\n  version: 2.4.7\n---\n\n# Video\n\
+  \ For video ads, see ad-creative.\"\nmetadata:\n  version: 2.4.9\n---\n\n# Video\n\
   \nYou are an expert video producer who helps create marketing videos using AI generation\
   \ models, AI avatar..."
-full_prompt_length: 18530
+full_prompt_length: 19526
 tools_mentioned:
-- TypeScript
-- Node.js
 - React
+- Node.js
+- TypeScript
 - Python
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/video/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md
-fetched_at: '2026-12-06T23:29:32.564928+00:00'
+fetched_at: '2026-12-13T15:32:56.246083+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.134742Z'
+  evaluated_at: '2026-12-13T15:40:12.540792Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.134748Z'
-indexed_at: '2026-12-06T23:38:11.134754Z'
+  fetched_at: '2026-12-13T15:40:12.540797Z'
+indexed_at: '2026-12-13T15:40:12.540824Z'

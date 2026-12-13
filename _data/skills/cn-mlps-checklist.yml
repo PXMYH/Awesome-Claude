@@ -1,7 +1,8 @@
 id: cn-mlps-checklist
 slug: cn-mlps-checklist
 name: MLPS 2.0 Checklist (等保 2.0)
-description: 'Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-mlps-checklist.html'
+description: '> **Confirm with the official source (官方核对渠道):** 公安机关（户政、网络安全）。Rules
+  change: the official source''s latest notice prevails over anything written here.'
 prompt_preview: '---
 
   name: cn-mlps-checklist
@@ -14,17 +15,17 @@ prompt_preview: '---
   marked as preparation for a licensed assessor."
 
   version: 1.0...'
-full_prompt_length: 4006
+full_prompt_length: 4157
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-mlps-checklist/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-mlps-checklist/SKILL.md
-fetched_at: '2026-12-06T23:32:04.669437+00:00'
+fetched_at: '2026-12-13T15:35:21.497493+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.552582Z'
+  evaluated_at: '2026-12-13T15:40:14.271410Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.552587Z'
-indexed_at: '2026-12-06T23:38:13.552597Z'
+  fetched_at: '2026-12-13T15:40:14.271414Z'
+indexed_at: '2026-12-13T15:40:14.271420Z'

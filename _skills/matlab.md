@@ -14,17 +14,17 @@ prompt_preview: "---\nname: matlab\ndescription: Builds, reviews, migrates, and 
 full_prompt_length: 16551
 tools_mentioned:
 - python
-- Python
 - Java
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/matlab/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/matlab/SKILL.md
-fetched_at: '2026-12-06T23:26:13.511363+00:00'
+fetched_at: '2026-12-13T15:30:07.520814+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.285539Z'
+  evaluated_at: '2026-12-13T15:40:10.806146Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.285546Z'
-indexed_at: '2026-12-06T23:38:08.285551Z'
+  fetched_at: '2026-12-13T15:40:10.806151Z'
+indexed_at: '2026-12-13T15:40:10.806155Z'
 ---

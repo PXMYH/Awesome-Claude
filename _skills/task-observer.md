@@ -15,17 +15,17 @@ prompt_preview: '---
   observation log, or skill taxonomy. Also known as \"One Skill to...'
 full_prompt_length: 40432
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: rebelytics/one-skill-to-rule-them-all
 source_path: skills/task-observer/SKILL.md
 source_url: https://github.com/rebelytics/one-skill-to-rule-them-all/blob/main/skills/task-observer/SKILL.md
-fetched_at: '2026-12-06T23:35:40.221258+00:00'
+fetched_at: '2026-12-13T15:38:01.933685+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.405872Z'
+  evaluated_at: '2026-12-13T15:40:16.362899Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.405878Z'
-indexed_at: '2026-12-06T23:38:17.405884Z'
+  fetched_at: '2026-12-13T15:40:16.362904Z'
+indexed_at: '2026-12-13T15:40:16.362909Z'
 ---

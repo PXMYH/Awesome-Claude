@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/buying-journey-enablement/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/buying-journey-enablement/SKILL.md
-fetched_at: '2026-12-06T23:29:47.644521+00:00'
+fetched_at: '2026-12-13T15:33:08.271548+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.361369Z'
+  evaluated_at: '2026-12-13T15:40:12.682462Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.361375Z'
-indexed_at: '2026-12-06T23:38:11.361381Z'
+  fetched_at: '2026-12-13T15:40:12.682467Z'
+indexed_at: '2026-12-13T15:40:12.682487Z'
 ---

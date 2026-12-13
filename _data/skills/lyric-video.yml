@@ -23,10 +23,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/lyric-video/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-video/SKILL.md
-fetched_at: '2026-12-06T23:28:31.257252+00:00'
+fetched_at: '2026-12-13T15:32:06.202794+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.076639Z'
+  evaluated_at: '2026-12-13T15:40:11.887624Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.076646Z'
-indexed_at: '2026-12-06T23:38:10.076651Z'
+  fetched_at: '2026-12-13T15:40:11.887629Z'
+indexed_at: '2026-12-13T15:40:11.887650Z'

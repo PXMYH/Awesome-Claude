@@ -24,10 +24,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/firecrawl-research-index/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/firecrawl-research-index/SKILL.md
-fetched_at: '2026-12-06T23:26:39.724963+00:00'
+fetched_at: '2026-12-13T15:30:29.774527+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.704680Z'
+  evaluated_at: '2026-12-13T15:40:11.056466Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.704686Z'
-indexed_at: '2026-12-06T23:38:08.704692Z'
+  fetched_at: '2026-12-13T15:40:11.056471Z'
+indexed_at: '2026-12-13T15:40:11.056476Z'

@@ -13,22 +13,22 @@ prompt_preview: "---\nname: clean-codebase\ndescription: >\n  Remove dead code, 
   \ Edit Bash Grep Glob\nmetadata:\n  author:..."
 full_prompt_length: 8632
 tools_mentioned:
-- JavaScript
-- TypeScript
-- rust
-- python
-- Python
 - Docker
+- python
+- JavaScript
+- rust
+- TypeScript
 - Rust
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/clean-codebase/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/clean-codebase/SKILL.md
-fetched_at: '2026-12-06T23:34:33.362239+00:00'
+fetched_at: '2026-12-13T15:37:05.246519+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.107046Z'
+  evaluated_at: '2026-12-13T15:40:15.617235Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.107052Z'
-indexed_at: '2026-12-06T23:38:16.107057Z'
+  fetched_at: '2026-12-13T15:40:15.617240Z'
+indexed_at: '2026-12-13T15:40:15.617268Z'
 ---

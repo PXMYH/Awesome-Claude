@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-work-breakdown-structure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-work-breakdown-structure/SKILL.md
-fetched_at: '2026-12-06T23:34:39.881067+00:00'
+fetched_at: '2026-12-13T15:37:10.724650+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.234310Z'
+  evaluated_at: '2026-12-13T15:40:15.694484Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.234316Z'
-indexed_at: '2026-12-06T23:38:16.234322Z'
+  fetched_at: '2026-12-13T15:40:15.694489Z'
+indexed_at: '2026-12-13T15:40:15.694508Z'
 ---

@@ -22,10 +22,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/building-secure-contracts/skills/guidelines-advisor/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/building-secure-contracts/skills/guidelines-advisor/SKILL.md
-fetched_at: '2026-12-06T23:36:06.586312+00:00'
+fetched_at: '2026-12-13T15:38:24.628499+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.642317Z'
+  evaluated_at: '2026-12-13T15:40:16.505618Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.642323Z'
-indexed_at: '2026-12-06T23:38:17.642328Z'
+  fetched_at: '2026-12-13T15:40:16.505623Z'
+indexed_at: '2026-12-13T15:40:16.505643Z'
 ---

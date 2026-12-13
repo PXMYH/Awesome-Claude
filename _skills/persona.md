@@ -20,10 +20,10 @@ category_display: Community
 source_repo: takechanman1228/claude-persona
 source_path: skills/persona/SKILL.md
 source_url: https://github.com/takechanman1228/claude-persona/blob/main/skills/persona/SKILL.md
-fetched_at: '2026-12-06T23:35:59.444444+00:00'
+fetched_at: '2026-12-13T15:38:18.703720+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.571800Z'
+  evaluated_at: '2026-12-13T15:40:16.463261Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.571806Z'
-indexed_at: '2026-12-06T23:38:17.571811Z'
+  fetched_at: '2026-12-13T15:40:16.463265Z'
+indexed_at: '2026-12-13T15:40:16.463279Z'
 ---

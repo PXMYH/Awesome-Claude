@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/executive/skills/chief-executive/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/executive/skills/chief-executive/SKILL.md
-fetched_at: '2026-12-06T23:28:48.803335+00:00'
+fetched_at: '2026-12-13T15:32:20.937981+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.373935Z'
+  evaluated_at: '2026-12-13T15:40:12.068867Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.373941Z'
-indexed_at: '2026-12-06T23:38:10.373946Z'
+  fetched_at: '2026-12-13T15:40:12.068873Z'
+indexed_at: '2026-12-13T15:40:12.068894Z'

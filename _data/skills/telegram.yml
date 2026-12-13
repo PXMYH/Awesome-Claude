@@ -19,10 +19,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/telegram/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/telegram/SKILL.md
-fetched_at: '2026-12-06T23:35:46.976152+00:00'
+fetched_at: '2026-12-13T15:38:07.464800+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.485817Z'
+  evaluated_at: '2026-12-13T15:40:16.411318Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.485823Z'
-indexed_at: '2026-12-06T23:38:17.485832Z'
+  fetched_at: '2026-12-13T15:40:16.411344Z'
+indexed_at: '2026-12-13T15:40:16.411351Z'

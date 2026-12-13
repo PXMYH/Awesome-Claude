@@ -20,18 +20,18 @@ prompt_preview: '---
 full_prompt_length: 19019
 tools_mentioned:
 - rust
-- Rust
 - python
+- Rust
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/openpiv/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/openpiv/SKILL.md
-fetched_at: '2026-12-06T23:26:15.894593+00:00'
+fetched_at: '2026-12-13T15:30:09.799613+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.338026Z'
+  evaluated_at: '2026-12-13T15:40:10.836624Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.338032Z'
-indexed_at: '2026-12-06T23:38:08.338038Z'
+  fetched_at: '2026-12-13T15:40:10.836629Z'
+indexed_at: '2026-12-13T15:40:10.836634Z'
 ---

@@ -21,10 +21,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/labarchive-integration/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/labarchive-integration/SKILL.md
-fetched_at: '2026-12-06T23:26:11.921054+00:00'
+fetched_at: '2026-12-13T15:30:06.088885+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.247339Z'
+  evaluated_at: '2026-12-13T15:40:10.784318Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.247345Z'
-indexed_at: '2026-12-06T23:38:08.247351Z'
+  fetched_at: '2026-12-13T15:40:10.784323Z'
+indexed_at: '2026-12-13T15:40:10.784330Z'
 ---

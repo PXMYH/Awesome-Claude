@@ -18,10 +18,10 @@ category_display: Community
 source_repo: sneg55/agent-starter
 source_path: skills/reflect/SKILL.md
 source_url: https://github.com/sneg55/agent-starter/blob/main/skills/reflect/SKILL.md
-fetched_at: '2026-12-06T23:35:51.223697+00:00'
+fetched_at: '2026-12-13T15:38:11.303669+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.515429Z'
+  evaluated_at: '2026-12-13T15:40:16.428840Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.515435Z'
-indexed_at: '2026-12-06T23:38:17.515445Z'
+  fetched_at: '2026-12-13T15:40:16.428844Z'
+indexed_at: '2026-12-13T15:40:16.428861Z'
 ---

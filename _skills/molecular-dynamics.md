@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/molecular-dynamics/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/molecular-dynamics/SKILL.md
-fetched_at: '2026-12-06T23:26:14.055848+00:00'
+fetched_at: '2026-12-13T15:30:08.019890+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.297818Z'
+  evaluated_at: '2026-12-13T15:40:10.813163Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.297825Z'
-indexed_at: '2026-12-06T23:38:08.297830Z'
+  fetched_at: '2026-12-13T15:40:10.813168Z'
+indexed_at: '2026-12-13T15:40:10.813173Z'
 ---

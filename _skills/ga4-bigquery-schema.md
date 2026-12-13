@@ -17,10 +17,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/ga4-bigquery-schema/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/ga4-bigquery-schema/SKILL.md
-fetched_at: '2026-12-06T23:29:16.828545+00:00'
+fetched_at: '2026-12-13T15:32:44.521702+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.845981Z'
+  evaluated_at: '2026-12-13T15:40:12.369745Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.845987Z'
-indexed_at: '2026-12-06T23:38:10.845993Z'
+  fetched_at: '2026-12-13T15:40:12.369750Z'
+indexed_at: '2026-12-13T15:40:12.369770Z'
 ---

@@ -13,17 +13,17 @@ prompt_preview: "---\nname: suede-onboarding\ndescription: \"Suede Onboarding Sk
   \ Skill..."
 full_prompt_length: 8298
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-onboarding/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-onboarding/SKILL.md
-fetched_at: '2026-12-06T23:25:51.060038+00:00'
+fetched_at: '2026-12-13T15:29:48.766565+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.891915Z'
+  evaluated_at: '2026-12-13T15:40:10.576887Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.891921Z'
-indexed_at: '2026-12-06T23:38:07.891927Z'
+  fetched_at: '2026-12-13T15:40:10.576891Z'
+indexed_at: '2026-12-13T15:40:10.576911Z'
 ---

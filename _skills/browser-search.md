@@ -26,20 +26,21 @@ prompt_preview: '---
 
   | Tool                         | When to use                                   |
   How...'
-full_prompt_length: 11306
+full_prompt_length: 13400
 tools_mentioned:
-- go
-- Docker
+- rest
 - docker
+- Docker
+- go
 category: community
 category_display: Community
 source_repo: Johell1NS/browser-search
 source_path: SKILL.md
 source_url: https://github.com/Johell1NS/browser-search/blob/master/SKILL.md
-fetched_at: '2026-12-06T23:25:58.098190+00:00'
+fetched_at: '2026-12-13T15:29:54.490339+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.008565Z'
+  evaluated_at: '2026-12-13T15:40:10.648060Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.008570Z'
-indexed_at: '2026-12-06T23:38:08.008576Z'
+  fetched_at: '2026-12-13T15:40:10.648068Z'
+indexed_at: '2026-12-13T15:40:10.648090Z'
 ---

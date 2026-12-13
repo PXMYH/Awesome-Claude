@@ -14,17 +14,17 @@ prompt_preview: '---
   and data checklist for the chosen market, and the top risks w...'
 full_prompt_length: 5133
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/chuhai-market-entry/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/chuhai-market-entry/SKILL.md
-fetched_at: '2026-12-06T23:31:56.083081+00:00'
+fetched_at: '2026-12-13T15:35:05.755573+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.390412Z'
+  evaluated_at: '2026-12-13T15:40:14.052994Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.390417Z'
-indexed_at: '2026-12-06T23:38:13.390422Z'
+  fetched_at: '2026-12-13T15:40:14.052999Z'
+indexed_at: '2026-12-13T15:40:14.053018Z'

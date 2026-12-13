@@ -14,17 +14,17 @@ prompt_preview: '---
   online half. Produces a digital asset inventory, an access plan...'
 full_prompt_length: 7318
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/digital-death-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/digital-death-plan/SKILL.md
-fetched_at: '2026-12-06T23:32:35.142665+00:00'
+fetched_at: '2026-12-13T15:35:53.550051+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.103595Z'
+  evaluated_at: '2026-12-13T15:40:14.739457Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.103601Z'
-indexed_at: '2026-12-06T23:38:14.103606Z'
+  fetched_at: '2026-12-13T15:40:14.739462Z'
+indexed_at: '2026-12-13T15:40:14.739481Z'

@@ -12,17 +12,17 @@ prompt_preview: '---
   what my agent should be allowed to do on its own, set approval rules for Duet, which
   actions need my yes, design an approval policy for my AI agent, or set spending
   or sending limits for an agent. Produces a per-app a...'
-full_prompt_length: 5054
+full_prompt_length: 5075
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/approval-policy-designer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/approval-policy-designer/SKILL.md
-fetched_at: '2026-12-06T23:31:39.369875+00:00'
+fetched_at: '2026-12-13T15:34:47.534694+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.097468Z'
+  evaluated_at: '2026-12-13T15:40:13.790533Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.097474Z'
-indexed_at: '2026-12-06T23:38:13.097483Z'
+  fetched_at: '2026-12-13T15:40:13.790539Z'
+indexed_at: '2026-12-13T15:40:13.790557Z'

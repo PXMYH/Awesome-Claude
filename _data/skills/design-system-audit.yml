@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/design-system-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/design-system-audit/SKILL.md
-fetched_at: '2026-12-06T23:32:33.494656+00:00'
+fetched_at: '2026-12-13T15:35:52.170882+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.072141Z'
+  evaluated_at: '2026-12-13T15:40:14.717446Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.072147Z'
-indexed_at: '2026-12-06T23:38:14.072152Z'
+  fetched_at: '2026-12-13T15:40:14.717452Z'
+indexed_at: '2026-12-13T15:40:14.717473Z'

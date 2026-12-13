@@ -19,10 +19,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/voice-of-customer-miner/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/voice-of-customer-miner/SKILL.md
-fetched_at: '2026-12-06T23:29:59.211312+00:00'
+fetched_at: '2026-12-13T15:33:17.485114+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.611805Z'
+  evaluated_at: '2026-12-13T15:40:12.835022Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.611811Z'
-indexed_at: '2026-12-06T23:38:11.611816Z'
+  fetched_at: '2026-12-13T15:40:12.835045Z'
+indexed_at: '2026-12-13T15:40:12.835052Z'
 ---

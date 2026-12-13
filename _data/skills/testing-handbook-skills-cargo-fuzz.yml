@@ -30,10 +30,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md
-fetched_at: '2026-12-06T23:36:23.898930+00:00'
+fetched_at: '2026-12-13T15:38:37.399242+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.828684Z'
+  evaluated_at: '2026-12-13T15:40:16.613917Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.828690Z'
-indexed_at: '2026-12-06T23:38:17.828696Z'
+  fetched_at: '2026-12-13T15:40:16.613922Z'
+indexed_at: '2026-12-13T15:40:16.613941Z'

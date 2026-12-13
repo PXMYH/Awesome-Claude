@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/make-fire/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/make-fire/SKILL.md
-fetched_at: '2026-12-06T23:34:55.476553+00:00'
+fetched_at: '2026-12-13T15:37:24.285614+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.562061Z'
+  evaluated_at: '2026-12-13T15:40:15.882505Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.562068Z'
-indexed_at: '2026-12-06T23:38:16.562073Z'
+  fetched_at: '2026-12-13T15:40:15.882510Z'
+indexed_at: '2026-12-13T15:40:15.882531Z'

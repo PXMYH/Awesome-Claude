@@ -32,10 +32,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/operations/skills/vendor-management/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/operations/skills/vendor-management/SKILL.md
-fetched_at: '2026-12-06T23:28:59.623138+00:00'
+fetched_at: '2026-12-13T15:32:30.701245+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.571500Z'
+  evaluated_at: '2026-12-13T15:40:12.196989Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.571505Z'
-indexed_at: '2026-12-06T23:38:10.571511Z'
+  fetched_at: '2026-12-13T15:40:12.196995Z'
+indexed_at: '2026-12-13T15:40:12.197018Z'
 ---

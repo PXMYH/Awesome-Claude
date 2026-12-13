@@ -23,10 +23,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-simulate/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-simulate/SKILL.md
-fetched_at: '2026-12-06T23:28:41.072427+00:00'
+fetched_at: '2026-12-13T15:32:14.907072+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.254858Z'
+  evaluated_at: '2026-12-13T15:40:11.993343Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.254865Z'
-indexed_at: '2026-12-06T23:38:10.254870Z'
+  fetched_at: '2026-12-13T15:40:11.993347Z'
+indexed_at: '2026-12-13T15:40:11.993367Z'

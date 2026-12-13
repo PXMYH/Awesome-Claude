@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/product/skills/product-requirements/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/product/skills/product-requirements/SKILL.md
-fetched_at: '2026-12-06T23:29:04.574419+00:00'
+fetched_at: '2026-12-13T15:32:34.807163+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.659168Z'
+  evaluated_at: '2026-12-13T15:40:12.253662Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.659174Z'
-indexed_at: '2026-12-06T23:38:10.659179Z'
+  fetched_at: '2026-12-13T15:40:12.253667Z'
+indexed_at: '2026-12-13T15:40:12.253686Z'
 ---

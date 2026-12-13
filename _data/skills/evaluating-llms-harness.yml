@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/evaluating-llms-harness/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/evaluating-llms-harness/SKILL.md
-fetched_at: '2026-12-06T23:26:37.826922+00:00'
+fetched_at: '2026-12-13T15:30:28.468231+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.684224Z'
+  evaluated_at: '2026-12-13T15:40:11.043130Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.684229Z'
-indexed_at: '2026-12-06T23:38:08.684235Z'
+  fetched_at: '2026-12-13T15:40:11.043135Z'
+indexed_at: '2026-12-13T15:40:11.043155Z'

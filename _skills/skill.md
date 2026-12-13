@@ -28,18 +28,18 @@ prompt_preview: '---
   ## Inst...'
 full_prompt_length: 2331
 tools_mentioned:
-- react
 - React
+- react
 - Vue
 category: community
 category_display: Community
 source_repo: LeulAria/Aria-Icons
 source_path: skills/SKILL.md
 source_url: https://github.com/LeulAria/Aria-Icons/blob/main/skills/SKILL.md
-fetched_at: '2026-12-06T23:27:12.752262+00:00'
+fetched_at: '2026-12-13T15:30:56.568559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.958365Z'
+  evaluated_at: '2026-12-13T15:40:11.218549Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.958371Z'
-indexed_at: '2026-12-06T23:38:08.958376Z'
+  fetched_at: '2026-12-13T15:40:11.218553Z'
+indexed_at: '2026-12-13T15:40:11.218574Z'
 ---

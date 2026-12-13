@@ -13,17 +13,17 @@ prompt_preview: '---
   Reads unread via the Gmail connector, sorts every message into archive / reply-now
   / task / park, applies labels and archives in place, drafts the reply-now messages
   as real Gmail drafts. Produces a triage-report artifact of what...'
-full_prompt_length: 5011
+full_prompt_length: 5031
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/inbox-triage-live/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/inbox-triage-live/SKILL.md
-fetched_at: '2026-12-06T23:33:15.235466+00:00'
+fetched_at: '2026-12-13T15:36:30.106566+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.837021Z'
+  evaluated_at: '2026-12-13T15:40:15.279483Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.837026Z'
-indexed_at: '2026-12-06T23:38:14.837032Z'
+  fetched_at: '2026-12-13T15:40:15.279487Z'
+indexed_at: '2026-12-13T15:40:15.279507Z'
 ---

@@ -34,10 +34,10 @@ category_display: Community
 source_repo: yusufkaraaslan/Skill_Seekers
 source_path: skills/skill-seekers/SKILL.md
 source_url: https://github.com/yusufkaraaslan/Skill_Seekers/blob/development/skills/skill-seekers/SKILL.md
-fetched_at: '2026-12-06T23:37:16.821310+00:00'
+fetched_at: '2026-12-13T15:39:19.590040+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.542776Z'
+  evaluated_at: '2026-12-13T15:40:17.026794Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.542782Z'
-indexed_at: '2026-12-06T23:38:18.542788Z'
+  fetched_at: '2026-12-13T15:40:17.026799Z'
+indexed_at: '2026-12-13T15:40:17.026816Z'
 ---

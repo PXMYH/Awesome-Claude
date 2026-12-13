@@ -32,19 +32,19 @@ prompt_preview: '---
 full_prompt_length: 3338
 tools_mentioned:
 - Docker
-- Python
 - redis
 - React
 - Vue
+- Python
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/env-manager/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/env-manager/SKILL.md
-fetched_at: '2026-12-06T23:31:20.769363+00:00'
+fetched_at: '2026-12-13T15:34:29.170296+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.824471Z'
+  evaluated_at: '2026-12-13T15:40:13.575719Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,5 +58,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.824477Z'
-indexed_at: '2026-12-06T23:38:12.824483Z'
+  fetched_at: '2026-12-13T15:40:13.575724Z'
+indexed_at: '2026-12-13T15:40:13.575741Z'

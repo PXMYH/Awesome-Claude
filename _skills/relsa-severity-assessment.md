@@ -23,10 +23,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/relsa-severity-assessment/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/relsa-severity-assessment/SKILL.md
-fetched_at: '2026-12-06T23:26:21.368790+00:00'
+fetched_at: '2026-12-13T15:30:14.854867+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.468216Z'
+  evaluated_at: '2026-12-13T15:40:10.912031Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.468222Z'
-indexed_at: '2026-12-06T23:38:08.468228Z'
+  fetched_at: '2026-12-13T15:40:10.912035Z'
+indexed_at: '2026-12-13T15:40:10.912053Z'
 ---

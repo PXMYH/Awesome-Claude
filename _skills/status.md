@@ -42,10 +42,10 @@ category_display: Community
 source_repo: raphaelchristi/harness-evolver
 source_path: skills/status/SKILL.md
 source_url: https://github.com/raphaelchristi/harness-evolver/blob/main/skills/status/SKILL.md
-fetched_at: '2026-12-06T23:35:39.387102+00:00'
+fetched_at: '2026-12-13T15:38:01.163977+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.402891Z'
+  evaluated_at: '2026-12-13T15:40:16.361103Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -59,6 +59,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.402897Z'
-indexed_at: '2026-12-06T23:38:17.402902Z'
+  fetched_at: '2026-12-13T15:40:16.361107Z'
+indexed_at: '2026-12-13T15:40:16.361123Z'
 ---

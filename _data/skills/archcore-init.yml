@@ -16,19 +16,19 @@ prompt_preview: '---
   points, public surface, a linked architecture overview, and specs for the top hotspot
   modules — shown in ONE preview and created on a single confirm. Modes, named as
   the fi...'
-full_prompt_length: 18663
+full_prompt_length: 18705
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore/skills/init/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore/skills/init/SKILL.md
-fetched_at: '2026-12-06T23:28:20.623119+00:00'
+fetched_at: '2026-12-13T15:31:56.765616+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.955010Z'
+  evaluated_at: '2026-12-13T15:40:11.812761Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.955015Z'
-indexed_at: '2026-12-06T23:38:09.955021Z'
+  fetched_at: '2026-12-13T15:40:11.812765Z'
+indexed_at: '2026-12-13T15:40:11.812786Z'

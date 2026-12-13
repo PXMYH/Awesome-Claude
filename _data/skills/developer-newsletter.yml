@@ -11,22 +11,22 @@ prompt_preview: "---\nname: developer-newsletter\ndescription: When the user wan
   \ forward to receiving. Covers content strategy, w..."
 full_prompt_length: 10639
 tools_mentioned:
-- Node.js
+- javascript
 - JavaScript
 - TypeScript
-- javascript
-- Python
-- React
 - Kubernetes
+- React
+- Node.js
+- Python
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-newsletter/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-newsletter/SKILL.md
-fetched_at: '2026-12-06T23:31:11.036076+00:00'
+fetched_at: '2026-12-13T15:34:20.671719+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.721706Z'
+  evaluated_at: '2026-12-13T15:40:13.514186Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.721712Z'
-indexed_at: '2026-12-06T23:38:12.721717Z'
+  fetched_at: '2026-12-13T15:40:13.514191Z'
+indexed_at: '2026-12-13T15:40:13.514227Z'

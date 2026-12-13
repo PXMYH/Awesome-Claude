@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/discover-interview-synthesis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/discover-interview-synthesis/SKILL.md
-fetched_at: '2026-12-06T23:35:26.963497+00:00'
+fetched_at: '2026-12-13T15:37:49.811226+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.174331Z'
+  evaluated_at: '2026-12-13T15:40:16.231553Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.174337Z'
-indexed_at: '2026-12-06T23:38:17.174343Z'
+  fetched_at: '2026-12-13T15:40:16.231557Z'
+indexed_at: '2026-12-13T15:40:16.231562Z'
 ---

@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/financial-aid-appeal/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/financial-aid-appeal/SKILL.md
-fetched_at: '2026-12-06T23:32:55.907149+00:00'
+fetched_at: '2026-12-13T15:36:10.905827+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.481519Z'
+  evaluated_at: '2026-12-13T15:40:15.008114Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.481525Z'
-indexed_at: '2026-12-06T23:38:14.481530Z'
+  fetched_at: '2026-12-13T15:40:15.008119Z'
+indexed_at: '2026-12-13T15:40:15.008135Z'
 ---

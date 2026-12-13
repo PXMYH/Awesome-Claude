@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/ad-kill-rules/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/ad-kill-rules/SKILL.md
-fetched_at: '2026-12-06T23:29:13.392075+00:00'
+fetched_at: '2026-12-13T15:32:41.946826+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.787856Z'
+  evaluated_at: '2026-12-13T15:40:12.334845Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.787862Z'
-indexed_at: '2026-12-06T23:38:10.787868Z'
+  fetched_at: '2026-12-13T15:40:12.334887Z'
+indexed_at: '2026-12-13T15:40:12.334899Z'
 ---

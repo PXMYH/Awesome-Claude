@@ -23,26 +23,26 @@ prompt_preview: '---
   third, audit last.
 
   > This is NOT a quick beautifier - it''s a full design pipeline....'
-full_prompt_length: 78596
+full_prompt_length: 82638
 tools_mentioned:
+- vue
 - JavaScript
+- Go
 - react
-- java
+- rest
 - go
 - React
+- java
 - Vue
-- rest
-- Go
-- vue
 category: community
 category_display: Community
 source_repo: AThevon/genjutsu
 source_path: skills/paint/SKILL.md
 source_url: https://github.com/AThevon/genjutsu/blob/main/skills/paint/SKILL.md
-fetched_at: '2026-12-06T23:25:13.563743+00:00'
+fetched_at: '2026-12-13T15:29:17.090325+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.420520Z'
+  evaluated_at: '2026-12-13T15:40:10.293888Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,6 +56,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.420526Z'
-indexed_at: '2026-12-06T23:38:07.420531Z'
+  fetched_at: '2026-12-13T15:40:10.293894Z'
+indexed_at: '2026-12-13T15:40:10.293901Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: 0xS4N4TG/papercut-explainer
 source_path: skills/papercut-strategy/SKILL.md
 source_url: https://github.com/0xS4N4TG/papercut-explainer/blob/main/skills/papercut-strategy/SKILL.md
-fetched_at: '2026-12-06T23:25:09.341733+00:00'
+fetched_at: '2026-12-13T15:29:13.534681+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.394415Z'
+  evaluated_at: '2026-12-13T15:40:10.277744Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.394421Z'
-indexed_at: '2026-12-06T23:38:07.394426Z'
+  fetched_at: '2026-12-13T15:40:10.277748Z'
+indexed_at: '2026-12-13T15:40:10.277752Z'
 ---

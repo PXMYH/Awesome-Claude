@@ -24,17 +24,17 @@ prompt_preview: '---
   and link up to the hub. Done right, this...'
 full_prompt_length: 6677
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/topic-cluster-planning/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/topic-cluster-planning/SKILL.md
-fetched_at: '2026-12-06T23:31:01.084589+00:00'
+fetched_at: '2026-12-13T15:34:11.076228+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.625567Z'
+  evaluated_at: '2026-12-13T15:40:13.444455Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.625573Z'
-indexed_at: '2026-12-06T23:38:12.625579Z'
+  fetched_at: '2026-12-13T15:40:13.444459Z'
+indexed_at: '2026-12-13T15:40:13.444478Z'
 ---

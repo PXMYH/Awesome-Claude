@@ -15,18 +15,18 @@ prompt_preview: '---
   JUnit, plus an agent-driven verification loop on...'
 full_prompt_length: 8142
 tools_mentioned:
-- Angular
 - React
+- Angular
 - Vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-testing/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-testing/SKILL.md
-fetched_at: '2026-12-06T23:25:27.428986+00:00'
+fetched_at: '2026-12-13T15:29:29.070196+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.569186Z'
+  evaluated_at: '2026-12-13T15:40:10.385085Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.569195Z'
-indexed_at: '2026-12-06T23:38:07.569204Z'
+  fetched_at: '2026-12-13T15:40:10.385091Z'
+indexed_at: '2026-12-13T15:40:10.385114Z'
 ---

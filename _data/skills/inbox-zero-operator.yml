@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/inbox-zero-operator/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/inbox-zero-operator/SKILL.md
-fetched_at: '2026-12-06T23:33:15.516850+00:00'
+fetched_at: '2026-12-13T15:36:30.342482+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.842739Z'
+  evaluated_at: '2026-12-13T15:40:15.283072Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.842745Z'
-indexed_at: '2026-12-06T23:38:14.842751Z'
+  fetched_at: '2026-12-13T15:40:15.283077Z'
+indexed_at: '2026-12-13T15:40:15.283101Z'

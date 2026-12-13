@@ -32,10 +32,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-email/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-email/SKILL.md
-fetched_at: '2026-12-06T23:29:40.490372+00:00'
+fetched_at: '2026-12-13T15:33:02.505623+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.238619Z'
+  evaluated_at: '2026-12-13T15:40:12.607182Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.238625Z'
-indexed_at: '2026-12-06T23:38:11.238630Z'
+  fetched_at: '2026-12-13T15:40:12.607225Z'
+indexed_at: '2026-12-13T15:40:12.607232Z'

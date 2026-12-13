@@ -13,7 +13,7 @@ prompt_preview: '---
   Use when asked what to do if my agent goes wrong, make a kill switch plan for Duet,
   how do I stop my AI agent, my agent sent something it should not have, or prepare
   an emergency plan for an always-on agent. Produces a one-...'
-full_prompt_length: 5301
+full_prompt_length: 5444
 tools_mentioned:
 - rest
 category: community
@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-kill-switch-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-kill-switch-plan/SKILL.md
-fetched_at: '2026-12-06T23:31:32.397430+00:00'
+fetched_at: '2026-12-13T15:34:40.237301+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.970387Z'
+  evaluated_at: '2026-12-13T15:40:13.682525Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.970393Z'
-indexed_at: '2026-12-06T23:38:12.970399Z'
+  fetched_at: '2026-12-13T15:40:13.682529Z'
+indexed_at: '2026-12-13T15:40:13.682549Z'
 ---

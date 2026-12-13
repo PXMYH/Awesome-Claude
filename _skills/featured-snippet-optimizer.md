@@ -25,17 +25,17 @@ prompt_preview: '---
 full_prompt_length: 8219
 tools_mentioned:
 - rest
-- react
 - vue
+- react
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/featured-snippet-optimizer/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/featured-snippet-optimizer/SKILL.md
-fetched_at: '2026-12-06T23:31:00.130527+00:00'
+fetched_at: '2026-12-13T15:34:10.402883+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.607200Z'
+  evaluated_at: '2026-12-13T15:40:13.433079Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.607206Z'
-indexed_at: '2026-12-06T23:38:12.607212Z'
+  fetched_at: '2026-12-13T15:40:13.433085Z'
+indexed_at: '2026-12-13T15:40:13.433116Z'
 ---

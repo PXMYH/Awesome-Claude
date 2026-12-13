@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/ad-delayer/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/ad-delayer/SKILL.md
-fetched_at: '2026-12-06T23:25:20.358821+00:00'
+fetched_at: '2026-12-13T15:29:23.127711+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.450498Z'
+  evaluated_at: '2026-12-13T15:40:10.312122Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.450504Z'
-indexed_at: '2026-12-06T23:38:07.450510Z'
+  fetched_at: '2026-12-13T15:40:10.312127Z'
+indexed_at: '2026-12-13T15:40:10.312131Z'
 ---

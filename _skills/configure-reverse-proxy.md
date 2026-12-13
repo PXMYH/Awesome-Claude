@@ -13,19 +13,19 @@ prompt_preview: "---\nname: configure-reverse-proxy\ndescription: >\n  Configure
   \ that don't\n  handle TLS..."
 full_prompt_length: 8090
 tools_mentioned:
-- docker
 - WebSocket
-- Docker
+- docker
 - websocket
+- Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-reverse-proxy/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-reverse-proxy/SKILL.md
-fetched_at: '2026-12-06T23:34:35.763974+00:00'
+fetched_at: '2026-12-13T15:37:07.401312+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.157214Z'
+  evaluated_at: '2026-12-13T15:40:15.646675Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.157220Z'
-indexed_at: '2026-12-06T23:38:16.157229Z'
+  fetched_at: '2026-12-13T15:40:15.646680Z'
+indexed_at: '2026-12-13T15:40:15.646685Z'
 ---

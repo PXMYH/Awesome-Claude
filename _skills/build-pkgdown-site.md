@@ -12,17 +12,17 @@ prompt_preview: "---\nname: build-pkgdown-site\ndescription: >\n  Build and depl
   \ methods.\nlicense: MIT\nallowed-tools:..."
 full_prompt_length: 6901
 tools_mentioned:
-- Docker
 - Go
+- Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-pkgdown-site/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-pkgdown-site/SKILL.md
-fetched_at: '2026-12-06T23:34:31.671623+00:00'
+fetched_at: '2026-12-13T15:37:03.815362+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.072887Z'
+  evaluated_at: '2026-12-13T15:40:15.597618Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.072893Z'
-indexed_at: '2026-12-06T23:38:16.072898Z'
+  fetched_at: '2026-12-13T15:40:15.597622Z'
+indexed_at: '2026-12-13T15:40:15.597642Z'
 ---

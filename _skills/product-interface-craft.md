@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/product/skills/interface-craft/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/product/skills/interface-craft/SKILL.md
-fetched_at: '2026-12-06T23:29:03.991115+00:00'
+fetched_at: '2026-12-13T15:32:34.278606+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.647513Z'
+  evaluated_at: '2026-12-13T15:40:12.246288Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.647519Z'
-indexed_at: '2026-12-06T23:38:10.647529Z'
+  fetched_at: '2026-12-13T15:40:12.246293Z'
+indexed_at: '2026-12-13T15:40:12.246313Z'
 ---

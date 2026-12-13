@@ -32,10 +32,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/xiaohongshu-cover/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/xiaohongshu-cover/SKILL.md
-fetched_at: '2026-12-06T23:37:08.879264+00:00'
+fetched_at: '2026-12-13T15:39:12.485959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.466468Z'
+  evaluated_at: '2026-12-13T15:40:16.980476Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.466474Z'
-indexed_at: '2026-12-06T23:38:18.466479Z'
+  fetched_at: '2026-12-13T15:40:16.980480Z'
+indexed_at: '2026-12-13T15:40:16.980500Z'
 ---

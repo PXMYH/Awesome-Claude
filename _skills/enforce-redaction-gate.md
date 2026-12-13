@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/enforce-redaction-gate/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/enforce-redaction-gate/SKILL.md
-fetched_at: '2026-12-06T23:34:45.634868+00:00'
+fetched_at: '2026-12-13T15:37:15.690069+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.352104Z'
+  evaluated_at: '2026-12-13T15:40:15.762901Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.352110Z'
-indexed_at: '2026-12-06T23:38:16.352116Z'
+  fetched_at: '2026-12-13T15:40:15.762907Z'
+indexed_at: '2026-12-13T15:40:15.762912Z'
 ---

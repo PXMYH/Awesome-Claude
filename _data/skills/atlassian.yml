@@ -18,10 +18,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/atlassian/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/atlassian/SKILL.md
-fetched_at: '2026-12-06T23:35:43.417654+00:00'
+fetched_at: '2026-12-13T15:38:04.784604+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.420675Z'
+  evaluated_at: '2026-12-13T15:40:16.371794Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.420681Z'
-indexed_at: '2026-12-06T23:38:17.420686Z'
+  fetched_at: '2026-12-13T15:40:16.371799Z'
+indexed_at: '2026-12-13T15:40:16.371823Z'

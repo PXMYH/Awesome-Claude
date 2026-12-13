@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fundraising-faq/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fundraising-faq/SKILL.md
-fetched_at: '2026-12-06T23:33:02.325031+00:00'
+fetched_at: '2026-12-13T15:36:17.608879+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.594530Z'
+  evaluated_at: '2026-12-13T15:40:15.103010Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.594535Z'
-indexed_at: '2026-12-06T23:38:14.594540Z'
+  fetched_at: '2026-12-13T15:40:15.103016Z'
+indexed_at: '2026-12-13T15:40:15.103039Z'
 ---

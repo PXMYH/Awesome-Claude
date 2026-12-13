@@ -19,10 +19,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/schema-markup-generator/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/schema-markup-generator/SKILL.md
-fetched_at: '2026-12-06T23:34:08.915436+00:00'
+fetched_at: '2026-12-13T15:36:44.201324+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.835048Z'
+  evaluated_at: '2026-12-13T15:40:15.465228Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.835054Z'
-indexed_at: '2026-12-06T23:38:15.835063Z'
+  fetched_at: '2026-12-13T15:40:15.465233Z'
+indexed_at: '2026-12-13T15:40:15.465242Z'
 ---

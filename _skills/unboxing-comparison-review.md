@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/unboxing-comparison-review/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/unboxing-comparison-review/SKILL.md
-fetched_at: '2026-12-06T23:37:11.321316+00:00'
+fetched_at: '2026-12-13T15:39:14.593583+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.500978Z'
+  evaluated_at: '2026-12-13T15:40:17.002407Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.500984Z'
-indexed_at: '2026-12-06T23:38:18.500993Z'
+  fetched_at: '2026-12-13T15:40:17.002412Z'
+indexed_at: '2026-12-13T15:40:17.002426Z'
 ---

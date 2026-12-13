@@ -16,21 +16,21 @@ prompt_preview: '---
 full_prompt_length: 19498
 tools_mentioned:
 - JavaScript
-- TypeScript
-- rust
-- Python
-- go
-- rest
 - Go
+- rest
+- rust
+- TypeScript
+- go
+- Python
 category: community
 category_display: Community
 source_repo: unbrowse-ai/unbrowse
 source_path: skills/unbrowse/SKILL.md
 source_url: https://github.com/unbrowse-ai/unbrowse/blob/main/skills/unbrowse/SKILL.md
-fetched_at: '2026-12-06T23:36:34.074427+00:00'
+fetched_at: '2026-12-13T15:38:45.564762+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.961649Z'
+  evaluated_at: '2026-12-13T15:40:16.686379Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.961655Z'
-indexed_at: '2026-12-06T23:38:17.961661Z'
+  fetched_at: '2026-12-13T15:40:16.686384Z'
+indexed_at: '2026-12-13T15:40:16.686406Z'
 ---

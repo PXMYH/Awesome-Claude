@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hire-or-pass/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hire-or-pass/SKILL.md
-fetched_at: '2026-12-06T23:33:09.248469+00:00'
+fetched_at: '2026-12-13T15:36:24.139742+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.721364Z'
+  evaluated_at: '2026-12-13T15:40:15.196399Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.721369Z'
-indexed_at: '2026-12-06T23:38:14.721374Z'
+  fetched_at: '2026-12-13T15:40:15.196404Z'
+indexed_at: '2026-12-13T15:40:15.196422Z'
 ---

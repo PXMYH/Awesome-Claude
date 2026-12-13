@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/growth-experiment-backlog/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/growth-experiment-backlog/SKILL.md
-fetched_at: '2026-12-06T23:33:06.803472+00:00'
+fetched_at: '2026-12-13T15:36:21.931691+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.679191Z'
+  evaluated_at: '2026-12-13T15:40:15.165941Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.679196Z'
-indexed_at: '2026-12-06T23:38:14.679201Z'
+  fetched_at: '2026-12-13T15:40:15.165946Z'
+indexed_at: '2026-12-13T15:40:15.165966Z'
 ---

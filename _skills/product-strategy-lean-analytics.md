@@ -17,17 +17,17 @@ prompt_preview: '---
   setting metric targets and baselines, or instrumentin...'
 full_prompt_length: 16940
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-strategy/skills/lean-analytics/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-strategy/skills/lean-analytics/SKILL.md
-fetched_at: '2026-12-06T23:36:48.310269+00:00'
+fetched_at: '2026-12-13T15:38:56.086853+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.104822Z'
+  evaluated_at: '2026-12-13T15:40:16.771858Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.104828Z'
-indexed_at: '2026-12-06T23:38:18.104838Z'
+  fetched_at: '2026-12-13T15:40:16.771864Z'
+indexed_at: '2026-12-13T15:40:16.771894Z'
 ---

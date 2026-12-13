@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/product/skills/ux-product-auditor/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/product/skills/ux-product-auditor/SKILL.md
-fetched_at: '2026-12-06T23:29:04.735001+00:00'
+fetched_at: '2026-12-13T15:32:34.935888+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.662099Z'
+  evaluated_at: '2026-12-13T15:40:12.255552Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.662104Z'
-indexed_at: '2026-12-06T23:38:10.662110Z'
+  fetched_at: '2026-12-13T15:40:12.255557Z'
+indexed_at: '2026-12-13T15:40:12.255581Z'
 ---

@@ -43,10 +43,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-memory/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-memory/SKILL.md
-fetched_at: '2026-12-06T23:29:41.691643+00:00'
+fetched_at: '2026-12-13T15:33:03.486556+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.261956Z'
+  evaluated_at: '2026-12-13T15:40:12.622307Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -60,5 +60,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.261962Z'
-indexed_at: '2026-12-06T23:38:11.261967Z'
+  fetched_at: '2026-12-13T15:40:12.622328Z'
+indexed_at: '2026-12-13T15:40:12.622342Z'

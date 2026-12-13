@@ -24,10 +24,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-app-upgrade-v8-to-v9/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-app-upgrade-v8-to-v9/SKILL.md
-fetched_at: '2026-12-06T23:25:23.664021+00:00'
+fetched_at: '2026-12-13T15:29:25.884549+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.497435Z'
+  evaluated_at: '2026-12-13T15:40:10.341718Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.497440Z'
-indexed_at: '2026-12-06T23:38:07.497446Z'
+  fetched_at: '2026-12-13T15:40:10.341722Z'
+indexed_at: '2026-12-13T15:40:10.341741Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-release-workflows/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-release-workflows/SKILL.md
-fetched_at: '2026-12-06T23:25:29.356153+00:00'
+fetched_at: '2026-12-13T15:29:30.691416+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.608839Z'
+  evaluated_at: '2026-12-13T15:40:10.406817Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.608844Z'
-indexed_at: '2026-12-06T23:38:07.608859Z'
+  fetched_at: '2026-12-13T15:40:10.406821Z'
+indexed_at: '2026-12-13T15:40:10.406826Z'

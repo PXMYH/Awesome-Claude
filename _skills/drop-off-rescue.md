@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/drop-off-rescue/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/drop-off-rescue/SKILL.md
-fetched_at: '2026-12-06T23:29:16.270650+00:00'
+fetched_at: '2026-12-13T15:32:44.105211+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.836958Z'
+  evaluated_at: '2026-12-13T15:40:12.364478Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.836964Z'
-indexed_at: '2026-12-06T23:38:10.836970Z'
+  fetched_at: '2026-12-13T15:40:12.364483Z'
+indexed_at: '2026-12-13T15:40:12.364509Z'
 ---

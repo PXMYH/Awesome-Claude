@@ -26,17 +26,17 @@ prompt_preview: '---
   allowed-tools:...'
 full_prompt_length: 18500
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/brand-kit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/brand-kit/SKILL.md
-fetched_at: '2026-12-06T23:29:13.564621+00:00'
+fetched_at: '2026-12-13T15:32:42.075938+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.790940Z'
+  evaluated_at: '2026-12-13T15:40:12.336893Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.790946Z'
-indexed_at: '2026-12-06T23:38:10.790952Z'
+  fetched_at: '2026-12-13T15:40:12.336899Z'
+indexed_at: '2026-12-13T15:40:12.336923Z'
 ---

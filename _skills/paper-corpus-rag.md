@@ -16,19 +16,19 @@ prompt_preview: '---
   decide whether a vector database is needed, evaluate whe...'
 full_prompt_length: 9512
 tools_mentioned:
+- SQLite
 - sqlite
 - python
 - Python
-- SQLite
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/paper-corpus-rag/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/paper-corpus-rag/SKILL.md
-fetched_at: '2026-12-06T23:26:53.607094+00:00'
+fetched_at: '2026-12-13T15:30:40.649698+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.823163Z'
+  evaluated_at: '2026-12-13T15:40:11.131771Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.823169Z'
-indexed_at: '2026-12-06T23:38:08.823174Z'
+  fetched_at: '2026-12-13T15:40:11.131776Z'
+indexed_at: '2026-12-13T15:40:11.131799Z'
 ---

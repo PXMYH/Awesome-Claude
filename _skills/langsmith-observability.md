@@ -13,17 +13,17 @@ prompt_preview: "---\nname: langsmith-observability\ndescription: LLM observabil
   \ LLM Ops, Production\n  dep..."
 full_prompt_length: 11761
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/langsmith-observability/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/langsmith-observability/SKILL.md
-fetched_at: '2026-12-06T23:26:45.599552+00:00'
+fetched_at: '2026-12-13T15:30:34.348964+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.748078Z'
+  evaluated_at: '2026-12-13T15:40:11.083422Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.748084Z'
-indexed_at: '2026-12-06T23:38:08.748089Z'
+  fetched_at: '2026-12-13T15:40:11.083427Z'
+indexed_at: '2026-12-13T15:40:11.083431Z'
 ---

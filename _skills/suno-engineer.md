@@ -11,7 +11,7 @@ prompt_preview: "---\nname: suno-engineer\ndescription: Constructs technical Sun
   \ prompt for [concept]\">\nmodel: opus\neffort: max\nprerequisites:\n  - lyric-writer\n\
   allowed-tools:\n  - Read\n  - Edit\n  - Write\n  - Grep\n  - Glob\n  - Bash\n  -\
   \ bitwize-music-mcp\n---\n\n## Your Task\n\n**Input**..."
-full_prompt_length: 23622
+full_prompt_length: 23781
 tools_mentioned:
 - go
 category: community
@@ -19,10 +19,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/suno-engineer/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/suno-engineer/SKILL.md
-fetched_at: '2026-12-06T23:28:36.134525+00:00'
+fetched_at: '2026-12-13T15:32:10.641409+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.171905Z'
+  evaluated_at: '2026-12-13T15:40:11.944348Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.171910Z'
-indexed_at: '2026-12-06T23:38:10.171916Z'
+  fetched_at: '2026-12-13T15:40:11.944353Z'
+indexed_at: '2026-12-13T15:40:11.944377Z'
 ---

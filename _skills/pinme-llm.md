@@ -27,17 +27,17 @@ prompt_preview: '---
   T...'
 full_prompt_length: 11259
 tools_mentioned:
-- TypeScript
 - typescript
+- TypeScript
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-llm/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-llm/SKILL.md
-fetched_at: '2026-12-06T23:30:12.669305+00:00'
+fetched_at: '2026-12-13T15:33:28.282801+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.770764Z'
+  evaluated_at: '2026-12-13T15:40:12.929141Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.770770Z'
-indexed_at: '2026-12-06T23:38:11.770776Z'
+  fetched_at: '2026-12-13T15:40:12.929145Z'
+indexed_at: '2026-12-13T15:40:12.929170Z'
 ---

@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-hukou-points/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-hukou-points/SKILL.md
-fetched_at: '2026-12-06T23:32:03.083480+00:00'
+fetched_at: '2026-12-13T15:35:19.020836+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.524106Z'
+  evaluated_at: '2026-12-13T15:40:14.235711Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.524112Z'
-indexed_at: '2026-12-06T23:38:13.524122Z'
+  fetched_at: '2026-12-13T15:40:14.235715Z'
+indexed_at: '2026-12-13T15:40:14.235731Z'
 ---

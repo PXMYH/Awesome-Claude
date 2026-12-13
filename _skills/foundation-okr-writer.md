@@ -15,7 +15,7 @@ prompt_preview: '---
   empowered-team context and adjusts framing; refuses to fabricate baselines or targets;
   refuses to use OKR scores for compensation; reframes feature-delivery KRs into outcome
   KRs. Use when planning quarterly OKRs, translating...'
-full_prompt_length: 15472
+full_prompt_length: 15508
 tools_mentioned:
 - go
 category: community
@@ -23,10 +23,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-okr-writer/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-okr-writer/SKILL.md
-fetched_at: '2026-12-06T23:35:28.480680+00:00'
+fetched_at: '2026-12-13T15:37:51.162801+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.207641Z'
+  evaluated_at: '2026-12-13T15:40:16.249550Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.207649Z'
-indexed_at: '2026-12-06T23:38:17.207657Z'
+  fetched_at: '2026-12-13T15:40:16.249554Z'
+indexed_at: '2026-12-13T15:40:16.249573Z'
 ---

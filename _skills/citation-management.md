@@ -29,10 +29,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/citation-management/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/citation-management/SKILL.md
-fetched_at: '2026-12-06T23:26:05.341349+00:00'
+fetched_at: '2026-12-13T15:30:00.308878+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.106450Z'
+  evaluated_at: '2026-12-13T15:40:10.703187Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.106456Z'
-indexed_at: '2026-12-06T23:38:08.106462Z'
+  fetched_at: '2026-12-13T15:40:10.703192Z'
+indexed_at: '2026-12-13T15:40:10.703197Z'
 ---

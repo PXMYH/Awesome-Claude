@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/prompt-guard/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/prompt-guard/SKILL.md
-fetched_at: '2026-12-06T23:26:56.541222+00:00'
+fetched_at: '2026-12-13T15:30:43.082056+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.840295Z'
+  evaluated_at: '2026-12-13T15:40:11.143111Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.840301Z'
-indexed_at: '2026-12-06T23:38:08.840306Z'
+  fetched_at: '2026-12-13T15:40:11.143116Z'
+indexed_at: '2026-12-13T15:40:11.143121Z'
 ---

@@ -31,10 +31,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-jira/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-jira/SKILL.md
-fetched_at: '2026-12-06T23:29:40.952414+00:00'
+fetched_at: '2026-12-13T15:33:02.862697+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.247434Z'
+  evaluated_at: '2026-12-13T15:40:12.612329Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.247440Z'
-indexed_at: '2026-12-06T23:38:11.247446Z'
+  fetched_at: '2026-12-13T15:40:12.612333Z'
+indexed_at: '2026-12-13T15:40:12.612352Z'
 ---

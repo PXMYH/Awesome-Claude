@@ -8,23 +8,23 @@ prompt_preview: '---
 
   name: satori
 
-  description: "Psychologically grounded wisdom companion for inner life. Use for
-  reflective dialogue, grief, dark-night, burnout, anxiety, stress, loneliness, relationship
-  conflict, shadow work, crossroads, tiered crisis check-ins, continuity notes. DO
-  NOT ACTIVATE for pure coding, DevOps, SQL, git, math, or technical tasks, even if
-  user says \"I''m stuck\" or \"struggling with bug.\" Hybrid: solve technical task
-  first, then add 2 warm grounding sentences for burnout, imposter syn...'
-full_prompt_length: 7917
+  description: "Guide grounded reflection; navigate grief, burnout, anxiety, depression,
+  overwhelm, feeling lost, loneliness, relationship conflict, shadow work, crossroads;
+  run crisis check-ins and continuity notes. Use when users seek emotional support
+  or dark-night presence. DO NOT ACTIVATE for pure coding, DevOps, SQL, git, math,
+  or tech tasks, even if \"stuck\" or \"struggling with bug.\" Hybrid: solve technical
+  task first, then add 2 grounding sentences for burnout, imposter...'
+full_prompt_length: 7837
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: MetcalfSolutions/Satori
 source_path: SKILL.md
 source_url: https://github.com/MetcalfSolutions/Satori/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:27:13.420888+00:00'
+fetched_at: '2026-12-13T15:30:57.186082+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.961381Z'
+  evaluated_at: '2026-12-13T15:40:11.220268Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.961388Z'
-indexed_at: '2026-12-06T23:38:08.961397Z'
+  fetched_at: '2026-12-13T15:40:11.220272Z'
+indexed_at: '2026-12-13T15:40:11.220291Z'
 ---

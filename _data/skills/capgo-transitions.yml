@@ -14,22 +14,22 @@ prompt_preview: '---
   (Vue Router, Nuxt), Svelte/SvelteKit, Solid, Angular...'
 full_prompt_length: 14661
 tools_mentioned:
+- vue
 - Angular
+- react
 - TypeScript
 - go
 - React
 - Vue
-- react
-- vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-transitions/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-transitions/SKILL.md
-fetched_at: '2026-12-06T23:25:29.823896+00:00'
+fetched_at: '2026-12-13T15:29:31.114389+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.617341Z'
+  evaluated_at: '2026-12-13T15:40:10.412491Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.617347Z'
-indexed_at: '2026-12-06T23:38:07.617352Z'
+  fetched_at: '2026-12-13T15:40:10.412516Z'
+indexed_at: '2026-12-13T15:40:10.412522Z'

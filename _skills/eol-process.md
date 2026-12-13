@@ -12,18 +12,18 @@ prompt_preview: "---\nname: eol-process\nargument-hint: \"[product being retired
   \  customer announcement, and closure. R..."
 full_prompt_length: 21656
 tools_mentioned:
-- go
 - rest
 - Go
+- go
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-process/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-process/SKILL.md
-fetched_at: '2026-12-06T23:29:50.216989+00:00'
+fetched_at: '2026-12-13T15:33:10.446293+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.414951Z'
+  evaluated_at: '2026-12-13T15:40:12.716704Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.414958Z'
-indexed_at: '2026-12-06T23:38:11.414963Z'
+  fetched_at: '2026-12-13T15:40:12.716708Z'
+indexed_at: '2026-12-13T15:40:12.716725Z'
 ---

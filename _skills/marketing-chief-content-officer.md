@@ -22,10 +22,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/chief-content-officer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/chief-content-officer/SKILL.md
-fetched_at: '2026-12-06T23:28:55.177719+00:00'
+fetched_at: '2026-12-13T15:32:27.223455+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.488582Z'
+  evaluated_at: '2026-12-13T15:40:12.143531Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.488587Z'
-indexed_at: '2026-12-06T23:38:10.488593Z'
+  fetched_at: '2026-12-13T15:40:12.143535Z'
+indexed_at: '2026-12-13T15:40:12.143555Z'
 ---

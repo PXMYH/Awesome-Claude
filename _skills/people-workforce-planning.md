@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/people/skills/workforce-planning/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/people/skills/workforce-planning/SKILL.md
-fetched_at: '2026-12-06T23:29:01.659305+00:00'
+fetched_at: '2026-12-13T15:32:32.358406+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.606663Z'
+  evaluated_at: '2026-12-13T15:40:12.219950Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.606669Z'
-indexed_at: '2026-12-06T23:38:10.606674Z'
+  fetched_at: '2026-12-13T15:40:12.219972Z'
+indexed_at: '2026-12-13T15:40:12.219977Z'
 ---

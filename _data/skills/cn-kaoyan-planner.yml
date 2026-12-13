@@ -1,7 +1,8 @@
 id: cn-kaoyan-planner
 slug: cn-kaoyan-planner
 name: Kaoyan Planner (考研规划)
-description: 'Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-kaoyan-planner.html'
+description: '> **Confirm with the official source (官方核对渠道):** 教育行政部门和省级教育考试院。Rules
+  change: the official source''s latest notice prevails over anything written here.'
 prompt_preview: '---
 
   name: cn-kaoyan-planner
@@ -12,17 +13,17 @@ prompt_preview: '---
   re-examination (复试) and adjustment (调剂). Use when asked 考研怎么规划, 帮我做考研复习计划, 择校择专业,
   考研时间线, 复试怎么准备, 调剂, or plan my kaoyan. Produces a school-and-programme shortlist
   method with the data to collect, a month-by-month study plan by su...'
-full_prompt_length: 5060
+full_prompt_length: 5212
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-kaoyan-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-kaoyan-planner/SKILL.md
-fetched_at: '2026-12-06T23:32:03.745668+00:00'
+fetched_at: '2026-12-13T15:35:19.638330+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.535488Z'
+  evaluated_at: '2026-12-13T15:40:14.244988Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.535494Z'
-indexed_at: '2026-12-06T23:38:13.535499Z'
+  fetched_at: '2026-12-13T15:40:14.244993Z'
+indexed_at: '2026-12-13T15:40:14.245017Z'

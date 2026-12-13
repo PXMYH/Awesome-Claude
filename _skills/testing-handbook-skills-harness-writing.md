@@ -23,8 +23,8 @@ prompt_preview: '---
   # Writing Fuzzi...'
 full_prompt_length: 21222
 tools_mentioned:
-- Python
 - rust
+- Python
 - Rust
 - go
 category: security
@@ -32,10 +32,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/harness-writing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/harness-writing/SKILL.md
-fetched_at: '2026-12-06T23:36:24.697630+00:00'
+fetched_at: '2026-12-13T15:38:37.946217+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.844636Z'
+  evaluated_at: '2026-12-13T15:40:16.623031Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.844642Z'
-indexed_at: '2026-12-06T23:38:17.844648Z'
+  fetched_at: '2026-12-13T15:40:16.623036Z'
+indexed_at: '2026-12-13T15:40:16.623056Z'
 ---

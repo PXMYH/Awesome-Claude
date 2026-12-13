@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/aikido/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/aikido/SKILL.md
-fetched_at: '2026-12-06T23:34:25.227049+00:00'
+fetched_at: '2026-12-13T15:36:58.229661+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.939187Z'
+  evaluated_at: '2026-12-13T15:40:15.523135Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.939193Z'
-indexed_at: '2026-12-06T23:38:15.939199Z'
+  fetched_at: '2026-12-13T15:40:15.523141Z'
+indexed_at: '2026-12-13T15:40:15.523164Z'
 ---

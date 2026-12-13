@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/accessibility-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/accessibility-audit/SKILL.md
-fetched_at: '2026-12-06T23:31:30.069754+00:00'
+fetched_at: '2026-12-13T15:34:37.291343+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.928114Z'
+  evaluated_at: '2026-12-13T15:40:13.638262Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.928120Z'
-indexed_at: '2026-12-06T23:38:12.928125Z'
+  fetched_at: '2026-12-13T15:40:13.638267Z'
+indexed_at: '2026-12-13T15:40:13.638287Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/deliver-user-stories/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-user-stories/SKILL.md
-fetched_at: '2026-12-06T23:35:26.067835+00:00'
+fetched_at: '2026-12-13T15:37:49.005988+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.147662Z'
+  evaluated_at: '2026-12-13T15:40:16.221047Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.147668Z'
-indexed_at: '2026-12-06T23:38:17.147673Z'
+  fetched_at: '2026-12-13T15:40:16.221071Z'
+indexed_at: '2026-12-13T15:40:16.221084Z'
 ---

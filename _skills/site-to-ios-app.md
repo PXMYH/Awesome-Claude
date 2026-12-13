@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/site-to-ios-app/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/site-to-ios-app/SKILL.md
-fetched_at: '2026-12-06T23:25:43.953908+00:00'
+fetched_at: '2026-12-13T15:29:43.460167+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.750213Z'
+  evaluated_at: '2026-12-13T15:40:10.494680Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.750219Z'
-indexed_at: '2026-12-06T23:38:07.750225Z'
+  fetched_at: '2026-12-13T15:40:10.494684Z'
+indexed_at: '2026-12-13T15:40:10.494704Z'
 ---

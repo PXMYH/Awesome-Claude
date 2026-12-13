@@ -22,10 +22,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/research-knowledge-graph/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/research-knowledge-graph/SKILL.md
-fetched_at: '2026-12-06T23:27:01.179009+00:00'
+fetched_at: '2026-12-13T15:30:46.803618+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.874919Z'
+  evaluated_at: '2026-12-13T15:40:11.165100Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.874925Z'
-indexed_at: '2026-12-06T23:38:08.874934Z'
+  fetched_at: '2026-12-13T15:40:11.165105Z'
+indexed_at: '2026-12-13T15:40:11.165120Z'
 ---

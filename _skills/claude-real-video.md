@@ -33,10 +33,10 @@ category_display: Community
 source_repo: HUANGCHIHHUNGLeo/claude-real-video
 source_path: skills/claude-real-video/SKILL.md
 source_url: https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/master/skills/claude-real-video/SKILL.md
-fetched_at: '2026-12-06T23:25:37.620802+00:00'
+fetched_at: '2026-12-13T15:29:38.056451+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.686687Z'
+  evaluated_at: '2026-12-13T15:40:10.455826Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.686693Z'
-indexed_at: '2026-12-06T23:38:07.686699Z'
+  fetched_at: '2026-12-13T15:40:10.455831Z'
+indexed_at: '2026-12-13T15:40:10.455835Z'
 ---

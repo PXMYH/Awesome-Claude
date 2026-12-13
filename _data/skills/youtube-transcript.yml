@@ -12,20 +12,20 @@ prompt_preview: '---
   the conversation from the user''s email and a 6-digit code. Use when the user wants
   a YouTube video''s transcript fetched (including an AI speech-to-text transcript
   of a video with no captions, 3 credits per minute of video), wan...'
-full_prompt_length: 23138
+full_prompt_length: 24685
 tools_mentioned:
-- go
 - rest
 - REST
+- go
 category: community
 category_display: Community
 source_repo: tubeagentkit/youtube-transcript-skills
 source_path: skills/youtube-transcript/SKILL.md
 source_url: https://github.com/tubeagentkit/youtube-transcript-skills/blob/main/skills/youtube-transcript/SKILL.md
-fetched_at: '2026-12-06T23:36:30.695155+00:00'
+fetched_at: '2026-12-13T15:38:42.712569+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.938545Z'
+  evaluated_at: '2026-12-13T15:40:16.672100Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.938552Z'
-indexed_at: '2026-12-06T23:38:17.938557Z'
+  fetched_at: '2026-12-13T15:40:16.672105Z'
+indexed_at: '2026-12-13T15:40:16.672125Z'

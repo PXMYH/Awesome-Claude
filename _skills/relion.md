@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/relion/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/relion/SKILL.md
-fetched_at: '2026-12-06T23:26:21.238723+00:00'
+fetched_at: '2026-12-13T15:30:14.723119+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.465173Z'
+  evaluated_at: '2026-12-13T15:40:10.910342Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.465179Z'
-indexed_at: '2026-12-06T23:38:08.465185Z'
+  fetched_at: '2026-12-13T15:40:10.910346Z'
+indexed_at: '2026-12-13T15:40:10.910367Z'
 ---

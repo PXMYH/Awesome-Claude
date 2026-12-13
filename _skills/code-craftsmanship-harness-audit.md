@@ -17,23 +17,23 @@ prompt_preview: '---
   in PR review, (3) fix duplicated AGENTS.md/CLAUDE.md, broken MCP...'
 full_prompt_length: 19778
 tools_mentioned:
+- python
+- Go
 - mysql
 - rust
-- python
-- go
-- Rust
 - sqlite
-- Go
+- Rust
+- go
 - SQLite
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/code-craftsmanship/skills/harness-audit/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/harness-audit/SKILL.md
-fetched_at: '2026-12-06T23:36:42.171198+00:00'
+fetched_at: '2026-12-13T15:38:51.644344+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.002525Z'
+  evaluated_at: '2026-12-13T15:40:16.711568Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.002531Z'
-indexed_at: '2026-12-06T23:38:18.002537Z'
+  fetched_at: '2026-12-13T15:40:16.711591Z'
+indexed_at: '2026-12-13T15:40:16.711597Z'
 ---

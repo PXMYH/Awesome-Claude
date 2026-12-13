@@ -32,10 +32,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/eeat-audit/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/eeat-audit/SKILL.md
-fetched_at: '2026-12-06T23:30:59.792969+00:00'
+fetched_at: '2026-12-13T15:34:10.155582+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.601055Z'
+  evaluated_at: '2026-12-13T15:40:13.429419Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.601061Z'
-indexed_at: '2026-12-06T23:38:12.601067Z'
+  fetched_at: '2026-12-13T15:40:13.429424Z'
+indexed_at: '2026-12-13T15:40:13.429444Z'
 ---

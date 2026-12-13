@@ -19,18 +19,18 @@ prompt_preview: '---
   # Dispute Letter Skill
 
 
-  Disputes are won on a clear paper trail: state precisely what...'
-full_prompt_length: 4104
+  > **Not quite this?** Use `cn-deposit-dispute-letter` when it...'
+full_prompt_length: 4243
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dispute-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dispute-letter/SKILL.md
-fetched_at: '2026-12-06T23:32:37.206098+00:00'
+fetched_at: '2026-12-13T15:35:55.052093+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.138511Z'
+  evaluated_at: '2026-12-13T15:40:14.763491Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.138517Z'
-indexed_at: '2026-12-06T23:38:14.138522Z'
+  fetched_at: '2026-12-13T15:40:14.763497Z'
+indexed_at: '2026-12-13T15:40:14.763522Z'
 ---

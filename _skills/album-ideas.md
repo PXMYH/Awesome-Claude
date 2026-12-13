@@ -18,10 +18,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/album-ideas/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-ideas/SKILL.md
-fetched_at: '2026-12-06T23:28:28.380624+00:00'
+fetched_at: '2026-12-13T15:32:03.679808+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.018872Z'
+  evaluated_at: '2026-12-13T15:40:11.853673Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.018878Z'
-indexed_at: '2026-12-06T23:38:10.018883Z'
+  fetched_at: '2026-12-13T15:40:11.853709Z'
+indexed_at: '2026-12-13T15:40:11.853721Z'
 ---

@@ -11,19 +11,19 @@ prompt_preview: "---\nname: attribution\ndescription: \"When the user wants to w
   \ attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking.\
   \ For CRM revenue, see revops. For AI search blind spots, see ai-seo.\"\nmetadata:\n\
   \  version: 1..."
-full_prompt_length: 22960
+full_prompt_length: 24204
 tools_mentioned:
-- go
 - react
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/attribution/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md
-fetched_at: '2026-12-06T23:29:26.063955+00:00'
+fetched_at: '2026-12-13T15:32:51.947711+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.997555Z'
+  evaluated_at: '2026-12-13T15:40:12.459154Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.997561Z'
-indexed_at: '2026-12-06T23:38:10.997567Z'
+  fetched_at: '2026-12-13T15:40:12.459158Z'
+indexed_at: '2026-12-13T15:40:12.459176Z'
 ---

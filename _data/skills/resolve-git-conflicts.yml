@@ -16,10 +16,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/resolve-git-conflicts/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/resolve-git-conflicts/SKILL.md
-fetched_at: '2026-12-06T23:35:07.657507+00:00'
+fetched_at: '2026-12-13T15:37:34.294080+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.819329Z'
+  evaluated_at: '2026-12-13T15:40:16.030769Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.819335Z'
-indexed_at: '2026-12-06T23:38:16.819341Z'
+  fetched_at: '2026-12-13T15:40:16.030773Z'
+indexed_at: '2026-12-13T15:40:16.030793Z'

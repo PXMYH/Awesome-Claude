@@ -20,10 +20,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/sparse-autoencoder-training/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/sparse-autoencoder-training/SKILL.md
-fetched_at: '2026-12-06T23:27:05.629385+00:00'
+fetched_at: '2026-12-13T15:30:50.572891+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.909454Z'
+  evaluated_at: '2026-12-13T15:40:11.187566Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.909460Z'
-indexed_at: '2026-12-06T23:38:08.909465Z'
+  fetched_at: '2026-12-13T15:40:11.187570Z'
+indexed_at: '2026-12-13T15:40:11.187574Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/demand-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/demand-letter/SKILL.md
-fetched_at: '2026-12-06T23:32:30.864754+00:00'
+fetched_at: '2026-12-13T15:35:50.121638+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.024150Z'
+  evaluated_at: '2026-12-13T15:40:14.684896Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.024155Z'
-indexed_at: '2026-12-06T23:38:14.024161Z'
+  fetched_at: '2026-12-13T15:40:14.684902Z'
+indexed_at: '2026-12-13T15:40:14.684924Z'
 ---

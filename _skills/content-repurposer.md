@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/content-repurposer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/content-repurposer/SKILL.md
-fetched_at: '2026-12-06T23:32:15.587574+00:00'
+fetched_at: '2026-12-13T15:35:37.119609+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.745004Z'
+  evaluated_at: '2026-12-13T15:40:14.491521Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.745010Z'
-indexed_at: '2026-12-06T23:38:13.745015Z'
+  fetched_at: '2026-12-13T15:40:14.491525Z'
+indexed_at: '2026-12-13T15:40:14.491530Z'
 ---

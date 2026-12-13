@@ -19,22 +19,22 @@ prompt_preview: '---
   mcp__agent-lsp__format_document mcp__agent-lsp__get_diagnostics...'
 full_prompt_length: 5888
 tools_mentioned:
-- TypeScript
+- Go
 - rust
-- Python
+- TypeScript
+- Rust
 - go
 - typescript
-- Rust
-- Go
+- Python
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-generate/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-generate/SKILL.md
-fetched_at: '2026-12-06T23:28:39.665258+00:00'
+fetched_at: '2026-12-13T15:32:13.756035+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.226598Z'
+  evaluated_at: '2026-12-13T15:40:11.977074Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.226604Z'
-indexed_at: '2026-12-06T23:38:10.226610Z'
+  fetched_at: '2026-12-13T15:40:11.977078Z'
+indexed_at: '2026-12-13T15:40:11.977095Z'
 ---

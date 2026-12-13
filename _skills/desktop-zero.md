@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/desktop-zero/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/desktop-zero/SKILL.md
-fetched_at: '2026-12-06T23:32:34.112098+00:00'
+fetched_at: '2026-12-13T15:35:52.754584+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.083398Z'
+  evaluated_at: '2026-12-13T15:40:14.726485Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.083404Z'
-indexed_at: '2026-12-06T23:38:14.083409Z'
+  fetched_at: '2026-12-13T15:40:14.726490Z'
+indexed_at: '2026-12-13T15:40:14.726497Z'
 ---

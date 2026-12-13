@@ -11,12 +11,12 @@ prompt_preview: "---\nname: no-outlinks-audit\ndescription: >\n  Runs a full dea
   \  detects site framework (Next.js,..."
 full_prompt_length: 24444
 tools_mentioned:
-- Angular
-- JavaScript
 - javascript
 - python
-- go
+- JavaScript
 - PHP
+- Angular
+- go
 - React
 - Vue
 category: community
@@ -24,10 +24,10 @@ category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/no-outlinks-audit/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/no-outlinks-audit/SKILL.md
-fetched_at: '2026-12-06T23:25:40.401385+00:00'
+fetched_at: '2026-12-13T15:29:40.484104+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.714717Z'
+  evaluated_at: '2026-12-13T15:40:10.472520Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.714723Z'
-indexed_at: '2026-12-06T23:38:07.714728Z'
+  fetched_at: '2026-12-13T15:40:10.472524Z'
+indexed_at: '2026-12-13T15:40:10.472528Z'

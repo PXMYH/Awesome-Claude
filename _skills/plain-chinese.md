@@ -44,10 +44,10 @@ category_display: Community
 source_repo: ChangWenC/understanding-ladder
 source_path: skills/plain-chinese/SKILL.md
 source_url: https://github.com/ChangWenC/understanding-ladder/blob/main/skills/plain-chinese/SKILL.md
-fetched_at: '2026-12-06T23:25:33.637609+00:00'
+fetched_at: '2026-12-13T15:29:34.488416+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.665733Z'
+  evaluated_at: '2026-12-13T15:40:10.442772Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,6 +61,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.665741Z'
-indexed_at: '2026-12-06T23:38:07.665749Z'
+  fetched_at: '2026-12-13T15:40:10.442776Z'
+indexed_at: '2026-12-13T15:40:10.442798Z'
 ---

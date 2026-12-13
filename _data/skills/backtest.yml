@@ -20,10 +20,10 @@ category_display: Community
 source_repo: 0xArchiveIO/0xarchive-quant
 source_path: skills/backtest/SKILL.md
 source_url: https://github.com/0xArchiveIO/0xarchive-quant/blob/main/skills/backtest/SKILL.md
-fetched_at: '2026-12-06T23:25:07.116615+00:00'
+fetched_at: '2026-12-13T15:29:11.729034+00:00'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-06T23:37:34.534249Z'
+  evaluated_at: '2026-12-13T15:39:35.977529Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.366272Z'
-indexed_at: '2026-12-06T23:38:07.366312Z'
+  fetched_at: '2026-12-13T15:40:10.260193Z'
+indexed_at: '2026-12-13T15:40:10.260232Z'

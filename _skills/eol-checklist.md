@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-checklist/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-checklist/SKILL.md
-fetched_at: '2026-12-06T23:29:49.793102+00:00'
+fetched_at: '2026-12-13T15:33:10.107082+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.406112Z'
+  evaluated_at: '2026-12-13T15:40:12.711519Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.406119Z'
-indexed_at: '2026-12-06T23:38:11.406124Z'
+  fetched_at: '2026-12-13T15:40:12.711524Z'
+indexed_at: '2026-12-13T15:40:12.711543Z'
 ---

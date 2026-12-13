@@ -12,18 +12,18 @@ prompt_preview: "---\nname: define-slo-sli-sla\ndescription: >\n  Establish Serv
   \ metrics, or implement..."
 full_prompt_length: 14650
 tools_mentioned:
+- docker
 - Docker
 - python
-- docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/define-slo-sli-sla/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/define-slo-sli-sla/SKILL.md
-fetched_at: '2026-12-06T23:34:41.382040+00:00'
+fetched_at: '2026-12-13T15:37:12.103894+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.265333Z'
+  evaluated_at: '2026-12-13T15:40:15.712535Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.265340Z'
-indexed_at: '2026-12-06T23:38:16.265346Z'
+  fetched_at: '2026-12-13T15:40:15.712559Z'
+indexed_at: '2026-12-13T15:40:15.712571Z'

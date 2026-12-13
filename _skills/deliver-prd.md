@@ -7,20 +7,20 @@ prompt_preview: "---\nname: deliver-prd\ndescription: Creates a comprehensive Pr
   \ Requirements Document that aligns stakeholders on what to build, why, and how\
   \ success will be measured. Use when specifying features, epics, or product initiatives\
   \ for engineering handoff.\nlicense: Apache-2.0\nmetadata:\n  phase: deliver\n \
-  \ version: \"3.1.0\"\n  updated: 2026-10-17\n  category: specification\n  frameworks:\
+  \ version: \"3.2.0\"\n  updated: 2026-12-08\n  category: specification\n  frameworks:\
   \ [triple-diamond, lean-startup, design-thinking]\n  author: product-on-purpose\n\
-  ---\n<!-- PM-Skills | https://github.com..."
-full_prompt_length: 8975
+  \  output_schema: output.schema.json\n---..."
+full_prompt_length: 9011
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/deliver-prd/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-prd/SKILL.md
-fetched_at: '2026-12-06T23:35:25.771910+00:00'
+fetched_at: '2026-12-13T15:37:48.769742+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.141741Z'
+  evaluated_at: '2026-12-13T15:40:16.217453Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.141747Z'
-indexed_at: '2026-12-06T23:38:17.141753Z'
+  fetched_at: '2026-12-13T15:40:16.217458Z'
+indexed_at: '2026-12-13T15:40:16.217478Z'
 ---

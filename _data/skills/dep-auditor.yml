@@ -29,22 +29,22 @@ prompt_preview: '---
   - 许可证部分只陈述事实、...'
 full_prompt_length: 3578
 tools_mentioned:
-- Node.js
-- Ruby
 - python
-- Python
-- go
-- Rust
 - Go
+- Ruby
+- Rust
+- go
+- Node.js
+- Python
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/dep-auditor/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/dep-auditor/SKILL.md
-fetched_at: '2026-12-06T23:31:20.501451+00:00'
+fetched_at: '2026-12-13T15:34:28.918455+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.818710Z'
+  evaluated_at: '2026-12-13T15:40:13.571940Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,5 +58,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.818716Z'
-indexed_at: '2026-12-06T23:38:12.818722Z'
+  fetched_at: '2026-12-13T15:40:13.571967Z'
+indexed_at: '2026-12-13T15:40:13.571980Z'

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/iterate-pivot-decision/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/iterate-pivot-decision/SKILL.md
-fetched_at: '2026-12-06T23:35:29.401025+00:00'
+fetched_at: '2026-12-13T15:37:51.979008+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.229065Z'
+  evaluated_at: '2026-12-13T15:40:16.260078Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.229071Z'
-indexed_at: '2026-12-06T23:38:17.229076Z'
+  fetched_at: '2026-12-13T15:40:16.260083Z'
+indexed_at: '2026-12-13T15:40:16.260102Z'
 ---

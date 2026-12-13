@@ -12,21 +12,21 @@ prompt_preview: "---\nname: configure-ingress-networking\ndescription: >\n  Conf
   \ or setting up blue-green\n  and..."
 full_prompt_length: 17143
 tools_mentioned:
-- kubernetes
 - aws
-- Azure
+- kubernetes
+- GCP
 - AWS
 - Kubernetes
-- GCP
+- Azure
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-ingress-networking/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-ingress-networking/SKILL.md
-fetched_at: '2026-12-06T23:34:35.025597+00:00'
+fetched_at: '2026-12-13T15:37:06.716643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.141624Z'
+  evaluated_at: '2026-12-13T15:40:15.637552Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.141630Z'
-indexed_at: '2026-12-06T23:38:16.141636Z'
+  fetched_at: '2026-12-13T15:40:15.637558Z'
+indexed_at: '2026-12-13T15:40:15.637580Z'
 ---

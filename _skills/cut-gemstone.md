@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/cut-gemstone/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/cut-gemstone/SKILL.md
-fetched_at: '2026-12-06T23:34:40.663563+00:00'
+fetched_at: '2026-12-13T15:37:11.438330+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.249697Z'
+  evaluated_at: '2026-12-13T15:40:15.703382Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.249703Z'
-indexed_at: '2026-12-06T23:38:16.249713Z'
+  fetched_at: '2026-12-13T15:40:15.703386Z'
+indexed_at: '2026-12-13T15:40:15.703405Z'
 ---

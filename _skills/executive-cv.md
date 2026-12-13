@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/executive-cv/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/executive-cv/SKILL.md
-fetched_at: '2026-12-06T23:32:48.150541+00:00'
+fetched_at: '2026-12-13T15:36:03.934434+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.337694Z'
+  evaluated_at: '2026-12-13T15:40:14.902248Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.337700Z'
-indexed_at: '2026-12-06T23:38:14.337706Z'
+  fetched_at: '2026-12-13T15:40:14.902252Z'
+indexed_at: '2026-12-13T15:40:14.902257Z'
 ---

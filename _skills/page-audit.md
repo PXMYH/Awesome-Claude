@@ -25,17 +25,17 @@ prompt_preview: '---
 full_prompt_length: 14917
 tools_mentioned:
 - rest
-- Go
 - JavaScript
+- Go
 category: community
 category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/page-audit/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/page-audit/SKILL.md
-fetched_at: '2026-12-06T23:31:00.766914+00:00'
+fetched_at: '2026-12-13T15:34:10.842917+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.619372Z'
+  evaluated_at: '2026-12-13T15:40:13.440651Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.619378Z'
-indexed_at: '2026-12-06T23:38:12.619388Z'
+  fetched_at: '2026-12-13T15:40:13.440678Z'
+indexed_at: '2026-12-13T15:40:13.440686Z'
 ---

@@ -16,17 +16,17 @@ prompt_preview: '---
   into services, defining service boundaries, or alig...'
 full_prompt_length: 15388
 tools_mentioned:
-- react
 - REST
+- react
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/domain-driven-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/domain-driven-design/SKILL.md
-fetched_at: '2026-12-06T23:36:57.613747+00:00'
+fetched_at: '2026-12-13T15:39:03.460322+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.274046Z'
+  evaluated_at: '2026-12-13T15:40:16.866385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.274053Z'
-indexed_at: '2026-12-06T23:38:18.274060Z'
+  fetched_at: '2026-12-13T15:40:16.866389Z'
+indexed_at: '2026-12-13T15:40:16.866412Z'

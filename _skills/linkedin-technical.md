@@ -12,22 +12,22 @@ prompt_preview: "---\nname: linkedin-technical\ndescription: When the user wants
   \ deals. This skill covers technical content t..."
 full_prompt_length: 12140
 tools_mentioned:
-- kubernetes
-- postgresql
-- Redis
-- Docker
-- PostgreSQL
 - MongoDB
+- Docker
+- kubernetes
+- PostgreSQL
+- postgresql
 - Kubernetes
+- Redis
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/linkedin-technical/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/linkedin-technical/SKILL.md
-fetched_at: '2026-12-06T23:31:12.712411+00:00'
+fetched_at: '2026-12-13T15:34:21.942403+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.756546Z'
+  evaluated_at: '2026-12-13T15:40:13.534424Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.756553Z'
-indexed_at: '2026-12-06T23:38:12.756558Z'
+  fetched_at: '2026-12-13T15:40:13.534429Z'
+indexed_at: '2026-12-13T15:40:13.534448Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/paid-ads-creative/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/paid-ads-creative/SKILL.md
-fetched_at: '2026-12-06T23:34:06.857079+00:00'
+fetched_at: '2026-12-13T15:36:42.539991+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.797558Z'
+  evaluated_at: '2026-12-13T15:40:15.443927Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.797564Z'
-indexed_at: '2026-12-06T23:38:15.797570Z'
+  fetched_at: '2026-12-13T15:40:15.443932Z'
+indexed_at: '2026-12-13T15:40:15.443957Z'
 ---

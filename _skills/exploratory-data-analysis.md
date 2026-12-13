@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/exploratory-data-analysis/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/exploratory-data-analysis/SKILL.md
-fetched_at: '2026-12-06T23:26:08.296235+00:00'
+fetched_at: '2026-12-13T15:30:02.777155+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.169131Z'
+  evaluated_at: '2026-12-13T15:40:10.739040Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.169138Z'
-indexed_at: '2026-12-06T23:38:08.169143Z'
+  fetched_at: '2026-12-13T15:40:10.739044Z'
+indexed_at: '2026-12-13T15:40:10.739061Z'
 ---

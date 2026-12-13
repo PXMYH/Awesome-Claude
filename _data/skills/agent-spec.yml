@@ -19,17 +19,17 @@ prompt_preview: '---
 
 
   An agent is a model plus tools plus a loop — and the dange...'
-full_prompt_length: 4434
+full_prompt_length: 4590
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-spec/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-spec/SKILL.md
-fetched_at: '2026-12-06T23:31:33.483394+00:00'
+fetched_at: '2026-12-13T15:34:41.712524+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.990188Z'
+  evaluated_at: '2026-12-13T15:40:13.704992Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.990194Z'
-indexed_at: '2026-12-06T23:38:12.990199Z'
+  fetched_at: '2026-12-13T15:40:13.704997Z'
+indexed_at: '2026-12-13T15:40:13.705016Z'

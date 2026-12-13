@@ -13,20 +13,20 @@ prompt_preview: "---\nname: audit-dependency-versions\ndescription: >\n  Audit p
   \ inheriting a project to ass..."
 full_prompt_length: 12487
 tools_mentioned:
-- Node.js
 - Docker
-- Python
-- Rust
 - rest
+- Rust
+- Node.js
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/audit-dependency-versions/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/audit-dependency-versions/SKILL.md
-fetched_at: '2026-12-06T23:34:28.798392+00:00'
+fetched_at: '2026-12-13T15:37:01.368760+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.015719Z'
+  evaluated_at: '2026-12-13T15:40:15.564636Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.015725Z'
-indexed_at: '2026-12-06T23:38:16.015731Z'
+  fetched_at: '2026-12-13T15:40:15.564641Z'
+indexed_at: '2026-12-13T15:40:15.564660Z'
 ---

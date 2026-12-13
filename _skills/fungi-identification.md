@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/fungi-identification/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/fungi-identification/SKILL.md
-fetched_at: '2026-12-06T23:34:49.512516+00:00'
+fetched_at: '2026-12-13T15:37:19.120916+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.436998Z'
+  evaluated_at: '2026-12-13T15:40:15.809808Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.437004Z'
-indexed_at: '2026-12-06T23:38:16.437013Z'
+  fetched_at: '2026-12-13T15:40:15.809812Z'
+indexed_at: '2026-12-13T15:40:15.809832Z'
 ---

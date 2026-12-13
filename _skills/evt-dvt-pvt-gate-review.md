@@ -15,17 +15,17 @@ prompt_preview: '---
   yield analysis, and a defensible go/conditional-go/n...'
 full_prompt_length: 5369
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/evt-dvt-pvt-gate-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/evt-dvt-pvt-gate-review/SKILL.md
-fetched_at: '2026-12-06T23:32:47.220073+00:00'
+fetched_at: '2026-12-13T15:36:03.253916+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.320356Z'
+  evaluated_at: '2026-12-13T15:40:14.891476Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.320362Z'
-indexed_at: '2026-12-06T23:38:14.320371Z'
+  fetched_at: '2026-12-13T15:40:14.891481Z'
+indexed_at: '2026-12-13T15:40:14.891496Z'
 ---

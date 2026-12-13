@@ -23,10 +23,10 @@ category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-search/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-search/SKILL.md
-fetched_at: '2026-12-06T23:36:38.113648+00:00'
+fetched_at: '2026-12-13T15:38:48.331451+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.981572Z'
+  evaluated_at: '2026-12-13T15:40:16.698909Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.981577Z'
-indexed_at: '2026-12-06T23:38:17.981583Z'
+  fetched_at: '2026-12-13T15:40:16.698914Z'
+indexed_at: '2026-12-13T15:40:16.698939Z'
 ---

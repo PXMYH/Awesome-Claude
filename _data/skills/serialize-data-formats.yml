@@ -12,22 +12,22 @@ prompt_preview: "---\nname: serialize-data-formats\ndescription: >\n  Serialize 
   \ optimizing transfer size..."
 full_prompt_length: 9333
 tools_mentioned:
-- Redis
-- python
-- Python
-- gRPC
 - REST
-- Kubernetes
+- gRPC
+- python
 - Go
+- Kubernetes
+- Redis
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/serialize-data-formats/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/serialize-data-formats/SKILL.md
-fetched_at: '2026-12-06T23:35:11.741242+00:00'
+fetched_at: '2026-12-13T15:37:37.358858+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.904484Z'
+  evaluated_at: '2026-12-13T15:40:16.077869Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.904491Z'
-indexed_at: '2026-12-06T23:38:16.904496Z'
+  fetched_at: '2026-12-13T15:40:16.077873Z'
+indexed_at: '2026-12-13T15:40:16.077891Z'

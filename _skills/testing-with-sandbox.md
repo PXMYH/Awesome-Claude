@@ -14,25 +14,25 @@ prompt_preview: "---\nname: testing-with-sandbox\ndescription: >-\n  Use when ca
   \n## Overview\n\n**Email Sandbox** c..."
 full_prompt_length: 7967
 tools_mentioned:
-- Node.js
-- Ruby
-- Java
-- python
-- Python
-- java
-- PHP
-- ruby
 - REST
+- python
+- Node.js
+- Java
+- PHP
+- Ruby
+- java
 - php
+- ruby
+- Python
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/testing-with-sandbox/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/testing-with-sandbox/SKILL.md
-fetched_at: '2026-12-06T23:31:26.673504+00:00'
+fetched_at: '2026-12-13T15:34:34.491426+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.901525Z'
+  evaluated_at: '2026-12-13T15:40:13.621563Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.901531Z'
-indexed_at: '2026-12-06T23:38:12.901541Z'
+  fetched_at: '2026-12-13T15:40:13.621567Z'
+indexed_at: '2026-12-13T15:40:13.621585Z'
 ---

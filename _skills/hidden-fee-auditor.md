@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hidden-fee-auditor/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hidden-fee-auditor/SKILL.md
-fetched_at: '2026-12-06T23:33:08.796063+00:00'
+fetched_at: '2026-12-13T15:36:23.901011+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.715729Z'
+  evaluated_at: '2026-12-13T15:40:15.192692Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.715735Z'
-indexed_at: '2026-12-06T23:38:14.715744Z'
+  fetched_at: '2026-12-13T15:40:15.192698Z'
+indexed_at: '2026-12-13T15:40:15.192703Z'
 ---

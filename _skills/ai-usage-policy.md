@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ai-usage-policy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ai-usage-policy/SKILL.md
-fetched_at: '2026-12-06T23:31:36.374171+00:00'
+fetched_at: '2026-12-13T15:34:44.930102+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.043824Z'
+  evaluated_at: '2026-12-13T15:40:13.751125Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.043829Z'
-indexed_at: '2026-12-06T23:38:13.043838Z'
+  fetched_at: '2026-12-13T15:40:13.751130Z'
+indexed_at: '2026-12-13T15:40:13.751148Z'
 ---

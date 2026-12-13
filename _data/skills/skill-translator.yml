@@ -38,10 +38,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/skill-translator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/skill-translator/SKILL.md
-fetched_at: '2026-12-06T23:31:22.247966+00:00'
+fetched_at: '2026-12-13T15:34:30.512964+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.856010Z'
+  evaluated_at: '2026-12-13T15:40:13.596239Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,5 +55,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.856015Z'
-indexed_at: '2026-12-06T23:38:12.856021Z'
+  fetched_at: '2026-12-13T15:40:13.596250Z'
+indexed_at: '2026-12-13T15:40:13.596256Z'

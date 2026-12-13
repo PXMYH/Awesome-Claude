@@ -53,10 +53,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/emergency-card/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/emergency-card/SKILL.md
-fetched_at: '2026-12-06T23:30:20.885513+00:00'
+fetched_at: '2026-12-13T15:33:34.763132+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.862656Z'
+  evaluated_at: '2026-12-13T15:40:12.982762Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -70,5 +70,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.862662Z'
-indexed_at: '2026-12-06T23:38:11.862667Z'
+  fetched_at: '2026-12-13T15:40:12.982768Z'
+indexed_at: '2026-12-13T15:40:12.982790Z'

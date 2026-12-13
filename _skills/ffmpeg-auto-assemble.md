@@ -30,10 +30,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/ffmpeg-auto-assemble/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/ffmpeg-auto-assemble/SKILL.md
-fetched_at: '2026-12-06T23:37:09.996923+00:00'
+fetched_at: '2026-12-13T15:39:13.520646+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.475392Z'
+  evaluated_at: '2026-12-13T15:40:16.986193Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.475398Z'
-indexed_at: '2026-12-06T23:38:18.475403Z'
+  fetched_at: '2026-12-13T15:40:16.986198Z'
+indexed_at: '2026-12-13T15:40:16.986227Z'
 ---

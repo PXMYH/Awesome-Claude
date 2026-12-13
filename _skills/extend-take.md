@@ -15,20 +15,20 @@ prompt_preview: '---
   bridge to this take" or "keep the first half and redo the rest".
 
   argument-hint: <album-name> <track> [take N] --at <m:ss | end> [--from "<section>"]...'
-full_prompt_length: 8208
+full_prompt_length: 8747
 tools_mentioned:
-- go
 - rest
 - Go
+- go
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/extend-take/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/extend-take/SKILL.md
-fetched_at: '2026-12-06T23:28:29.551263+00:00'
+fetched_at: '2026-12-13T15:32:04.738137+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.042860Z'
+  evaluated_at: '2026-12-13T15:40:11.867968Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.042866Z'
-indexed_at: '2026-12-06T23:38:10.042872Z'
+  fetched_at: '2026-12-13T15:40:11.867972Z'
+indexed_at: '2026-12-13T15:40:11.867989Z'
 ---

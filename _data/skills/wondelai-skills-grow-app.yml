@@ -20,10 +20,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/grow-app/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/grow-app/SKILL.md
-fetched_at: '2026-12-06T23:36:58.068202+00:00'
+fetched_at: '2026-12-13T15:39:03.856059+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.283792Z'
+  evaluated_at: '2026-12-13T15:40:16.871828Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.283798Z'
-indexed_at: '2026-12-06T23:38:18.283808Z'
+  fetched_at: '2026-12-13T15:40:16.871832Z'
+indexed_at: '2026-12-13T15:40:16.871850Z'

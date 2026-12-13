@@ -18,10 +18,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/cogny/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/cogny/SKILL.md
-fetched_at: '2026-12-06T23:29:14.269593+00:00'
+fetched_at: '2026-12-13T15:32:42.612424+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.803056Z'
+  evaluated_at: '2026-12-13T15:40:12.344227Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.803062Z'
-indexed_at: '2026-12-06T23:38:10.803068Z'
+  fetched_at: '2026-12-13T15:40:12.344233Z'
+indexed_at: '2026-12-13T15:40:12.344243Z'
 ---

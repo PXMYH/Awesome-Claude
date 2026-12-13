@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-financing-bp/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-financing-bp/SKILL.md
-fetched_at: '2026-12-06T23:32:01.747881+00:00'
+fetched_at: '2026-12-13T15:35:16.295540+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.498356Z'
+  evaluated_at: '2026-12-13T15:40:14.197128Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.498362Z'
-indexed_at: '2026-12-06T23:38:13.498367Z'
+  fetched_at: '2026-12-13T15:40:14.197132Z'
+indexed_at: '2026-12-13T15:40:14.197136Z'
 ---

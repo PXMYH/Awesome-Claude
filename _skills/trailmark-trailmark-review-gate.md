@@ -22,10 +22,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/trailmark-review-gate/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/trailmark-review-gate/SKILL.md
-fetched_at: '2026-12-06T23:36:27.326154+00:00'
+fetched_at: '2026-12-13T15:38:40.022928+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.903264Z'
+  evaluated_at: '2026-12-13T15:40:16.651848Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.903270Z'
-indexed_at: '2026-12-06T23:38:17.903294Z'
+  fetched_at: '2026-12-13T15:40:16.651853Z'
+indexed_at: '2026-12-13T15:40:16.651871Z'
 ---

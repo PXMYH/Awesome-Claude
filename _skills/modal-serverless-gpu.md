@@ -13,24 +13,24 @@ prompt_preview: "---\nname: modal-serverless-gpu\ndescription: Serverless GPU cl
   \ GPU\n\nComprehensive guide to run..."
 full_prompt_length: 10669
 tools_mentioned:
-- Flask
-- python
-- Python
-- FastAPI
-- Rust
 - REST
-- fastapi
 - Django
+- python
+- Flask
+- FastAPI
+- fastapi
+- Rust
 - Kubernetes
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/modal-serverless-gpu/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/modal-serverless-gpu/SKILL.md
-fetched_at: '2026-12-06T23:26:49.068591+00:00'
+fetched_at: '2026-12-13T15:30:37.049998+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.782776Z'
+  evaluated_at: '2026-12-13T15:40:11.105420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.782782Z'
-indexed_at: '2026-12-06T23:38:08.782787Z'
+  fetched_at: '2026-12-13T15:40:11.105424Z'
+indexed_at: '2026-12-13T15:40:11.105444Z'
 ---

@@ -11,19 +11,19 @@ prompt_preview: "---\nname: power-user-cultivation\ndescription: When the user w
   \ you identify your most engaged developers and turn the..."
 full_prompt_length: 16963
 tools_mentioned:
-- AWS
 - GCP
-- Docker
 - docker
+- AWS
+- Docker
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/power-user-cultivation/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/power-user-cultivation/SKILL.md
-fetched_at: '2026-12-06T23:31:13.022695+00:00'
+fetched_at: '2026-12-13T15:34:22.194359+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.762917Z'
+  evaluated_at: '2026-12-13T15:40:13.538034Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.762923Z'
-indexed_at: '2026-12-06T23:38:12.762928Z'
+  fetched_at: '2026-12-13T15:40:13.538039Z'
+indexed_at: '2026-12-13T15:40:13.538057Z'

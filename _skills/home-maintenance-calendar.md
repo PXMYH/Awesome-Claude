@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/home-maintenance-calendar/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/home-maintenance-calendar/SKILL.md
-fetched_at: '2026-12-06T23:33:10.906240+00:00'
+fetched_at: '2026-12-13T15:36:26.012310+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.752403Z'
+  evaluated_at: '2026-12-13T15:40:15.221488Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.752409Z'
-indexed_at: '2026-12-06T23:38:14.752414Z'
+  fetched_at: '2026-12-13T15:40:15.221493Z'
+indexed_at: '2026-12-13T15:40:15.221515Z'
 ---

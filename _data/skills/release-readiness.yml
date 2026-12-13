@@ -11,17 +11,17 @@ prompt_preview: "---\nname: release-readiness\nargument-hint: \"[what is shippin
   \ what changed, how it's tested, how it roll..."
 full_prompt_length: 10709
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/release-readiness/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/release-readiness/SKILL.md
-fetched_at: '2026-12-06T23:29:56.220445+00:00'
+fetched_at: '2026-12-13T15:33:15.210274+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.548369Z'
+  evaluated_at: '2026-12-13T15:40:12.797144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.548375Z'
-indexed_at: '2026-12-06T23:38:11.548381Z'
+  fetched_at: '2026-12-13T15:40:12.797148Z'
+indexed_at: '2026-12-13T15:40:12.797166Z'

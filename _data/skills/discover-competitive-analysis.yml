@@ -7,19 +7,20 @@ prompt_preview: "---\nname: discover-competitive-analysis\ndescription: Creates 
   \ 3-5 direct and indirect competitors, with a 2x2 map and actionable strategic recommendations.\
   \ Use before entering a market, planning differentiation, or after losing deals.\
   \ For market size rather than competitor positioning, use discover-market-sizing\
-  \ instead.\nlicense: Apache-2.0\nmetadata:\n  phase: discover\n  version: \"2.2.1\"\
-  \n  updated: 2026-07-31\n  c..."
-full_prompt_length: 4550
-tools_mentioned: []
+  \ instead.\nlicense: Apache-2.0\nmetadata:\n  phase: discover\n  version: \"2.3.0\"\
+  \n  updated: 2026-12-09\n  c..."
+full_prompt_length: 4896
+tools_mentioned:
+- JavaScript
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/discover-competitive-analysis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/discover-competitive-analysis/SKILL.md
-fetched_at: '2026-12-06T23:35:26.812882+00:00'
+fetched_at: '2026-12-13T15:37:49.680508+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.171263Z'
+  evaluated_at: '2026-12-13T15:40:16.229791Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.171269Z'
-indexed_at: '2026-12-06T23:38:17.171293Z'
+  fetched_at: '2026-12-13T15:40:16.229795Z'
+indexed_at: '2026-12-13T15:40:16.229805Z'

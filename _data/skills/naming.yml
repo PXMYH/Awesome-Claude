@@ -26,17 +26,17 @@ prompt_preview: '---
   You are a naming strategist. You help users...'
 full_prompt_length: 14469
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: glacierphonk/naming
 source_path: SKILL.md
 source_url: https://github.com/glacierphonk/naming/blob/main/SKILL.md
-fetched_at: '2026-12-06T23:30:11.533721+00:00'
+fetched_at: '2026-12-13T15:33:27.323722+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.762123Z'
+  evaluated_at: '2026-12-13T15:40:12.923725Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,5 +50,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.762129Z'
-indexed_at: '2026-12-06T23:38:11.762135Z'
+  fetched_at: '2026-12-13T15:40:12.923764Z'
+indexed_at: '2026-12-13T15:40:12.923775Z'

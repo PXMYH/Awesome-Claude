@@ -12,21 +12,21 @@ prompt_preview: "---\nname: hyperliquid-websocket\ndescription: Subscribe to liv
   \ \"1.0.3\"\n  author: Galleon La..."
 full_prompt_length: 10917
 tools_mentioned:
-- TypeScript
-- WebSocket
-- python
-- Python
-- websocket
 - REST
+- python
+- WebSocket
+- websocket
+- TypeScript
+- Python
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-websocket/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-websocket/SKILL.md
-fetched_at: '2026-12-06T23:30:09.984813+00:00'
+fetched_at: '2026-12-13T15:33:25.920849+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.756066Z'
+  evaluated_at: '2026-12-13T15:40:12.919943Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.756071Z'
-indexed_at: '2026-12-06T23:38:11.756076Z'
+  fetched_at: '2026-12-13T15:40:12.919948Z'
+indexed_at: '2026-12-13T15:40:12.919963Z'

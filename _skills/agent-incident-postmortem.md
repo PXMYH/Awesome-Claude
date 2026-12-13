@@ -13,7 +13,7 @@ prompt_preview: '---
   AI incident, analyse why an agent did something wrong, or produce corrective actions
   after an LLM failure. Produces a structured postmortem with trace reconstruction,
   a root-cause layer analysis, and corrective ac...'
-full_prompt_length: 5644
+full_prompt_length: 6037
 tools_mentioned:
 - go
 category: community
@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-incident-postmortem/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-incident-postmortem/SKILL.md
-fetched_at: '2026-12-06T23:31:32.229351+00:00'
+fetched_at: '2026-12-13T15:34:40.112824+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.967500Z'
+  evaluated_at: '2026-12-13T15:40:13.680751Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.967506Z'
-indexed_at: '2026-12-06T23:38:12.967512Z'
+  fetched_at: '2026-12-13T15:40:13.680755Z'
+indexed_at: '2026-12-13T15:40:13.680759Z'
 ---

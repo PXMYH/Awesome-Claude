@@ -23,10 +23,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/peft-fine-tuning/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/peft-fine-tuning/SKILL.md
-fetched_at: '2026-12-06T23:26:54.930013+00:00'
+fetched_at: '2026-12-13T15:30:41.705349+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.826014Z'
+  evaluated_at: '2026-12-13T15:40:11.133629Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.826020Z'
-indexed_at: '2026-12-06T23:38:08.826025Z'
+  fetched_at: '2026-12-13T15:40:11.133634Z'
+indexed_at: '2026-12-13T15:40:11.133656Z'
 ---

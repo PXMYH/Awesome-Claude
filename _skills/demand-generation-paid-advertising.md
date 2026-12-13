@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/demand-generation/skills/paid-advertising/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/demand-generation/skills/paid-advertising/SKILL.md
-fetched_at: '2026-12-06T23:28:47.458019+00:00'
+fetched_at: '2026-12-13T15:32:19.966961+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.353246Z'
+  evaluated_at: '2026-12-13T15:40:12.055360Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.353251Z'
-indexed_at: '2026-12-06T23:38:10.353257Z'
+  fetched_at: '2026-12-13T15:40:12.055365Z'
+indexed_at: '2026-12-13T15:40:12.055385Z'
 ---

@@ -17,17 +17,17 @@ prompt_preview: '---
   structure, goal-setting frameworks, or a systematic way to...'
 full_prompt_length: 14129
 tools_mentioned:
-- go
 - react
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/traction-eos/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/traction-eos/SKILL.md
-fetched_at: '2026-12-06T23:37:04.382628+00:00'
+fetched_at: '2026-12-13T15:39:08.737179+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.415437Z'
+  evaluated_at: '2026-12-13T15:40:16.949008Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.415443Z'
-indexed_at: '2026-12-06T23:38:18.415449Z'
+  fetched_at: '2026-12-13T15:40:16.949012Z'
+indexed_at: '2026-12-13T15:40:16.949030Z'
 ---

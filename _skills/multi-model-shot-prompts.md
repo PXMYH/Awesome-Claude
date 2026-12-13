@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/multi-model-shot-prompts/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/multi-model-shot-prompts/SKILL.md
-fetched_at: '2026-12-06T23:37:10.565720+00:00'
+fetched_at: '2026-12-13T15:39:13.974077+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.486813Z'
+  evaluated_at: '2026-12-13T15:40:16.993506Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.486819Z'
-indexed_at: '2026-12-06T23:38:18.486824Z'
+  fetched_at: '2026-12-13T15:40:16.993511Z'
+indexed_at: '2026-12-13T15:40:16.993530Z'
 ---

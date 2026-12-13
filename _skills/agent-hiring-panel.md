@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-hiring-panel/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-hiring-panel/SKILL.md
-fetched_at: '2026-12-06T23:31:32.079334+00:00'
+fetched_at: '2026-12-13T15:34:39.779530+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.964637Z'
+  evaluated_at: '2026-12-13T15:40:13.675616Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.964643Z'
-indexed_at: '2026-12-06T23:38:12.964648Z'
+  fetched_at: '2026-12-13T15:40:13.675621Z'
+indexed_at: '2026-12-13T15:40:13.675625Z'
 ---

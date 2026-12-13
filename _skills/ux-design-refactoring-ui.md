@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/ux-design/skills/refactoring-ui/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/ux-design/skills/refactoring-ui/SKILL.md
-fetched_at: '2026-12-06T23:36:53.885055+00:00'
+fetched_at: '2026-12-13T15:39:00.305350+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.197034Z'
+  evaluated_at: '2026-12-13T15:40:16.824363Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.197040Z'
-indexed_at: '2026-12-06T23:38:18.197046Z'
+  fetched_at: '2026-12-13T15:40:16.824367Z'
+indexed_at: '2026-12-13T15:40:16.824385Z'
 ---

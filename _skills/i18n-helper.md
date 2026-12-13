@@ -31,22 +31,22 @@ prompt_preview: '---
   1. **先盘点确认，再批量改源码。** 默认先输出硬编码扫描清单、建议 ke...'
 full_prompt_length: 2855
 tools_mentioned:
-- Java
-- java
-- go
-- React
+- vue
 - Vue
 - react
-- vue
+- go
+- React
+- java
+- Java
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/i18n-helper/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/i18n-helper/SKILL.md
-fetched_at: '2026-12-06T23:31:21.429896+00:00'
+fetched_at: '2026-12-13T15:34:29.799660+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.838793Z'
+  evaluated_at: '2026-12-13T15:40:13.585079Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -60,6 +60,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.838798Z'
-indexed_at: '2026-12-06T23:38:12.838808Z'
+  fetched_at: '2026-12-13T15:40:13.585111Z'
+indexed_at: '2026-12-13T15:40:13.585122Z'
 ---

@@ -23,17 +23,17 @@ prompt_preview: '---
   A model is an argument about how the business work...'
 full_prompt_length: 5580
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/financial-modeling/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/financial-modeling/SKILL.md
-fetched_at: '2026-12-06T23:28:50.368873+00:00'
+fetched_at: '2026-12-13T15:32:23.157726+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.400148Z'
+  evaluated_at: '2026-12-13T15:40:12.085660Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.400154Z'
-indexed_at: '2026-12-06T23:38:10.400159Z'
+  fetched_at: '2026-12-13T15:40:12.085665Z'
+indexed_at: '2026-12-13T15:40:12.085676Z'

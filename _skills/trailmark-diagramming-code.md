@@ -12,8 +12,8 @@ prompt_preview: "---\nname: diagramming-code\ndescription: >\n  Generates Mermai
   \ diagrams.\n---\n\n# Diagramming Cod..."
 full_prompt_length: 6775
 tools_mentioned:
-- rust
 - Rust
+- rust
 - python
 - Python
 category: security
@@ -21,10 +21,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/diagramming-code/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/diagramming-code/SKILL.md
-fetched_at: '2026-12-06T23:36:26.233559+00:00'
+fetched_at: '2026-12-13T15:38:39.164702+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.881718Z'
+  evaluated_at: '2026-12-13T15:40:16.639535Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.881725Z'
-indexed_at: '2026-12-06T23:38:17.881731Z'
+  fetched_at: '2026-12-13T15:40:16.639539Z'
+indexed_at: '2026-12-13T15:40:16.639553Z'
 ---

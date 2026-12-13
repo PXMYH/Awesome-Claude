@@ -25,10 +25,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/mageck/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/mageck/SKILL.md
-fetched_at: '2026-12-06T23:26:12.708579+00:00'
+fetched_at: '2026-12-13T15:30:06.803249+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.267094Z'
+  evaluated_at: '2026-12-13T15:40:10.795418Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.267101Z'
-indexed_at: '2026-12-06T23:38:08.267106Z'
+  fetched_at: '2026-12-13T15:40:10.795422Z'
+indexed_at: '2026-12-13T15:40:10.795426Z'
 ---

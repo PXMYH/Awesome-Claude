@@ -2,30 +2,37 @@
 id: editorial-review
 slug: editorial-review
 name: Editorial Review
-description: Every story skill follows the shared conventions in [`../story-maintenance/references/conventions.md`](../story-maintenance/references/conventions.md),
-  resolved relative to this skill folder. Read it ...
+description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+  if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
+  `characters` for pr...
 prompt_preview: '---
 
   name: editorial-review
 
-  description: This skill should be used when the user asks for a "sensitivity reader",
-  "authenticity reader", "cultural review", "is this portrayal okay", "real people
-  in my novel", "defamation", "can I use song lyrics", "epigraph permission", "permissions",
-  "quote permission", "fair use", "AI disclosure", "do I need to disclose AI", "send
-  to my editor", "editorial round", "Word file for my editor", "editor review copy",
-  "co-author", "collaborate on a book", "shared wor...'
-full_prompt_length: 15709
-tools_mentioned:
-- go
+  description: Manage "sensitivity reader" briefs, real people, defamation, quotes,
+  permissions, fair use, AI disclosure, similarity, "editorial round", "send to my
+  editor", Word returns, collaboration and backups. NOT for rights deals (publishing)
+  or reader review copy setup (feedback-triage).
+
+  ---
+
+
+  # Editorial Review
+
+
+  Require `story.md` and drafted chapters. Offer git init for tags, comparisons and
+  collaboration. Get explicit approval before commits, tags, branch change...'
+full_prompt_length: 3697
+tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/editorial-review/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/editorial-review/SKILL.md
-fetched_at: '2026-12-06T23:29:34.929554+00:00'
+fetched_at: '2026-12-13T15:32:58.153493+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.152310Z'
+  evaluated_at: '2026-12-13T15:40:12.551707Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.152315Z'
-indexed_at: '2026-12-06T23:38:11.152320Z'
+  fetched_at: '2026-12-13T15:40:12.551711Z'
+indexed_at: '2026-12-13T15:40:12.551730Z'
 ---

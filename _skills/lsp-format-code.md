@@ -21,22 +21,22 @@ prompt_preview: '---
 full_prompt_length: 5162
 tools_mentioned:
 - JavaScript
-- TypeScript
-- rust
-- Python
-- go
-- Rust
-- typescript
 - Go
+- rust
+- TypeScript
+- Rust
+- go
+- typescript
+- Python
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-format-code/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-format-code/SKILL.md
-fetched_at: '2026-12-06T23:28:39.513153+00:00'
+fetched_at: '2026-12-13T15:32:13.626083+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.223372Z'
+  evaluated_at: '2026-12-13T15:40:11.975308Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.223379Z'
-indexed_at: '2026-12-06T23:38:10.223386Z'
+  fetched_at: '2026-12-13T15:40:11.975313Z'
+indexed_at: '2026-12-13T15:40:11.975331Z'
 ---

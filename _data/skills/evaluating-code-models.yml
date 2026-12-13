@@ -12,25 +12,25 @@ prompt_preview: "---\nname: evaluating-code-models\ndescription: Evaluates code 
   \ Evaluation, Code Generation,..."
 full_prompt_length: 13775
 tools_mentioned:
-- Ruby
-- JavaScript
-- Java
-- TypeScript
-- python
-- Python
+- docker
 - Docker
-- java
+- python
+- JavaScript
+- Go
 - PHP
+- TypeScript
 - Rust
+- Ruby
+- java
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/evaluating-code-models/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/evaluating-code-models/SKILL.md
-fetched_at: '2026-12-06T23:26:37.524519+00:00'
+fetched_at: '2026-12-13T15:30:28.236534+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.678137Z'
+  evaluated_at: '2026-12-13T15:40:11.039260Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.678143Z'
-indexed_at: '2026-12-06T23:38:08.678148Z'
+  fetched_at: '2026-12-13T15:40:11.039266Z'
+indexed_at: '2026-12-13T15:40:11.039293Z'

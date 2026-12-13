@@ -12,19 +12,19 @@ prompt_preview: "---\nname: llamaindex\ndescription: Data framework for building
   \ Agents, LlamaIndex, RAG, Document Ing..."
 full_prompt_length: 14452
 tools_mentioned:
-- gcp
 - postgresql
-- python
 - Python
+- gcp
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/llamaindex/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/llamaindex/SKILL.md
-fetched_at: '2026-12-06T23:26:46.833540+00:00'
+fetched_at: '2026-12-13T15:30:35.274844+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.759737Z'
+  evaluated_at: '2026-12-13T15:40:11.090737Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.759743Z'
-indexed_at: '2026-12-06T23:38:08.759753Z'
+  fetched_at: '2026-12-13T15:40:11.090742Z'
+indexed_at: '2026-12-13T15:40:11.090761Z'

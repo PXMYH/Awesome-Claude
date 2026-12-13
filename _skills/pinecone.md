@@ -18,18 +18,18 @@ full_prompt_length: 10253
 tools_mentioned:
 - aws
 - python
-- Python
 - gcp
 - azure
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pinecone/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pinecone/SKILL.md
-fetched_at: '2026-12-06T23:26:55.510231+00:00'
+fetched_at: '2026-12-13T15:30:42.215638+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.831862Z'
+  evaluated_at: '2026-12-13T15:40:11.137633Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.831867Z'
-indexed_at: '2026-12-06T23:38:08.831872Z'
+  fetched_at: '2026-12-13T15:40:11.137672Z'
+indexed_at: '2026-12-13T15:40:11.137684Z'
 ---

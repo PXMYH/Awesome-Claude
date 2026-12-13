@@ -14,19 +14,19 @@ prompt_preview: "---\nname: llm-wiki\ndescription: |\n  Build and maintain an LL
   add this to my wiki\", \"what does..."
 full_prompt_length: 25072
 tools_mentioned:
-- sqlite
 - rest
-- python
 - SQLite
+- sqlite
+- python
 category: community
 category_display: Community
 source_repo: praneybehl/llm-wiki-plugin
 source_path: skills/llm-wiki/SKILL.md
 source_url: https://github.com/praneybehl/llm-wiki-plugin/blob/main/skills/llm-wiki/SKILL.md
-fetched_at: '2026-12-06T23:35:23.553037+00:00'
+fetched_at: '2026-12-13T15:37:46.891957+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.113604Z'
+  evaluated_at: '2026-12-13T15:40:16.201632Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.113610Z'
-indexed_at: '2026-12-06T23:38:17.113620Z'
+  fetched_at: '2026-12-13T15:40:16.201637Z'
+indexed_at: '2026-12-13T15:40:16.201659Z'
 ---

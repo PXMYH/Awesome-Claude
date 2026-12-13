@@ -37,18 +37,18 @@ prompt_preview: '---
   -...'
 full_prompt_length: 2463
 tools_mentioned:
-- go
 - WebSocket
 - Java
+- go
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/security-audit/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/security-audit/SKILL.md
-fetched_at: '2026-12-06T23:31:21.971020+00:00'
+fetched_at: '2026-12-13T15:34:30.259887+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.850398Z'
+  evaluated_at: '2026-12-13T15:40:13.592502Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -62,5 +62,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.850404Z'
-indexed_at: '2026-12-06T23:38:12.850409Z'
+  fetched_at: '2026-12-13T15:40:13.592506Z'
+indexed_at: '2026-12-13T15:40:13.592526Z'

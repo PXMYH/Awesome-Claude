@@ -20,10 +20,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-yandex-image-search-api/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-yandex-image-search-api/SKILL.md
-fetched_at: '2026-12-06T23:28:19.208651+00:00'
+fetched_at: '2026-12-13T15:31:54.773913+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.946451Z'
+  evaluated_at: '2026-12-13T15:40:11.799890Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.946457Z'
-indexed_at: '2026-12-06T23:38:09.946462Z'
+  fetched_at: '2026-12-13T15:40:11.799894Z'
+indexed_at: '2026-12-13T15:40:11.799914Z'
 ---

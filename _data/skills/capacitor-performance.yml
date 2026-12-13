@@ -14,17 +14,17 @@ prompt_preview: '---
   storage, slow Android WebView versions, and debug logg...'
 full_prompt_length: 8399
 tools_mentioned:
-- sqlite
 - SQLite
+- sqlite
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-performance/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-performance/SKILL.md
-fetched_at: '2026-12-06T23:25:25.568202+00:00'
+fetched_at: '2026-12-13T15:29:27.496347+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.531562Z'
+  evaluated_at: '2026-12-13T15:40:10.362998Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.531568Z'
-indexed_at: '2026-12-06T23:38:07.531573Z'
+  fetched_at: '2026-12-13T15:40:10.363002Z'
+indexed_at: '2026-12-13T15:40:10.363020Z'

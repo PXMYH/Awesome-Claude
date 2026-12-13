@@ -16,17 +16,17 @@ prompt_preview: '---
   optionally hops to the Instagram and TikTok profile...'
 full_prompt_length: 15424
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-creator-emails/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-creator-emails/SKILL.md
-fetched_at: '2026-12-06T23:28:15.692415+00:00'
+fetched_at: '2026-12-13T15:31:51.800118+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.882855Z'
+  evaluated_at: '2026-12-13T15:40:11.759435Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.882861Z'
-indexed_at: '2026-12-06T23:38:09.882866Z'
+  fetched_at: '2026-12-13T15:40:11.759456Z'
+indexed_at: '2026-12-13T15:40:11.759462Z'

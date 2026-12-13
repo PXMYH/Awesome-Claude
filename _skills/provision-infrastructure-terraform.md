@@ -12,22 +12,22 @@ prompt_preview: "---\nname: provision-infrastructure-terraform\ndescription: >\n
   \ infrastructure, versioning infra..."
 full_prompt_length: 14053
 tools_mentioned:
-- kubernetes
 - aws
+- kubernetes
+- GCP
 - AWS
-- Azure
 - go
 - Kubernetes
-- GCP
+- Azure
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/provision-infrastructure-terraform/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/provision-infrastructure-terraform/SKILL.md
-fetched_at: '2026-12-06T23:35:03.985679+00:00'
+fetched_at: '2026-12-13T15:37:31.389818+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.744333Z'
+  evaluated_at: '2026-12-13T15:40:15.986353Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.744339Z'
-indexed_at: '2026-12-06T23:38:16.744349Z'
+  fetched_at: '2026-12-13T15:40:15.986357Z'
+indexed_at: '2026-12-13T15:40:15.986376Z'
 ---

@@ -14,17 +14,17 @@ prompt_preview: "---\nname: graph-evolution\ndescription: >\n  Compares Trailmar
 full_prompt_length: 13438
 tools_mentioned:
 - rust
-- python
 - Python
+- python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/graph-evolution/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/graph-evolution/SKILL.md
-fetched_at: '2026-12-06T23:36:26.549368+00:00'
+fetched_at: '2026-12-13T15:38:39.408914+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.888062Z'
+  evaluated_at: '2026-12-13T15:40:16.643093Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.888068Z'
-indexed_at: '2026-12-06T23:38:17.888074Z'
+  fetched_at: '2026-12-13T15:40:16.643097Z'
+indexed_at: '2026-12-13T15:40:16.643106Z'
 ---

@@ -13,17 +13,17 @@ prompt_preview: "---\nname: offers\ndescription: \"When the user wants to design
   \  version: 1.0.6\n---\n\n# Offer..."
 full_prompt_length: 9379
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/offers/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/offers/SKILL.md
-fetched_at: '2026-12-06T23:29:29.912915+00:00'
+fetched_at: '2026-12-13T15:32:54.386616+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.080106Z'
+  evaluated_at: '2026-12-13T15:40:12.507652Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.080112Z'
-indexed_at: '2026-12-06T23:38:11.080118Z'
+  fetched_at: '2026-12-13T15:40:12.507657Z'
+indexed_at: '2026-12-13T15:40:12.507677Z'
 ---

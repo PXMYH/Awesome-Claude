@@ -23,17 +23,17 @@ prompt_preview: '---
   that...'
 full_prompt_length: 7959
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-design-simplicity/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-design-simplicity/SKILL.md
-fetched_at: '2026-12-06T23:30:31.622507+00:00'
+fetched_at: '2026-12-13T15:33:43.623782+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.064066Z'
+  evaluated_at: '2026-12-13T15:40:13.098411Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.064072Z'
-indexed_at: '2026-12-06T23:38:12.064078Z'
+  fetched_at: '2026-12-13T15:40:13.098437Z'
+indexed_at: '2026-12-13T15:40:13.098443Z'
 ---

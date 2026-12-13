@@ -24,17 +24,17 @@ prompt_preview: '---
   the system does; the co...'
 full_prompt_length: 7512
 tools_mentioned:
-- go
 - rest
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md
-fetched_at: '2026-12-06T23:36:22.051902+00:00'
+fetched_at: '2026-12-13T15:38:35.994894+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.803060Z'
+  evaluated_at: '2026-12-13T15:40:16.598971Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.803066Z'
-indexed_at: '2026-12-06T23:38:17.803071Z'
+  fetched_at: '2026-12-13T15:40:16.599000Z'
+indexed_at: '2026-12-13T15:40:16.599013Z'

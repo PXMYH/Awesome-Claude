@@ -38,10 +38,10 @@ category_display: Community
 source_repo: ykdojo/claude-code-tips
 source_path: skills/review-claudemd/SKILL.md
 source_url: https://github.com/ykdojo/claude-code-tips/blob/main/skills/review-claudemd/SKILL.md
-fetched_at: '2026-12-06T23:37:14.201752+00:00'
+fetched_at: '2026-12-13T15:39:17.125146+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.530625Z'
+  evaluated_at: '2026-12-13T15:40:17.019775Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.530632Z'
-indexed_at: '2026-12-06T23:38:18.530641Z'
+  fetched_at: '2026-12-13T15:40:17.019780Z'
+indexed_at: '2026-12-13T15:40:17.019798Z'
 ---

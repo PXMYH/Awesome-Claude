@@ -15,17 +15,17 @@ prompt_preview: "---\nname: yara-rule-authoring\ndescription: >\n  Guides author
 full_prompt_length: 24678
 tools_mentioned:
 - rest
-- Rust
 - JavaScript
+- Rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/yara-authoring/skills/yara-rule-authoring/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/yara-authoring/skills/yara-rule-authoring/SKILL.md
-fetched_at: '2026-12-06T23:36:29.486549+00:00'
+fetched_at: '2026-12-13T15:38:41.728030+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.931595Z'
+  evaluated_at: '2026-12-13T15:40:16.668405Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.931601Z'
-indexed_at: '2026-12-06T23:38:17.931611Z'
+  fetched_at: '2026-12-13T15:40:16.668410Z'
+indexed_at: '2026-12-13T15:40:16.668429Z'
 ---

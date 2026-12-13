@@ -20,10 +20,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/deliver-edge-cases/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/deliver-edge-cases/SKILL.md
-fetched_at: '2026-12-06T23:35:25.457458+00:00'
+fetched_at: '2026-12-13T15:37:48.521118+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.135640Z'
+  evaluated_at: '2026-12-13T15:40:16.213976Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.135646Z'
-indexed_at: '2026-12-06T23:38:17.135652Z'
+  fetched_at: '2026-12-13T15:40:16.213980Z'
+indexed_at: '2026-12-13T15:40:16.214000Z'

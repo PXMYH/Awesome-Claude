@@ -25,10 +25,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-writing-argument/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-writing-argument/SKILL.md
-fetched_at: '2026-12-06T23:30:53.412842+00:00'
+fetched_at: '2026-12-13T15:34:02.949660+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.518570Z'
+  evaluated_at: '2026-12-13T15:40:13.364427Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.518576Z'
-indexed_at: '2026-12-06T23:38:12.518582Z'
+  fetched_at: '2026-12-13T15:40:13.364432Z'
+indexed_at: '2026-12-13T15:40:13.364452Z'
 ---

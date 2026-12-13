@@ -20,10 +20,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/cleanup-forms/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/cleanup-forms/SKILL.md
-fetched_at: '2026-12-06T23:27:23.519154+00:00'
+fetched_at: '2026-12-13T15:31:06.314636+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.078101Z'
+  evaluated_at: '2026-12-13T15:40:11.283652Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.078108Z'
-indexed_at: '2026-12-06T23:38:09.078113Z'
+  fetched_at: '2026-12-13T15:40:11.283655Z'
+indexed_at: '2026-12-13T15:40:11.283660Z'
 ---

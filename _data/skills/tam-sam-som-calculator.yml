@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/tam-sam-som-calculator/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/tam-sam-som-calculator/SKILL.md
-fetched_at: '2026-12-06T23:29:58.390797+00:00'
+fetched_at: '2026-12-13T15:33:16.851902+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.593812Z'
+  evaluated_at: '2026-12-13T15:40:12.824188Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.593818Z'
-indexed_at: '2026-12-06T23:38:11.593828Z'
+  fetched_at: '2026-12-13T15:40:12.824194Z'
+indexed_at: '2026-12-13T15:40:12.824230Z'

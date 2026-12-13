@@ -23,10 +23,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/sound-fx/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/sound-fx/SKILL.md
-fetched_at: '2026-12-06T23:27:17.253571+00:00'
+fetched_at: '2026-12-13T15:31:00.516299+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.011318Z'
+  evaluated_at: '2026-12-13T15:40:11.248728Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.011324Z'
-indexed_at: '2026-12-06T23:38:09.011330Z'
+  fetched_at: '2026-12-13T15:40:11.248733Z'
+indexed_at: '2026-12-13T15:40:11.248749Z'
 ---

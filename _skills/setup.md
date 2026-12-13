@@ -23,10 +23,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/setup/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/setup/SKILL.md
-fetched_at: '2026-12-06T23:27:15.475820+00:00'
+fetched_at: '2026-12-13T15:30:58.913451+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.989475Z'
+  evaluated_at: '2026-12-13T15:40:11.236005Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.989481Z'
-indexed_at: '2026-12-06T23:38:08.989487Z'
+  fetched_at: '2026-12-13T15:40:11.236010Z'
+indexed_at: '2026-12-13T15:40:11.236014Z'
 ---

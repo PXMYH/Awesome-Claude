@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JuliusBrussee/blueprint
 source_path: skills/grill/SKILL.md
 source_url: https://github.com/JuliusBrussee/blueprint/blob/main/skills/grill/SKILL.md
-fetched_at: '2026-12-06T23:25:59.841908+00:00'
+fetched_at: '2026-12-13T15:29:55.839245+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.026734Z'
+  evaluated_at: '2026-12-13T15:40:10.658708Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.026740Z'
-indexed_at: '2026-12-06T23:38:08.026746Z'
+  fetched_at: '2026-12-13T15:40:10.658713Z'
+indexed_at: '2026-12-13T15:40:10.658721Z'
 ---

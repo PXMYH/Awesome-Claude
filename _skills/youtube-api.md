@@ -27,10 +27,10 @@ category_display: Community
 source_repo: ZeroPointRepo/youtube-skills
 source_path: skills/youtube-api/SKILL.md
 source_url: https://github.com/ZeroPointRepo/youtube-skills/blob/main/skills/youtube-api/SKILL.md
-fetched_at: '2026-12-06T23:27:59.483108+00:00'
+fetched_at: '2026-12-13T15:31:38.039274+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.739335Z'
+  evaluated_at: '2026-12-13T15:40:11.673996Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.739341Z'
-indexed_at: '2026-12-06T23:38:09.739347Z'
+  fetched_at: '2026-12-13T15:40:11.674001Z'
+indexed_at: '2026-12-13T15:40:11.674021Z'
 ---

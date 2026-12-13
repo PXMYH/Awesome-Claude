@@ -19,19 +19,19 @@ prompt_preview: '---
 full_prompt_length: 11522
 tools_mentioned:
 - JavaScript
-- TypeScript
-- go
-- Rust
 - Go
+- TypeScript
+- Rust
+- go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-understand/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-understand/SKILL.md
-fetched_at: '2026-12-06T23:28:41.349653+00:00'
+fetched_at: '2026-12-13T15:32:15.156068+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.260781Z'
+  evaluated_at: '2026-12-13T15:40:11.996818Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.260787Z'
-indexed_at: '2026-12-06T23:38:10.260793Z'
+  fetched_at: '2026-12-13T15:40:11.996823Z'
+indexed_at: '2026-12-13T15:40:11.996833Z'

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/programmatic-seo/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/programmatic-seo/SKILL.md
-fetched_at: '2026-12-06T23:29:30.747529+00:00'
+fetched_at: '2026-12-13T15:32:54.963670+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.097925Z'
+  evaluated_at: '2026-12-13T15:40:12.518794Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.097931Z'
-indexed_at: '2026-12-06T23:38:11.097937Z'
+  fetched_at: '2026-12-13T15:40:12.518800Z'
+indexed_at: '2026-12-13T15:40:12.518820Z'
 ---

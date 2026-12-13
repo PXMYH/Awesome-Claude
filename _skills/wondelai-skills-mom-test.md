@@ -17,17 +17,17 @@ prompt_preview: '---
   ambiguous feedback, or designing customer-discovery that avoids...'
 full_prompt_length: 16817
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/mom-test/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/mom-test/SKILL.md
-fetched_at: '2026-12-06T23:37:01.468353+00:00'
+fetched_at: '2026-12-13T15:39:06.487304+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.353841Z'
+  evaluated_at: '2026-12-13T15:40:16.913385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.353847Z'
-indexed_at: '2026-12-06T23:38:18.353853Z'
+  fetched_at: '2026-12-13T15:40:16.913390Z'
+indexed_at: '2026-12-13T15:40:16.913408Z'
 ---

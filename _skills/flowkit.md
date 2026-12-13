@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/flowkit/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/flowkit/SKILL.md
-fetched_at: '2026-12-06T23:26:08.718833+00:00'
+fetched_at: '2026-12-13T15:30:03.414432+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.178518Z'
+  evaluated_at: '2026-12-13T15:40:10.744691Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.178524Z'
-indexed_at: '2026-12-06T23:38:08.178530Z'
+  fetched_at: '2026-12-13T15:40:10.744695Z'
+indexed_at: '2026-12-13T15:40:10.744700Z'
 ---

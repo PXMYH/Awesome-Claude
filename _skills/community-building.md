@@ -17,10 +17,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/community-building/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/community-building/SKILL.md
-fetched_at: '2026-12-06T23:31:09.303241+00:00'
+fetched_at: '2026-12-13T15:34:19.369646+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.687514Z'
+  evaluated_at: '2026-12-13T15:40:13.493696Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.687520Z'
-indexed_at: '2026-12-06T23:38:12.687526Z'
+  fetched_at: '2026-12-13T15:40:13.493701Z'
+indexed_at: '2026-12-13T15:40:13.493720Z'
 ---

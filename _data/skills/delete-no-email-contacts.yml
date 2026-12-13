@@ -18,10 +18,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/delete-no-email-contacts/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/delete-no-email-contacts/SKILL.md
-fetched_at: '2026-12-06T23:27:24.895381+00:00'
+fetched_at: '2026-12-13T15:31:07.493689+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:09.106226Z'
+  evaluated_at: '2026-12-13T15:40:11.300594Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:09.106232Z'
-indexed_at: '2026-12-06T23:38:09.106238Z'
+  fetched_at: '2026-12-13T15:40:11.300623Z'
+indexed_at: '2026-12-13T15:40:11.300629Z'

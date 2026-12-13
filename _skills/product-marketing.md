@@ -9,20 +9,21 @@ prompt_preview: "---\nname: product-marketing\ndescription: \"When the user want
   \ or asks what belongs in it or whether positioning or ICP is clear enough: product,\
   \ ICP, positioning, competitors, customer language, brand voice. Use it before other\
   \ marketing skills on a new project, when the audience or positioning changes, and\
-  \ to log learnings.\"\nmetadata:\n  version: 2.2.3\n---\n\n# Product Marketing Context\n\
+  \ to log learnings.\"\nmetadata:\n  version: 2.4.0\n---\n\n# Product Marketing Context\n\
   \nYou help users create and..."
-full_prompt_length: 13525
+full_prompt_length: 15886
 tools_mentioned:
+- rest
 - go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/product-marketing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md
-fetched_at: '2026-12-06T23:29:30.626180+00:00'
+fetched_at: '2026-12-13T15:32:54.855458+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.094898Z'
+  evaluated_at: '2026-12-13T15:40:12.516822Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.094904Z'
-indexed_at: '2026-12-06T23:38:11.094910Z'
+  fetched_at: '2026-12-13T15:40:12.516848Z'
+indexed_at: '2026-12-13T15:40:12.516855Z'
 ---

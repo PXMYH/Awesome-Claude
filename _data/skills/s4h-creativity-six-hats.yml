@@ -14,17 +14,17 @@ prompt_preview: '---
   feeling'', or wants both optimism and caution applied to t...'
 full_prompt_length: 7205
 tools_mentioned:
-- go
 - react
+- go
 category: community
 category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-creativity-six-hats/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-creativity-six-hats/SKILL.md
-fetched_at: '2026-12-06T23:30:30.154638+00:00'
+fetched_at: '2026-12-13T15:33:42.300532+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:12.032947Z'
+  evaluated_at: '2026-12-13T15:40:13.079600Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:12.032953Z'
-indexed_at: '2026-12-06T23:38:12.032959Z'
+  fetched_at: '2026-12-13T15:40:13.079604Z'
+indexed_at: '2026-12-13T15:40:13.079623Z'

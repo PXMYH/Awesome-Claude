@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/karaoke-song-picker/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/karaoke-song-picker/SKILL.md
-fetched_at: '2026-12-06T23:33:22.251950+00:00'
+fetched_at: '2026-12-13T15:36:37.401699+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.975980Z'
+  evaluated_at: '2026-12-13T15:40:15.382383Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.975986Z'
-indexed_at: '2026-12-06T23:38:14.975995Z'
+  fetched_at: '2026-12-13T15:40:15.382388Z'
+indexed_at: '2026-12-13T15:40:15.382392Z'
 ---

@@ -13,20 +13,20 @@ prompt_preview: "---\nname: repair-broken-references\ndescription: >\n  Find and
   \ in the project. Also u..."
 full_prompt_length: 19638
 tools_mentioned:
+- Docker
+- javascript
 - JavaScript
 - TypeScript
-- javascript
-- Docker
 - Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/repair-broken-references/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/repair-broken-references/SKILL.md
-fetched_at: '2026-12-06T23:35:07.249734+00:00'
+fetched_at: '2026-12-13T15:37:33.929051+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.809966Z'
+  evaluated_at: '2026-12-13T15:40:16.025184Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.809972Z'
-indexed_at: '2026-12-06T23:38:16.809978Z'
+  fetched_at: '2026-12-13T15:40:16.025189Z'
+indexed_at: '2026-12-13T15:40:16.025225Z'
 ---

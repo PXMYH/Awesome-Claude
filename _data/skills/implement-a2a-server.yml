@@ -11,23 +11,23 @@ prompt_preview: "---\nname: implement-a2a-server\ndescription: >\n  Implement a 
   \ MIT..."
 full_prompt_length: 16094
 tools_mentioned:
-- Node.js
+- python
+- PostgreSQL
+- fastapi
 - TypeScript
 - Redis
-- python
-- Python
-- PostgreSQL
 - typescript
-- fastapi
+- Node.js
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/implement-a2a-server/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/implement-a2a-server/SKILL.md
-fetched_at: '2026-12-06T23:34:51.979377+00:00'
+fetched_at: '2026-12-13T15:37:21.294121+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.490005Z'
+  evaluated_at: '2026-12-13T15:40:15.840835Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.490012Z'
-indexed_at: '2026-12-06T23:38:16.490017Z'
+  fetched_at: '2026-12-13T15:40:15.840840Z'
+indexed_at: '2026-12-13T15:40:15.840858Z'

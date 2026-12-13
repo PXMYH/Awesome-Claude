@@ -32,10 +32,10 @@ category_display: Community
 source_repo: JanYork/llm-wiki-cli
 source_path: skills/using-discussion/SKILL.md
 source_url: https://github.com/JanYork/llm-wiki-cli/blob/main/skills/using-discussion/SKILL.md
-fetched_at: '2026-12-06T23:25:41.932674+00:00'
+fetched_at: '2026-12-13T15:29:41.827757+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.726989Z'
+  evaluated_at: '2026-12-13T15:40:10.480302Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.726995Z'
-indexed_at: '2026-12-06T23:38:07.727001Z'
+  fetched_at: '2026-12-13T15:40:10.480307Z'
+indexed_at: '2026-12-13T15:40:10.480325Z'
 ---

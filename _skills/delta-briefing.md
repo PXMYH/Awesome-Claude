@@ -10,17 +10,17 @@ prompt_preview: "---\nname: delta-briefing\ndescription: \"Make a recurring brie
   \ a changes-first brief plus the state record the next run will diff against.\"\n\
   duet:\n  brief_length: 8 lines\n  cite_sources: true\n  default_action: summarise\n\
   \  requires_approval: send, post\n  ca..."
-full_prompt_length: 4610
+full_prompt_length: 4631
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/delta-briefing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/delta-briefing/SKILL.md
-fetched_at: '2026-12-06T23:32:30.555125+00:00'
+fetched_at: '2026-12-13T15:35:49.871151+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.018611Z'
+  evaluated_at: '2026-12-13T15:40:14.681362Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.018617Z'
-indexed_at: '2026-12-06T23:38:14.018622Z'
+  fetched_at: '2026-12-13T15:40:14.681377Z'
+indexed_at: '2026-12-13T15:40:14.681383Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/influence-psychology/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/influence-psychology/SKILL.md
-fetched_at: '2026-12-06T23:37:00.126904+00:00'
+fetched_at: '2026-12-13T15:39:05.404606+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:18.324943Z'
+  evaluated_at: '2026-12-13T15:40:16.896239Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:18.324949Z'
-indexed_at: '2026-12-06T23:38:18.324954Z'
+  fetched_at: '2026-12-13T15:40:16.896244Z'
+indexed_at: '2026-12-13T15:40:16.896264Z'
 ---

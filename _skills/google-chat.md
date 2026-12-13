@@ -19,10 +19,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/google-chat/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/google-chat/SKILL.md
-fetched_at: '2026-12-06T23:35:44.495543+00:00'
+fetched_at: '2026-12-13T15:38:05.660138+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.441292Z'
+  evaluated_at: '2026-12-13T15:40:16.384024Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.441299Z'
-indexed_at: '2026-12-06T23:38:17.441304Z'
+  fetched_at: '2026-12-13T15:40:16.384028Z'
+indexed_at: '2026-12-13T15:40:16.384047Z'
 ---

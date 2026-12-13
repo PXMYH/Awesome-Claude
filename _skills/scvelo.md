@@ -25,10 +25,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scvelo/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scvelo/SKILL.md
-fetched_at: '2026-12-06T23:26:23.362632+00:00'
+fetched_at: '2026-12-13T15:30:16.572959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.517187Z'
+  evaluated_at: '2026-12-13T15:40:10.941422Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.517193Z'
-indexed_at: '2026-12-06T23:38:08.517199Z'
+  fetched_at: '2026-12-13T15:40:10.941427Z'
+indexed_at: '2026-12-13T15:40:10.941431Z'
 ---

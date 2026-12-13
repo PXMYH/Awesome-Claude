@@ -14,19 +14,19 @@ prompt_preview: '---
   Keychain/Keystore credential vault), and @capgo/capacitor-fast-sql or @capgo/capacit...'
 full_prompt_length: 9864
 tools_mentioned:
+- SQLite
+- sqlite
 - Azure
 - go
-- sqlite
-- SQLite
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/ionic-enterprise-sdk-migration/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/ionic-enterprise-sdk-migration/SKILL.md
-fetched_at: '2026-12-06T23:25:30.888542+00:00'
+fetched_at: '2026-12-13T15:29:32.070135+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:07.636983Z'
+  evaluated_at: '2026-12-13T15:40:10.424922Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:07.636989Z'
-indexed_at: '2026-12-06T23:38:07.636994Z'
+  fetched_at: '2026-12-13T15:40:10.424927Z'
+indexed_at: '2026-12-13T15:40:10.424945Z'
 ---

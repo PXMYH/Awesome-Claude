@@ -10,20 +10,20 @@ prompt_preview: "---\nname: social\ndescription: \"When the user wants organic s
   \ video scripts, calendars, build-in-public posts from commits, listening. No AI\
   \ tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy.\
   \ For paid ads, see ad-creative. For press, see public-relations.\"\nmetadata:\n\
-  \  version: 2.7.0\n---\n\n# Socia..."
+  \  version: 2.7.1\n---\n\n# Socia..."
 full_prompt_length: 21047
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/social/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md
-fetched_at: '2026-12-06T23:29:32.426942+00:00'
+fetched_at: '2026-12-13T15:32:56.132824+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.131727Z'
+  evaluated_at: '2026-12-13T15:40:12.538949Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.131734Z'
-indexed_at: '2026-12-06T23:38:11.131740Z'
+  fetched_at: '2026-12-13T15:40:12.538954Z'
+indexed_at: '2026-12-13T15:40:12.538975Z'
 ---

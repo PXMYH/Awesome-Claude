@@ -14,18 +14,18 @@ prompt_preview: "---\nname: tensorrt-llm\ndescription: Optimizes LLM inference w
 full_prompt_length: 7156
 tools_mentioned:
 - Docker
+- docker
 - python
 - Python
-- docker
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/tensorrt-llm/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/tensorrt-llm/SKILL.md
-fetched_at: '2026-12-06T23:27:07.654559+00:00'
+fetched_at: '2026-12-13T15:30:52.240964+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:08.929469Z'
+  evaluated_at: '2026-12-13T15:40:11.200138Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:08.929474Z'
-indexed_at: '2026-12-06T23:38:08.929480Z'
+  fetched_at: '2026-12-13T15:40:11.200142Z'
+indexed_at: '2026-12-13T15:40:11.200161Z'
 ---

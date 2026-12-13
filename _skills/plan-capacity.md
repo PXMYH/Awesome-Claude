@@ -14,17 +14,17 @@ prompt_preview: "---\nname: plan-capacity\ndescription: >\n  Perform capacity pl
 full_prompt_length: 11198
 tools_mentioned:
 - Kubernetes
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/plan-capacity/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/plan-capacity/SKILL.md
-fetched_at: '2026-12-06T23:35:01.419449+00:00'
+fetched_at: '2026-12-13T15:37:29.318267+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:16.690553Z'
+  evaluated_at: '2026-12-13T15:40:15.956109Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:16.690559Z'
-indexed_at: '2026-12-06T23:38:16.690569Z'
+  fetched_at: '2026-12-13T15:40:15.956114Z'
+indexed_at: '2026-12-13T15:40:15.956131Z'
 ---

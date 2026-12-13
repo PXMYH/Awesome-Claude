@@ -13,17 +13,17 @@ prompt_preview: "---\nname: reverse-engineer-marketing\ndescription: \"When the 
   \nmetadata:\n  version: 1...."
 full_prompt_length: 29096
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/reverse-engineer-marketing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/SKILL.md
-fetched_at: '2026-12-06T23:29:31.356863+00:00'
+fetched_at: '2026-12-13T15:32:55.365144+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:11.109878Z'
+  evaluated_at: '2026-12-13T15:40:12.526158Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:11.109885Z'
-indexed_at: '2026-12-06T23:38:11.109890Z'
+  fetched_at: '2026-12-13T15:40:12.526162Z'
+indexed_at: '2026-12-13T15:40:12.526182Z'
 ---

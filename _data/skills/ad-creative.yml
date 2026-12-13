@@ -8,19 +8,19 @@ prompt_preview: "---\nname: ad-creative\ndescription: \"When the user wants to w
   \ primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles\
   \ when creative fatigues. Test hypotheses name the metric, comparison, and expected\
   \ direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads.\
-  \ For landing pages, see copywriting.\"\nmetadata:\n  version: 2.13.5\n---\n\n#\
+  \ For landing pages, see copywriting.\"\nmetadata:\n  version: 2.13.7\n---\n\n#\
   \ Ad Creative\n\nYou are an expert perf..."
-full_prompt_length: 27001
+full_prompt_length: 27538
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/ad-creative/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/ad-creative/SKILL.md
-fetched_at: '2026-12-06T23:29:25.294029+00:00'
+fetched_at: '2026-12-13T15:32:51.494025+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.982637Z'
+  evaluated_at: '2026-12-13T15:40:12.450510Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.982643Z'
-indexed_at: '2026-12-06T23:38:10.982648Z'
+  fetched_at: '2026-12-13T15:40:12.450514Z'
+indexed_at: '2026-12-13T15:40:12.450529Z'

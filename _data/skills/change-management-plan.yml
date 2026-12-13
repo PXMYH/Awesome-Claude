@@ -21,17 +21,17 @@ prompt_preview: '---
   Produces a structured change management plan — because most change initiatives fa...'
 full_prompt_length: 6435
 tools_mentioned:
-- go
 - Go
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/change-management-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/change-management-plan/SKILL.md
-fetched_at: '2026-12-06T23:31:54.080380+00:00'
+fetched_at: '2026-12-13T15:35:03.932914+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.354014Z'
+  evaluated_at: '2026-12-13T15:40:14.025746Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.354019Z'
-indexed_at: '2026-12-06T23:38:13.354029Z'
+  fetched_at: '2026-12-13T15:40:14.025750Z'
+indexed_at: '2026-12-13T15:40:14.025754Z'

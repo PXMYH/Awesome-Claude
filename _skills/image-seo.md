@@ -19,10 +19,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/image-seo/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/image-seo/SKILL.md
-fetched_at: '2026-12-06T23:34:05.096437+00:00'
+fetched_at: '2026-12-13T15:36:41.279772+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:15.769776Z'
+  evaluated_at: '2026-12-13T15:40:15.427197Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:15.769783Z'
-indexed_at: '2026-12-06T23:38:15.769788Z'
+  fetched_at: '2026-12-13T15:40:15.427228Z'
+indexed_at: '2026-12-13T15:40:15.427233Z'
 ---

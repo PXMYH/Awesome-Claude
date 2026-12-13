@@ -15,18 +15,18 @@ prompt_preview: '---
   strategy, access pattern analysis, normalization de...'
 full_prompt_length: 15769
 tools_mentioned:
+- PostgreSQL
 - SQLite
 - MySQL
-- PostgreSQL
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/database-schema-design/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/database-schema-design/SKILL.md
-fetched_at: '2026-12-06T23:32:25.047315+00:00'
+fetched_at: '2026-12-13T15:35:45.494636+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.914343Z'
+  evaluated_at: '2026-12-13T15:40:14.612782Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.914349Z'
-indexed_at: '2026-12-06T23:38:13.914354Z'
+  fetched_at: '2026-12-13T15:40:14.612787Z'
+indexed_at: '2026-12-13T15:40:14.612805Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/executive/skills/agent-hierarchy/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/executive/skills/agent-hierarchy/SKILL.md
-fetched_at: '2026-12-06T23:28:48.134632+00:00'
+fetched_at: '2026-12-13T15:32:20.434311+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.362136Z'
+  evaluated_at: '2026-12-13T15:40:12.061025Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.362142Z'
-indexed_at: '2026-12-06T23:38:10.362152Z'
+  fetched_at: '2026-12-13T15:40:12.061031Z'
+indexed_at: '2026-12-13T15:40:12.061043Z'
 ---

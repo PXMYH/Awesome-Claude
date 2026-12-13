@@ -13,20 +13,20 @@ prompt_preview: '---
   availability or a policy; to get a quote; to follow up on an order; or to confirm
   details. Also use it when there is no number yet ("find a florist and call them"),
   or when the call must get through a phone menu, hold or transfer. Places real calls
-  and returns a verified outcome and the full transcript. First 250 cal...'
-full_prompt_length: 28577
+  and returns a verified outcome and the full transcript. Your first ca...'
+full_prompt_length: 28499
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: voygr-tech/placecall
 source_path: skills/placecall/SKILL.md
 source_url: https://github.com/voygr-tech/placecall/blob/main/skills/placecall/SKILL.md
-fetched_at: '2026-12-06T23:36:40.241080+00:00'
+fetched_at: '2026-12-13T15:38:49.944126+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.990267Z'
+  evaluated_at: '2026-12-13T15:40:16.704246Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.990273Z'
-indexed_at: '2026-12-06T23:38:17.990297Z'
+  fetched_at: '2026-12-13T15:40:16.704250Z'
+indexed_at: '2026-12-13T15:40:16.704269Z'
 ---

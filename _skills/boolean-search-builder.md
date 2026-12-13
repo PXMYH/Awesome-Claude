@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/boolean-search-builder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/boolean-search-builder/SKILL.md
-fetched_at: '2026-12-06T23:31:46.982260+00:00'
+fetched_at: '2026-12-13T15:34:55.493887+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:13.230072Z'
+  evaluated_at: '2026-12-13T15:40:13.903418Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:13.230078Z'
-indexed_at: '2026-12-06T23:38:13.230083Z'
+  fetched_at: '2026-12-13T15:40:13.903422Z'
+indexed_at: '2026-12-13T15:40:13.903442Z'
 ---

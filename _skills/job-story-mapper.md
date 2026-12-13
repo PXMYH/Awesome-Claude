@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/job-story-mapper/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/job-story-mapper/SKILL.md
-fetched_at: '2026-12-06T23:33:21.125426+00:00'
+fetched_at: '2026-12-13T15:36:36.256525+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.953442Z'
+  evaluated_at: '2026-12-13T15:40:15.366436Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.953448Z'
-indexed_at: '2026-12-06T23:38:14.953452Z'
+  fetched_at: '2026-12-13T15:40:15.366441Z'
+indexed_at: '2026-12-13T15:40:15.366459Z'
 ---

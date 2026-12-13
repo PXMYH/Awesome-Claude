@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/impeccable-pointer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/impeccable-pointer/SKILL.md
-fetched_at: '2026-12-06T23:33:13.896726+00:00'
+fetched_at: '2026-12-13T15:36:28.958377+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:14.811582Z'
+  evaluated_at: '2026-12-13T15:40:15.263350Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:14.811588Z'
-indexed_at: '2026-12-06T23:38:14.811593Z'
+  fetched_at: '2026-12-13T15:40:15.263355Z'
+indexed_at: '2026-12-13T15:40:15.263374Z'
 ---

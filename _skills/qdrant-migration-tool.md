@@ -17,21 +17,21 @@ prompt_preview: '---
   i...'
 full_prompt_length: 6245
 tools_mentioned:
-- Redis
-- Docker
-- Azure
-- docker
-- azure
 - MongoDB
+- docker
+- Docker
+- azure
+- Redis
+- Azure
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-migration-tool/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-migration-tool/SKILL.md
-fetched_at: '2026-12-06T23:35:36.505181+00:00'
+fetched_at: '2026-12-13T15:37:58.591647+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:17.361664Z'
+  evaluated_at: '2026-12-13T15:40:16.337866Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:17.361670Z'
-indexed_at: '2026-12-06T23:38:17.361676Z'
+  fetched_at: '2026-12-13T15:40:16.337871Z'
+indexed_at: '2026-12-13T15:40:16.337893Z'
 ---

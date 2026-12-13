@@ -25,17 +25,17 @@ prompt_preview: '---
   Done at design time...'
 full_prompt_length: 4543
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/security/skills/threat-modeling/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/security/skills/threat-modeling/SKILL.md
-fetched_at: '2026-12-06T23:29:07.933544+00:00'
+fetched_at: '2026-12-13T15:32:37.408657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-06T23:38:10.714901Z'
+  evaluated_at: '2026-12-13T15:40:12.289014Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-06T23:38:10.714906Z'
-indexed_at: '2026-12-06T23:38:10.714911Z'
+  fetched_at: '2026-12-13T15:40:12.289019Z'
+indexed_at: '2026-12-13T15:40:12.289041Z'
 ---
