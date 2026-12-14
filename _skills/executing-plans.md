@@ -1,29 +1,45 @@
 ---
 id: executing-plans
 slug: executing-plans
-name: Executing Plans Skill
-description: 'Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/executing-plans.html'
+name: Executing Plans
+description: '| Excuse | Reality |'
 prompt_preview: '---
 
   name: executing-plans
 
-  description: "Execute a written plan with discipline — verify each step before advancing,
-  surface deviations instead of improvising around them, and keep a visible execution
-  log. Use when working through a plan (yours or another agent''s), resuming multi-session
-  work, or when execution keeps drifting from what was agreed. Produces completed
-  work plus an execution log showing what matched the plan, what deviated and why,
-  and what the plan got wrong. Pairs with writing-pla...'
-full_prompt_length: 4778
-tools_mentioned: []
+  description: Use when executing an implementation plan in the current session as
+  the implementer yourself — your human partner chose inline execution, or no subagent
+  tool is available
+
+  ---
+
+
+  # Executing Plans
+
+
+  Execute the plan yourself, task by task, in this session: no implementer
+
+  subagent per task, no reviewer per task. One fresh-context review of the
+
+  whole branch at the end.
+
+
+  **Why inline:** Subagent-driven development pays for a fresh implementer
+
+  and a fresh reviewer...'
+full_prompt_length: 19820
+tools_mentioned:
+- rest
+- go
 category: community
-category_display: Community
-source_repo: mohitagw15856/pm-claude-skills
+category_display: Community Skills
+source_repo: obra/superpowers
 source_path: skills/executing-plans/SKILL.md
-source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/executing-plans/SKILL.md
-fetched_at: '2026-12-13T15:36:03.821134+00:00'
+source_url: https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
+fetched_at: '2026-12-14T16:52:13.837029Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.900480Z'
+  evaluated_at: '2026-12-14T16:53:00.243768Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 0
-  forks: 0
-  open_issues: 0
-  last_commit: null
-  fetched_at: '2026-12-13T15:40:14.900484Z'
-indexed_at: '2026-12-13T15:40:14.900504Z'
+  stars: 337727
+  forks: 30159
+  open_issues: 237
+  last_commit: '2026-12-12'
+  fetched_at: '2026-12-14T16:52:19.088524Z'
+indexed_at: '2026-12-14T16:53:00.243778Z'
 ---

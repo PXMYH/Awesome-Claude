@@ -23,15 +23,15 @@ prompt_preview: '---
   rules,...'
 full_prompt_length: 5189
 tools_mentioned: []
-category: meta-orchestration
-category_display: Meta Orchestration
+category: 09-meta-orchestration
+category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/task-distributor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/task-distributor.md
-fetched_at: '2026-12-13T15:31:32.640341+00:00'
+fetched_at: '2026-12-14T16:52:04.970699Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.633225Z'
+  evaluated_at: '2026-12-14T16:53:00.182712Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27240
-  forks: 3115
-  open_issues: 0
+  stars: 27259
+  forks: 3123
+  open_issues: 2
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-13T15:39:26.357060Z'
-indexed_at: '2026-12-13T15:40:11.633234Z'
+  fetched_at: '2026-12-14T16:52:17.747363Z'
+indexed_at: '2026-12-14T16:53:00.182718Z'
 ---

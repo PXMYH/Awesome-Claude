@@ -28,14 +28,14 @@ tools_mentioned:
 - rest
 - go
 category: community
-category_display: Community
+category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/subagent-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md
-fetched_at: '2026-12-13T15:36:52.762460+00:00'
+fetched_at: '2026-12-14T16:52:14.929453Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.489228Z'
+  evaluated_at: '2026-12-14T16:53:00.252311Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 337152
-  forks: 30098
-  open_issues: 235
+  stars: 337727
+  forks: 30159
+  open_issues: 237
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-13T15:39:27.489099Z'
-indexed_at: '2026-12-13T15:40:15.489246Z'
+  fetched_at: '2026-12-14T16:52:19.088524Z'
+indexed_at: '2026-12-14T16:53:00.252323Z'
 ---

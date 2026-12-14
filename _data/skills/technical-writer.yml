@@ -22,15 +22,15 @@ prompt_preview: '---
   content with emphasis on clarity, a...'
 full_prompt_length: 6520
 tools_mentioned: []
-category: business-product
-category_display: Business Product
+category: 08-business-product
+category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/technical-writer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/technical-writer.md
-fetched_at: '2026-12-13T15:31:30.823951+00:00'
+fetched_at: '2026-12-14T16:52:02.289528Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.605637Z'
+  evaluated_at: '2026-12-14T16:53:00.159099Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,9 +40,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27240
-  forks: 3115
-  open_issues: 0
+  stars: 27259
+  forks: 3123
+  open_issues: 2
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-13T15:39:26.357060Z'
-indexed_at: '2026-12-13T15:40:11.605664Z'
+  fetched_at: '2026-12-14T16:52:17.747363Z'
+indexed_at: '2026-12-14T16:53:00.159117Z'

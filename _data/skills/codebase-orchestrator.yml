@@ -22,17 +22,17 @@ prompt_preview: '---
   ope...'
 full_prompt_length: 6958
 tools_mentioned:
-- docker
 - Docker
-category: meta-orchestration
-category_display: Meta Orchestration
+- docker
+category: 09-meta-orchestration
+category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/codebase-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/codebase-orchestrator.md
-fetched_at: '2026-12-13T15:31:31.731325+00:00'
+fetched_at: '2026-12-14T16:52:03.673768Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.618658Z'
+  evaluated_at: '2026-12-14T16:53:00.170083Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,9 +42,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27240
-  forks: 3115
-  open_issues: 0
+  stars: 27259
+  forks: 3123
+  open_issues: 2
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-13T15:39:26.357060Z'
-indexed_at: '2026-12-13T15:40:11.618684Z'
+  fetched_at: '2026-12-14T16:52:17.747363Z'
+indexed_at: '2026-12-14T16:53:00.170090Z'

@@ -23,15 +23,15 @@ prompt_preview: '---
   anal...'
 full_prompt_length: 5250
 tools_mentioned: []
-category: research-analysis
-category_display: Research Analysis
+category: 10-research-analysis
+category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/scientific-literature-researcher.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/scientific-literature-researcher.md
-fetched_at: '2026-12-13T15:31:33.897345+00:00'
+fetched_at: '2026-12-14T16:52:06.758406Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.650949Z'
+  evaluated_at: '2026-12-14T16:53:00.198210Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27240
-  forks: 3115
-  open_issues: 0
+  stars: 27259
+  forks: 3123
+  open_issues: 2
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-13T15:39:26.357060Z'
-indexed_at: '2026-12-13T15:40:11.651004Z'
+  fetched_at: '2026-12-14T16:52:17.747363Z'
+indexed_at: '2026-12-14T16:53:00.198217Z'
 ---

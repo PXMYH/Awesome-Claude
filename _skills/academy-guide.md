@@ -15,14 +15,14 @@ tools_mentioned:
 - rest
 - go
 category: official
-category_display: Official
+category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/academy-guide/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md
-fetched_at: '2026-12-13T15:31:48.012798+00:00'
+fetched_at: '2026-12-14T16:52:07.534990Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.707767Z'
+  evaluated_at: '2026-12-14T16:53:00.202832Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207657
-  forks: 24322
-  open_issues: 1630
+  stars: 207995
+  forks: 24365
+  open_issues: 1626
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-13T15:39:26.925323Z'
-indexed_at: '2026-12-13T15:40:11.707829Z'
+  fetched_at: '2026-12-14T16:52:18.324423Z'
+indexed_at: '2026-12-14T16:53:00.202839Z'
 ---

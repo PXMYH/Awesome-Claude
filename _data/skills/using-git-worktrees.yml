@@ -26,20 +26,21 @@ prompt_preview: '---
   **Core principle:** Detect existing isolation first....'
 full_prompt_length: 8659
 tools_mentioned:
+- pytest
 - Go
-- Rust
 - go
+- Rust
 - Node.js
 - Python
 category: community
-category_display: Community
+category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/using-git-worktrees/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md
-fetched_at: '2026-12-13T15:36:53.046622+00:00'
+fetched_at: '2026-12-14T16:52:15.778466Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.494538Z'
+  evaluated_at: '2026-12-14T16:53:00.259777Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,9 +50,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 337152
-  forks: 30098
-  open_issues: 235
+  stars: 337727
+  forks: 30159
+  open_issues: 237
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-13T15:39:27.489099Z'
-indexed_at: '2026-12-13T15:40:15.494562Z'
+  fetched_at: '2026-12-14T16:52:19.088524Z'
+indexed_at: '2026-12-14T16:53:00.259789Z'

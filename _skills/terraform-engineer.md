@@ -24,19 +24,19 @@ prompt_preview: '---
 full_prompt_length: 6898
 tools_mentioned:
 - kubernetes
-- GCP
-- AWS
 - Kubernetes
+- AWS
 - Azure
+- GCP
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/terraform-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/terraform-engineer.md
-fetched_at: '2026-12-13T15:31:20.016918+00:00'
+fetched_at: '2026-12-14T16:51:47.063544Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.449604Z'
+  evaluated_at: '2026-12-14T16:53:00.019702Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27240
-  forks: 3115
-  open_issues: 0
+  stars: 27259
+  forks: 3123
+  open_issues: 2
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-13T15:39:26.357060Z'
-indexed_at: '2026-12-13T15:40:11.449624Z'
+  fetched_at: '2026-12-14T16:52:17.747363Z'
+indexed_at: '2026-12-14T16:53:00.019709Z'
 ---

@@ -18,14 +18,14 @@ full_prompt_length: 7443
 tools_mentioned:
 - python
 category: official
-category_display: Official
+category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/docx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md
-fetched_at: '2026-12-13T15:31:48.625742+00:00'
+fetched_at: '2026-12-14T16:52:09.413769Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.720778Z'
+  evaluated_at: '2026-12-14T16:53:00.214135Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,10 +35,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 207657
-  forks: 24322
-  open_issues: 1630
+  stars: 207995
+  forks: 24365
+  open_issues: 1626
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-13T15:39:26.925323Z'
-indexed_at: '2026-12-13T15:40:11.720803Z'
+  fetched_at: '2026-12-14T16:52:18.324423Z'
+indexed_at: '2026-12-14T16:53:00.214142Z'
 ---
