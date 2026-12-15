@@ -22,19 +22,19 @@ prompt_preview: '---
   You are a senior Site Reliability Engineer with expertise in building and maintainin...'
 full_prompt_length: 6943
 tools_mentioned:
-- kubernetes
-- Go
 - Kubernetes
 - Python
+- Go
+- kubernetes
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/sre-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/sre-engineer.md
-fetched_at: '2026-12-14T16:51:46.892876Z'
+fetched_at: '2026-12-15T21:11:45.151217Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.018148Z'
+  evaluated_at: '2026-12-15T21:13:18.187687Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:53:00.018154Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.187697Z'
 ---

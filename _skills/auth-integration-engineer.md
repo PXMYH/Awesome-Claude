@@ -28,10 +28,10 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/auth-integration-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/auth-integration-engineer.md
-fetched_at: '2026-12-14T16:51:37.080319Z'
+fetched_at: '2026-12-15T21:11:30.376589Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-14T16:52:35.464009Z'
+  evaluated_at: '2026-12-15T21:12:53.199476Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -42,10 +42,10 @@ evaluation:
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:52:59.921737Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.057677Z'
 ---

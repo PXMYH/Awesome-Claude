@@ -28,10 +28,10 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/landing-page-copywriter.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/landing-page-copywriter.md
-fetched_at: '2026-12-14T16:52:00.882770Z'
+fetched_at: '2026-12-15T21:12:06.940718Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.146500Z'
+  evaluated_at: '2026-12-15T21:13:18.372994Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:53:00.146508Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.373003Z'
 ---

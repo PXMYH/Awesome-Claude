@@ -29,17 +29,17 @@ prompt_preview: '---
   and a fresh reviewer...'
 full_prompt_length: 19820
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/executing-plans/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
-fetched_at: '2026-12-14T16:52:13.837029Z'
+fetched_at: '2026-12-15T21:12:28.518046Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.243768Z'
+  evaluated_at: '2026-12-15T21:13:18.505388Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 337727
-  forks: 30159
-  open_issues: 237
+  stars: 338437
+  forks: 30202
+  open_issues: 242
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-14T16:52:19.088524Z'
-indexed_at: '2026-12-14T16:53:00.243778Z'
+  fetched_at: '2026-12-15T21:12:36.317403Z'
+indexed_at: '2026-12-15T21:13:18.505402Z'
 ---

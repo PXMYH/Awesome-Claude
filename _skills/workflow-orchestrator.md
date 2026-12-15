@@ -28,10 +28,10 @@ category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/workflow-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/workflow-orchestrator.md
-fetched_at: '2026-12-14T16:52:05.137564Z'
+fetched_at: '2026-12-15T21:12:13.536713Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.184266Z'
+  evaluated_at: '2026-12-15T21:13:18.428366Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:53:00.184273Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.428376Z'
 ---

@@ -27,19 +27,19 @@ prompt_preview: '---
   for the path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recog...'
 full_prompt_length: 16720
 tools_mentioned:
-- TypeScript
-- Python
-- JavaScript
 - go
+- Python
+- TypeScript
+- JavaScript
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/writing-skills/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md
-fetched_at: '2026-12-14T16:52:16.922395Z'
+fetched_at: '2026-12-15T21:12:33.530301Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.266373Z'
+  evaluated_at: '2026-12-15T21:13:18.530080Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 337727
-  forks: 30159
-  open_issues: 237
+  stars: 338437
+  forks: 30202
+  open_issues: 242
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-14T16:52:19.088524Z'
-indexed_at: '2026-12-14T16:53:00.266380Z'
+  fetched_at: '2026-12-15T21:12:36.317403Z'
+indexed_at: '2026-12-15T21:13:18.530102Z'
 ---

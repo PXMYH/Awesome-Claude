@@ -23,17 +23,17 @@ prompt_preview: '---
 full_prompt_length: 7539
 tools_mentioned:
 - java
-- rust
 - python
+- rust
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/cpp-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/cpp-pro.md
-fetched_at: '2026-12-14T16:51:39.364608Z'
+fetched_at: '2026-12-15T21:11:34.121872Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:52:59.944730Z'
+  evaluated_at: '2026-12-15T21:13:18.088856Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,9 +43,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:52:59.944736Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.088867Z'

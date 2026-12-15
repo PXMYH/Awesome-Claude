@@ -22,25 +22,25 @@ prompt_preview: '---
   REST API development, and async capabilities with emphasis on building secure, scalab...'
 full_prompt_length: 6432
 tools_mentioned:
-- django
-- GraphQL
-- Django
+- REST
 - pytest
-- Redis
 - WebSocket
-- python
+- django
 - Python
 - redis
-- REST
+- Django
+- Redis
+- GraphQL
+- python
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/django-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/django-developer.md
-fetched_at: '2026-12-14T16:51:39.681090Z'
+fetched_at: '2026-12-15T21:11:34.584342Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:52:59.947957Z'
+  evaluated_at: '2026-12-15T21:13:18.093490Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,10 +50,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:52:59.947963Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.093500Z'
 ---

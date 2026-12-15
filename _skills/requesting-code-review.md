@@ -41,10 +41,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/requesting-code-review/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md
-fetched_at: '2026-12-14T16:52:14.699415Z'
+fetched_at: '2026-12-15T21:12:29.868473Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.249782Z'
+  evaluated_at: '2026-12-15T21:13:18.512190Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 337727
-  forks: 30159
-  open_issues: 237
+  stars: 338437
+  forks: 30202
+  open_issues: 242
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-14T16:52:19.088524Z'
-indexed_at: '2026-12-14T16:53:00.249794Z'
+  fetched_at: '2026-12-15T21:12:36.317403Z'
+indexed_at: '2026-12-15T21:13:18.512199Z'
 ---

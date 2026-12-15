@@ -24,17 +24,17 @@ prompt_preview: '---
 full_prompt_length: 6548
 tools_mentioned:
 - Kubernetes
-- Azure
 - AWS
+- Azure
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/data-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/data-engineer.md
-fetched_at: '2026-12-14T16:51:51.453908Z'
+fetched_at: '2026-12-15T21:11:52.131918Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-14T16:53:00.059435Z'
+  evaluated_at: '2026-12-15T21:13:18.247417Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27259
-  forks: 3123
-  open_issues: 2
+  stars: 27305
+  forks: 3128
+  open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-14T16:52:17.747363Z'
-indexed_at: '2026-12-14T16:53:00.059444Z'
+  fetched_at: '2026-12-15T21:12:34.701751Z'
+indexed_at: '2026-12-15T21:13:18.247431Z'
 ---
