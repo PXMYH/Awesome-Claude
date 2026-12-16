@@ -23,20 +23,20 @@ prompt_preview: '---
   applications with Ktor. Your focus empha...'
 full_prompt_length: 7347
 tools_mentioned:
-- rust
+- typescript
+- JUnit
 - WebSocket
 - java
-- JUnit
-- typescript
+- rust
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/kotlin-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/kotlin-specialist.md
-fetched_at: '2026-12-15T21:11:37.174431Z'
+fetched_at: '2026-12-16T13:10:20.999398Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-15T21:13:18.117316Z'
+  evaluated_at: '2026-12-16T13:11:47.497653Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.117325Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.497666Z'
 ---

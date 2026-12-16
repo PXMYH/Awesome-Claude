@@ -22,8 +22,8 @@ prompt_preview: '---
   ecosystem, specializing in systems programming, embedded development, and high-perfo...'
 full_prompt_length: 7626
 tools_mentioned:
-- Rust
 - python
+- Rust
 - java
 - rust
 category: language-specialists
@@ -31,10 +31,10 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/rust-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/rust-engineer.md
-fetched_at: '2026-12-15T21:11:39.728674Z'
+fetched_at: '2026-12-16T13:10:22.857298Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-15T21:13:18.140912Z'
+  evaluated_at: '2026-12-16T13:11:47.525638Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.140922Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.525651Z'
 ---

@@ -23,21 +23,21 @@ prompt_preview: '---
   with emp...'
 full_prompt_length: 6607
 tools_mentioned:
-- Rust
 - Python
-- JavaScript
-- TypeScript
-- Go
 - Java
+- TypeScript
+- Rust
+- JavaScript
+- Go
 category: quality-security
 category_display: Quality & Security
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/04-quality-security/code-reviewer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/code-reviewer.md
-fetched_at: '2026-12-15T21:11:47.610349Z'
+fetched_at: '2026-12-16T13:10:28.859446Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-15T21:13:18.208544Z'
+  evaluated_at: '2026-12-16T13:11:47.605284Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.208554Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.605297Z'
 ---

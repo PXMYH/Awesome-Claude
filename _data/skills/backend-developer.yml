@@ -24,19 +24,19 @@ full_prompt_length: 6682
 tools_mentioned:
 - Python
 - Node.js
-- PostgreSQL
-- Go
 - Redis
 - Docker
+- Go
+- PostgreSQL
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/backend-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/backend-developer.md
-fetched_at: '2026-12-15T21:11:30.603882Z'
+fetched_at: '2026-12-16T13:10:16.317561Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-15T21:13:01.448288Z'
+  evaluated_at: '2026-12-16T13:11:31.046086Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -47,9 +47,9 @@ evaluation:
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.060224Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.429306Z'

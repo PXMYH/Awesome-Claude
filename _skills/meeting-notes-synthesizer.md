@@ -26,10 +26,10 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/meeting-notes-synthesizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/meeting-notes-synthesizer.md
-fetched_at: '2026-12-15T21:12:07.753266Z'
+fetched_at: '2026-12-16T13:10:44.120814Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-15T21:13:18.379946Z'
+  evaluated_at: '2026-12-16T13:11:47.810819Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,10 +39,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.379957Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.810831Z'
 ---

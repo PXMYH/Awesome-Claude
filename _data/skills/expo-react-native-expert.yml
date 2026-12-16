@@ -23,20 +23,20 @@ prompt_preview: '---
 full_prompt_length: 9735
 tools_mentioned:
 - TypeScript
+- typescript
+- React
 - JavaScript
 - Jest
-- React
-- typescript
 - react
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/expo-react-native-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/expo-react-native-expert.md
-fetched_at: '2026-12-15T21:11:35.655879Z'
+fetched_at: '2026-12-16T13:10:19.878865Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-15T21:13:18.103064Z'
+  evaluated_at: '2026-12-16T13:11:47.480712Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,9 +46,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27305
-  forks: 3128
+  stars: 27325
+  forks: 3131
   open_issues: 3
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-15T21:12:34.701751Z'
-indexed_at: '2026-12-15T21:13:18.103074Z'
+  fetched_at: '2026-12-16T13:11:04.878031Z'
+indexed_at: '2026-12-16T13:11:47.480724Z'
