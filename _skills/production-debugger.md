@@ -28,10 +28,10 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/production-debugger.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/production-debugger.md
-fetched_at: '2026-12-16T13:10:26.644972Z'
+fetched_at: '2026-12-17T08:02:40.907592Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-16T13:11:47.575361Z'
+  evaluated_at: '2026-12-17T08:04:04.970115Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27325
-  forks: 3131
-  open_issues: 3
+  stars: 27361
+  forks: 3136
+  open_issues: 4
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-16T13:11:04.878031Z'
-indexed_at: '2026-12-16T13:11:47.575374Z'
+  fetched_at: '2026-12-17T08:03:22.230894Z'
+indexed_at: '2026-12-17T08:04:04.970127Z'
 ---

@@ -23,17 +23,17 @@ prompt_preview: '---
   development, and production deployment with emphasis on pe...'
 full_prompt_length: 6730
 tools_mentioned:
-- REST
 - gRPC
+- REST
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/ai-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/ai-engineer.md
-fetched_at: '2026-12-16T13:10:31.954941Z'
+fetched_at: '2026-12-17T08:02:47.365811Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-16T13:11:47.646858Z'
+  evaluated_at: '2026-12-17T08:04:05.049983Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27325
-  forks: 3131
-  open_issues: 3
+  stars: 27361
+  forks: 3136
+  open_issues: 4
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-16T13:11:04.878031Z'
-indexed_at: '2026-12-16T13:11:47.646872Z'
+  fetched_at: '2026-12-17T08:03:22.230894Z'
+indexed_at: '2026-12-17T08:04:05.049995Z'
 ---

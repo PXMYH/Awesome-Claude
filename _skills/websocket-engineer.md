@@ -26,18 +26,18 @@ tools_mentioned:
 - TypeScript
 - React
 - Vue
-- Angular
-- Redis
 - WebSocket
+- Redis
+- Angular
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/websocket-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/websocket-engineer.md
-fetched_at: '2026-12-16T13:10:18.192730Z'
+fetched_at: '2026-12-17T08:02:30.243041Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-16T13:11:47.457813Z'
+  evaluated_at: '2026-12-17T08:04:04.832133Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27325
-  forks: 3131
-  open_issues: 3
+  stars: 27361
+  forks: 3136
+  open_issues: 4
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-16T13:11:04.878031Z'
-indexed_at: '2026-12-16T13:11:47.457826Z'
+  fetched_at: '2026-12-17T08:03:22.230894Z'
+indexed_at: '2026-12-17T08:04:04.832145Z'
 ---

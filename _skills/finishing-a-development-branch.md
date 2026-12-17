@@ -33,18 +33,18 @@ prompt_preview: '---
   A file in a worktree that was never comm...'
 full_prompt_length: 11324
 tools_mentioned:
-- rest
 - pytest
 - go
+- rest
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-16T13:11:00.182101Z'
+fetched_at: '2026-12-17T08:03:17.413210Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-16T13:11:47.965485Z'
+  evaluated_at: '2026-12-17T08:04:05.409607Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 338960
-  forks: 30239
-  open_issues: 243
+  stars: 339354
+  forks: 30222
+  open_issues: 238
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-16T13:11:06.468606Z'
-indexed_at: '2026-12-16T13:11:47.965498Z'
+  fetched_at: '2026-12-17T08:03:23.610450Z'
+indexed_at: '2026-12-17T08:04:05.409619Z'
 ---
