@@ -26,10 +26,10 @@ category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/ab-test-analysis.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/ab-test-analysis.md
-fetched_at: '2026-12-17T08:03:06.435987Z'
+fetched_at: '2026-12-18T07:44:35.088884Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-17T08:04:05.300135Z'
+  evaluated_at: '2026-12-18T07:45:28.772683Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,10 +39,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27361
-  forks: 3136
-  open_issues: 4
+  stars: 27389
+  forks: 3142
+  open_issues: 5
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-17T08:03:22.230894Z'
-indexed_at: '2026-12-17T08:04:05.300148Z'
+  fetched_at: '2026-12-18T07:44:46.307341Z'
+indexed_at: '2026-12-18T07:45:28.772692Z'
 ---

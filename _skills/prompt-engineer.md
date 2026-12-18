@@ -29,10 +29,10 @@ category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/prompt-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/prompt-engineer.md
-fetched_at: '2026-12-17T08:02:49.772559Z'
+fetched_at: '2026-12-18T07:44:22.745418Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-17T08:04:05.083481Z'
+  evaluated_at: '2026-12-18T07:45:28.648395Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27361
-  forks: 3136
-  open_issues: 4
+  stars: 27389
+  forks: 3142
+  open_issues: 5
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-17T08:03:22.230894Z'
-indexed_at: '2026-12-17T08:04:05.083492Z'
+  fetched_at: '2026-12-18T07:44:46.307341Z'
+indexed_at: '2026-12-18T07:45:28.648417Z'
 ---

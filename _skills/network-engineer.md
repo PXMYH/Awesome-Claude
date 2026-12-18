@@ -29,10 +29,10 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/network-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/network-engineer.md
-fetched_at: '2026-12-17T08:02:40.477190Z'
+fetched_at: '2026-12-18T07:44:16.006952Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-17T08:04:04.964188Z'
+  evaluated_at: '2026-12-18T07:45:28.581296Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27361
-  forks: 3136
-  open_issues: 4
+  stars: 27389
+  forks: 3142
+  open_issues: 5
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-17T08:03:22.230894Z'
-indexed_at: '2026-12-17T08:04:04.964200Z'
+  fetched_at: '2026-12-18T07:44:46.307341Z'
+indexed_at: '2026-12-18T07:45:28.581325Z'
 ---

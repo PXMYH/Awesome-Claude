@@ -28,10 +28,10 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/content-marketer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-marketer.md
-fetched_at: '2026-12-17T08:02:59.601701Z'
+fetched_at: '2026-12-18T07:44:29.855619Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-17T08:04:05.209656Z'
+  evaluated_at: '2026-12-18T07:45:28.721559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27361
-  forks: 3136
-  open_issues: 4
+  stars: 27389
+  forks: 3142
+  open_issues: 5
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-17T08:03:22.230894Z'
-indexed_at: '2026-12-17T08:04:05.209668Z'
+  fetched_at: '2026-12-18T07:44:46.307341Z'
+indexed_at: '2026-12-18T07:45:28.721583Z'
 ---

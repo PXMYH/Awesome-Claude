@@ -24,17 +24,17 @@ prompt_preview: '---
 full_prompt_length: 6172
 tools_mentioned:
 - redis
-- php
 - PHP
+- php
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/laravel-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/laravel-specialist.md
-fetched_at: '2026-12-17T08:02:34.345598Z'
+fetched_at: '2026-12-18T07:44:11.726702Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-17T08:04:04.878485Z'
+  evaluated_at: '2026-12-18T07:45:28.536323Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27361
-  forks: 3136
-  open_issues: 4
+  stars: 27389
+  forks: 3142
+  open_issues: 5
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-17T08:03:22.230894Z'
-indexed_at: '2026-12-17T08:04:04.878496Z'
+  fetched_at: '2026-12-18T07:44:46.307341Z'
+indexed_at: '2026-12-18T07:45:28.536345Z'
 ---
