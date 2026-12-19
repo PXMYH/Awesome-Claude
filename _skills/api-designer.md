@@ -23,17 +23,17 @@ prompt_preview: '---
   with expertise in REST and...'
 full_prompt_length: 6115
 tools_mentioned:
-- REST
 - GraphQL
+- REST
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/api-designer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/api-designer.md
-fetched_at: '2026-12-18T07:44:07.094014Z'
+fetched_at: '2026-12-19T07:27:20.328334Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-18T07:44:55.668018Z'
+  evaluated_at: '2026-12-19T07:28:11.644997Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -44,10 +44,10 @@ evaluation:
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 27389
-  forks: 3142
-  open_issues: 5
+  stars: 27406
+  forks: 3144
+  open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-18T07:44:46.307341Z'
-indexed_at: '2026-12-18T07:45:28.487719Z'
+  fetched_at: '2026-12-19T07:28:02.181612Z'
+indexed_at: '2026-12-19T07:28:44.397355Z'
 ---

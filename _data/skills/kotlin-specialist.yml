@@ -24,18 +24,18 @@ full_prompt_length: 7347
 tools_mentioned:
 - JUnit
 - WebSocket
-- java
 - rust
 - typescript
+- java
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/kotlin-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/kotlin-specialist.md
-fetched_at: '2026-12-18T07:44:11.562721Z'
+fetched_at: '2026-12-19T07:27:25.097707Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-18T07:45:28.534583Z'
+  evaluated_at: '2026-12-19T07:28:44.474513Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,9 +45,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27389
-  forks: 3142
-  open_issues: 5
+  stars: 27406
+  forks: 3144
+  open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-18T07:44:46.307341Z'
-indexed_at: '2026-12-18T07:45:28.534606Z'
+  fetched_at: '2026-12-19T07:28:02.181612Z'
+indexed_at: '2026-12-19T07:28:44.474527Z'
