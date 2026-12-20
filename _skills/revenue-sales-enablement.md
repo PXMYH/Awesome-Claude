@@ -32,10 +32,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/revenue/skills/sales-enablement/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/revenue/skills/sales-enablement/SKILL.md
-fetched_at: '2026-12-13T15:32:36.378859+00:00'
+fetched_at: '2026-12-20T07:38:27.431091+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.275920Z'
+  evaluated_at: '2026-12-20T07:46:36.248951Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.275924Z'
-indexed_at: '2026-12-13T15:40:12.275942Z'
+  fetched_at: '2026-12-20T07:46:36.248956Z'
+indexed_at: '2026-12-20T07:46:36.248961Z'
 ---

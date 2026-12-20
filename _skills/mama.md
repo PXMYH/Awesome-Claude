@@ -40,10 +40,10 @@ category_display: Community
 source_repo: tanweai/pua
 source_path: skills/mama/SKILL.md
 source_url: https://github.com/tanweai/pua/blob/main/skills/mama/SKILL.md
-fetched_at: '2026-12-13T15:38:20.673830+00:00'
+fetched_at: '2026-12-20T07:44:41.980794+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.472228Z'
+  evaluated_at: '2026-12-20T07:46:41.586042Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -57,6 +57,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.472233Z'
-indexed_at: '2026-12-13T15:40:16.472242Z'
+  fetched_at: '2026-12-20T07:46:41.586047Z'
+indexed_at: '2026-12-20T07:46:41.586052Z'
 ---

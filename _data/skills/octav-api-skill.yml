@@ -11,19 +11,19 @@ prompt_preview: "---\nname: octav-api\ndescription: |\n  Integrate with Octav AP
   \ and holdings, (6) Pay per re..."
 full_prompt_length: 16793
 tools_mentioned:
-- REST
-- typescript
-- TypeScript
 - javascript
+- REST
+- TypeScript
+- typescript
 category: community
 category_display: Community
 source_repo: Octav-Labs/octav-api-skill
 source_path: SKILL.md
 source_url: https://github.com/Octav-Labs/octav-api-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:31:01.870725+00:00'
+fetched_at: '2026-12-20T07:36:49.507045+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.259588Z'
+  evaluated_at: '2026-12-20T07:46:34.962634Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.259594Z'
-indexed_at: '2026-12-13T15:40:11.259617Z'
+  fetched_at: '2026-12-20T07:46:34.962640Z'
+indexed_at: '2026-12-20T07:46:34.962644Z'

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/archival-finding-aid/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/archival-finding-aid/SKILL.md
-fetched_at: '2026-12-13T15:34:48.377968+00:00'
+fetched_at: '2026-12-20T07:40:51.291977+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.803187Z'
+  evaluated_at: '2026-12-20T07:46:38.156043Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.803191Z'
-indexed_at: '2026-12-13T15:40:13.803222Z'
+  fetched_at: '2026-12-20T07:46:38.156048Z'
+indexed_at: '2026-12-20T07:46:38.156053Z'
 ---

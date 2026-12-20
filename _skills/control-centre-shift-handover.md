@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/control-centre-shift-handover/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/control-centre-shift-handover/SKILL.md
-fetched_at: '2026-12-13T15:35:38.928541+00:00'
+fetched_at: '2026-12-20T07:41:45.316553+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.519106Z'
+  evaluated_at: '2026-12-20T07:46:39.086143Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.519110Z'
-indexed_at: '2026-12-13T15:40:14.519128Z'
+  fetched_at: '2026-12-20T07:46:39.086148Z'
+indexed_at: '2026-12-20T07:46:39.086153Z'
 ---

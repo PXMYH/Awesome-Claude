@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-to-agent-brief/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-to-agent-brief/SKILL.md
-fetched_at: '2026-12-13T15:34:42.340542+00:00'
+fetched_at: '2026-12-20T07:40:44.483297+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.713600Z'
+  evaluated_at: '2026-12-20T07:46:38.043058Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.713604Z'
-indexed_at: '2026-12-13T15:40:13.713611Z'
+  fetched_at: '2026-12-20T07:46:38.043064Z'
+indexed_at: '2026-12-20T07:46:38.043068Z'

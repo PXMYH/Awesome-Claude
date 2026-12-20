@@ -11,18 +11,18 @@ prompt_preview: "---\nname: test\ndescription: Runs automated tests to validate 
   ---\n\n## Your Task\n\n**Input**: $ARGUMENTS\n\nR..."
 full_prompt_length: 6793
 tools_mentioned:
-- PYTHON
-- Python
 - python
+- Python
+- PYTHON
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/test/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/test/SKILL.md
-fetched_at: '2026-12-13T15:32:11.015788+00:00'
+fetched_at: '2026-12-20T07:38:00.940533+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.947948Z'
+  evaluated_at: '2026-12-20T07:46:35.836611Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.947953Z'
-indexed_at: '2026-12-13T15:40:11.947973Z'
+  fetched_at: '2026-12-20T07:46:35.836617Z'
+indexed_at: '2026-12-20T07:46:35.836622Z'

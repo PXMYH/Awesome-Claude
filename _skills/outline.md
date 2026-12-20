@@ -12,17 +12,17 @@ prompt_preview: "---\nname: outline\ndescription: \"Search, read, and manage Out
   \ and manage documents in any Outline w..."
 full_prompt_length: 4556
 tools_mentioned:
-- Go
 - Python
+- Go
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/outline/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/outline/SKILL.md
-fetched_at: '2026-12-13T15:38:07.246628+00:00'
+fetched_at: '2026-12-20T07:44:28.093423+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.407862Z'
+  evaluated_at: '2026-12-20T07:46:41.499867Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.407866Z'
-indexed_at: '2026-12-13T15:40:16.407879Z'
+  fetched_at: '2026-12-20T07:46:41.499872Z'
+indexed_at: '2026-12-20T07:46:41.499876Z'
 ---

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/client-onboarding-kit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-onboarding-kit/SKILL.md
-fetched_at: '2026-12-13T15:35:07.427979+00:00'
+fetched_at: '2026-12-20T07:41:11.658451+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.078905Z'
+  evaluated_at: '2026-12-20T07:46:38.510632Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.078928Z'
-indexed_at: '2026-12-13T15:40:14.078934Z'
+  fetched_at: '2026-12-20T07:46:38.510638Z'
+indexed_at: '2026-12-20T07:46:38.510649Z'
 ---

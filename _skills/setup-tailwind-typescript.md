@@ -12,20 +12,20 @@ prompt_preview: "---\nname: setup-tailwind-typescript\ndescription: >\n  Configu
   license: MIT\nallowed-tools: Re..."
 full_prompt_length: 8235
 tools_mentioned:
-- react
 - React
-- rest
+- react
 - TypeScript
+- rest
 - typescript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-tailwind-typescript/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-tailwind-typescript/SKILL.md
-fetched_at: '2026-12-13T15:37:38.727518+00:00'
+fetched_at: '2026-12-20T07:43:57.504261+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.098800Z'
+  evaluated_at: '2026-12-20T07:46:41.101458Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.098829Z'
-indexed_at: '2026-12-13T15:40:16.098842Z'
+  fetched_at: '2026-12-20T07:46:41.101463Z'
+indexed_at: '2026-12-20T07:46:41.101468Z'
 ---

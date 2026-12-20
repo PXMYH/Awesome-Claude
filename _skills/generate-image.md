@@ -19,18 +19,18 @@ prompt_preview: '---
   compatibility: Requires Python 3.9+ and network access to openrouter.ai. The bundl...'
 full_prompt_length: 17825
 tools_mentioned:
-- go
 - python
 - Python
+- go
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/generate-image/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/generate-image/SKILL.md
-fetched_at: '2026-12-13T15:30:03.777901+00:00'
+fetched_at: '2026-12-20T07:35:47.244322+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.750005Z'
+  evaluated_at: '2026-12-20T07:46:34.322482Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.750010Z'
-indexed_at: '2026-12-13T15:40:10.750030Z'
+  fetched_at: '2026-12-20T07:46:34.322487Z'
+indexed_at: '2026-12-20T07:46:34.322492Z'
 ---

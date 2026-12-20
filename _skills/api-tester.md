@@ -35,19 +35,19 @@ prompt_preview: '---
   - 纯函数、工具类、领域模型或模块内部逻辑的单元测试与非接口层集成测试 → 请使用 `test-gener...'
 full_prompt_length: 4445
 tools_mentioned:
-- REST
 - FastAPI
-- gRPC
+- REST
 - GraphQL
+- gRPC
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/api-tester/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/api-tester/SKILL.md
-fetched_at: '2026-12-13T15:34:28.518956+00:00'
+fetched_at: '2026-12-20T07:40:29.072908+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.565969Z'
+  evaluated_at: '2026-12-20T07:46:37.852390Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,6 +61,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.565996Z'
-indexed_at: '2026-12-13T15:40:13.566002Z'
+  fetched_at: '2026-12-20T07:46:37.852396Z'
+indexed_at: '2026-12-20T07:46:37.852401Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/capital-structure-and-covenants/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/capital-structure-and-covenants/SKILL.md
-fetched_at: '2026-12-13T15:32:21.779745+00:00'
+fetched_at: '2026-12-20T07:38:12.705065+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.080050Z'
+  evaluated_at: '2026-12-20T07:46:36.004240Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.080055Z'
-indexed_at: '2026-12-13T15:40:12.080080Z'
+  fetched_at: '2026-12-20T07:46:36.004246Z'
+indexed_at: '2026-12-20T07:46:36.004251Z'
 ---

@@ -15,20 +15,20 @@ prompt_preview: '---
   data use scanpy; for statistical fitting alone us...'
 full_prompt_length: 16786
 tools_mentioned:
-- docker
 - python
+- docker
 - Go
-- go
 - Python
+- go
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/bulk-rnaseq/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/bulk-rnaseq/SKILL.md
-fetched_at: '2026-12-13T15:29:59.703029+00:00'
+fetched_at: '2026-12-20T07:35:43.220930+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.694337Z'
+  evaluated_at: '2026-12-20T07:46:34.248919Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.694341Z'
-indexed_at: '2026-12-13T15:40:10.694362Z'
+  fetched_at: '2026-12-20T07:46:34.248924Z'
+indexed_at: '2026-12-20T07:46:34.248929Z'

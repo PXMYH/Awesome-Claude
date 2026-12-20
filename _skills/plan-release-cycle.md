@@ -13,18 +13,18 @@ prompt_preview: "---\nname: plan-release-cycle\ndescription: >\n  Plan a softwar
   \ the first\n  public release (v1.0.0)..."
 full_prompt_length: 12050
 tools_mentioned:
-- Go
 - Node.js
+- Go
 - go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/plan-release-cycle/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/plan-release-cycle/SKILL.md
-fetched_at: '2026-12-13T15:37:29.795654+00:00'
+fetched_at: '2026-12-20T07:43:47.114736+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.963250Z'
+  evaluated_at: '2026-12-20T07:46:40.925798Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.963256Z'
-indexed_at: '2026-12-13T15:40:15.963276Z'
+  fetched_at: '2026-12-20T07:46:40.925803Z'
+indexed_at: '2026-12-20T07:46:40.925808Z'
 ---

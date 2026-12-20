@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/academic-plotting/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/academic-plotting/SKILL.md
-fetched_at: '2026-12-13T15:30:20.718577+00:00'
+fetched_at: '2026-12-20T07:36:04.574658+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.989626Z'
+  evaluated_at: '2026-12-20T07:46:34.621489Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.989630Z'
-indexed_at: '2026-12-13T15:40:10.989651Z'
+  fetched_at: '2026-12-20T07:46:34.621494Z'
+indexed_at: '2026-12-20T07:46:34.621499Z'
 ---

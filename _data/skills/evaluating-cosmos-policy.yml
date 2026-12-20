@@ -13,18 +13,18 @@ prompt_preview: "---\nname: evaluating-cosmos-policy\ndescription: Evaluates NVI
   \ Simulation, Evaluation, Pro..."
 full_prompt_length: 16849
 tools_mentioned:
-- Python
-- Docker
 - python
+- Docker
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/evaluating-cosmos-policy/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/evaluating-cosmos-policy/SKILL.md
-fetched_at: '2026-12-13T15:30:28.352039+00:00'
+fetched_at: '2026-12-20T07:36:12.927509+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.041186Z'
+  evaluated_at: '2026-12-20T07:46:34.686086Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.041190Z'
-indexed_at: '2026-12-13T15:40:11.041225Z'
+  fetched_at: '2026-12-20T07:46:34.686091Z'
+indexed_at: '2026-12-20T07:46:34.686099Z'

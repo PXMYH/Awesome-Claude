@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/closed-lost-revival/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/closed-lost-revival/SKILL.md
-fetched_at: '2026-12-13T15:32:42.479031+00:00'
+fetched_at: '2026-12-20T07:38:33.876171+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.342429Z'
+  evaluated_at: '2026-12-20T07:46:36.331380Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.342434Z'
-indexed_at: '2026-12-13T15:40:12.342456Z'
+  fetched_at: '2026-12-20T07:46:36.331385Z'
+indexed_at: '2026-12-20T07:46:36.331389Z'
 ---

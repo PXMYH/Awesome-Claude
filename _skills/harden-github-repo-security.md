@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/harden-github-repo-security/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/harden-github-repo-security/SKILL.md
-fetched_at: '2026-12-13T15:37:20.386335+00:00'
+fetched_at: '2026-12-20T07:43:36.192339+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.828013Z'
+  evaluated_at: '2026-12-20T07:46:40.753309Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.828018Z'
-indexed_at: '2026-12-13T15:40:15.828038Z'
+  fetched_at: '2026-12-20T07:46:40.753314Z'
+indexed_at: '2026-12-20T07:46:40.753319Z'
 ---

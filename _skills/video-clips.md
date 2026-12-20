@@ -15,18 +15,18 @@ prompt_preview: '---
   whole videos with transitions is video-edit. Works on YouTube lin...'
 full_prompt_length: 5984
 tools_mentioned:
-- go
 - python
 - Python
+- go
 category: community
 category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-clips/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-clips/SKILL.md
-fetched_at: '2026-12-13T15:38:47.939503+00:00'
+fetched_at: '2026-12-20T07:45:09.943145+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.693586Z'
+  evaluated_at: '2026-12-20T07:46:41.869612Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.693591Z'
-indexed_at: '2026-12-13T15:40:16.693613Z'
+  fetched_at: '2026-12-20T07:46:41.869617Z'
+indexed_at: '2026-12-20T07:46:41.869623Z'
 ---

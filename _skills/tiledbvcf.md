@@ -19,20 +19,20 @@ prompt_preview: '---
   and remote storage need networ...'
 full_prompt_length: 13900
 tools_mentioned:
-- REST
-- Docker
 - python
-- azure
+- Docker
 - Python
+- azure
+- REST
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/tiledbvcf/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/tiledbvcf/SKILL.md
-fetched_at: '2026-12-13T15:30:18.030629+00:00'
+fetched_at: '2026-12-20T07:36:01.954750+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.962545Z'
+  evaluated_at: '2026-12-20T07:46:34.586814Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.962550Z'
-indexed_at: '2026-12-13T15:40:10.962567Z'
+  fetched_at: '2026-12-20T07:46:34.586819Z'
+indexed_at: '2026-12-20T07:46:34.586824Z'
 ---

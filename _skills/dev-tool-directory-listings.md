@@ -13,21 +13,21 @@ prompt_preview: "---\nname: dev-tool-directory-listings\ndescription: |\n  Getti
 full_prompt_length: 9375
 tools_mentioned:
 - python
-- JavaScript
-- Go
 - react
 - Rust
+- Go
 - Java
 - Python
+- JavaScript
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/dev-tool-directory-listings/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/dev-tool-directory-listings/SKILL.md
-fetched_at: '2026-12-13T15:34:19.722949+00:00'
+fetched_at: '2026-12-20T07:40:19.789267+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.499452Z'
+  evaluated_at: '2026-12-20T07:46:37.767627Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.499456Z'
-indexed_at: '2026-12-13T15:40:13.499472Z'
+  fetched_at: '2026-12-20T07:46:37.767633Z'
+indexed_at: '2026-12-20T07:46:37.767638Z'
 ---

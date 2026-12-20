@@ -17,18 +17,18 @@ prompt_preview: '---
   when estimating infrastructure requirements, choosing between m...'
 full_prompt_length: 16004
 tools_mentioned:
-- Kubernetes
 - WebSocket
+- Kubernetes
 - Redis
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/systems-architecture/skills/system-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/system-design/SKILL.md
-fetched_at: '2026-12-13T15:38:58.800152+00:00'
+fetched_at: '2026-12-20T07:45:22.351224+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.806025Z'
+  evaluated_at: '2026-12-20T07:46:42.010738Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.806029Z'
-indexed_at: '2026-12-13T15:40:16.806048Z'
+  fetched_at: '2026-12-20T07:46:42.010743Z'
+indexed_at: '2026-12-20T07:46:42.010748Z'
 ---

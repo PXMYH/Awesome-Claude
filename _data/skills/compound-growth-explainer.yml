@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/compound-growth-explainer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/compound-growth-explainer/SKILL.md
-fetched_at: '2026-12-13T15:35:35.449026+00:00'
+fetched_at: '2026-12-20T07:41:41.579615+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.468443Z'
+  evaluated_at: '2026-12-20T07:46:39.021533Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.468448Z'
-indexed_at: '2026-12-13T15:40:14.468469Z'
+  fetched_at: '2026-12-20T07:46:39.021538Z'
+indexed_at: '2026-12-20T07:46:39.021543Z'

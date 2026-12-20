@@ -20,7 +20,7 @@ prompt_preview: '---
   Arcmira indexes YouTube transcripts, podcasts on YouTube included, and keeps a catalog
   of who is mentioned on which show, who sponsors whom, and who recommends what on
   air. The arcmira MCP server exposes six tools. `arcmira_describe` returns the clien...'
-full_prompt_length: 6948
+full_prompt_length: 7291
 tools_mentioned:
 - JavaScript
 category: community
@@ -28,10 +28,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/arcmira/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/arcmira/SKILL.md
-fetched_at: '2026-12-13T15:31:57.961568+00:00'
+fetched_at: '2026-12-20T07:37:48.171974+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.818356Z'
+  evaluated_at: '2026-12-20T07:46:35.672699Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.818361Z'
-indexed_at: '2026-12-13T15:40:11.818382Z'
+  fetched_at: '2026-12-20T07:46:35.672705Z'
+indexed_at: '2026-12-20T07:46:35.672710Z'
 ---

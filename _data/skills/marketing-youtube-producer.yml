@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/youtube-producer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/youtube-producer/SKILL.md
-fetched_at: '2026-12-13T15:32:29.091774+00:00'
+fetched_at: '2026-12-20T07:38:19.680874+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.174111Z'
+  evaluated_at: '2026-12-20T07:46:36.121411Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.174116Z'
-indexed_at: '2026-12-13T15:40:12.174140Z'
+  fetched_at: '2026-12-20T07:46:36.121416Z'
+indexed_at: '2026-12-20T07:46:36.121421Z'

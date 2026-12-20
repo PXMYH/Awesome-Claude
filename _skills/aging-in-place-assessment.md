@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/aging-in-place-assessment/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/aging-in-place-assessment/SKILL.md
-fetched_at: '2026-12-13T15:34:42.852075+00:00'
+fetched_at: '2026-12-20T07:40:45.037681+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.720071Z'
+  evaluated_at: '2026-12-20T07:46:38.051837Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.720075Z'
-indexed_at: '2026-12-13T15:40:13.720079Z'
+  fetched_at: '2026-12-20T07:46:38.051842Z'
+indexed_at: '2026-12-20T07:46:38.051846Z'
 ---

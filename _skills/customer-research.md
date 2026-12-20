@@ -19,10 +19,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/customer-research/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md
-fetched_at: '2026-12-13T15:32:52.997680+00:00'
+fetched_at: '2026-12-20T07:38:45.568958+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.480224Z'
+  evaluated_at: '2026-12-20T07:46:36.504646Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.480229Z'
-indexed_at: '2026-12-13T15:40:12.480248Z'
+  fetched_at: '2026-12-20T07:46:36.504651Z'
+indexed_at: '2026-12-20T07:46:36.504657Z'
 ---

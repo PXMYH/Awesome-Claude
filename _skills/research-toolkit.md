@@ -2,17 +2,14 @@
 id: research-toolkit
 slug: research-toolkit
 name: Research Toolkit
-description: Deliver the report with usable sources, material limitations and a short
-  change note for revisions. Keep internal records separate unless requested. Preserve
-  original deliveries and their actual revie...
+description: After interruption, resume the saved plan with `status --workspace ../research-work
+  --task TASK --view summary`.
 prompt_preview: '---
 
   name: research-toolkit
 
-  description: "Use for source-backed long-form research and writing in English or
-  Chinese across fields, including revisions and continuation. Understand requirements,
-  develop analysis through substantive research collaboration, and deliver a complete
-  report after independent review, audit and acceptance."
+  description: "Use for research from a topic, writing or revising from fixed materials,
+  or independent manuscript review in English or Chinese."
 
   ---
 
@@ -23,20 +20,26 @@ prompt_preview: '---
   [English](SKILL.md) | [简体中文](SKILL.zh-CN.md)
 
 
-  Answer the reader’s question with analysis grounded in sources. Use this method
-  for long-form r...'
-full_prompt_length: 7918
-tools_mentioned:
-- go
+  ## 1. Choose a route
+
+
+  What must the reader decide? Infer the [scope](references/research-workflow.md#1-research-brief-gate),
+  comparisons, dates and deliverable. Ask about critical gaps together. Keep other
+  work moving.
+
+
+  - `deep` for a topic or new evidence....'
+full_prompt_length: 3995
+tools_mentioned: []
 category: community
 category_display: Community
 source_repo: rrrrrredy/research-toolkit
 source_path: SKILL.md
 source_url: https://github.com/rrrrrredy/research-toolkit/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:38:02.574600+00:00'
+fetched_at: '2026-12-20T07:44:23.069772+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.364677Z'
+  evaluated_at: '2026-12-20T07:46:41.445678Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.364682Z'
-indexed_at: '2026-12-13T15:40:16.364703Z'
+  fetched_at: '2026-12-20T07:46:41.445683Z'
+indexed_at: '2026-12-20T07:46:41.445688Z'
 ---

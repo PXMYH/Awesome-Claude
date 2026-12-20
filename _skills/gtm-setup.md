@@ -12,20 +12,20 @@ prompt_preview: "---\nname: gtm-setup\ndescription: GTM Event Tracking & Setup R
   \  - mcp__cogny__mcp__Googl..."
 full_prompt_length: 23079
 tools_mentioned:
-- javascript
-- JavaScript
+- Vue
 - react
 - React
-- Vue
+- javascript
+- JavaScript
 category: community
 category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/gtm-setup/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/gtm-setup/SKILL.md
-fetched_at: '2026-12-13T15:32:45.905071+00:00'
+fetched_at: '2026-12-20T07:38:37.552055+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.388384Z'
+  evaluated_at: '2026-12-20T07:46:36.388895Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.388412Z'
-indexed_at: '2026-12-13T15:40:12.388418Z'
+  fetched_at: '2026-12-20T07:46:36.388901Z'
+indexed_at: '2026-12-20T07:46:36.388905Z'
 ---

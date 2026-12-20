@@ -12,19 +12,19 @@ prompt_preview: "---\nname: crewai-multi-agent\ndescription: Multi-agent orchest
   \ Labs\n  tags: Agents, Cr..."
 full_prompt_length: 12994
 tools_mentioned:
+- python
+- Azure
 - SQLite
 - azure
-- Azure
-- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/crewai-multi-agent/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/crewai-multi-agent/SKILL.md
-fetched_at: '2026-12-13T15:30:26.175891+00:00'
+fetched_at: '2026-12-20T07:36:10.466093+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.030050Z'
+  evaluated_at: '2026-12-20T07:46:34.672052Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.030055Z'
-indexed_at: '2026-12-13T15:40:11.030076Z'
+  fetched_at: '2026-12-20T07:46:34.672057Z'
+indexed_at: '2026-12-20T07:46:34.672062Z'

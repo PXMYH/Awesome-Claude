@@ -15,19 +15,19 @@ prompt_preview: '---
   plugin breaking changes (removed deprecate...'
 full_prompt_length: 7394
 tools_mentioned:
-- java
-- TypeScript
 - Java
+- TypeScript
 - Node.js
+- java
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-app-upgrade-v6-to-v7/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-app-upgrade-v6-to-v7/SKILL.md
-fetched_at: '2026-12-13T15:29:25.628578+00:00'
+fetched_at: '2026-12-20T07:35:05.175205+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.337852Z'
+  evaluated_at: '2026-12-20T07:46:33.801420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.337857Z'
-indexed_at: '2026-12-13T15:40:10.337861Z'
+  fetched_at: '2026-12-20T07:46:33.801425Z'
+indexed_at: '2026-12-20T07:46:33.801430Z'
 ---

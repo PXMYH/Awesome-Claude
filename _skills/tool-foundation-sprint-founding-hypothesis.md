@@ -23,10 +23,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-founding-hypothesis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-founding-hypothesis/SKILL.md
-fetched_at: '2026-12-13T15:37:54.844688+00:00'
+fetched_at: '2026-12-20T07:44:15.152693+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.297457Z'
+  evaluated_at: '2026-12-20T07:46:41.360781Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.297461Z'
-indexed_at: '2026-12-13T15:40:16.297478Z'
+  fetched_at: '2026-12-20T07:46:41.360790Z'
+indexed_at: '2026-12-20T07:46:41.360797Z'
 ---

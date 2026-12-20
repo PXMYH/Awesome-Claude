@@ -1,7 +1,7 @@
 id: claudeskill-loki-mode
 slug: claudeskill-loki-mode
-name: Loki Mode v11.245.0
-description: '**v11.245.0 | [Autonomi](https://www.autonomi.dev/) flagship product
+name: Loki Mode v11.251.0
+description: '**v11.251.0 | [Autonomi](https://www.autonomi.dev/) flagship product
   | core skill**'
 prompt_preview: '---
 
@@ -14,7 +14,7 @@ prompt_preview: '---
   ---
 
 
-  # Loki Mode v11.245.0
+  # Loki Mode v11.251.0
 
 
   **What this skill does.** It hands the user''s task to the Loki 10 engine, follows
@@ -28,10 +28,10 @@ category_display: Community
 source_repo: asklokesh/claudeskill-loki-mode
 source_path: SKILL.md
 source_url: https://github.com/asklokesh/claudeskill-loki-mode/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:31:59.969891+00:00'
+fetched_at: '2026-12-20T07:37:50.259229+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.839105Z'
+  evaluated_at: '2026-12-20T07:46:35.699817Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.839142Z'
-indexed_at: '2026-12-13T15:40:11.839154Z'
+  fetched_at: '2026-12-20T07:46:35.699822Z'
+indexed_at: '2026-12-20T07:46:35.699827Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: MetcalfSolutions/Satori
 source_path: SKILL.md
 source_url: https://github.com/MetcalfSolutions/Satori/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:30:57.186082+00:00'
+fetched_at: '2026-12-20T07:36:44.755818+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.220268Z'
+  evaluated_at: '2026-12-20T07:46:34.913042Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.220272Z'
-indexed_at: '2026-12-13T15:40:11.220291Z'
+  fetched_at: '2026-12-20T07:46:34.913047Z'
+indexed_at: '2026-12-20T07:46:34.913056Z'
 ---

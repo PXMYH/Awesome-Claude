@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dbt-model-spec/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dbt-model-spec/SKILL.md
-fetched_at: '2026-12-13T15:35:45.975189+00:00'
+fetched_at: '2026-12-20T07:41:54.082834+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.620398Z'
+  evaluated_at: '2026-12-20T07:46:39.228442Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.620402Z'
-indexed_at: '2026-12-13T15:40:14.620422Z'
+  fetched_at: '2026-12-20T07:46:39.228447Z'
+indexed_at: '2026-12-20T07:46:39.228452Z'
 ---

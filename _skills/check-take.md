@@ -19,7 +19,7 @@ prompt_preview: '---
   model: sonnet
 
   eff...'
-full_prompt_length: 6474
+full_prompt_length: 6478
 tools_mentioned:
 - go
 category: community
@@ -27,10 +27,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/check-take/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/check-take/SKILL.md
-fetched_at: '2026-12-13T15:32:03.810612+00:00'
+fetched_at: '2026-12-20T07:37:54.009280+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.855533Z'
+  evaluated_at: '2026-12-20T07:46:35.720030Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.855537Z'
-indexed_at: '2026-12-13T15:40:11.855558Z'
+  fetched_at: '2026-12-20T07:46:35.720035Z'
+indexed_at: '2026-12-20T07:46:35.720044Z'
 ---

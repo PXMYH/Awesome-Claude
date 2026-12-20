@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-ads-assets/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-ads-assets/SKILL.md
-fetched_at: '2026-12-13T15:36:40.250262+00:00'
+fetched_at: '2026-12-20T07:42:53.737102+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.414430Z'
+  evaluated_at: '2026-12-20T07:46:40.230610Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.414435Z'
-indexed_at: '2026-12-13T15:40:15.414453Z'
+  fetched_at: '2026-12-20T07:46:40.230616Z'
+indexed_at: '2026-12-20T07:46:40.230620Z'
 ---

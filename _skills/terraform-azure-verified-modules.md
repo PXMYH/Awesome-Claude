@@ -12,18 +12,18 @@ prompt_preview: "---\nname: azure-verified-modules\ndescription: Azure Verified 
   \ Terraform modu..."
 full_prompt_length: 16300
 tools_mentioned:
-- Go
 - azure
 - Azure
+- Go
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/azure-verified-modules/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/azure-verified-modules/SKILL.md
-fetched_at: '2026-12-13T15:33:30.985407+00:00'
+fetched_at: '2026-12-20T07:39:28.543503+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.947020Z'
+  evaluated_at: '2026-12-20T07:46:37.083237Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.947024Z'
-indexed_at: '2026-12-13T15:40:12.947047Z'
+  fetched_at: '2026-12-20T07:46:37.083242Z'
+indexed_at: '2026-12-20T07:46:37.083247Z'
 ---

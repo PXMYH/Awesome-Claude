@@ -19,10 +19,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/bids/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/bids/SKILL.md
-fetched_at: '2026-12-13T15:29:59.303534+00:00'
+fetched_at: '2026-12-20T07:35:42.868577+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.688759Z'
+  evaluated_at: '2026-12-20T07:46:34.242091Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.688763Z'
-indexed_at: '2026-12-13T15:40:10.688767Z'
+  fetched_at: '2026-12-20T07:46:34.242097Z'
+indexed_at: '2026-12-20T07:46:34.242101Z'
 ---

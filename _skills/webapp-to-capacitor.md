@@ -16,22 +16,22 @@ prompt_preview: '---
   vs web billing, demo account, Play closed testing), or asks...'
 full_prompt_length: 11375
 tools_mentioned:
-- vue
-- angular
-- Angular
-- react
-- go
 - React
 - Vue
+- react
+- angular
+- vue
+- Angular
+- go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/webapp-to-capacitor/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/webapp-to-capacitor/SKILL.md
-fetched_at: '2026-12-13T15:29:33.130248+00:00'
+fetched_at: '2026-12-20T07:35:13.150437+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.439006Z'
+  evaluated_at: '2026-12-20T07:46:33.926719Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.439010Z'
-indexed_at: '2026-12-13T15:40:10.439017Z'
+  fetched_at: '2026-12-20T07:46:33.926725Z'
+indexed_at: '2026-12-20T07:46:33.926730Z'
 ---

@@ -13,17 +13,17 @@ prompt_preview: "---\nname: presenting-conference-talks\ndescription: Generates 
   \ SOSP, ASPLOS, Neur..."
 full_prompt_length: 10576
 tools_mentioned:
-- rest
 - python
+- rest
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/presenting-conference-talks/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/presenting-conference-talks/SKILL.md
-fetched_at: '2026-12-13T15:30:42.952773+00:00'
+fetched_at: '2026-12-20T07:36:29.343006+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.141272Z'
+  evaluated_at: '2026-12-20T07:46:34.812046Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.141277Z'
-indexed_at: '2026-12-13T15:40:11.141297Z'
+  fetched_at: '2026-12-20T07:46:34.812051Z'
+indexed_at: '2026-12-20T07:46:34.812055Z'
 ---

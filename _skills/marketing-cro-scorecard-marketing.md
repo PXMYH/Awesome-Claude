@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/marketing-cro/skills/scorecard-marketing/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/marketing-cro/skills/scorecard-marketing/SKILL.md
-fetched_at: '2026-12-13T15:38:52.824894+00:00'
+fetched_at: '2026-12-20T07:45:15.459722+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.729019Z'
+  evaluated_at: '2026-12-20T07:46:41.913241Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.729023Z'
-indexed_at: '2026-12-13T15:40:16.729042Z'
+  fetched_at: '2026-12-20T07:46:41.913247Z'
+indexed_at: '2026-12-20T07:46:41.913251Z'
 ---

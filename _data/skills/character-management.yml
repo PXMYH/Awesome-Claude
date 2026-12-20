@@ -1,9 +1,9 @@
 id: character-management
 slug: character-management
 name: Character Management
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: character-management
@@ -19,21 +19,22 @@ prompt_preview: '---
 
 
   Require `story.md` or offer story-init. Read bible, index and profile. Reuse tags.
+  For an existing profile change start at life-events. Skip creation and naming unless
+  needed.
 
 
-  - Agree name and role. As needed use `references/supporting-characters.md` or `references/ensemble-cast.md`.
-  Follow `../worldbui...'
-full_prompt_length: 3097
+  - Agree name and role. As needed us...'
+full_prompt_length: 3139
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/character-management/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/character-management/SKILL.md
-fetched_at: '2026-12-13T15:32:57.938808+00:00'
+fetched_at: '2026-12-20T07:38:51.371311+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.548087Z'
+  evaluated_at: '2026-12-20T07:46:36.588095Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.548092Z'
-indexed_at: '2026-12-13T15:40:12.548109Z'
+  fetched_at: '2026-12-20T07:46:36.588100Z'
+indexed_at: '2026-12-20T07:46:36.588105Z'

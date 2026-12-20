@@ -11,17 +11,17 @@ prompt_preview: "---\nname: seedance-2-5-skill\ndescription: >-\n  Plan and gene
   \ this file and the `*.md` refere..."
 full_prompt_length: 17091
 tools_mentioned:
-- rest
 - REST
+- rest
 category: community
 category_display: Community
 source_repo: AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 source_path: skills/seedance-2-5-skill/SKILL.md
 source_url: https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills/blob/main/skills/seedance-2-5-skill/SKILL.md
-fetched_at: '2026-12-13T15:29:21.694814+00:00'
+fetched_at: '2026-12-20T07:35:00.982441+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.306750Z'
+  evaluated_at: '2026-12-20T07:46:33.762740Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.306755Z'
-indexed_at: '2026-12-13T15:40:10.306771Z'
+  fetched_at: '2026-12-20T07:46:33.762746Z'
+indexed_at: '2026-12-20T07:46:33.762751Z'

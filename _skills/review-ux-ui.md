@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/review-ux-ui/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/review-ux-ui/SKILL.md
-fetched_at: '2026-12-13T15:37:35.323174+00:00'
+fetched_at: '2026-12-20T07:43:53.582787+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.047278Z'
+  evaluated_at: '2026-12-20T07:46:41.035503Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.047283Z'
-indexed_at: '2026-12-13T15:40:16.047299Z'
+  fetched_at: '2026-12-20T07:46:41.035508Z'
+indexed_at: '2026-12-20T07:46:41.035513Z'
 ---

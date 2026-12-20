@@ -18,18 +18,18 @@ prompt_preview: '---
   compatibility: "Python 3.11+. Public reads need n...'
 full_prompt_length: 11093
 tools_mentioned:
+- Python
 - rest
 - go
-- Python
 category: community
 category_display: Community
 source_repo: shepsci/kaggle-skill
 source_path: skills/kaggle/SKILL.md
 source_url: https://github.com/shepsci/kaggle-skill/blob/main/skills/kaggle/SKILL.md
-fetched_at: '2026-12-13T15:38:09.667184+00:00'
+fetched_at: '2026-12-20T07:44:30.685052+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.418378Z'
+  evaluated_at: '2026-12-20T07:46:41.513316Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.418383Z'
-indexed_at: '2026-12-13T15:40:16.418400Z'
+  fetched_at: '2026-12-20T07:46:41.513321Z'
+indexed_at: '2026-12-20T07:46:41.513326Z'
 ---

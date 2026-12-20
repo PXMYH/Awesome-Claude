@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-xhs-comment-dm-scripts/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-xhs-comment-dm-scripts/SKILL.md
-fetched_at: '2026-12-13T15:35:30.206023+00:00'
+fetched_at: '2026-12-20T07:41:35.574046+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.394341Z'
+  evaluated_at: '2026-12-20T07:46:38.927582Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.394345Z'
-indexed_at: '2026-12-13T15:40:14.394350Z'
+  fetched_at: '2026-12-20T07:46:38.927587Z'
+indexed_at: '2026-12-20T07:46:38.927595Z'

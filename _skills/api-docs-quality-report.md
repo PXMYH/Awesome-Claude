@@ -13,18 +13,18 @@ prompt_preview: "---\nname: api-docs-quality-report\ndescription: >\n  Audits an
   \ this skill whenever a user provides..."
 full_prompt_length: 9893
 tools_mentioned:
+- FastAPI
 - rest
 - JavaScript
-- FastAPI
 category: community
 category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/api-docs-quality-report/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/api-docs-quality-report/SKILL.md
-fetched_at: '2026-12-13T15:29:39.593435+00:00'
+fetched_at: '2026-12-20T07:35:19.760596+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.459643Z'
+  evaluated_at: '2026-12-20T07:46:33.952760Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.459648Z'
-indexed_at: '2026-12-13T15:40:10.459653Z'
+  fetched_at: '2026-12-20T07:46:33.952765Z'
+indexed_at: '2026-12-20T07:46:33.952770Z'
 ---

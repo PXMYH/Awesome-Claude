@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/submit-to-cran/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/submit-to-cran/SKILL.md
-fetched_at: '2026-12-13T15:37:40.499608+00:00'
+fetched_at: '2026-12-20T07:43:59.541292+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.124670Z'
+  evaluated_at: '2026-12-20T07:46:41.133992Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.124675Z'
-indexed_at: '2026-12-13T15:40:16.124694Z'
+  fetched_at: '2026-12-20T07:46:41.133997Z'
+indexed_at: '2026-12-20T07:46:41.134003Z'
 ---

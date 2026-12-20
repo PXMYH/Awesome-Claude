@@ -29,10 +29,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-secrets/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-secrets/SKILL.md
-fetched_at: '2026-12-13T15:33:04.864758+00:00'
+fetched_at: '2026-12-20T07:38:59.450086+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.643282Z'
+  evaluated_at: '2026-12-20T07:46:36.704524Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.643286Z'
-indexed_at: '2026-12-13T15:40:12.643300Z'
+  fetched_at: '2026-12-20T07:46:36.704530Z'
+indexed_at: '2026-12-20T07:46:36.704534Z'
 ---

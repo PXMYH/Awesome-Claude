@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ab-test-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ab-test-planner/SKILL.md
-fetched_at: '2026-12-13T15:34:36.971175+00:00'
+fetched_at: '2026-12-20T07:40:38.193023+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.632567Z'
+  evaluated_at: '2026-12-20T07:46:37.936849Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.632571Z'
-indexed_at: '2026-12-13T15:40:13.632587Z'
+  fetched_at: '2026-12-20T07:46:37.936854Z'
+indexed_at: '2026-12-20T07:46:37.936859Z'
 ---

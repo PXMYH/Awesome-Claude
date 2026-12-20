@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fine-appeal-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fine-appeal-letter/SKILL.md
-fetched_at: '2026-12-13T15:36:11.620002+00:00'
+fetched_at: '2026-12-20T07:42:24.108542+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.019239Z'
+  evaluated_at: '2026-12-20T07:46:39.738051Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.019267Z'
-indexed_at: '2026-12-13T15:40:15.019274Z'
+  fetched_at: '2026-12-20T07:46:39.738056Z'
+indexed_at: '2026-12-20T07:46:39.738060Z'

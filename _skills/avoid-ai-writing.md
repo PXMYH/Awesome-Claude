@@ -22,10 +22,10 @@ category_display: Documentation
 source_repo: conorbronsdon/avoid-ai-writing
 source_path: SKILL.md
 source_url: https://github.com/conorbronsdon/avoid-ai-writing/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:32:50.686953+00:00'
+fetched_at: '2026-12-20T07:38:42.749988+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.446944Z'
+  evaluated_at: '2026-12-20T07:46:36.462103Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.446949Z'
-indexed_at: '2026-12-13T15:40:12.446967Z'
+  fetched_at: '2026-12-20T07:46:36.462108Z'
+indexed_at: '2026-12-20T07:46:36.462119Z'
 ---

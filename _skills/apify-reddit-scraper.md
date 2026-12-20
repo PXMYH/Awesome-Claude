@@ -18,10 +18,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-reddit-scraper/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-reddit-scraper/SKILL.md
-fetched_at: '2026-12-13T15:31:54.238156+00:00'
+fetched_at: '2026-12-20T07:37:44.370112+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.792591Z'
+  evaluated_at: '2026-12-20T07:46:35.640644Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.792596Z'
-indexed_at: '2026-12-13T15:40:11.792623Z'
+  fetched_at: '2026-12-20T07:46:35.640650Z'
+indexed_at: '2026-12-20T07:46:35.640655Z'
 ---

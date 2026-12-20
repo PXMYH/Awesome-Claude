@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/in-gratuity-calculator/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/in-gratuity-calculator/SKILL.md
-fetched_at: '2026-12-13T15:36:29.359088+00:00'
+fetched_at: '2026-12-20T07:42:42.886873+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.268584Z'
+  evaluated_at: '2026-12-20T07:46:40.059798Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.268589Z'
-indexed_at: '2026-12-13T15:40:15.268603Z'
+  fetched_at: '2026-12-20T07:46:40.059803Z'
+indexed_at: '2026-12-20T07:46:40.059808Z'
 ---

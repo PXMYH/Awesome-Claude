@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/platform-spec-export/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/platform-spec-export/SKILL.md
-fetched_at: '2026-12-13T15:39:14.223168+00:00'
+fetched_at: '2026-12-20T07:45:38.961289+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.997085Z'
+  evaluated_at: '2026-12-20T07:46:42.256215Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.997089Z'
-indexed_at: '2026-12-13T15:40:16.997108Z'
+  fetched_at: '2026-12-20T07:46:42.256220Z'
+indexed_at: '2026-12-20T07:46:42.256224Z'

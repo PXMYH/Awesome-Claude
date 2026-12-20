@@ -12,21 +12,21 @@ prompt_preview: "---\nname: dev-to-hashnode\ndescription: When the user wants to
   \ strategy, platform-specific..."
 full_prompt_length: 10863
 tools_mentioned:
-- aws
 - python
-- javascript
 - react
 - React
 - Python
+- javascript
+- aws
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/dev-to-hashnode/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/dev-to-hashnode/SKILL.md
-fetched_at: '2026-12-13T15:34:19.610647+00:00'
+fetched_at: '2026-12-20T07:40:19.631229+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.497605Z'
+  evaluated_at: '2026-12-20T07:46:37.765250Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.497609Z'
-indexed_at: '2026-12-13T15:40:13.497629Z'
+  fetched_at: '2026-12-20T07:46:37.765255Z'
+indexed_at: '2026-12-20T07:46:37.765261Z'
 ---

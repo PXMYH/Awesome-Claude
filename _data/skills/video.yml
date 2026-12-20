@@ -12,18 +12,18 @@ prompt_preview: "---\nname: video\ndescription: \"When the user wants to create 
 full_prompt_length: 19526
 tools_mentioned:
 - React
-- Node.js
 - TypeScript
 - Python
+- Node.js
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/video/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md
-fetched_at: '2026-12-13T15:32:56.246083+00:00'
+fetched_at: '2026-12-20T07:38:49.521369+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.540792Z'
+  evaluated_at: '2026-12-20T07:46:36.578953Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.540797Z'
-indexed_at: '2026-12-13T15:40:12.540824Z'
+  fetched_at: '2026-12-20T07:46:36.578958Z'
+indexed_at: '2026-12-20T07:46:36.578962Z'

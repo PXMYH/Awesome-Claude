@@ -20,18 +20,18 @@ prompt_preview: '---
   compatibilit...'
 full_prompt_length: 16618
 tools_mentioned:
-- REST
 - python
+- REST
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/citation-management/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/citation-management/SKILL.md
-fetched_at: '2026-12-13T15:30:00.308878+00:00'
+fetched_at: '2026-12-20T07:35:43.841011+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.703187Z'
+  evaluated_at: '2026-12-20T07:46:34.260240Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.703192Z'
-indexed_at: '2026-12-13T15:40:10.703197Z'
+  fetched_at: '2026-12-20T07:46:34.260245Z'
+indexed_at: '2026-12-20T07:46:34.260250Z'

@@ -9,29 +9,27 @@ prompt_preview: '---
   name: hyperliquid-positions
 
   description: Manage Hyperliquid perp positions and margin from the desk computer
-  - read positions and margin, set leverage and cross/isolated mode, add isolated
-  margin, understand margin tiers and liquidation price, close a position with a reduce-only
-  IOC, and clean up orphaned orders. Write actions are Execution Trader only, on an
-  approved or mandate-covered ticket. Use for leverage changes, closes, protection
-  checks and margin questions.
+  - read positions and margin, set leverage and cross/isolated mode, add, remove or
+  top up isolated margin, understand margin tiers and liquidation price, close a position
+  with a reduce-only IOC, and clean up orphaned orders. Write actions are Execution
+  Trader only, on an approved or mandate-covered ticket. Use for leverage changes,
+  closes, protection checks and margin questions.
 
-  license: MIT
-
-  metadata:...'
-full_prompt_length: 10294
+  licens...'
+full_prompt_length: 11693
 tools_mentioned:
-- TypeScript
 - python
+- TypeScript
 - Python
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-positions/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-positions/SKILL.md
-fetched_at: '2026-12-13T15:33:25.656517+00:00'
+fetched_at: '2026-12-20T07:39:22.950118+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.916162Z'
+  evaluated_at: '2026-12-20T07:46:37.044907Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.916167Z'
-indexed_at: '2026-12-13T15:40:12.916184Z'
+  fetched_at: '2026-12-20T07:46:37.044912Z'
+indexed_at: '2026-12-20T07:46:37.044917Z'
 ---

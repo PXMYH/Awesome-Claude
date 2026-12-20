@@ -18,10 +18,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/bounce-monitoring-workflow/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/bounce-monitoring-workflow/SKILL.md
-fetched_at: '2026-12-13T15:31:05.619293+00:00'
+fetched_at: '2026-12-20T07:36:53.224470+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.274382Z'
+  evaluated_at: '2026-12-20T07:46:34.981991Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.274387Z'
-indexed_at: '2026-12-13T15:40:11.274391Z'
+  fetched_at: '2026-12-20T07:46:34.981996Z'
+indexed_at: '2026-12-20T07:46:34.982001Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-github-issues/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-github-issues/SKILL.md
-fetched_at: '2026-12-13T15:37:09.285865+00:00'
+fetched_at: '2026-12-20T07:43:23.981384+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.674451Z'
+  evaluated_at: '2026-12-20T07:46:40.557493Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.674456Z'
-indexed_at: '2026-12-13T15:40:15.674475Z'
+  fetched_at: '2026-12-20T07:46:40.557498Z'
+indexed_at: '2026-12-20T07:46:40.557503Z'
 ---

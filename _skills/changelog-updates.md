@@ -12,17 +12,17 @@ prompt_preview: "---\nname: changelog-updates\ndescription: |\n  Create release 
   , \"developer updates\", \"API versi..."
 full_prompt_length: 13071
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/changelog-updates/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/changelog-updates/SKILL.md
-fetched_at: '2026-12-13T15:34:19.254794+00:00'
+fetched_at: '2026-12-20T07:40:19.217821+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.491903Z'
+  evaluated_at: '2026-12-20T07:46:37.758338Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.491908Z'
-indexed_at: '2026-12-13T15:40:13.491929Z'
+  fetched_at: '2026-12-20T07:46:37.758343Z'
+indexed_at: '2026-12-20T07:46:37.758348Z'
 ---

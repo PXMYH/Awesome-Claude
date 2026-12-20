@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/informational-interview-prep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/informational-interview-prep/SKILL.md
-fetched_at: '2026-12-13T15:36:31.111584+00:00'
+fetched_at: '2026-12-20T07:42:44.731196+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.293843Z'
+  evaluated_at: '2026-12-20T07:46:40.091390Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.293848Z'
-indexed_at: '2026-12-13T15:40:15.293868Z'
+  fetched_at: '2026-12-20T07:46:40.091395Z'
+indexed_at: '2026-12-20T07:46:40.091399Z'
 ---

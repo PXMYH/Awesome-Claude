@@ -12,18 +12,18 @@ prompt_preview: "---\nname: setup-docker-compose\ndescription: >\n  Configure Do
 full_prompt_length: 6811
 tools_mentioned:
 - PostgreSQL
-- postgresql
-- docker
 - Docker
+- docker
+- postgresql
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-docker-compose/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-docker-compose/SKILL.md
-fetched_at: '2026-12-13T15:37:37.859707+00:00'
+fetched_at: '2026-12-20T07:43:56.511208+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.085508Z'
+  evaluated_at: '2026-12-20T07:46:41.084623Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.085513Z'
-indexed_at: '2026-12-13T15:40:16.085535Z'
+  fetched_at: '2026-12-20T07:46:41.084628Z'
+indexed_at: '2026-12-20T07:46:41.084632Z'

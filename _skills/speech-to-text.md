@@ -20,10 +20,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/speech-to-text/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/speech-to-text/SKILL.md
-fetched_at: '2026-12-13T15:31:00.639332+00:00'
+fetched_at: '2026-12-20T07:36:48.319434+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.250496Z'
+  evaluated_at: '2026-12-20T07:46:34.951567Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.250502Z'
-indexed_at: '2026-12-13T15:40:11.250523Z'
+  fetched_at: '2026-12-20T07:46:34.951573Z'
+indexed_at: '2026-12-20T07:46:34.951578Z'
 ---

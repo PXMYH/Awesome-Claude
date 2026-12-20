@@ -24,15 +24,15 @@ full_prompt_length: 6940
 tools_mentioned:
 - TypeScript
 - Python
-category: 06-developer-experience
-category_display: 06 Developer Experience
+category: developer-experience
+category_display: Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/mcp-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/mcp-developer.md
-fetched_at: '2026-12-19T07:27:38.748017Z'
+fetched_at: '2026-12-20T07:37:14.601643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.687116Z'
+  evaluated_at: '2026-12-20T07:46:35.309053Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27406
-  forks: 3144
+  stars: 27425
+  forks: 3143
   open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-19T07:28:02.181612Z'
-indexed_at: '2026-12-19T07:28:44.687129Z'
+  fetched_at: '2026-12-20T07:45:51.227802Z'
+indexed_at: '2026-12-20T07:46:35.309063Z'
 ---

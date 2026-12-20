@@ -15,19 +15,19 @@ prompt_preview: '---
   → Research → Insights → Report → Iteration)."...'
 full_prompt_length: 63096
 tools_mentioned:
-- Go
 - python
 - Python
+- Go
 - go
 category: community
 category_display: Community
 source_repo: Ericyoung-183/alpha-insights
 source_path: SKILL.md
 source_url: https://github.com/Ericyoung-183/alpha-insights/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:29:37.223256+00:00'
+fetched_at: '2026-12-20T07:35:17.313105+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.452039Z'
+  evaluated_at: '2026-12-20T07:46:33.942926Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.452044Z'
-indexed_at: '2026-12-13T15:40:10.452071Z'
+  fetched_at: '2026-12-20T07:46:33.942931Z'
+indexed_at: '2026-12-20T07:46:33.942936Z'
 ---

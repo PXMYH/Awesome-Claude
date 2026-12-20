@@ -15,18 +15,18 @@ prompt_preview: '---
   REF-versus-ALT track prediction), and builds...'
 full_prompt_length: 17428
 tools_mentioned:
-- gRPC
 - python
 - Python
+- gRPC
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/alphagenome/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/alphagenome/SKILL.md
-fetched_at: '2026-12-13T15:29:58.268387+00:00'
+fetched_at: '2026-12-20T07:35:41.678850+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.672805Z'
+  evaluated_at: '2026-12-20T07:46:34.221662Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.672810Z'
-indexed_at: '2026-12-13T15:40:10.672814Z'
+  fetched_at: '2026-12-20T07:46:34.221667Z'
+indexed_at: '2026-12-20T07:46:34.221672Z'

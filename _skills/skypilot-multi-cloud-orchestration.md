@@ -13,25 +13,25 @@ prompt_preview: "---\nname: skypilot-multi-cloud-orchestration\ndescription: Mul
   \  dependencies: skypilot..."
 full_prompt_length: 11138
 tools_mentioned:
-- aws
 - python
-- GCP
+- Azure
 - kubernetes
+- GCP
+- Python
 - AWS
+- azure
+- aws
 - gcp
 - Kubernetes
-- azure
-- Azure
-- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/skypilot-multi-cloud-orchestration/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/skypilot-multi-cloud-orchestration/SKILL.md
-fetched_at: '2026-12-13T15:30:50.279750+00:00'
+fetched_at: '2026-12-20T07:36:37.672809+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.183762Z'
+  evaluated_at: '2026-12-20T07:46:34.865951Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.183768Z'
-indexed_at: '2026-12-13T15:40:11.183790Z'
+  fetched_at: '2026-12-20T07:46:34.865957Z'
+indexed_at: '2026-12-20T07:46:34.865963Z'
 ---

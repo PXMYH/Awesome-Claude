@@ -8,24 +8,24 @@ prompt_preview: "---\nname: desk-monitoring\ndescription: How the desk watches m
   \ and the account between trades using Grok Bot routines and WebSocket or polling\
   \ watches - the desk brief, book checks, funding and price watches, alert conditions\
   \ and what a watch may and may not do. Use when the user asks for briefings, alerts,\
-  \ \"watch X\" or scheduled checks.\nlicense: MIT\nmetadata:\n  version: \"1.2.0\"\
+  \ \"watch X\" or scheduled checks.\nlicense: MIT\nmetadata:\n  version: \"1.2.1\"\
   \n  author: Galleon Labs\n  category: desk\n---\n\n# Monitoring, briefs and watches\n\
   \nMonitoring is read-only. A watch m..."
-full_prompt_length: 6965
+full_prompt_length: 7119
 tools_mentioned:
-- rest
-- WebSocket
 - websocket
+- WebSocket
+- rest
 - go
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-monitoring/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-monitoring/SKILL.md
-fetched_at: '2026-12-13T15:33:24.212813+00:00'
+fetched_at: '2026-12-20T07:39:21.360886+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.893866Z'
+  evaluated_at: '2026-12-20T07:46:37.017164Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.893870Z'
-indexed_at: '2026-12-13T15:40:12.893880Z'
+  fetched_at: '2026-12-20T07:46:37.017170Z'
+indexed_at: '2026-12-20T07:46:37.017174Z'
 ---

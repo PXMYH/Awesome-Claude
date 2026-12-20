@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-mlps-checklist/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-mlps-checklist/SKILL.md
-fetched_at: '2026-12-13T15:35:21.497493+00:00'
+fetched_at: '2026-12-20T07:41:25.870325+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.271410Z'
+  evaluated_at: '2026-12-20T07:46:38.765083Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.271414Z'
-indexed_at: '2026-12-13T15:40:14.271420Z'
+  fetched_at: '2026-12-20T07:46:38.765088Z'
+indexed_at: '2026-12-20T07:46:38.765097Z'

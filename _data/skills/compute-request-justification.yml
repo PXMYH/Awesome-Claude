@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/compute-request-justification/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/compute-request-justification/SKILL.md
-fetched_at: '2026-12-13T15:35:35.712179+00:00'
+fetched_at: '2026-12-20T07:41:41.843187+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.471936Z'
+  evaluated_at: '2026-12-20T07:46:39.026090Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.471940Z'
-indexed_at: '2026-12-13T15:40:14.471957Z'
+  fetched_at: '2026-12-20T07:46:39.026095Z'
+indexed_at: '2026-12-20T07:46:39.026100Z'

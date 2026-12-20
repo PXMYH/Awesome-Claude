@@ -20,10 +20,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-ashby-jobs-scraper/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-ashby-jobs-scraper/SKILL.md
-fetched_at: '2026-12-13T15:31:51.113976+00:00'
+fetched_at: '2026-12-20T07:37:41.249820+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.749797Z'
+  evaluated_at: '2026-12-20T07:46:35.587269Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.749803Z'
-indexed_at: '2026-12-13T15:40:11.749829Z'
+  fetched_at: '2026-12-20T07:46:35.587275Z'
+indexed_at: '2026-12-20T07:46:35.587283Z'
 ---

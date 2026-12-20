@@ -1,9 +1,9 @@
 id: voice-style
 slug: voice-style
 name: Voice & Style
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: voice-style
@@ -24,17 +24,17 @@ prompt_preview: '---
 
   Create or restore per `references/style-sheet-guide.md`. Agree conventions and canon
   changes. N...'
-full_prompt_length: 2495
+full_prompt_length: 2508
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/voice-style/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/voice-style/SKILL.md
-fetched_at: '2026-12-13T15:33:00.205498+00:00'
+fetched_at: '2026-12-20T07:38:54.220127+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.583851Z'
+  evaluated_at: '2026-12-20T07:46:36.633901Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.583855Z'
-indexed_at: '2026-12-13T15:40:12.583875Z'
+  fetched_at: '2026-12-20T07:46:36.633906Z'
+indexed_at: '2026-12-20T07:46:36.633910Z'

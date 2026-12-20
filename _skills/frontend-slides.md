@@ -30,21 +30,21 @@ prompt_preview: '---
 full_prompt_length: 28057
 tools_mentioned:
 - python
-- Go
-- react
-- go
 - React
-- Node.js
+- react
+- Go
 - Python
+- Node.js
+- go
 category: community
 category_display: Community
 source_repo: zarazhangrui/frontend-slides
 source_path: SKILL.md
 source_url: https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:39:20.753881+00:00'
+fetched_at: '2026-12-20T07:45:45.484304+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.030327Z'
+  evaluated_at: '2026-12-20T07:46:42.298432Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,6 +58,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.030349Z'
-indexed_at: '2026-12-13T15:40:17.030355Z'
+  fetched_at: '2026-12-20T07:46:42.298437Z'
+indexed_at: '2026-12-20T07:46:42.298441Z'
 ---

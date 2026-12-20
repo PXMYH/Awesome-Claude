@@ -14,19 +14,19 @@ prompt_preview: "---\nname: enrich-company-name\ndescription: \"Populate missing
   \ name fields by copying the value fr..."
 full_prompt_length: 8816
 tools_mentioned:
-- Go
-- go
 - python
 - Python
+- Go
+- go
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/enrich-company-name/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/enrich-company-name/SKILL.md
-fetched_at: '2026-12-13T15:31:07.766467+00:00'
+fetched_at: '2026-12-20T07:36:55.455333+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.304288Z'
+  evaluated_at: '2026-12-20T07:46:35.020020Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.304309Z'
-indexed_at: '2026-12-13T15:40:11.304315Z'
+  fetched_at: '2026-12-20T07:46:35.020025Z'
+indexed_at: '2026-12-20T07:46:35.020030Z'
 ---

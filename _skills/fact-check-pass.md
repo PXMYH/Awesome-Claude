@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fact-check-pass/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fact-check-pass/SKILL.md
-fetched_at: '2026-12-13T15:36:06.759771+00:00'
+fetched_at: '2026-12-20T07:42:18.669706+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.945649Z'
+  evaluated_at: '2026-12-20T07:46:39.645037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.945654Z'
-indexed_at: '2026-12-13T15:40:14.945663Z'
+  fetched_at: '2026-12-20T07:46:39.645043Z'
+indexed_at: '2026-12-20T07:46:39.645047Z'
 ---

@@ -13,18 +13,18 @@ prompt_preview: "---\nname: metal\ndescription: >\n  Extract the conceptual esse
   \ architecture, when bootstrapping a..."
 full_prompt_length: 20137
 tools_mentioned:
-- PostgreSQL
 - React
+- PostgreSQL
 - go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/metal/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/metal/SKILL.md
-fetched_at: '2026-12-13T15:37:26.629225+00:00'
+fetched_at: '2026-12-20T07:43:43.340860+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.916285Z'
+  evaluated_at: '2026-12-20T07:46:40.865820Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.916290Z'
-indexed_at: '2026-12-13T15:40:15.916307Z'
+  fetched_at: '2026-12-20T07:46:40.865826Z'
+indexed_at: '2026-12-20T07:46:40.865830Z'
 ---

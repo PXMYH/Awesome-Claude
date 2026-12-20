@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-chuhai-compliance-questions/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-chuhai-compliance-questions/SKILL.md
-fetched_at: '2026-12-13T15:35:10.873057+00:00'
+fetched_at: '2026-12-20T07:41:14.748206+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.121782Z'
+  evaluated_at: '2026-12-20T07:46:38.566206Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.121787Z'
-indexed_at: '2026-12-13T15:40:14.121791Z'
+  fetched_at: '2026-12-20T07:46:38.566211Z'
+indexed_at: '2026-12-20T07:46:38.566216Z'
 ---

@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cv-docx-export/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cv-docx-export/SKILL.md
-fetched_at: '2026-12-13T15:35:43.525957+00:00'
+fetched_at: '2026-12-20T07:41:51.333977+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.584643Z'
+  evaluated_at: '2026-12-20T07:46:39.182799Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.584648Z'
-indexed_at: '2026-12-13T15:40:14.584665Z'
+  fetched_at: '2026-12-20T07:46:39.182804Z'
+indexed_at: '2026-12-20T07:46:39.182808Z'
 ---

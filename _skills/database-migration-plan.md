@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 18076
 tools_mentioned:
 - PostgreSQL
-- SQLite
 - MySQL
+- SQLite
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/database-migration-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/database-migration-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:45.380179+00:00'
+fetched_at: '2026-12-20T07:41:53.440960+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.610996Z'
+  evaluated_at: '2026-12-20T07:46:39.216837Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.611001Z'
-indexed_at: '2026-12-13T15:40:14.611024Z'
+  fetched_at: '2026-12-20T07:46:39.216842Z'
+indexed_at: '2026-12-20T07:46:39.216847Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/design-fee-proposal/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/design-fee-proposal/SKILL.md
-fetched_at: '2026-12-13T15:35:51.942110+00:00'
+fetched_at: '2026-12-20T07:42:01.269689+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.713977Z'
+  evaluated_at: '2026-12-20T07:46:39.349160Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.713981Z'
-indexed_at: '2026-12-13T15:40:14.713991Z'
+  fetched_at: '2026-12-20T07:46:39.349165Z'
+indexed_at: '2026-12-20T07:46:39.349170Z'
 ---

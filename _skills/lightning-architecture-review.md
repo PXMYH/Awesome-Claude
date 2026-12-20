@@ -30,10 +30,10 @@ category_display: Community
 source_repo: 8144225309/superscalar-mcp
 source_path: skills/lightning-architecture-review/SKILL.md
 source_url: https://github.com/8144225309/superscalar-mcp/blob/master/skills/lightning-architecture-review/SKILL.md
-fetched_at: '2026-12-13T15:29:14.979651+00:00'
+fetched_at: '2026-12-20T07:34:54.120538+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.283018Z'
+  evaluated_at: '2026-12-20T07:46:33.733453Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.283022Z'
-indexed_at: '2026-12-13T15:40:10.283026Z'
+  fetched_at: '2026-12-20T07:46:33.733459Z'
+indexed_at: '2026-12-20T07:46:33.733463Z'
 ---

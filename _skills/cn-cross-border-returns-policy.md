@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-cross-border-returns-policy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-cross-border-returns-policy/SKILL.md
-fetched_at: '2026-12-13T15:35:12.643992+00:00'
+fetched_at: '2026-12-20T07:41:16.552946+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.145899Z'
+  evaluated_at: '2026-12-20T07:46:38.598653Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.145903Z'
-indexed_at: '2026-12-13T15:40:14.145908Z'
+  fetched_at: '2026-12-20T07:46:38.598658Z'
+indexed_at: '2026-12-20T07:46:38.598663Z'
 ---

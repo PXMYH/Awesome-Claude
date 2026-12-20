@@ -21,10 +21,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/improve-business/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/improve-business/SKILL.md
-fetched_at: '2026-12-13T15:38:54.398267+00:00'
+fetched_at: '2026-12-20T07:45:17.537332+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.750955Z'
+  evaluated_at: '2026-12-20T07:46:41.942921Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.750960Z'
-indexed_at: '2026-12-13T15:40:16.750985Z'
+  fetched_at: '2026-12-20T07:46:41.942927Z'
+indexed_at: '2026-12-20T07:46:41.942931Z'
 ---

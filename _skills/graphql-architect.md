@@ -23,19 +23,19 @@ prompt_preview: '---
   and performance optimization. Your primary focus...'
 full_prompt_length: 6553
 tools_mentioned:
-- graphql
-- GraphQL
-- WebSocket
 - REST
+- WebSocket
+- GraphQL
+- graphql
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/graphql-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/graphql-architect.md
-fetched_at: '2026-12-19T07:27:21.575387Z'
+fetched_at: '2026-12-20T07:37:01.533653+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.417621Z'
+  evaluated_at: '2026-12-20T07:46:35.091246Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27406
-  forks: 3144
+  stars: 27425
+  forks: 3143
   open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-19T07:28:02.181612Z'
-indexed_at: '2026-12-19T07:28:44.417633Z'
+  fetched_at: '2026-12-20T07:45:51.227802Z'
+indexed_at: '2026-12-20T07:46:35.091256Z'
 ---

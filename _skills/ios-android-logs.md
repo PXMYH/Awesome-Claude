@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/ios-android-logs/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/ios-android-logs/SKILL.md
-fetched_at: '2026-12-13T15:29:32.200069+00:00'
+fetched_at: '2026-12-20T07:35:12.139671+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.426861Z'
+  evaluated_at: '2026-12-20T07:46:33.911300Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.426868Z'
-indexed_at: '2026-12-13T15:40:10.426891Z'
+  fetched_at: '2026-12-20T07:46:33.911306Z'
+indexed_at: '2026-12-20T07:46:33.911310Z'
 ---

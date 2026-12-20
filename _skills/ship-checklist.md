@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/ship-checklist/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/ship-checklist/SKILL.md
-fetched_at: '2026-12-13T15:30:59.066986+00:00'
+fetched_at: '2026-12-20T07:36:46.706291+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.237691Z'
+  evaluated_at: '2026-12-20T07:46:34.935029Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.237695Z'
-indexed_at: '2026-12-13T15:40:11.237700Z'
+  fetched_at: '2026-12-20T07:46:34.935035Z'
+indexed_at: '2026-12-20T07:46:34.935039Z'
 ---

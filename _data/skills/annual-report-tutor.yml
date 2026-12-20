@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/annual-report-tutor/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/annual-report-tutor/SKILL.md
-fetched_at: '2026-12-13T15:34:46.159802+00:00'
+fetched_at: '2026-12-20T07:40:48.660673+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.768892Z'
+  evaluated_at: '2026-12-20T07:46:38.112723Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.768897Z'
-indexed_at: '2026-12-13T15:40:13.768902Z'
+  fetched_at: '2026-12-20T07:46:38.112728Z'
+indexed_at: '2026-12-20T07:46:38.112733Z'

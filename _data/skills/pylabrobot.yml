@@ -19,18 +19,18 @@ prompt_preview: '---
   Physical devices need model-specific ext...'
 full_prompt_length: 11883
 tools_mentioned:
-- WebSocket
 - python
+- WebSocket
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pylabrobot/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pylabrobot/SKILL.md
-fetched_at: '2026-12-13T15:30:13.124932+00:00'
+fetched_at: '2026-12-20T07:35:57.075165+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.886615Z'
+  evaluated_at: '2026-12-20T07:46:34.494433Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.886621Z'
-indexed_at: '2026-12-13T15:40:10.886639Z'
+  fetched_at: '2026-12-20T07:46:34.494438Z'
+indexed_at: '2026-12-20T07:46:34.494442Z'

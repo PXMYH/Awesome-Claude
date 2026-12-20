@@ -39,10 +39,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-slack/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-slack/SKILL.md
-fetched_at: '2026-12-13T15:33:04.983835+00:00'
+fetched_at: '2026-12-20T07:38:59.592144+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.645279Z'
+  evaluated_at: '2026-12-20T07:46:36.706797Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,5 +56,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.645306Z'
-indexed_at: '2026-12-13T15:40:12.645319Z'
+  fetched_at: '2026-12-20T07:46:36.706803Z'
+indexed_at: '2026-12-20T07:46:36.706807Z'

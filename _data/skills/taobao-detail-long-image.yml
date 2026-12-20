@@ -32,10 +32,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/taobao-detail-long-image/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/taobao-detail-long-image/SKILL.md
-fetched_at: '2026-12-13T15:39:12.372734+00:00'
+fetched_at: '2026-12-20T07:45:37.134918+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.978590Z'
+  evaluated_at: '2026-12-20T07:46:42.233325Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.978595Z'
-indexed_at: '2026-12-13T15:40:16.978607Z'
+  fetched_at: '2026-12-20T07:46:42.233330Z'
+indexed_at: '2026-12-20T07:46:42.233335Z'

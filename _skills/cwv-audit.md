@@ -12,19 +12,19 @@ prompt_preview: "---\nname: cwv-audit\ndescription: Core Web Vitals Reference â€
   \  - mcp__cogny__mcp__Google_Search_Console__tool..."
 full_prompt_length: 25932
 tools_mentioned:
-- JavaScript
-- React
-- react
 - javascript
+- React
+- JavaScript
+- react
 category: community
 category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/cwv-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/cwv-audit/SKILL.md
-fetched_at: '2026-12-13T15:32:43.721728+00:00'
+fetched_at: '2026-12-20T07:38:35.213457+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.359049Z'
+  evaluated_at: '2026-12-20T07:46:36.351880Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.359055Z'
-indexed_at: '2026-12-13T15:40:12.359081Z'
+  fetched_at: '2026-12-20T07:46:36.351885Z'
+indexed_at: '2026-12-20T07:46:36.351889Z'
 ---

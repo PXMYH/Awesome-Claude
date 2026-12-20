@@ -12,17 +12,17 @@ prompt_preview: "---\nname: develop-adr\ndescription: Creates an Architecture De
   \  author: product-on-purpose..."
 full_prompt_length: 4797
 tools_mentioned:
-- PostgreSQL
 - React
+- PostgreSQL
 category: community
 category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/develop-adr/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/develop-adr/SKILL.md
-fetched_at: '2026-12-13T15:37:49.150052+00:00'
+fetched_at: '2026-12-20T07:44:09.279603+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.222825Z'
+  evaluated_at: '2026-12-20T07:46:41.265856Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.222830Z'
-indexed_at: '2026-12-13T15:40:16.222852Z'
+  fetched_at: '2026-12-20T07:46:41.265861Z'
+indexed_at: '2026-12-20T07:46:41.265865Z'
 ---

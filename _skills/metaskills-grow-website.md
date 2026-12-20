@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/grow-website/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/grow-website/SKILL.md
-fetched_at: '2026-12-13T15:38:54.166356+00:00'
+fetched_at: '2026-12-20T07:45:17.082568+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.747404Z'
+  evaluated_at: '2026-12-20T07:46:41.936329Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.747409Z'
-indexed_at: '2026-12-13T15:40:16.747429Z'
+  fetched_at: '2026-12-20T07:46:41.936335Z'
+indexed_at: '2026-12-20T07:46:41.936340Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/run-acceptance-tests/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/run-acceptance-tests/SKILL.md
-fetched_at: '2026-12-13T15:33:32.174125+00:00'
+fetched_at: '2026-12-20T07:39:29.821946+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.965069Z'
+  evaluated_at: '2026-12-20T07:46:37.106129Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.965075Z'
-indexed_at: '2026-12-13T15:40:12.965109Z'
+  fetched_at: '2026-12-20T07:46:37.106134Z'
+indexed_at: '2026-12-20T07:46:37.106139Z'
 ---

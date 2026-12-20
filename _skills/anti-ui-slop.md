@@ -22,10 +22,10 @@ category_display: Community
 source_repo: uizze/uizze
 source_path: skills/anti-ui-slop/SKILL.md
 source_url: https://github.com/uizze/uizze/blob/main/skills/anti-ui-slop/SKILL.md
-fetched_at: '2026-12-13T15:38:44.234350+00:00'
+fetched_at: '2026-12-20T07:45:05.961643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.675801Z'
+  evaluated_at: '2026-12-20T07:46:41.846994Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.675806Z'
-indexed_at: '2026-12-13T15:40:16.675825Z'
+  fetched_at: '2026-12-20T07:46:41.846999Z'
+indexed_at: '2026-12-20T07:46:41.847004Z'
 ---

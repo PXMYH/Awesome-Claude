@@ -22,17 +22,17 @@ prompt_preview: '---
 
 
   Sizing is not `points × d...'
-full_prompt_length: 8302
+full_prompt_length: 9158
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-sizing/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-sizing/SKILL.md
-fetched_at: '2026-12-13T15:37:59.495900+00:00'
+fetched_at: '2026-12-20T07:44:19.918187+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.350675Z'
+  evaluated_at: '2026-12-20T07:46:41.427620Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.350680Z'
-indexed_at: '2026-12-13T15:40:16.350699Z'
+  fetched_at: '2026-12-20T07:46:41.427625Z'
+indexed_at: '2026-12-20T07:46:41.427630Z'
 ---

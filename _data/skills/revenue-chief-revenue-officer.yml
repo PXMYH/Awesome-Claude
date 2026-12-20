@@ -8,11 +8,11 @@ prompt_preview: '---
 
   name: chief-revenue-officer
 
-  description: Owns the revenue engine end to end: sales, monetization, pricing, customer
-  success, retention, and partnerships. Use this for pricing and packaging decisions,
-  sales strategy and coverage, forecast and pipeline health, churn and expansion,
-  partner and channel strategy, or when marketing-sourced demand is not converting.
-  Also use to decide which segments to pursue and which to decline.
+  description: Owns the revenue engine end to end, covering sales, monetization, pricing,
+  customer success, retention, and partnerships. Use this for pricing and packaging
+  decisions, sales strategy and coverage, forecast and pipeline health, churn and
+  expansion, partner and channel strategy, or when marketing-sourced demand is not
+  converting. Also use to decide which segments to pursue and which to decline.
 
   ---
 
@@ -23,18 +23,18 @@ prompt_preview: '---
   ## Why this role exists
 
 
-  The executive...'
-full_prompt_length: 6878
+  The...'
+full_prompt_length: 6887
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/revenue/skills/chief-revenue-officer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/revenue/skills/chief-revenue-officer/SKILL.md
-fetched_at: '2026-12-13T15:32:35.422065+00:00'
+fetched_at: '2026-12-20T07:38:26.439951+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.261125Z'
+  evaluated_at: '2026-12-20T07:46:36.230116Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.261130Z'
-indexed_at: '2026-12-13T15:40:12.261149Z'
+  fetched_at: '2026-12-20T07:46:36.230122Z'
+indexed_at: '2026-12-20T07:46:36.230130Z'

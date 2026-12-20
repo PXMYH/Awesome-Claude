@@ -21,10 +21,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/pre-send-qa/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/pre-send-qa/SKILL.md
-fetched_at: '2026-12-13T15:32:47.713373+00:00'
+fetched_at: '2026-12-20T07:38:39.648791+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.413879Z'
+  evaluated_at: '2026-12-20T07:46:36.420985Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.413884Z'
-indexed_at: '2026-12-13T15:40:12.413904Z'
+  fetched_at: '2026-12-20T07:46:36.420990Z'
+indexed_at: '2026-12-20T07:46:36.420994Z'
 ---

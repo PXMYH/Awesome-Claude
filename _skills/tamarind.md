@@ -22,10 +22,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/tamarind/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/tamarind/SKILL.md
-fetched_at: '2026-12-13T15:30:17.799932+00:00'
+fetched_at: '2026-12-20T07:36:01.716512+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.959030Z'
+  evaluated_at: '2026-12-20T07:46:34.582296Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.959035Z'
-indexed_at: '2026-12-13T15:40:10.959057Z'
+  fetched_at: '2026-12-20T07:46:34.582302Z'
+indexed_at: '2026-12-20T07:46:34.582311Z'
 ---

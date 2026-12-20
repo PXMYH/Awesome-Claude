@@ -13,23 +13,23 @@ prompt_preview: "---\nname: developer-onboarding\ndescription: |\n  Get develope
   \ as possible, then guide them to deeper e..."
 full_prompt_length: 13548
 tools_mentioned:
-- docker
-- javascript
 - python
-- redis
+- docker
 - fastapi
+- redis
+- javascript
 - Redis
-- go
 - Node.js
+- go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-onboarding/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-onboarding/SKILL.md
-fetched_at: '2026-12-13T15:34:20.792640+00:00'
+fetched_at: '2026-12-20T07:40:21.044833+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.516034Z'
+  evaluated_at: '2026-12-20T07:46:37.788726Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.516039Z'
-indexed_at: '2026-12-13T15:40:13.516057Z'
+  fetched_at: '2026-12-20T07:46:37.788731Z'
+indexed_at: '2026-12-20T07:46:37.788736Z'
 ---

@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/create-website/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/create-website/SKILL.md
-fetched_at: '2026-12-13T15:39:02.434605+00:00'
+fetched_at: '2026-12-20T07:45:26.443629+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.853586Z'
+  evaluated_at: '2026-12-20T07:46:42.071591Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.853590Z'
-indexed_at: '2026-12-13T15:40:16.853610Z'
+  fetched_at: '2026-12-20T07:46:42.071596Z'
+indexed_at: '2026-12-20T07:46:42.071604Z'
 ---

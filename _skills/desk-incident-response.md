@@ -10,23 +10,23 @@ prompt_preview: "---\nname: desk-incident-response\ndescription: What the desk d
   \ or positions, unprotected positions, stuck or orphaned orders, API outages, rate\
   \ limiting, and suspected API wallet compromise. Contain first, reconcile from the\
   \ exchange record, act only through approved tickets, then review. Use the moment\
-  \ anything does not match the ticket.\nlicense: MIT\nmetadata:\n  version: \"1.2.1\"\
+  \ anything does not match the ticket.\nlicense: MIT\nmetadata:\n  version: \"1.2.3\"\
   \n  author: Galleon Labs\n  category..."
-full_prompt_length: 9125
+full_prompt_length: 9455
 tools_mentioned:
 - rest
-- Go
-- WebSocket
 - websocket
+- WebSocket
+- Go
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-incident-response/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-incident-response/SKILL.md
-fetched_at: '2026-12-13T15:33:24.099806+00:00'
+fetched_at: '2026-12-20T07:39:21.228801+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.891937Z'
+  evaluated_at: '2026-12-20T07:46:37.014805Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.891964Z'
-indexed_at: '2026-12-13T15:40:12.891975Z'
+  fetched_at: '2026-12-20T07:46:37.014810Z'
+indexed_at: '2026-12-20T07:46:37.014814Z'
 ---

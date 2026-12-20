@@ -28,19 +28,19 @@ prompt_preview: '---
   - ./references/native-tabs.md -- SDK +55: Native tabs changes (Icon/La...'
 full_prompt_length: 8757
 tools_mentioned:
-- Go
-- React
 - react
 - sqlite
+- Go
+- React
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-upgrade/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-upgrade/SKILL.md
-fetched_at: '2026-12-13T15:33:23.090785+00:00'
+fetched_at: '2026-12-20T07:39:20.174223+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.886356Z'
+  evaluated_at: '2026-12-20T07:46:37.008124Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.886360Z'
-indexed_at: '2026-12-13T15:40:12.886378Z'
+  fetched_at: '2026-12-20T07:46:37.008129Z'
+indexed_at: '2026-12-20T07:46:37.008134Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cocktail-from-what-i-have/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cocktail-from-what-i-have/SKILL.md
-fetched_at: '2026-12-13T15:35:31.676320+00:00'
+fetched_at: '2026-12-20T07:41:37.271484+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.414069Z'
+  evaluated_at: '2026-12-20T07:46:38.953098Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.414074Z'
-indexed_at: '2026-12-13T15:40:14.414095Z'
+  fetched_at: '2026-12-20T07:46:38.953103Z'
+indexed_at: '2026-12-20T07:46:38.953108Z'
 ---

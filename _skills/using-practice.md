@@ -32,10 +32,10 @@ category_display: Community
 source_repo: JanYork/llm-wiki-cli
 source_path: skills/using-practice/SKILL.md
 source_url: https://github.com/JanYork/llm-wiki-cli/blob/main/skills/using-practice/SKILL.md
-fetched_at: '2026-12-13T15:29:42.214411+00:00'
+fetched_at: '2026-12-20T07:35:22.704872+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.485678Z'
+  evaluated_at: '2026-12-20T07:46:33.986561Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.485682Z'
-indexed_at: '2026-12-13T15:40:10.485687Z'
+  fetched_at: '2026-12-20T07:46:33.986568Z'
+indexed_at: '2026-12-20T07:46:33.986574Z'
 ---

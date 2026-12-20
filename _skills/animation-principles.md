@@ -17,17 +17,17 @@ prompt_preview: '---
   timing". It is the tech-agnostic foundatio...'
 full_prompt_length: 8485
 tools_mentioned:
-- rest
 - react
+- rest
 category: community
 category_display: Community
 source_repo: iart-ai/motion-skills
 source_path: skills/animation-principles/SKILL.md
 source_url: https://github.com/iart-ai/motion-skills/blob/master/skills/animation-principles/SKILL.md
-fetched_at: '2026-12-13T15:34:07.047865+00:00'
+fetched_at: '2026-12-20T07:40:06.166472+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.406596Z'
+  evaluated_at: '2026-12-20T07:46:37.652612Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.406604Z'
-indexed_at: '2026-12-13T15:40:13.406610Z'
+  fetched_at: '2026-12-20T07:46:37.652618Z'
+indexed_at: '2026-12-20T07:46:37.652622Z'
 ---

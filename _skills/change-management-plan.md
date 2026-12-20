@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/change-management-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/change-management-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:03.932914+00:00'
+fetched_at: '2026-12-20T07:41:07.994617+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.025746Z'
+  evaluated_at: '2026-12-20T07:46:38.443789Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.025750Z'
-indexed_at: '2026-12-13T15:40:14.025754Z'
+  fetched_at: '2026-12-20T07:46:38.443794Z'
+indexed_at: '2026-12-20T07:46:38.443799Z'
 ---

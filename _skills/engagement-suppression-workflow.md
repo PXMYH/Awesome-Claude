@@ -19,10 +19,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/engagement-suppression-workflow/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/engagement-suppression-workflow/SKILL.md
-fetched_at: '2026-12-13T15:31:07.629444+00:00'
+fetched_at: '2026-12-20T07:36:55.325784+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.302452Z'
+  evaluated_at: '2026-12-20T07:46:35.017636Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.302457Z'
-indexed_at: '2026-12-13T15:40:11.302478Z'
+  fetched_at: '2026-12-20T07:46:35.017641Z'
+indexed_at: '2026-12-20T07:46:35.017646Z'
 ---

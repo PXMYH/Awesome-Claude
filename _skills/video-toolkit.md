@@ -10,20 +10,20 @@ prompt_preview: "---\nname: video_toolkit\ndescription: Make short explainer vid
   \"\n    skillKey: \"video-toolkit\"\n    os: [\"darwin\", \"linux\", \"win32\"]\n\
   \    requires:\n      bins: [\"uv\", \"ffmpeg\"]\n---\n\n# Video Toolkit\n\nTurn\
   \ a brief into a finished MP4 with [agent-video-toolkit](https://gi..."
-full_prompt_length: 40165
+full_prompt_length: 42964
 tools_mentioned:
-- rest
 - Python
+- rest
 - go
 category: community
 category_display: Community
 source_repo: digitalsamba/claude-code-video-toolkit
 source_path: skills/video-toolkit/SKILL.md
 source_url: https://github.com/digitalsamba/claude-code-video-toolkit/blob/main/skills/video-toolkit/SKILL.md
-fetched_at: '2026-12-13T15:33:18.492577+00:00'
+fetched_at: '2026-12-20T07:39:15.077937+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.840477Z'
+  evaluated_at: '2026-12-20T07:46:36.950910Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.840482Z'
-indexed_at: '2026-12-13T15:40:12.840501Z'
+  fetched_at: '2026-12-20T07:46:36.950916Z'
+indexed_at: '2026-12-20T07:46:36.950920Z'
 ---

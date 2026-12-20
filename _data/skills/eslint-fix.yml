@@ -43,10 +43,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/eslint-fix/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/eslint-fix/SKILL.md
-fetched_at: '2026-12-13T15:34:29.427103+00:00'
+fetched_at: '2026-12-20T07:40:30.054743+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.579521Z'
+  evaluated_at: '2026-12-20T07:46:37.868955Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -60,5 +60,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.579526Z'
-indexed_at: '2026-12-13T15:40:13.579550Z'
+  fetched_at: '2026-12-20T07:46:37.868961Z'
+indexed_at: '2026-12-20T07:46:37.868969Z'

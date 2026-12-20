@@ -18,10 +18,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/discover-competitive-analysis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/discover-competitive-analysis/SKILL.md
-fetched_at: '2026-12-13T15:37:49.680508+00:00'
+fetched_at: '2026-12-20T07:44:09.838621+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.229791Z'
+  evaluated_at: '2026-12-20T07:46:41.274818Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.229795Z'
-indexed_at: '2026-12-13T15:40:16.229805Z'
+  fetched_at: '2026-12-20T07:46:41.274823Z'
+indexed_at: '2026-12-20T07:46:41.274828Z'
 ---

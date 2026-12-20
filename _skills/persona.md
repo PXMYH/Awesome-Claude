@@ -12,18 +12,18 @@ prompt_preview: "---\nname: persona\ndescription: >-\n  Synthetic customer resea
   \ focus group, or virtual survey\n  for a m..."
 full_prompt_length: 13558
 tools_mentioned:
-- rest
 - react
 - Python
+- rest
 category: community
 category_display: Community
 source_repo: takechanman1228/claude-persona
 source_path: skills/persona/SKILL.md
 source_url: https://github.com/takechanman1228/claude-persona/blob/main/skills/persona/SKILL.md
-fetched_at: '2026-12-13T15:38:18.703720+00:00'
+fetched_at: '2026-12-20T07:44:39.989063+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.463261Z'
+  evaluated_at: '2026-12-20T07:46:41.574088Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.463265Z'
-indexed_at: '2026-12-13T15:40:16.463279Z'
+  fetched_at: '2026-12-20T07:46:41.574093Z'
+indexed_at: '2026-12-20T07:46:41.574098Z'
 ---

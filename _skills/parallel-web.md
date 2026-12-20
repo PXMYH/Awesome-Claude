@@ -19,17 +19,17 @@ prompt_preview: '---
   key or CLI login. Python package installation requires Python 3.10+...'
 full_prompt_length: 8878
 tools_mentioned:
-- JavaScript
 - Python
+- JavaScript
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/parallel-web/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/parallel-web/SKILL.md
-fetched_at: '2026-12-13T15:30:10.652187+00:00'
+fetched_at: '2026-12-20T07:35:54.420617+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.849015Z'
+  evaluated_at: '2026-12-20T07:46:34.447406Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.849020Z'
-indexed_at: '2026-12-13T15:40:10.849035Z'
+  fetched_at: '2026-12-20T07:46:34.447411Z'
+indexed_at: '2026-12-20T07:46:34.447421Z'
 ---

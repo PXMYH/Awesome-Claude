@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/credit-from-scratch/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/credit-from-scratch/SKILL.md
-fetched_at: '2026-12-13T15:35:40.894363+00:00'
+fetched_at: '2026-12-20T07:41:48.287719+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.547642Z'
+  evaluated_at: '2026-12-20T07:46:39.134405Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.547647Z'
-indexed_at: '2026-12-13T15:40:14.547667Z'
+  fetched_at: '2026-12-20T07:46:39.134411Z'
+indexed_at: '2026-12-20T07:46:39.134415Z'
 ---

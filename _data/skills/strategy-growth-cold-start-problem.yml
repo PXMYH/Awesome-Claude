@@ -21,10 +21,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/strategy-growth/skills/cold-start-problem/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/strategy-growth/skills/cold-start-problem/SKILL.md
-fetched_at: '2026-12-13T15:38:57.536672+00:00'
+fetched_at: '2026-12-20T07:45:20.932290+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.788957Z'
+  evaluated_at: '2026-12-20T07:46:41.989515Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.788962Z'
-indexed_at: '2026-12-13T15:40:16.788982Z'
+  fetched_at: '2026-12-20T07:46:41.989520Z'
+indexed_at: '2026-12-20T07:46:41.989525Z'

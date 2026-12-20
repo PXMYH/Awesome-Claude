@@ -19,21 +19,21 @@ prompt_preview: '---
   a Modal account, authentication and network access; GPU...'
 full_prompt_length: 17961
 tools_mentioned:
-- Django
-- Flask
 - python
+- Flask
 - FastAPI
-- fastapi
 - Python
+- fastapi
+- Django
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/modal/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/modal/SKILL.md
-fetched_at: '2026-12-13T15:30:07.890133+00:00'
+fetched_at: '2026-12-20T07:35:51.614905+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.811433Z'
+  evaluated_at: '2026-12-20T07:46:34.399972Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.811439Z'
-indexed_at: '2026-12-13T15:40:10.811450Z'
+  fetched_at: '2026-12-20T07:46:34.399977Z'
+indexed_at: '2026-12-20T07:46:34.399981Z'
 ---

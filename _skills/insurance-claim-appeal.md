@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/insurance-claim-appeal/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/insurance-claim-appeal/SKILL.md
-fetched_at: '2026-12-13T15:36:31.997585+00:00'
+fetched_at: '2026-12-20T07:42:45.709438+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.306696Z'
+  evaluated_at: '2026-12-20T07:46:40.107454Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.306705Z'
-indexed_at: '2026-12-13T15:40:15.306713Z'
+  fetched_at: '2026-12-20T07:46:40.107459Z'
+indexed_at: '2026-12-20T07:46:40.107464Z'
 ---

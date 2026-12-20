@@ -26,10 +26,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-verify/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-verify/SKILL.md
-fetched_at: '2026-12-13T15:32:15.289260+00:00'
+fetched_at: '2026-12-20T07:38:05.521852+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.998574Z'
+  evaluated_at: '2026-12-20T07:46:35.900190Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.998579Z'
-indexed_at: '2026-12-13T15:40:11.998603Z'
+  fetched_at: '2026-12-20T07:46:35.900195Z'
+indexed_at: '2026-12-20T07:46:35.900200Z'

@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scientific-writing/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-writing/SKILL.md
-fetched_at: '2026-12-13T15:30:16.071809+00:00'
+fetched_at: '2026-12-20T07:36:00.047758+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.934465Z'
+  evaluated_at: '2026-12-20T07:46:34.550961Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.934469Z'
-indexed_at: '2026-12-13T15:40:10.934486Z'
+  fetched_at: '2026-12-20T07:46:34.550967Z'
+indexed_at: '2026-12-20T07:46:34.550976Z'
 ---

@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/nmrglue/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/nmrglue/SKILL.md
-fetched_at: '2026-12-13T15:30:08.979639+00:00'
+fetched_at: '2026-12-20T07:35:52.610235+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.825586Z'
+  evaluated_at: '2026-12-20T07:46:34.417953Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.825591Z'
-indexed_at: '2026-12-13T15:40:10.825611Z'
+  fetched_at: '2026-12-20T07:46:34.417958Z'
+indexed_at: '2026-12-20T07:46:34.417963Z'
 ---

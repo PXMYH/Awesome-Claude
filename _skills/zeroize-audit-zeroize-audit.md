@@ -18,19 +18,19 @@ prompt_preview: '---
   mcp__serena__find_symbol mcp__serena__find_referencing_symbols mcp__serena__get_symbols_over...'
 full_prompt_length: 26566
 tools_mentioned:
-- rust
 - RUST
-- Rust
 - Python
+- Rust
+- rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/zeroize-audit/skills/zeroize-audit/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/zeroize-audit/skills/zeroize-audit/SKILL.md
-fetched_at: '2026-12-13T15:38:41.976058+00:00'
+fetched_at: '2026-12-20T07:45:03.507409+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.670297Z'
+  evaluated_at: '2026-12-20T07:46:41.838019Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.670302Z'
-indexed_at: '2026-12-13T15:40:16.670321Z'
+  fetched_at: '2026-12-20T07:46:41.838024Z'
+indexed_at: '2026-12-20T07:46:41.838029Z'
 ---

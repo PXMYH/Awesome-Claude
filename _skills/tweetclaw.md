@@ -18,20 +18,20 @@ prompt_preview: '---
   X/Twitter reads, writes, exports, draws, or monitors"]
 
   capabilities: {"tools":["explore","tweetclaw"],"network":["https://...'
-full_prompt_length: 14225
+full_prompt_length: 14449
 tools_mentioned:
-- rest
 - REST
+- rest
 - go
 category: community
 category_display: Community
 source_repo: Xquik-dev/tweetclaw
 source_path: skills/tweetclaw/SKILL.md
 source_url: https://github.com/Xquik-dev/tweetclaw/blob/master/skills/tweetclaw/SKILL.md
-fetched_at: '2026-12-13T15:31:34.881219+00:00'
+fetched_at: '2026-12-20T07:37:24.850231+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.656366Z'
+  evaluated_at: '2026-12-20T07:46:35.469954Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.656371Z'
-indexed_at: '2026-12-13T15:40:11.656390Z'
+  fetched_at: '2026-12-20T07:46:35.469959Z'
+indexed_at: '2026-12-20T07:46:35.469965Z'
 ---

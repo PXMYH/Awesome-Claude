@@ -17,20 +17,20 @@ prompt_preview: '---
 full_prompt_length: 19285
 tools_mentioned:
 - python
-- Go
-- rust
 - Rust
-- go
+- Go
 - Python
+- rust
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/vector-forge/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/vector-forge/SKILL.md
-fetched_at: '2026-12-13T15:38:40.659261+00:00'
+fetched_at: '2026-12-20T07:45:02.090040+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.661085Z'
+  evaluated_at: '2026-12-20T07:46:41.826458Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.661123Z'
-indexed_at: '2026-12-13T15:40:16.661131Z'
+  fetched_at: '2026-12-20T07:46:41.826464Z'
+indexed_at: '2026-12-20T07:46:41.826468Z'
 ---

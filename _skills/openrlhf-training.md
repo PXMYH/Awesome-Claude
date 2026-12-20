@@ -14,17 +14,17 @@ prompt_preview: "---\nname: openrlhf-training\ndescription: High-performance RLH
   \ Large Models, ZeRO-3\n  dependencies:..."
 full_prompt_length: 10706
 tools_mentioned:
-- docker
 - Docker
+- docker
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/openrlhf-training/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/openrlhf-training/SKILL.md
-fetched_at: '2026-12-13T15:30:39.827963+00:00'
+fetched_at: '2026-12-20T07:36:25.764060+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.123967Z'
+  evaluated_at: '2026-12-20T07:46:34.790968Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.123972Z'
-indexed_at: '2026-12-13T15:40:11.123992Z'
+  fetched_at: '2026-12-20T07:46:34.790974Z'
+indexed_at: '2026-12-20T07:46:34.790983Z'
 ---

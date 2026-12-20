@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-discharge-care-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-discharge-care-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:13.471233+00:00'
+fetched_at: '2026-12-20T07:41:17.456907+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.157895Z'
+  evaluated_at: '2026-12-20T07:46:38.615175Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.157900Z'
-indexed_at: '2026-12-13T15:40:14.157907Z'
+  fetched_at: '2026-12-20T07:46:38.615181Z'
+indexed_at: '2026-12-20T07:46:38.615186Z'
 ---

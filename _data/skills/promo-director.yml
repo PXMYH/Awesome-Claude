@@ -11,18 +11,18 @@ prompt_preview: "---\nname: promo-director\ndescription: Generates 15-second ver
   \  - mcp__..."
 full_prompt_length: 16735
 tools_mentioned:
+- python
 - Python
 - go
-- python
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/promo-director/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/promo-director/SKILL.md
-fetched_at: '2026-12-13T15:32:07.447800+00:00'
+fetched_at: '2026-12-20T07:37:57.481039+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.902480Z'
+  evaluated_at: '2026-12-20T07:46:35.779578Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.902504Z'
-indexed_at: '2026-12-13T15:40:11.902509Z'
+  fetched_at: '2026-12-20T07:46:35.779583Z'
+indexed_at: '2026-12-20T07:46:35.779589Z'

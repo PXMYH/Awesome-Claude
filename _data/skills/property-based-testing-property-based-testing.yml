@@ -22,10 +22,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/property-based-testing/skills/property-based-testing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md
-fetched_at: '2026-12-13T15:38:33.346248+00:00'
+fetched_at: '2026-12-20T07:44:54.516565+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.573157Z'
+  evaluated_at: '2026-12-20T07:46:41.716171Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.573161Z'
-indexed_at: '2026-12-13T15:40:16.573180Z'
+  fetched_at: '2026-12-20T07:46:41.716177Z'
+indexed_at: '2026-12-20T07:46:41.716181Z'

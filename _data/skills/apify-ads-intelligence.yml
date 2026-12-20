@@ -20,10 +20,10 @@ category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-ads-intelligence/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-ads-intelligence/SKILL.md
-fetched_at: '2026-12-13T15:31:50.718624+00:00'
+fetched_at: '2026-12-20T07:37:40.853498+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.744182Z'
+  evaluated_at: '2026-12-20T07:46:35.580408Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.744187Z'
-indexed_at: '2026-12-13T15:40:11.744221Z'
+  fetched_at: '2026-12-20T07:46:35.580414Z'
+indexed_at: '2026-12-20T07:46:35.580419Z'

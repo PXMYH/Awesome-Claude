@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/demo-video-kit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/demo-video-kit/SKILL.md
-fetched_at: '2026-12-13T15:35:50.586044+00:00'
+fetched_at: '2026-12-20T07:41:59.585173+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.692170Z'
+  evaluated_at: '2026-12-20T07:46:39.321308Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.692175Z'
-indexed_at: '2026-12-13T15:40:14.692195Z'
+  fetched_at: '2026-12-20T07:46:39.321313Z'
+indexed_at: '2026-12-20T07:46:39.321318Z'
 ---

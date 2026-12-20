@@ -17,10 +17,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/hubspot-audit/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/hubspot-audit/SKILL.md
-fetched_at: '2026-12-13T15:31:08.128436+00:00'
+fetched_at: '2026-12-20T07:36:55.887553+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.309937Z'
+  evaluated_at: '2026-12-20T07:46:35.027425Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.309941Z'
-indexed_at: '2026-12-13T15:40:11.309961Z'
+  fetched_at: '2026-12-20T07:46:35.027431Z'
+indexed_at: '2026-12-20T07:46:35.027435Z'
 ---

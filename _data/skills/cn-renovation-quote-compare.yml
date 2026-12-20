@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-renovation-quote-compare/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-renovation-quote-compare/SKILL.md
-fetched_at: '2026-12-13T15:35:24.622618+00:00'
+fetched_at: '2026-12-20T07:41:29.315144+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.315765Z'
+  evaluated_at: '2026-12-20T07:46:38.822608Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.315769Z'
-indexed_at: '2026-12-13T15:40:14.315773Z'
+  fetched_at: '2026-12-20T07:46:38.822613Z'
+indexed_at: '2026-12-20T07:46:38.822618Z'

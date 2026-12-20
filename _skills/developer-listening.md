@@ -20,10 +20,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-listening/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-listening/SKILL.md
-fetched_at: '2026-12-13T15:34:20.558343+00:00'
+fetched_at: '2026-12-20T07:40:20.787768+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.512390Z'
+  evaluated_at: '2026-12-20T07:46:37.784023Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.512395Z'
-indexed_at: '2026-12-13T15:40:13.512417Z'
+  fetched_at: '2026-12-20T07:46:37.784028Z'
+indexed_at: '2026-12-20T07:46:37.784032Z'
 ---

@@ -15,22 +15,22 @@ prompt_preview: '---
   6, Vue Router 5, Angular 18-22 zo...'
 full_prompt_length: 7234
 tools_mentioned:
-- vue
-- angular
-- Angular
-- react
-- TypeScript
 - React
 - Vue
+- TypeScript
+- react
+- angular
+- vue
+- Angular
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/ionic-design/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/ionic-design/SKILL.md
-fetched_at: '2026-12-13T15:29:31.945056+00:00'
+fetched_at: '2026-12-20T07:35:11.877537+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.423097Z'
+  evaluated_at: '2026-12-20T07:46:33.906766Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.423101Z'
-indexed_at: '2026-12-13T15:40:10.423118Z'
+  fetched_at: '2026-12-20T07:46:33.906771Z'
+indexed_at: '2026-12-20T07:46:33.906776Z'
 ---

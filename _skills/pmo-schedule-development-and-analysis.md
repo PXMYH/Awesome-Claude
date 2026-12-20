@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/pmo/skills/schedule-development-and-analysis/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/pmo/skills/schedule-development-and-analysis/SKILL.md
-fetched_at: '2026-12-13T15:32:33.566918+00:00'
+fetched_at: '2026-12-20T07:38:24.496102+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.237066Z'
+  evaluated_at: '2026-12-20T07:46:36.199749Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.237071Z'
-indexed_at: '2026-12-13T15:40:12.237088Z'
+  fetched_at: '2026-12-20T07:46:36.199755Z'
+indexed_at: '2026-12-20T07:46:36.199760Z'
 ---

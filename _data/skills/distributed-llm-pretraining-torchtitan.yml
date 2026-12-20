@@ -18,10 +18,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/distributed-llm-pretraining-torchtitan/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/distributed-llm-pretraining-torchtitan/SKILL.md
-fetched_at: '2026-12-13T15:30:27.538487+00:00'
+fetched_at: '2026-12-20T07:36:11.989299+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.033815Z'
+  evaluated_at: '2026-12-20T07:46:34.676739Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.033821Z'
-indexed_at: '2026-12-13T15:40:11.033849Z'
+  fetched_at: '2026-12-20T07:46:34.676745Z'
+indexed_at: '2026-12-20T07:46:34.676749Z'

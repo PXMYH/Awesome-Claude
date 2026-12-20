@@ -26,18 +26,18 @@ prompt_preview: '---
   mostly about mak...'
 full_prompt_length: 5423
 tools_mentioned:
-- Kubernetes
-- AWS
 - Azure
+- AWS
+- Kubernetes
 category: community
 category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/technology/skills/cloud-infrastructure/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/technology/skills/cloud-infrastructure/SKILL.md
-fetched_at: '2026-12-13T15:32:38.248847+00:00'
+fetched_at: '2026-12-20T07:38:29.342820+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.300732Z'
+  evaluated_at: '2026-12-20T07:46:36.280175Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.300753Z'
-indexed_at: '2026-12-13T15:40:12.300760Z'
+  fetched_at: '2026-12-20T07:46:36.280181Z'
+indexed_at: '2026-12-20T07:46:36.280185Z'
 ---

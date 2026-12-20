@@ -30,10 +30,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-linguistics-connotation/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-linguistics-connotation/SKILL.md
-fetched_at: '2026-12-13T15:33:52.400583+00:00'
+fetched_at: '2026-12-20T07:39:51.306435+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.220553Z'
+  evaluated_at: '2026-12-20T07:46:37.422556Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.220558Z'
-indexed_at: '2026-12-13T15:40:13.220582Z'
+  fetched_at: '2026-12-20T07:46:37.422561Z'
+indexed_at: '2026-12-20T07:46:37.422566Z'
 ---

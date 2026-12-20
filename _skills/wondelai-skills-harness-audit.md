@@ -18,22 +18,22 @@ prompt_preview: '---
 full_prompt_length: 19778
 tools_mentioned:
 - python
+- Rust
 - Go
+- sqlite
+- SQLite
 - mysql
 - rust
-- sqlite
-- Rust
 - go
-- SQLite
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/harness-audit/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/harness-audit/SKILL.md
-fetched_at: '2026-12-13T15:39:04.212447+00:00'
+fetched_at: '2026-12-20T07:45:28.213868+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.877291Z'
+  evaluated_at: '2026-12-20T07:46:42.103255Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.877312Z'
-indexed_at: '2026-12-13T15:40:16.877317Z'
+  fetched_at: '2026-12-20T07:46:42.103261Z'
+indexed_at: '2026-12-20T07:46:42.103266Z'
 ---

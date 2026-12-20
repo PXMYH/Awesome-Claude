@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/glycoengineering/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/glycoengineering/SKILL.md
-fetched_at: '2026-12-13T15:30:04.877974+00:00'
+fetched_at: '2026-12-20T07:35:48.384442+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.766322Z'
+  evaluated_at: '2026-12-20T07:46:34.343378Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.766326Z'
-indexed_at: '2026-12-13T15:40:10.766333Z'
+  fetched_at: '2026-12-20T07:46:34.343383Z'
+indexed_at: '2026-12-20T07:46:34.343388Z'
 ---

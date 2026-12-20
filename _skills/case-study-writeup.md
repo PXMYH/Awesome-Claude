@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/case-study-writeup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/case-study-writeup/SKILL.md
-fetched_at: '2026-12-13T15:35:03.244675+00:00'
+fetched_at: '2026-12-20T07:41:07.238796+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.015121Z'
+  evaluated_at: '2026-12-20T07:46:38.430042Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.015126Z'
-indexed_at: '2026-12-13T15:40:14.015150Z'
+  fetched_at: '2026-12-20T07:46:38.430047Z'
+indexed_at: '2026-12-20T07:46:38.430052Z'
 ---

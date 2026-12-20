@@ -19,17 +19,17 @@ prompt_preview: '---
   compatibility: Requires internet access t...'
 full_prompt_length: 7324
 tools_mentioned:
-- react
 - python
+- react
 category: community
 category_display: Community
 source_repo: ZeroPointRepo/youtube-skills
 source_path: skills/youtube-search/SKILL.md
 source_url: https://github.com/ZeroPointRepo/youtube-skills/blob/main/skills/youtube-search/SKILL.md
-fetched_at: '2026-12-13T15:31:38.641166+00:00'
+fetched_at: '2026-12-20T07:37:28.714574+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.682760Z'
+  evaluated_at: '2026-12-20T07:46:35.504190Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.682766Z'
-indexed_at: '2026-12-13T15:40:11.682785Z'
+  fetched_at: '2026-12-20T07:46:35.504195Z'
+indexed_at: '2026-12-20T07:46:35.504200Z'

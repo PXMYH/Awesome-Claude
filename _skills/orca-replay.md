@@ -13,18 +13,18 @@ prompt_preview: "---\nname: orca-replay\ndescription: Answers questions about a 
   \  version: \"0.1\"\n  homepage: https://git..."
 full_prompt_length: 11805
 tools_mentioned:
-- TypeScript
 - Docker
+- TypeScript
 - go
 category: community
 category_display: Community
 source_repo: Continuum-AI-Corp/OrcaReplay
 source_path: skills/orca-replay/SKILL.md
 source_url: https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/skills/orca-replay/SKILL.md
-fetched_at: '2026-12-13T15:29:35.354645+00:00'
+fetched_at: '2026-12-20T07:35:15.476006+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.446528Z'
+  evaluated_at: '2026-12-20T07:46:33.936007Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.446560Z'
-indexed_at: '2026-12-13T15:40:10.446566Z'
+  fetched_at: '2026-12-20T07:46:33.936012Z'
+indexed_at: '2026-12-20T07:46:33.936017Z'
 ---

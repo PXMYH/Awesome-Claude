@@ -9,21 +9,21 @@ prompt_preview: "---\nname: desk-risk-limits\ndescription: How the Risk Manager 
   \ state and Hyperliquid's real constraints, checks the book, and issues a PASS or\
   \ REJECT with exact ticket fields. Use for setting up or changing limits, sizing\
   \ any trade, and answering \"how's the book\".\nlicense: MIT\nmetadata:\n  version:\
-  \ \"1.2.1\"\n  author: Galleon Labs\n  category: desk\n---\n\n# Risk limits and\
+  \ \"1.2.2\"\n  author: Galleon Labs\n  category: desk\n---\n\n# Risk limits and\
   \ sizing\n\nThe user sets the desk's limits, i..."
-full_prompt_length: 17389
+full_prompt_length: 17532
 tools_mentioned:
-- rest
 - WebSocket
+- rest
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/desk-risk-limits/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-risk-limits/SKILL.md
-fetched_at: '2026-12-13T15:33:24.566438+00:00'
+fetched_at: '2026-12-20T07:39:21.748362+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.899449Z'
+  evaluated_at: '2026-12-20T07:46:37.024190Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.899453Z'
-indexed_at: '2026-12-13T15:40:12.899463Z'
+  fetched_at: '2026-12-20T07:46:37.024195Z'
+indexed_at: '2026-12-20T07:46:37.024204Z'
 ---

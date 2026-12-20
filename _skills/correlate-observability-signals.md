@@ -12,21 +12,21 @@ prompt_preview: "---\nname: correlate-observability-signals\ndescription: >\n  U
   \ platform.\nlicense: MIT..."
 full_prompt_length: 12815
 tools_mentioned:
-- Flask
 - python
+- Flask
 - Go
 - flask
-- go
 - Python
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/correlate-observability-signals/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/correlate-observability-signals/SKILL.md
-fetched_at: '2026-12-13T15:37:08.622703+00:00'
+fetched_at: '2026-12-20T07:43:23.221922+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.665378Z'
+  evaluated_at: '2026-12-20T07:46:40.545995Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.665383Z'
-indexed_at: '2026-12-13T15:40:15.665401Z'
+  fetched_at: '2026-12-20T07:46:40.546001Z'
+indexed_at: '2026-12-20T07:46:40.546006Z'
 ---

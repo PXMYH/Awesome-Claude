@@ -16,19 +16,19 @@ prompt_preview: '---
 full_prompt_length: 42137
 tools_mentioned:
 - python
-- rest
-- Node.js
-- php
 - Python
+- rest
+- php
+- Node.js
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-link-prospecting-outreach/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-link-prospecting-outreach/SKILL.md
-fetched_at: '2026-12-13T15:31:53.140001+00:00'
+fetched_at: '2026-12-20T07:37:43.280658+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.777698Z'
+  evaluated_at: '2026-12-20T07:46:35.622248Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.777702Z'
-indexed_at: '2026-12-13T15:40:11.777721Z'
+  fetched_at: '2026-12-20T07:46:35.622253Z'
+indexed_at: '2026-12-20T07:46:35.622263Z'
 ---

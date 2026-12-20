@@ -24,19 +24,19 @@ prompt_preview: '---
   the user wants, runs the installer non-interactive...'
 full_prompt_length: 9797
 tools_mentioned:
-- rest
-- go
 - python
 - Python
+- rest
+- go
 category: community
 category_display: Community
 source_repo: 0xS4N4TG/papercut-explainer
 source_path: skills/papercut-setup/SKILL.md
 source_url: https://github.com/0xS4N4TG/papercut-explainer/blob/main/skills/papercut-setup/SKILL.md
-fetched_at: '2026-12-13T15:29:13.266437+00:00'
+fetched_at: '2026-12-20T07:34:52.445380+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.274050Z'
+  evaluated_at: '2026-12-20T07:46:33.721188Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.274054Z'
-indexed_at: '2026-12-13T15:40:10.274064Z'
+  fetched_at: '2026-12-20T07:46:33.721193Z'
+indexed_at: '2026-12-20T07:46:33.721197Z'
 ---

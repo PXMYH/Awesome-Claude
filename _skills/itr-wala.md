@@ -11,21 +11,21 @@ prompt_preview: "---\nname: itr-wala\ndescription: >-\n  File Indian income tax 
   \ a Form 16, AIS, TIS or Form 26AS,\n  reconcile TDS, handle capital gains from\
   \ Zerodha/Groww/Upstox statements,\n  check their tax refund, or asks about ITR-1/ITR-2/ITR-3/ITR-4,\
   \ sections\n  80C/80..."
-full_prompt_length: 20145
+full_prompt_length: 21158
 tools_mentioned:
-- rest
-- go
 - python
 - Python
+- rest
+- go
 category: community
 category_display: Community
 source_repo: karanb192/itr-wala
 source_path: skills/itr-wala/SKILL.md
 source_url: https://github.com/karanb192/itr-wala/blob/main/skills/itr-wala/SKILL.md
-fetched_at: '2026-12-13T15:34:24.297383+00:00'
+fetched_at: '2026-12-20T07:40:24.798069+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.552800Z'
+  evaluated_at: '2026-12-20T07:46:37.836290Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.552804Z'
-indexed_at: '2026-12-13T15:40:13.552822Z'
+  fetched_at: '2026-12-20T07:46:37.836295Z'
+indexed_at: '2026-12-20T07:46:37.836300Z'
 ---

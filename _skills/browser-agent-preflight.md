@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/browser-agent-preflight/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/browser-agent-preflight/SKILL.md
-fetched_at: '2026-12-13T15:34:57.975382+00:00'
+fetched_at: '2026-12-20T07:41:01.516559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.936400Z'
+  evaluated_at: '2026-12-20T07:46:38.329810Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.936404Z'
-indexed_at: '2026-12-13T15:40:13.936429Z'
+  fetched_at: '2026-12-20T07:46:38.329815Z'
+indexed_at: '2026-12-20T07:46:38.329820Z'
 ---

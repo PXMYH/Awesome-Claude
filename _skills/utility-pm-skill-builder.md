@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/utility-pm-skill-builder/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-skill-builder/SKILL.md
-fetched_at: '2026-12-13T15:37:56.046642+00:00'
+fetched_at: '2026-12-20T07:44:16.448404+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.313871Z'
+  evaluated_at: '2026-12-20T07:46:41.381692Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.313875Z'
-indexed_at: '2026-12-13T15:40:16.313894Z'
+  fetched_at: '2026-12-20T07:46:41.381697Z'
+indexed_at: '2026-12-20T07:46:41.381702Z'
 ---

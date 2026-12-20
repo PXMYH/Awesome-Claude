@@ -34,10 +34,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-linear/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-linear/SKILL.md
-fetched_at: '2026-12-13T15:33:03.107688+00:00'
+fetched_at: '2026-12-20T07:38:57.430212+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.615758Z'
+  evaluated_at: '2026-12-20T07:46:36.673808Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.615764Z'
-indexed_at: '2026-12-13T15:40:12.615784Z'
+  fetched_at: '2026-12-20T07:46:36.673815Z'
+indexed_at: '2026-12-20T07:46:36.673821Z'
 ---

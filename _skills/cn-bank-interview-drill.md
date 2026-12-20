@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-bank-interview-drill/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-bank-interview-drill/SKILL.md
-fetched_at: '2026-12-13T15:35:10.252129+00:00'
+fetched_at: '2026-12-20T07:41:14.093279+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.113186Z'
+  evaluated_at: '2026-12-20T07:46:38.554577Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.113189Z'
-indexed_at: '2026-12-13T15:40:14.113193Z'
+  fetched_at: '2026-12-20T07:46:38.554583Z'
+indexed_at: '2026-12-20T07:46:38.554588Z'
 ---

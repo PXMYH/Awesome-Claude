@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-prd-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-prd-review/SKILL.md
-fetched_at: '2026-12-13T15:35:23.404292+00:00'
+fetched_at: '2026-12-20T07:41:27.897717+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.298222Z'
+  evaluated_at: '2026-12-20T07:46:38.799753Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.298227Z'
-indexed_at: '2026-12-13T15:40:14.298252Z'
+  fetched_at: '2026-12-20T07:46:38.799759Z'
+indexed_at: '2026-12-20T07:46:38.799763Z'
 ---

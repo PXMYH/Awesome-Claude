@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/beneficiary-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/beneficiary-audit/SKILL.md
-fetched_at: '2026-12-13T15:34:52.504185+00:00'
+fetched_at: '2026-12-20T07:40:55.747057+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.860991Z'
+  evaluated_at: '2026-12-20T07:46:38.229975Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.860996Z'
-indexed_at: '2026-12-13T15:40:13.861014Z'
+  fetched_at: '2026-12-20T07:46:38.229980Z'
+indexed_at: '2026-12-20T07:46:38.229985Z'
 ---

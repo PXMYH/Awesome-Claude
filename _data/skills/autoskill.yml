@@ -15,18 +15,18 @@ prompt_preview: '---
   only when the user explicitly asks to analyze their recent work a...'
 full_prompt_length: 16844
 tools_mentioned:
-- azure
 - python
 - Python
+- azure
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/autoskill/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/autoskill/SKILL.md
-fetched_at: '2026-12-13T15:29:58.951689+00:00'
+fetched_at: '2026-12-20T07:35:42.440390+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.683551Z'
+  evaluated_at: '2026-12-20T07:46:34.235176Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.683556Z'
-indexed_at: '2026-12-13T15:40:10.683561Z'
+  fetched_at: '2026-12-20T07:46:34.235181Z'
+indexed_at: '2026-12-20T07:46:34.235186Z'

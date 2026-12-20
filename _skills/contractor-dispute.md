@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/contractor-dispute/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/contractor-dispute/SKILL.md
-fetched_at: '2026-12-13T15:35:38.673503+00:00'
+fetched_at: '2026-12-20T07:41:45.056570+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.515566Z'
+  evaluated_at: '2026-12-20T07:46:39.081541Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.515590Z'
-indexed_at: '2026-12-13T15:40:14.515599Z'
+  fetched_at: '2026-12-20T07:46:39.081557Z'
+indexed_at: '2026-12-20T07:46:39.081562Z'
 ---

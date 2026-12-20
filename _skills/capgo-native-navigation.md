@@ -15,18 +15,18 @@ prompt_preview: '---
   ev...'
 full_prompt_length: 14719
 tools_mentioned:
-- typescript
 - Vue
 - go
+- typescript
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-native-navigation/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-native-navigation/SKILL.md
-fetched_at: '2026-12-13T15:29:30.024105+00:00'
+fetched_at: '2026-12-20T07:35:09.901622+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.397596Z'
+  evaluated_at: '2026-12-20T07:46:33.875450Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.397600Z'
-indexed_at: '2026-12-13T15:40:10.397605Z'
+  fetched_at: '2026-12-20T07:46:33.875456Z'
+indexed_at: '2026-12-20T07:46:33.875461Z'
 ---

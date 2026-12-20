@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/operations/skills/quality-management/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/operations/skills/quality-management/SKILL.md
-fetched_at: '2026-12-13T15:32:30.331758+00:00'
+fetched_at: '2026-12-20T07:38:21.017947+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.191342Z'
+  evaluated_at: '2026-12-20T07:46:36.142756Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.191347Z'
-indexed_at: '2026-12-13T15:40:12.191368Z'
+  fetched_at: '2026-12-20T07:46:36.142761Z'
+indexed_at: '2026-12-20T07:46:36.142766Z'
 ---

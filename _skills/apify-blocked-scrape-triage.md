@@ -17,21 +17,21 @@ prompt_preview: '---
   a scraper that worked yesterday suddenly returns nothing....'
 full_prompt_length: 48320
 tools_mentioned:
-- REST
-- Go
-- rest
-- go
 - React
 - Vue
+- Go
+- rest
+- REST
+- go
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-blocked-scrape-triage/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-blocked-scrape-triage/SKILL.md
-fetched_at: '2026-12-13T15:31:51.265045+00:00'
+fetched_at: '2026-12-20T07:37:41.391587+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.751642Z'
+  evaluated_at: '2026-12-20T07:46:35.589519Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.751654Z'
-indexed_at: '2026-12-13T15:40:11.751660Z'
+  fetched_at: '2026-12-20T07:46:35.589527Z'
+indexed_at: '2026-12-20T07:46:35.589533Z'
 ---

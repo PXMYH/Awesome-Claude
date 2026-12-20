@@ -13,27 +13,27 @@ prompt_preview: '---
   the motion, builds the pages with parallel agents, then loops fixes, verdicts and
   a cold-eyes art director until only minor issues remain, the round cap of the chosen
   tier is reached, or a round fixes nothing. Announces its cost first and...'
-full_prompt_length: 73605
+full_prompt_length: 74000
 tools_mentioned:
-- vue
 - python
-- JavaScript
-- Go
-- WebSocket
 - react
-- rest
-- go
 - React
+- Vue
+- Go
+- vue
 - java
+- rest
+- WebSocket
+- JavaScript
 category: community
 category_display: Community
 source_repo: AThevon/genjutsu
 source_path: skills/bunshin/SKILL.md
 source_url: https://github.com/AThevon/genjutsu/blob/main/skills/bunshin/SKILL.md
-fetched_at: '2026-12-13T15:29:16.782899+00:00'
+fetched_at: '2026-12-20T07:34:55.983108+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.290346Z'
+  evaluated_at: '2026-12-20T07:46:33.742281Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.290351Z'
-indexed_at: '2026-12-13T15:40:10.290362Z'
+  fetched_at: '2026-12-20T07:46:33.742287Z'
+indexed_at: '2026-12-20T07:46:33.742292Z'
 ---

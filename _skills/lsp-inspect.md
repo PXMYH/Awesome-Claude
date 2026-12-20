@@ -16,22 +16,22 @@ prompt_preview: '---
   safety) using LSP-first strategies. Concurrency checks c...'
 full_prompt_length: 16883
 tools_mentioned:
-- JavaScript
-- Go
 - TypeScript
+- Go
 - Rust
-- go
 - Java
 - Python
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-inspect/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-inspect/SKILL.md
-fetched_at: '2026-12-13T15:32:14.141277+00:00'
+fetched_at: '2026-12-20T07:38:04.228370+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.982506Z'
+  evaluated_at: '2026-12-20T07:46:35.879949Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.982511Z'
-indexed_at: '2026-12-13T15:40:11.982530Z'
+  fetched_at: '2026-12-20T07:46:35.879954Z'
+indexed_at: '2026-12-20T07:46:35.879959Z'
 ---

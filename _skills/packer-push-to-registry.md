@@ -18,10 +18,10 @@ category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/packer/skills/push-to-registry/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/push-to-registry/SKILL.md
-fetched_at: '2026-12-13T15:33:30.616033+00:00'
+fetched_at: '2026-12-20T07:39:28.159657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.943535Z'
+  evaluated_at: '2026-12-20T07:46:37.078654Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.943539Z'
-indexed_at: '2026-12-13T15:40:12.943558Z'
+  fetched_at: '2026-12-20T07:46:37.078659Z'
+indexed_at: '2026-12-20T07:46:37.078664Z'
 ---

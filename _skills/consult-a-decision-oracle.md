@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/consult-a-decision-oracle/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/consult-a-decision-oracle/SKILL.md
-fetched_at: '2026-12-13T15:37:07.819729+00:00'
+fetched_at: '2026-12-20T07:43:22.335708+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.654616Z'
+  evaluated_at: '2026-12-20T07:46:40.532241Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.654644Z'
-indexed_at: '2026-12-13T15:40:15.654654Z'
+  fetched_at: '2026-12-20T07:46:40.532246Z'
+indexed_at: '2026-12-20T07:46:40.532258Z'
 ---

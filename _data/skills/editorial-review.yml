@@ -1,9 +1,9 @@
 id: editorial-review
 slug: editorial-review
 name: Editorial Review
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: editorial-review
@@ -21,17 +21,17 @@ prompt_preview: '---
 
   Require `story.md` and drafted chapters. Offer git init for tags, comparisons and
   collaboration. Get explicit approval before commits, tags, branch change...'
-full_prompt_length: 3697
+full_prompt_length: 3646
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/editorial-review/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/editorial-review/SKILL.md
-fetched_at: '2026-12-13T15:32:58.153493+00:00'
+fetched_at: '2026-12-20T07:38:51.652393+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.551707Z'
+  evaluated_at: '2026-12-20T07:46:36.592646Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.551711Z'
-indexed_at: '2026-12-13T15:40:12.551730Z'
+  fetched_at: '2026-12-20T07:46:36.592651Z'
+indexed_at: '2026-12-20T07:46:36.592656Z'

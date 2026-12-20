@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/empty-state-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/empty-state-writer/SKILL.md
-fetched_at: '2026-12-13T15:35:59.456507+00:00'
+fetched_at: '2026-12-20T07:42:10.108634+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.833287Z'
+  evaluated_at: '2026-12-20T07:46:39.502497Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.833292Z'
-indexed_at: '2026-12-13T15:40:14.833310Z'
+  fetched_at: '2026-12-20T07:46:39.502502Z'
+indexed_at: '2026-12-20T07:46:39.502512Z'
 ---

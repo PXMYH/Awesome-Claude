@@ -12,17 +12,17 @@ prompt_preview: "---\nname: audit-api-usage\ndescription: \"Inventory the integr
   \ Cutoffs\n\nIn March 2026 HubSpot replaced seman..."
 full_prompt_length: 8065
 tools_mentioned:
-- REST
 - python
+- REST
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/audit-api-usage/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/audit-api-usage/SKILL.md
-fetched_at: '2026-12-13T15:31:05.350569+00:00'
+fetched_at: '2026-12-20T07:36:52.956814+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.270523Z'
+  evaluated_at: '2026-12-20T07:46:34.976493Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.270534Z'
-indexed_at: '2026-12-13T15:40:11.270540Z'
+  fetched_at: '2026-12-20T07:46:34.976498Z'
+indexed_at: '2026-12-20T07:46:34.976507Z'

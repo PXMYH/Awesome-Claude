@@ -12,17 +12,17 @@ prompt_preview: "---\nname: buyer-eval-skill\nversion: 4.1.2\ndescription: |\n  
   \  - Write\n  - WebSearch\n  - WebFetch\n  - AskUserQuesti..."
 full_prompt_length: 8689
 tools_mentioned:
-- rest
 - Python
+- rest
 category: community
 category_display: Community
 source_repo: salespeak-ai/buyer-eval-skill
 source_path: SKILL.md
 source_url: https://github.com/salespeak-ai/buyer-eval-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:38:03.957220+00:00'
+fetched_at: '2026-12-20T07:44:24.432722+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.368241Z'
+  evaluated_at: '2026-12-20T07:46:41.450181Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.368245Z'
-indexed_at: '2026-12-13T15:40:16.368263Z'
+  fetched_at: '2026-12-20T07:46:41.450186Z'
+indexed_at: '2026-12-20T07:46:41.450191Z'
 ---

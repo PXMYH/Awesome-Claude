@@ -32,22 +32,22 @@ prompt_preview: '---
   2. **远程与生产日志访问门禁。** 默认仅分析用户已提供的本地日志文件或日...'
 full_prompt_length: 2246
 tools_mentioned:
-- Django
-- Docker
 - Go
-- AWS
+- Docker
 - FastAPI
-- Kubernetes
+- AWS
+- Django
 - Node.js
+- Kubernetes
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/log-analyzer/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/log-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:34:29.904423+00:00'
+fetched_at: '2026-12-20T07:40:30.626890+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.587023Z'
+  evaluated_at: '2026-12-20T07:46:37.878227Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,6 +61,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.587029Z'
-indexed_at: '2026-12-13T15:40:13.587051Z'
+  fetched_at: '2026-12-20T07:46:37.878233Z'
+indexed_at: '2026-12-20T07:46:37.878240Z'
 ---

@@ -18,10 +18,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/google-slides/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/google-slides/SKILL.md
-fetched_at: '2026-12-13T15:38:06.146136+00:00'
+fetched_at: '2026-12-20T07:44:26.838980+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.391449Z'
+  evaluated_at: '2026-12-20T07:46:41.479631Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.391454Z'
-indexed_at: '2026-12-13T15:40:16.391473Z'
+  fetched_at: '2026-12-20T07:46:41.479637Z'
+indexed_at: '2026-12-20T07:46:41.479641Z'
 ---

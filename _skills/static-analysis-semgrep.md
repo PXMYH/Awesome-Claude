@@ -13,20 +13,20 @@ prompt_preview: "---\nname: semgrep\ndescription: >-\n  Runs a Semgrep security 
   \ Uses Semgrep Pro for\n  cross-fi..."
 full_prompt_length: 14898
 tools_mentioned:
-- docker
-- javascript
 - python
+- docker
 - django
+- javascript
 - go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/static-analysis/skills/semgrep/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/static-analysis/skills/semgrep/SKILL.md
-fetched_at: '2026-12-13T15:38:36.483110+00:00'
+fetched_at: '2026-12-20T07:44:57.773247+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.604612Z'
+  evaluated_at: '2026-12-20T07:46:41.755472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.604617Z'
-indexed_at: '2026-12-13T15:40:16.604636Z'
+  fetched_at: '2026-12-20T07:46:41.755477Z'
+indexed_at: '2026-12-20T07:46:41.755482Z'
 ---

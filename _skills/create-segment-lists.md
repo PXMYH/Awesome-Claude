@@ -20,10 +20,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/create-segment-lists/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/create-segment-lists/SKILL.md
-fetched_at: '2026-12-13T15:31:07.377416+00:00'
+fetched_at: '2026-12-20T07:36:55.022823+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.298664Z'
+  evaluated_at: '2026-12-20T07:46:35.012967Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.298670Z'
-indexed_at: '2026-12-13T15:40:11.298694Z'
+  fetched_at: '2026-12-20T07:46:35.012972Z'
+indexed_at: '2026-12-20T07:46:35.012977Z'
 ---

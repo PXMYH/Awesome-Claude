@@ -16,17 +16,17 @@ prompt_preview: '---
   toolchains (Node 22/24, macos-26 vs xcode-27 runners, JDK 21, Gra...'
 full_prompt_length: 9898
 tools_mentioned:
-- java
 - Java
+- java
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-ci-cd/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-ci-cd/SKILL.md
-fetched_at: '2026-12-13T15:29:26.438182+00:00'
+fetched_at: '2026-12-20T07:35:05.999678+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.348901Z'
+  evaluated_at: '2026-12-20T07:46:33.814900Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.348907Z'
-indexed_at: '2026-12-13T15:40:10.348938Z'
+  fetched_at: '2026-12-20T07:46:33.814905Z'
+indexed_at: '2026-12-20T07:46:33.814910Z'
 ---

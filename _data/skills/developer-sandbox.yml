@@ -11,23 +11,23 @@ prompt_preview: "---\nname: developer-sandbox\ndescription: |\n  Design and buil
   \ playground\", \"developer trial\", \"s..."
 full_prompt_length: 14078
 tools_mentioned:
-- javascript
-- JavaScript
-- Go
 - TypeScript
-- Ruby
-- go
+- Go
 - Node.js
 - Python
+- javascript
+- Ruby
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-sandbox/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-sandbox/SKILL.md
-fetched_at: '2026-12-13T15:34:20.915272+00:00'
+fetched_at: '2026-12-20T07:40:21.194998+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.517893Z'
+  evaluated_at: '2026-12-20T07:46:37.791202Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.517898Z'
-indexed_at: '2026-12-13T15:40:13.517917Z'
+  fetched_at: '2026-12-20T07:46:37.791208Z'
+indexed_at: '2026-12-20T07:46:37.791213Z'

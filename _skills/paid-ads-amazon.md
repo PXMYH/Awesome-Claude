@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/paid-ads-amazon/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/paid-ads-amazon/SKILL.md
-fetched_at: '2026-12-13T15:36:42.249860+00:00'
+fetched_at: '2026-12-20T07:42:55.684045+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.440267Z'
+  evaluated_at: '2026-12-20T07:46:40.262843Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.440272Z'
-indexed_at: '2026-12-13T15:40:15.440291Z'
+  fetched_at: '2026-12-20T07:46:40.262848Z'
+indexed_at: '2026-12-20T07:46:40.262852Z'
 ---

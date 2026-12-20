@@ -12,18 +12,18 @@ prompt_preview: "---\nname: create-workflow\ndescription: >\n  Author a new agen
   \ Use when you have..."
 full_prompt_length: 21369
 tools_mentioned:
-- JavaScript
 - TypeScript
+- JavaScript
 - go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-workflow/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-workflow/SKILL.md
-fetched_at: '2026-12-13T15:37:10.859009+00:00'
+fetched_at: '2026-12-20T07:43:25.692530+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.696268Z'
+  evaluated_at: '2026-12-20T07:46:40.585400Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.696273Z'
-indexed_at: '2026-12-13T15:40:15.696287Z'
+  fetched_at: '2026-12-20T07:46:40.585405Z'
+indexed_at: '2026-12-20T07:46:40.585410Z'

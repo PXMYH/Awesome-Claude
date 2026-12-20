@@ -26,10 +26,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/corporate-strategy/skills/strategic-alliances/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/corporate-strategy/skills/strategic-alliances/SKILL.md
-fetched_at: '2026-12-13T15:32:16.776888+00:00'
+fetched_at: '2026-12-20T07:38:07.159941+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.009973Z'
+  evaluated_at: '2026-12-20T07:46:35.914377Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.009977Z'
-indexed_at: '2026-12-13T15:40:12.009998Z'
+  fetched_at: '2026-12-20T07:46:35.914383Z'
+indexed_at: '2026-12-20T07:46:35.914387Z'
 ---

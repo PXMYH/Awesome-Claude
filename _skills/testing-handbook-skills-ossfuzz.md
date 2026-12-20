@@ -25,22 +25,22 @@ prompt_preview: '---
   [OSS-Fuzz](https://google.githu...'
 full_prompt_length: 16740
 tools_mentioned:
-- docker
-- Docker
 - python
-- rust
+- docker
 - Rust
-- go
+- Docker
 - Python
+- rust
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/ossfuzz/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/ossfuzz/SKILL.md
-fetched_at: '2026-12-13T15:38:38.296406+00:00'
+fetched_at: '2026-12-20T07:44:59.687342+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.628521Z'
+  evaluated_at: '2026-12-20T07:46:41.785288Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.628526Z'
-indexed_at: '2026-12-13T15:40:16.628548Z'
+  fetched_at: '2026-12-20T07:46:41.785293Z'
+indexed_at: '2026-12-20T07:46:41.785302Z'
 ---

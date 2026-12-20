@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-severance/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-severance/SKILL.md
-fetched_at: '2026-12-13T15:34:41.606379+00:00'
+fetched_at: '2026-12-20T07:40:43.667205+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.703255Z'
+  evaluated_at: '2026-12-20T07:46:38.029572Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.703260Z'
-indexed_at: '2026-12-13T15:40:13.703264Z'
+  fetched_at: '2026-12-20T07:46:38.029577Z'
+indexed_at: '2026-12-20T07:46:38.029582Z'
 ---

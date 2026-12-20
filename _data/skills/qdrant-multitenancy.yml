@@ -20,10 +20,10 @@ category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-multitenancy/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-multitenancy/SKILL.md
-fetched_at: '2026-12-13T15:37:58.972364+00:00'
+fetched_at: '2026-12-20T07:44:19.374998+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.343383Z'
+  evaluated_at: '2026-12-20T07:46:41.418658Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.343388Z'
-indexed_at: '2026-12-13T15:40:16.343393Z'
+  fetched_at: '2026-12-20T07:46:41.418663Z'
+indexed_at: '2026-12-20T07:46:41.418668Z'

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JuliusBrussee/blueprint
 source_path: skills/spec/SKILL.md
 source_url: https://github.com/JuliusBrussee/blueprint/blob/main/skills/spec/SKILL.md
-fetched_at: '2026-12-13T15:29:56.165366+00:00'
+fetched_at: '2026-12-20T07:35:39.351790+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.663974Z'
+  evaluated_at: '2026-12-20T07:46:34.210423Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.663978Z'
-indexed_at: '2026-12-13T15:40:10.663983Z'
+  fetched_at: '2026-12-20T07:46:34.210428Z'
+indexed_at: '2026-12-20T07:46:34.210432Z'
 ---

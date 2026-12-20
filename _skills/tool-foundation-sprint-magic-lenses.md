@@ -19,10 +19,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-magic-lenses/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-magic-lenses/SKILL.md
-fetched_at: '2026-12-13T15:37:54.982124+00:00'
+fetched_at: '2026-12-20T07:44:15.292395+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.299473Z'
+  evaluated_at: '2026-12-20T07:46:41.363235Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.299494Z'
-indexed_at: '2026-12-13T15:40:16.299508Z'
+  fetched_at: '2026-12-20T07:46:41.363240Z'
+indexed_at: '2026-12-20T07:46:41.363244Z'
 ---

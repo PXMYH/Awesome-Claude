@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-security/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-security/SKILL.md
-fetched_at: '2026-12-13T15:29:28.808163+00:00'
+fetched_at: '2026-12-20T07:35:08.662369+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.381620Z'
+  evaluated_at: '2026-12-20T07:46:33.855429Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.381625Z'
-indexed_at: '2026-12-13T15:40:10.381643Z'
+  fetched_at: '2026-12-20T07:46:33.855434Z'
+indexed_at: '2026-12-20T07:46:33.855439Z'
 ---

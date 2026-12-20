@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/record-negative-evidence/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/record-negative-evidence/SKILL.md
-fetched_at: '2026-12-13T15:37:32.222621+00:00'
+fetched_at: '2026-12-20T07:43:49.911456+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.998689Z'
+  evaluated_at: '2026-12-20T07:46:40.971574Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.998694Z'
-indexed_at: '2026-12-13T15:40:15.998715Z'
+  fetched_at: '2026-12-20T07:46:40.971580Z'
+indexed_at: '2026-12-20T07:46:40.971584Z'
 ---

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/batch-background-swap/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/batch-background-swap/SKILL.md
-fetched_at: '2026-12-13T15:39:11.413155+00:00'
+fetched_at: '2026-12-20T07:45:36.275130+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.963607Z'
+  evaluated_at: '2026-12-20T07:46:42.214833Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.963612Z'
-indexed_at: '2026-12-13T15:40:16.963629Z'
+  fetched_at: '2026-12-20T07:46:42.214838Z'
+indexed_at: '2026-12-20T07:46:42.214847Z'
 ---

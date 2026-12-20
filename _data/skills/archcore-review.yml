@@ -22,10 +22,10 @@ category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore/skills/review/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore/skills/review/SKILL.md
-fetched_at: '2026-12-13T15:31:57.031542+00:00'
+fetched_at: '2026-12-20T07:37:47.268654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.816466Z'
+  evaluated_at: '2026-12-20T07:46:35.670402Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.816495Z'
-indexed_at: '2026-12-13T15:40:11.816500Z'
+  fetched_at: '2026-12-20T07:46:35.670407Z'
+indexed_at: '2026-12-20T07:46:35.670412Z'

@@ -28,10 +28,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/marketing-engineer/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/marketing-engineer/SKILL.md
-fetched_at: '2026-12-13T15:32:46.934035+00:00'
+fetched_at: '2026-12-20T07:38:38.742836+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.403191Z'
+  evaluated_at: '2026-12-20T07:46:36.407189Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.403196Z'
-indexed_at: '2026-12-13T15:40:12.403229Z'
+  fetched_at: '2026-12-20T07:46:36.407194Z'
+indexed_at: '2026-12-20T07:46:36.407203Z'
 ---

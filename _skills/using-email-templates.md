@@ -13,23 +13,23 @@ prompt_preview: "---\nname: using-email-templates\ndescription: >-\n  Use when c
 full_prompt_length: 5548
 tools_mentioned:
 - python
-- Node.js
-- Java
-- PHP
-- Ruby
 - java
-- php
-- ruby
+- Java
 - Python
+- PHP
+- php
+- Ruby
+- ruby
+- Node.js
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/using-email-templates/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/using-email-templates/SKILL.md
-fetched_at: '2026-12-13T15:34:34.616746+00:00'
+fetched_at: '2026-12-20T07:40:35.672617+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.623540Z'
+  evaluated_at: '2026-12-20T07:46:37.925140Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.623563Z'
-indexed_at: '2026-12-13T15:40:13.623568Z'
+  fetched_at: '2026-12-20T07:46:37.925145Z'
+indexed_at: '2026-12-20T07:46:37.925149Z'
 ---

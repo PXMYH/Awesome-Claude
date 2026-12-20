@@ -23,17 +23,17 @@ prompt_preview: '---
 full_prompt_length: 7641
 tools_mentioned:
 - React
-- rest
 - SQLite
-category: 07-specialized-domains
-category_display: 07 Specialized Domains
+- rest
+category: specialized-domains
+category_display: Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/fitness-app-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/fitness-app-architect.md
-fetched_at: '2026-12-19T07:27:41.359609Z'
+fetched_at: '2026-12-20T07:37:16.552823+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.726322Z'
+  evaluated_at: '2026-12-20T07:46:35.340826Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27406
-  forks: 3144
+  stars: 27425
+  forks: 3143
   open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-19T07:28:02.181612Z'
-indexed_at: '2026-12-19T07:28:44.726336Z'
+  fetched_at: '2026-12-20T07:45:51.227802Z'
+indexed_at: '2026-12-20T07:46:35.340836Z'
 ---

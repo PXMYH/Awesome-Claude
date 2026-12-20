@@ -28,10 +28,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/testing-handbook-generator/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/testing-handbook-generator/SKILL.md
-fetched_at: '2026-12-13T15:38:38.544563+00:00'
+fetched_at: '2026-12-20T07:44:59.936023+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.632140Z'
+  evaluated_at: '2026-12-20T07:46:41.789874Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.632145Z'
-indexed_at: '2026-12-13T15:40:16.632163Z'
+  fetched_at: '2026-12-20T07:46:41.789879Z'
+indexed_at: '2026-12-20T07:46:41.789883Z'
 ---

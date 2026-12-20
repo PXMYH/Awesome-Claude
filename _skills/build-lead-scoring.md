@@ -14,17 +14,17 @@ prompt_preview: "---\nname: build-lead-scoring\ndescription: \"Create a comprehe
   \ and an Engagement score (behavioral si..."
 full_prompt_length: 13404
 tools_mentioned:
-- Go
 - python
+- Go
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/build-lead-scoring/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/build-lead-scoring/SKILL.md
-fetched_at: '2026-12-13T15:31:05.776254+00:00'
+fetched_at: '2026-12-20T07:36:53.366774+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.276159Z'
+  evaluated_at: '2026-12-20T07:46:34.984312Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.276164Z'
-indexed_at: '2026-12-13T15:40:11.276182Z'
+  fetched_at: '2026-12-20T07:46:34.984317Z'
+indexed_at: '2026-12-20T07:46:34.984322Z'
 ---

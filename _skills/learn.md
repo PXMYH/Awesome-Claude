@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/learn/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/learn/SKILL.md
-fetched_at: '2026-12-13T15:37:23.810814+00:00'
+fetched_at: '2026-12-20T07:43:40.085624+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.876964Z'
+  evaluated_at: '2026-12-20T07:46:40.815831Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.876968Z'
-indexed_at: '2026-12-13T15:40:15.876988Z'
+  fetched_at: '2026-12-20T07:46:40.815837Z'
+indexed_at: '2026-12-20T07:46:40.815842Z'
 ---

@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-xhs-note-data-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-xhs-note-data-review/SKILL.md
-fetched_at: '2026-12-13T15:35:30.587516+00:00'
+fetched_at: '2026-12-20T07:41:36.022864+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.399380Z'
+  evaluated_at: '2026-12-20T07:46:38.935092Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.399384Z'
-indexed_at: '2026-12-13T15:40:14.399388Z'
+  fetched_at: '2026-12-20T07:46:38.935097Z'
+indexed_at: '2026-12-20T07:46:38.935103Z'
 ---

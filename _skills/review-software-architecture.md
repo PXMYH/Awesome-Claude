@@ -13,23 +13,23 @@ prompt_preview: "---\nname: review-software-architecture\ndescription: >\n  Revi
   \ or evaluating readiness for signifi..."
 full_prompt_length: 11918
 tools_mentioned:
-- REST
-- gRPC
-- PostgreSQL
-- JavaScript
 - TypeScript
-- Redis
 - GraphQL
+- gRPC
 - Python
+- PostgreSQL
+- Redis
+- REST
+- JavaScript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/review-software-architecture/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/review-software-architecture/SKILL.md
-fetched_at: '2026-12-13T15:37:35.217093+00:00'
+fetched_at: '2026-12-20T07:43:53.446453+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.045301Z'
+  evaluated_at: '2026-12-20T07:46:41.032510Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.045336Z'
-indexed_at: '2026-12-13T15:40:16.045347Z'
+  fetched_at: '2026-12-20T07:46:41.032516Z'
+indexed_at: '2026-12-20T07:46:41.032522Z'
 ---

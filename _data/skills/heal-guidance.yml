@@ -12,17 +12,17 @@ prompt_preview: "---\nname: heal-guidance\ndescription: >\n  Guide a person thro
   \ imbalance (fatigue, emotional\n  stag..."
 full_prompt_length: 18660
 tools_mentioned:
-- rest
 - Rest
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/heal-guidance/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/heal-guidance/SKILL.md
-fetched_at: '2026-12-13T15:37:20.638734+00:00'
+fetched_at: '2026-12-20T07:43:36.480474+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.831908Z'
+  evaluated_at: '2026-12-20T07:46:40.758008Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.831935Z'
-indexed_at: '2026-12-13T15:40:15.831944Z'
+  fetched_at: '2026-12-20T07:46:40.758014Z'
+indexed_at: '2026-12-20T07:46:40.758019Z'

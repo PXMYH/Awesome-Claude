@@ -30,10 +30,10 @@ category_display: Community
 source_repo: jangtrinh/design-os-3d-blender
 source_path: skills/design-os-3d-blender/SKILL.md
 source_url: https://github.com/jangtrinh/design-os-3d-blender/blob/main/skills/design-os-3d-blender/SKILL.md
-fetched_at: '2026-12-13T15:34:16.579857+00:00'
+fetched_at: '2026-12-20T07:40:16.493718+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.481031Z'
+  evaluated_at: '2026-12-20T07:46:37.744420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.481035Z'
-indexed_at: '2026-12-13T15:40:13.481056Z'
+  fetched_at: '2026-12-20T07:46:37.744425Z'
+indexed_at: '2026-12-20T07:46:37.744430Z'

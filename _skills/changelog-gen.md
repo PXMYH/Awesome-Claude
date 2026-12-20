@@ -37,10 +37,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/changelog-gen/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/changelog-gen/SKILL.md
-fetched_at: '2026-12-13T15:34:28.639678+00:00'
+fetched_at: '2026-12-20T07:40:29.207990+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.567824Z'
+  evaluated_at: '2026-12-20T07:46:37.854681Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.567829Z'
-indexed_at: '2026-12-13T15:40:13.567848Z'
+  fetched_at: '2026-12-20T07:46:37.854686Z'
+indexed_at: '2026-12-20T07:46:37.854692Z'
 ---

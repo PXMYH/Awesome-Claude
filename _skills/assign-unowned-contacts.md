@@ -14,18 +14,18 @@ prompt_preview: "---\nname: assign-unowned-contacts\ndescription: \"Assign an ow
   \ gaps in reporting, prevent proper lead rout..."
 full_prompt_length: 8486
 tools_mentioned:
-- Go
 - python
 - Python
+- Go
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/assign-unowned-contacts/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/assign-unowned-contacts/SKILL.md
-fetched_at: '2026-12-13T15:31:05.220660+00:00'
+fetched_at: '2026-12-20T07:36:52.821661+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.268593Z'
+  evaluated_at: '2026-12-20T07:46:34.974061Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.268598Z'
-indexed_at: '2026-12-13T15:40:11.268602Z'
+  fetched_at: '2026-12-20T07:46:34.974066Z'
+indexed_at: '2026-12-20T07:46:34.974071Z'
 ---

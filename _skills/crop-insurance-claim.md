@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/crop-insurance-claim/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/crop-insurance-claim/SKILL.md
-fetched_at: '2026-12-13T15:35:41.494094+00:00'
+fetched_at: '2026-12-20T07:41:48.949393+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.556283Z'
+  evaluated_at: '2026-12-20T07:46:39.145448Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.556288Z'
-indexed_at: '2026-12-13T15:40:14.556308Z'
+  fetched_at: '2026-12-20T07:46:39.145453Z'
+indexed_at: '2026-12-20T07:46:39.145458Z'
 ---

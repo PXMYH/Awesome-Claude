@@ -17,20 +17,20 @@ prompt_preview: '---
   files; working with templates (.potx), layouts, speaker notes, or com...'
 full_prompt_length: 28171
 tools_mentioned:
-- Python
 - python
-- go
-- rest
 - react
+- Python
+- rest
+- go
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/pptx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md
-fetched_at: '2026-12-19T07:27:55.183062Z'
+fetched_at: '2026-12-20T07:37:39.278456+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.922486Z'
+  evaluated_at: '2026-12-20T07:46:35.562354Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 209618
-  forks: 24532
-  open_issues: 1636
+  stars: 209989
+  forks: 24566
+  open_issues: 1641
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-19T07:28:02.737172Z'
-indexed_at: '2026-12-19T07:28:44.922505Z'
+  fetched_at: '2026-12-20T07:45:51.805399Z'
+indexed_at: '2026-12-20T07:46:35.562364Z'
 ---

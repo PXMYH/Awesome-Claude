@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-native-builds/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-native-builds/SKILL.md
-fetched_at: '2026-12-13T15:29:29.889743+00:00'
+fetched_at: '2026-12-20T07:35:09.757076+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.395823Z'
+  evaluated_at: '2026-12-20T07:46:33.873171Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.395828Z'
-indexed_at: '2026-12-13T15:40:10.395832Z'
+  fetched_at: '2026-12-20T07:46:33.873176Z'
+indexed_at: '2026-12-20T07:46:33.873184Z'
 ---

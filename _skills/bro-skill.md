@@ -35,10 +35,10 @@ category_display: Community
 source_repo: luchasarie/bro-skill
 source_path: SKILL.md
 source_url: https://github.com/luchasarie/bro-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:34:32.172321+00:00'
+fetched_at: '2026-12-20T07:40:33.157703+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.606815Z'
+  evaluated_at: '2026-12-20T07:46:37.903604Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.606821Z'
-indexed_at: '2026-12-13T15:40:13.606847Z'
+  fetched_at: '2026-12-20T07:46:37.903610Z'
+indexed_at: '2026-12-20T07:46:37.903615Z'
 ---

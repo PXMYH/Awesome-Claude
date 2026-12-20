@@ -31,17 +31,17 @@ prompt_preview: '---
   `.evolver.json` must exi...'
 full_prompt_length: 14113
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: raphaelchristi/harness-evolver
 source_path: skills/evolve/SKILL.md
 source_url: https://github.com/raphaelchristi/harness-evolver/blob/main/skills/evolve/SKILL.md
-fetched_at: '2026-12-13T15:38:00.745783+00:00'
+fetched_at: '2026-12-20T07:44:21.166691+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.357702Z'
+  evaluated_at: '2026-12-20T07:46:41.436599Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.357707Z'
-indexed_at: '2026-12-13T15:40:16.357728Z'
+  fetched_at: '2026-12-20T07:46:41.436604Z'
+indexed_at: '2026-12-20T07:46:41.436609Z'
 ---

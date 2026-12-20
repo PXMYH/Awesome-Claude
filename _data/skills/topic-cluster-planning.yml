@@ -30,10 +30,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/topic-cluster-planning/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/topic-cluster-planning/SKILL.md
-fetched_at: '2026-12-13T15:34:11.076228+00:00'
+fetched_at: '2026-12-20T07:40:10.994654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.444455Z'
+  evaluated_at: '2026-12-20T07:46:37.700822Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.444459Z'
-indexed_at: '2026-12-13T15:40:13.444478Z'
+  fetched_at: '2026-12-20T07:46:37.700827Z'
+indexed_at: '2026-12-20T07:46:37.700832Z'

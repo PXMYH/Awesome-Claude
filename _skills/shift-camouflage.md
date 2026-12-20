@@ -13,17 +13,17 @@ prompt_preview: "---\nname: shift-camouflage\ndescription: >\n  Implement cuttle
   \ when reducing attack\n  surf..."
 full_prompt_length: 14528
 tools_mentioned:
-- Kubernetes
 - kubernetes
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/shift-camouflage/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/shift-camouflage/SKILL.md
-fetched_at: '2026-12-13T15:37:39.214954+00:00'
+fetched_at: '2026-12-20T07:43:58.082116+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.106369Z'
+  evaluated_at: '2026-12-20T07:46:41.110640Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.106374Z'
-indexed_at: '2026-12-13T15:40:16.106395Z'
+  fetched_at: '2026-12-20T07:46:41.110645Z'
+indexed_at: '2026-12-20T07:46:41.110650Z'
 ---

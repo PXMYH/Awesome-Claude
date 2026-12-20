@@ -25,10 +25,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-refactor/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-refactor/SKILL.md
-fetched_at: '2026-12-13T15:32:14.542886+00:00'
+fetched_at: '2026-12-20T07:38:04.683958+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.988142Z'
+  evaluated_at: '2026-12-20T07:46:35.886744Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.988169Z'
-indexed_at: '2026-12-13T15:40:11.988182Z'
+  fetched_at: '2026-12-20T07:46:35.886750Z'
+indexed_at: '2026-12-20T07:46:35.886755Z'
 ---

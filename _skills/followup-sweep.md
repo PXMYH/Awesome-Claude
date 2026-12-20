@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/followup-sweep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/followup-sweep/SKILL.md
-fetched_at: '2026-12-13T15:36:14.785451+00:00'
+fetched_at: '2026-12-20T07:42:27.525889+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.064755Z'
+  evaluated_at: '2026-12-20T07:46:39.796875Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.064760Z'
-indexed_at: '2026-12-13T15:40:15.064778Z'
+  fetched_at: '2026-12-20T07:46:39.796880Z'
+indexed_at: '2026-12-20T07:46:39.796889Z'
 ---

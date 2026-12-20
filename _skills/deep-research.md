@@ -12,17 +12,17 @@ prompt_preview: "---\nname: deep-research\ndescription: \"Execute autonomous mul
   \ and synthesize information into compreh..."
 full_prompt_length: 2732
 tools_mentioned:
-- Kubernetes
 - Python
+- Kubernetes
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/deep-research/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/deep-research/SKILL.md
-fetched_at: '2026-12-13T15:38:05.024065+00:00'
+fetched_at: '2026-12-20T07:44:25.574835+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.375298Z'
+  evaluated_at: '2026-12-20T07:46:41.459254Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.375302Z'
-indexed_at: '2026-12-13T15:40:16.375319Z'
+  fetched_at: '2026-12-20T07:46:41.459259Z'
+indexed_at: '2026-12-20T07:46:41.459264Z'
 ---

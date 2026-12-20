@@ -29,10 +29,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-aesthetic-coherence-check/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-aesthetic-coherence-check/SKILL.md
-fetched_at: '2026-12-13T15:33:37.646194+00:00'
+fetched_at: '2026-12-20T07:39:35.929495+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.015900Z'
+  evaluated_at: '2026-12-20T07:46:37.169770Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.015905Z'
-indexed_at: '2026-12-13T15:40:13.015926Z'
+  fetched_at: '2026-12-20T07:46:37.169775Z'
+indexed_at: '2026-12-20T07:46:37.169779Z'
 ---

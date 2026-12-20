@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/social-post-craft/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/social-post-craft/SKILL.md
-fetched_at: '2026-12-13T15:32:28.732247+00:00'
+fetched_at: '2026-12-20T07:38:19.255872+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.168570Z'
+  evaluated_at: '2026-12-20T07:46:36.114345Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.168574Z'
-indexed_at: '2026-12-13T15:40:12.168594Z'
+  fetched_at: '2026-12-20T07:46:36.114350Z'
+indexed_at: '2026-12-20T07:46:36.114355Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/creative-thinking-for-research/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/creative-thinking-for-research/SKILL.md
-fetched_at: '2026-12-13T15:30:26.056363+00:00'
+fetched_at: '2026-12-20T07:36:10.326717+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.028137Z'
+  evaluated_at: '2026-12-20T07:46:34.669724Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.028178Z'
-indexed_at: '2026-12-13T15:40:11.028184Z'
+  fetched_at: '2026-12-20T07:46:34.669729Z'
+indexed_at: '2026-12-20T07:46:34.669734Z'
 ---

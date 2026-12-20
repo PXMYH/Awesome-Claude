@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/people/skills/employment-compliance/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/people/skills/employment-compliance/SKILL.md
-fetched_at: '2026-12-13T15:32:31.538309+00:00'
+fetched_at: '2026-12-20T07:38:22.223013+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.206801Z'
+  evaluated_at: '2026-12-20T07:46:36.162214Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.206806Z'
-indexed_at: '2026-12-13T15:40:12.206828Z'
+  fetched_at: '2026-12-20T07:46:36.162219Z'
+indexed_at: '2026-12-20T07:46:36.162224Z'

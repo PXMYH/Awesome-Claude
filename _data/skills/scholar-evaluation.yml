@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scholar-evaluation/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scholar-evaluation/SKILL.md
-fetched_at: '2026-12-13T15:30:15.420575+00:00'
+fetched_at: '2026-12-20T07:35:59.353118+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.923551Z'
+  evaluated_at: '2026-12-20T07:46:34.537333Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.923556Z'
-indexed_at: '2026-12-13T15:40:10.923560Z'
+  fetched_at: '2026-12-20T07:46:34.537338Z'
+indexed_at: '2026-12-20T07:46:34.537347Z'

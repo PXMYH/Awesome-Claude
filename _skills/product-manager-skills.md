@@ -34,10 +34,10 @@ category_display: Community
 source_repo: Digidai/product-manager-skills
 source_path: SKILL.md
 source_url: https://github.com/Digidai/product-manager-skills/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:29:36.600467+00:00'
+fetched_at: '2026-12-20T07:35:16.701064+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.450260Z'
+  evaluated_at: '2026-12-20T07:46:33.940631Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.450265Z'
-indexed_at: '2026-12-13T15:40:10.450270Z'
+  fetched_at: '2026-12-20T07:46:33.940636Z'
+indexed_at: '2026-12-20T07:46:33.940646Z'
 ---

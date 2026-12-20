@@ -23,10 +23,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/gemini-api/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/gemini-api/SKILL.md
-fetched_at: '2026-12-13T15:38:05.255443+00:00'
+fetched_at: '2026-12-20T07:44:25.840559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.378813Z'
+  evaluated_at: '2026-12-20T07:46:41.463736Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.378818Z'
-indexed_at: '2026-12-13T15:40:16.378836Z'
+  fetched_at: '2026-12-20T07:46:41.463742Z'
+indexed_at: '2026-12-20T07:46:41.463750Z'
 ---

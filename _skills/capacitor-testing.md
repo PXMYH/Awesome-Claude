@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 8142
 tools_mentioned:
 - React
-- Angular
 - Vue
+- Angular
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-testing/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-testing/SKILL.md
-fetched_at: '2026-12-13T15:29:29.070196+00:00'
+fetched_at: '2026-12-20T07:35:08.908632+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.385085Z'
+  evaluated_at: '2026-12-20T07:46:33.859891Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.385091Z'
-indexed_at: '2026-12-13T15:40:10.385114Z'
+  fetched_at: '2026-12-20T07:46:33.859896Z'
+indexed_at: '2026-12-20T07:46:33.859901Z'
 ---

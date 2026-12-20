@@ -22,17 +22,17 @@ tools_mentioned:
 - python
 - TypeScript
 - Rust
-- Node.js
 - Python
+- Node.js
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/liteparse/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/liteparse/SKILL.md
-fetched_at: '2026-12-13T15:30:06.575343+00:00'
+fetched_at: '2026-12-20T07:35:50.228227+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.791796Z'
+  evaluated_at: '2026-12-20T07:46:34.375241Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.791801Z'
-indexed_at: '2026-12-13T15:40:10.791831Z'
+  fetched_at: '2026-12-20T07:46:34.375246Z'
+indexed_at: '2026-12-20T07:46:34.375255Z'

@@ -15,18 +15,18 @@ prompt_preview: '---
   renders native grouped rows like an iOS Settings screen — it is NOT a v...'
 full_prompt_length: 7169
 tools_mentioned:
-- Go
 - React
+- Go
 - react
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-ui/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-ui/SKILL.md
-fetched_at: '2026-12-13T15:33:22.986079+00:00'
+fetched_at: '2026-12-20T07:39:20.040518+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.884594Z'
+  evaluated_at: '2026-12-20T07:46:37.005906Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.884598Z'
-indexed_at: '2026-12-13T15:40:12.884620Z'
+  fetched_at: '2026-12-20T07:46:37.005912Z'
+indexed_at: '2026-12-20T07:46:37.005916Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-git-branches/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-git-branches/SKILL.md
-fetched_at: '2026-12-13T15:37:25.005347+00:00'
+fetched_at: '2026-12-20T07:43:41.475851+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.893419Z'
+  evaluated_at: '2026-12-20T07:46:40.836219Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.893424Z'
-indexed_at: '2026-12-13T15:40:15.893444Z'
+  fetched_at: '2026-12-20T07:46:40.836225Z'
+indexed_at: '2026-12-20T07:46:40.836230Z'
 ---

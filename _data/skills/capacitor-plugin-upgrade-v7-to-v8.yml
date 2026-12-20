@@ -11,17 +11,17 @@ prompt_preview: "---\nname: capacitor-plugin-upgrade-v7-to-v8\ndescription: >-\n
   \ google-ser..."
 full_prompt_length: 7082
 tools_mentioned:
-- Node.js
 - Java
+- Node.js
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-plugin-upgrade-v7-to-v8/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-plugin-upgrade-v7-to-v8/SKILL.md
-fetched_at: '2026-12-13T15:29:28.138600+00:00'
+fetched_at: '2026-12-20T07:35:07.929926+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.372396Z'
+  evaluated_at: '2026-12-20T07:46:33.844083Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.372402Z'
-indexed_at: '2026-12-13T15:40:10.372407Z'
+  fetched_at: '2026-12-20T07:46:33.844089Z'
+indexed_at: '2026-12-20T07:46:33.844093Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/current-practice-check/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/current-practice-check/SKILL.md
-fetched_at: '2026-12-13T15:35:42.688688+00:00'
+fetched_at: '2026-12-20T07:41:50.353519+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.573907Z'
+  evaluated_at: '2026-12-20T07:46:39.169104Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.573912Z'
-indexed_at: '2026-12-13T15:40:14.573932Z'
+  fetched_at: '2026-12-20T07:46:39.169109Z'
+indexed_at: '2026-12-20T07:46:39.169114Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/au-rental-bond-dispute-prep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/au-rental-bond-dispute-prep/SKILL.md
-fetched_at: '2026-12-13T15:34:50.561164+00:00'
+fetched_at: '2026-12-20T07:40:53.547603+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.832912Z'
+  evaluated_at: '2026-12-20T07:46:38.194101Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.832916Z'
-indexed_at: '2026-12-13T15:40:13.832920Z'
+  fetched_at: '2026-12-20T07:46:38.194106Z'
+indexed_at: '2026-12-20T07:46:38.194112Z'
 ---

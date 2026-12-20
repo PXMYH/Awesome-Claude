@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-audit-busy-season-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-audit-busy-season-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:10.146862+00:00'
+fetched_at: '2026-12-20T07:41:13.961704+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.111523Z'
+  evaluated_at: '2026-12-20T07:46:38.552288Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.111527Z'
-indexed_at: '2026-12-13T15:40:14.111531Z'
+  fetched_at: '2026-12-20T07:46:38.552294Z'
+indexed_at: '2026-12-20T07:46:38.552299Z'
 ---

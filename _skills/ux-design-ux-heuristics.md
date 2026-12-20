@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/ux-design/skills/ux-heuristics/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/ux-design/skills/ux-heuristics/SKILL.md
-fetched_at: '2026-12-13T15:39:00.647728+00:00'
+fetched_at: '2026-12-20T07:45:24.477781+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.829707Z'
+  evaluated_at: '2026-12-20T07:46:42.041003Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.829712Z'
-indexed_at: '2026-12-13T15:40:16.829732Z'
+  fetched_at: '2026-12-20T07:46:42.041008Z'
+indexed_at: '2026-12-20T07:46:42.041013Z'
 ---

@@ -13,18 +13,18 @@ prompt_preview: "---\nname: 0xarchive-backtest\nversion: 0.1.0\ndescription: >\n
   \ is skilled or lucky.\n  Every run goes into a tr..."
 full_prompt_length: 9633
 tools_mentioned:
-- go
-- Rust
 - Python
+- Rust
+- go
 category: community
 category_display: Community
 source_repo: 0xArchiveIO/0xarchive-quant
 source_path: skills/backtest/SKILL.md
 source_url: https://github.com/0xArchiveIO/0xarchive-quant/blob/main/skills/backtest/SKILL.md
-fetched_at: '2026-12-13T15:29:11.729034+00:00'
+fetched_at: '2026-12-20T07:34:50.878637+00:00'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-13T15:39:35.977529Z'
+  evaluated_at: '2026-12-20T07:46:00.828832Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.260193Z'
-indexed_at: '2026-12-13T15:40:10.260232Z'
+  fetched_at: '2026-12-20T07:46:33.703433Z'
+indexed_at: '2026-12-20T07:46:33.703449Z'
 ---

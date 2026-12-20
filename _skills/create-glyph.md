@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-glyph/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-glyph/SKILL.md
-fetched_at: '2026-12-13T15:37:09.550824+00:00'
+fetched_at: '2026-12-20T07:43:24.257941+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.677979Z'
+  evaluated_at: '2026-12-20T07:46:40.561968Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.677983Z'
-indexed_at: '2026-12-13T15:40:15.678002Z'
+  fetched_at: '2026-12-20T07:46:40.561974Z'
+indexed_at: '2026-12-20T07:46:40.561978Z'
 ---

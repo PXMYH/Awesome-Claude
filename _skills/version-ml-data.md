@@ -13,20 +13,20 @@ prompt_preview: "---\nname: version-ml-data\ndescription: >\n  Version machine l
   \ or auditing data lineage f..."
 full_prompt_length: 11003
 tools_mentioned:
-- aws
 - python
-- AWS
 - Azure
 - Python
+- AWS
+- aws
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/version-ml-data/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/version-ml-data/SKILL.md
-fetched_at: '2026-12-13T15:37:44.188116+00:00'
+fetched_at: '2026-12-20T07:44:03.842357+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.179766Z'
+  evaluated_at: '2026-12-20T07:46:41.209645Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.179770Z'
-indexed_at: '2026-12-13T15:40:16.179791Z'
+  fetched_at: '2026-12-20T07:46:41.209651Z'
+indexed_at: '2026-12-20T07:46:41.209656Z'
 ---

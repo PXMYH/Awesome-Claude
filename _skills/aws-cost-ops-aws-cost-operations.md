@@ -19,19 +19,19 @@ prompt_preview: '---
   s...'
 full_prompt_length: 9464
 tools_mentioned:
-- rest
 - AWS
-- Kubernetes
 - aws
+- rest
+- Kubernetes
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-cost-ops/skills/aws-cost-operations/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-cost-ops/skills/aws-cost-operations/SKILL.md
-fetched_at: '2026-12-13T15:39:24.007371+00:00'
+fetched_at: '2026-12-20T07:45:48.657384+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.042962Z'
+  evaluated_at: '2026-12-20T07:46:42.314449Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.042967Z'
-indexed_at: '2026-12-13T15:40:17.042989Z'
+  fetched_at: '2026-12-20T07:46:42.314454Z'
+indexed_at: '2026-12-20T07:46:42.314459Z'
 ---

@@ -32,10 +32,10 @@ category_display: Community
 source_repo: HeshamFS/materials-simulation-skills
 source_path: skills/GROUNDED_EXPLANATIONS.md
 source_url: https://github.com/HeshamFS/materials-simulation-skills/blob/main/skills/GROUNDED_EXPLANATIONS.md
-fetched_at: '2026-12-13T15:29:38.809326+00:00'
+fetched_at: '2026-12-20T07:35:18.957047+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.457813Z'
+  evaluated_at: '2026-12-20T07:46:33.950503Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.457819Z'
-indexed_at: '2026-12-13T15:40:10.457844Z'
+  fetched_at: '2026-12-20T07:46:33.950508Z'
+indexed_at: '2026-12-20T07:46:33.950513Z'

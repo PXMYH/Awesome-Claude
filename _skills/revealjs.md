@@ -28,19 +28,19 @@ prompt_preview: '---
   A reveal.js presentatio...'
 full_prompt_length: 18982
 tools_mentioned:
+- javascript
+- Node.js
 - rest
 - rust
-- Node.js
-- javascript
 category: community
 category_display: Community
 source_repo: ryanbbrown/revealjs-skill
 source_path: skills/revealjs/SKILL.md
 source_url: https://github.com/ryanbbrown/revealjs-skill/blob/main/skills/revealjs/SKILL.md
-fetched_at: '2026-12-13T15:38:03.324584+00:00'
+fetched_at: '2026-12-20T07:44:23.778854+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.366503Z'
+  evaluated_at: '2026-12-20T07:46:41.447932Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.366523Z'
-indexed_at: '2026-12-13T15:40:16.366528Z'
+  fetched_at: '2026-12-20T07:46:41.447937Z'
+indexed_at: '2026-12-20T07:46:41.447942Z'
 ---

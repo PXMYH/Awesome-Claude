@@ -19,10 +19,10 @@ category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/brief-outline-generator/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/brief-outline-generator/SKILL.md
-fetched_at: '2026-12-13T15:29:39.815132+00:00'
+fetched_at: '2026-12-20T07:35:20.150832+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.463378Z'
+  evaluated_at: '2026-12-20T07:46:33.957417Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.463383Z'
-indexed_at: '2026-12-13T15:40:10.463405Z'
+  fetched_at: '2026-12-20T07:46:33.957422Z'
+indexed_at: '2026-12-20T07:46:33.957427Z'
 ---

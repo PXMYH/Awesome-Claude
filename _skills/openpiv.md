@@ -19,19 +19,19 @@ prompt_preview: '---
   compatibility: Requires Python 3.10+ with openpiv installed (uv pip install openpi...'
 full_prompt_length: 19019
 tools_mentioned:
-- rust
 - python
-- Rust
 - Python
+- Rust
+- rust
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/openpiv/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/openpiv/SKILL.md
-fetched_at: '2026-12-13T15:30:09.799613+00:00'
+fetched_at: '2026-12-20T07:35:53.614236+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.836624Z'
+  evaluated_at: '2026-12-20T07:46:34.431728Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.836629Z'
-indexed_at: '2026-12-13T15:40:10.836634Z'
+  fetched_at: '2026-12-20T07:46:34.431734Z'
+indexed_at: '2026-12-20T07:46:34.431738Z'
 ---

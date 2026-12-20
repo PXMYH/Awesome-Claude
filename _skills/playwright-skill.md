@@ -20,17 +20,17 @@ prompt_preview: '---
   Pla...'
 full_prompt_length: 7741
 tools_mentioned:
-- Node.js
 - javascript
+- Node.js
 category: community
 category_display: Community
 source_repo: lackeyjb/playwright-skill
 source_path: skills/playwright-skill/SKILL.md
 source_url: https://github.com/lackeyjb/playwright-skill/blob/main/skills/playwright-skill/SKILL.md
-fetched_at: '2026-12-13T15:34:27.612999+00:00'
+fetched_at: '2026-12-20T07:40:28.129264+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.562320Z'
+  evaluated_at: '2026-12-20T07:46:37.847799Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.562324Z'
-indexed_at: '2026-12-13T15:40:13.562344Z'
+  fetched_at: '2026-12-20T07:46:37.847804Z'
+indexed_at: '2026-12-20T07:46:37.847809Z'
 ---

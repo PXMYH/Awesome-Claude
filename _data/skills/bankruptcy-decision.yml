@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bankruptcy-decision/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bankruptcy-decision/SKILL.md
-fetched_at: '2026-12-13T15:34:52.234503+00:00'
+fetched_at: '2026-12-20T07:40:55.452136+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.857328Z'
+  evaluated_at: '2026-12-20T07:46:38.225312Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.857332Z'
-indexed_at: '2026-12-13T15:40:13.857349Z'
+  fetched_at: '2026-12-20T07:46:38.225317Z'
+indexed_at: '2026-12-20T07:46:38.225322Z'

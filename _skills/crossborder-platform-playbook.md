@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/crossborder-platform-playbook/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/crossborder-platform-playbook/SKILL.md
-fetched_at: '2026-12-13T15:35:41.974760+00:00'
+fetched_at: '2026-12-20T07:41:49.511143+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.563237Z'
+  evaluated_at: '2026-12-20T07:46:39.155247Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.563241Z'
-indexed_at: '2026-12-13T15:40:14.563259Z'
+  fetched_at: '2026-12-20T07:46:39.155252Z'
+indexed_at: '2026-12-20T07:46:39.155267Z'
 ---

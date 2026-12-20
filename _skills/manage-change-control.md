@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-change-control/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-change-control/SKILL.md
-fetched_at: '2026-12-13T15:37:24.651990+00:00'
+fetched_at: '2026-12-20T07:43:41.056389+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.887929Z'
+  evaluated_at: '2026-12-20T07:46:40.829246Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.887950Z'
-indexed_at: '2026-12-13T15:40:15.887957Z'
+  fetched_at: '2026-12-20T07:46:40.829251Z'
+indexed_at: '2026-12-20T07:46:40.829256Z'
 ---

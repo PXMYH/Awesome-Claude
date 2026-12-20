@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-hospital-escort-brief/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-hospital-escort-brief/SKILL.md
-fetched_at: '2026-12-13T15:35:18.651703+00:00'
+fetched_at: '2026-12-20T07:41:22.880094+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.230504Z'
+  evaluated_at: '2026-12-20T07:46:38.711841Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.230510Z'
-indexed_at: '2026-12-13T15:40:14.230535Z'
+  fetched_at: '2026-12-20T07:46:38.711847Z'
+indexed_at: '2026-12-20T07:46:38.711852Z'
 ---

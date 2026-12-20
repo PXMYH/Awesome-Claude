@@ -12,19 +12,19 @@ prompt_preview: "---\nname: chroma\ndescription: Open-source embedding database 
 full_prompt_length: 11197
 tools_mentioned:
 - python
-- JavaScript
 - TypeScript
 - Rust
 - Python
+- JavaScript
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/chroma/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/chroma/SKILL.md
-fetched_at: '2026-12-13T15:30:24.682712+00:00'
+fetched_at: '2026-12-20T07:36:08.866582+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.018883Z'
+  evaluated_at: '2026-12-20T07:46:34.658347Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.018888Z'
-indexed_at: '2026-12-13T15:40:11.018910Z'
+  fetched_at: '2026-12-20T07:46:34.658352Z'
+indexed_at: '2026-12-20T07:46:34.658357Z'

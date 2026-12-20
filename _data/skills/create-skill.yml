@@ -11,20 +11,20 @@ prompt_preview: "---\nname: create-skill\ndescription: >\n  Create a new SKILL.m
   \ format, or standardizing a workflo..."
 full_prompt_length: 21893
 tools_mentioned:
-- Docker
-- rest
 - TypeScript
 - Rust
+- Docker
 - Python
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-skill/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-skill/SKILL.md
-fetched_at: '2026-12-13T15:37:10.310884+00:00'
+fetched_at: '2026-12-20T07:43:25.107040+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.689046Z'
+  evaluated_at: '2026-12-20T07:46:40.575427Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.689050Z'
-indexed_at: '2026-12-13T15:40:15.689069Z'
+  fetched_at: '2026-12-20T07:46:40.575432Z'
+indexed_at: '2026-12-20T07:46:40.575437Z'

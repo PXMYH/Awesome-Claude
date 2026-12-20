@@ -13,19 +13,19 @@ prompt_preview: "---\nname: build-grafana-dashboards\ndescription: >\n  Create p
   \  reporting.\nlice..."
 full_prompt_length: 15686
 tools_mentioned:
+- python
+- Docker
 - docker
 - kubernetes
-- Docker
-- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-grafana-dashboards/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-grafana-dashboards/SKILL.md
-fetched_at: '2026-12-13T15:37:03.564157+00:00'
+fetched_at: '2026-12-20T07:43:17.716330+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.594050Z'
+  evaluated_at: '2026-12-20T07:46:40.455982Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.594054Z'
-indexed_at: '2026-12-13T15:40:15.594072Z'
+  fetched_at: '2026-12-20T07:46:40.455988Z'
+indexed_at: '2026-12-20T07:46:40.455992Z'
 ---

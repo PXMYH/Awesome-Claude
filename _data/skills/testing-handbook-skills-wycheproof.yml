@@ -17,21 +17,21 @@ prompt_preview: '---
   why two implementations disagree on the same input...'
 full_prompt_length: 19636
 tools_mentioned:
-- javascript
 - python
-- JavaScript
 - java
 - Java
 - Python
+- javascript
+- JavaScript
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/wycheproof/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/wycheproof/SKILL.md
-fetched_at: '2026-12-13T15:38:38.676994+00:00'
+fetched_at: '2026-12-20T07:45:00.075459+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.633960Z'
+  evaluated_at: '2026-12-20T07:46:41.792250Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.633964Z'
-indexed_at: '2026-12-13T15:40:16.633984Z'
+  fetched_at: '2026-12-20T07:46:41.792256Z'
+indexed_at: '2026-12-20T07:46:41.792261Z'

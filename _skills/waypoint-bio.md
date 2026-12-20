@@ -23,10 +23,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/waypoint-bio/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/waypoint-bio/SKILL.md
-fetched_at: '2026-12-13T15:30:19.416391+00:00'
+fetched_at: '2026-12-20T07:36:03.264370+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.982002Z'
+  evaluated_at: '2026-12-20T07:46:34.611648Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.982008Z'
-indexed_at: '2026-12-13T15:40:10.982013Z'
+  fetched_at: '2026-12-20T07:46:34.611653Z'
+indexed_at: '2026-12-20T07:46:34.611658Z'
 ---

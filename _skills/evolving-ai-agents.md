@@ -13,18 +13,18 @@ prompt_preview: "---\nname: evolving-ai-agents\ndescription: Provides guidance f
   \ Self-Improving Agents, Prompt Optimiza..."
 full_prompt_length: 14973
 tools_mentioned:
+- python
 - AWS
 - ReAct
-- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/evolving-ai-agents/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/evolving-ai-agents/SKILL.md
-fetched_at: '2026-12-13T15:30:28.594306+00:00'
+fetched_at: '2026-12-20T07:36:13.250095+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.045238Z'
+  evaluated_at: '2026-12-20T07:46:34.690901Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.045271Z'
-indexed_at: '2026-12-13T15:40:11.045283Z'
+  fetched_at: '2026-12-20T07:46:34.690906Z'
+indexed_at: '2026-12-20T07:46:34.690910Z'
 ---

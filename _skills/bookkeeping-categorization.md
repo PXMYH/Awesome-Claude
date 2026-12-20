@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bookkeeping-categorization/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bookkeeping-categorization/SKILL.md
-fetched_at: '2026-12-13T15:34:55.367995+00:00'
+fetched_at: '2026-12-20T07:40:58.794429+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.901671Z'
+  evaluated_at: '2026-12-20T07:46:38.282041Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.901675Z'
-indexed_at: '2026-12-13T15:40:13.901679Z'
+  fetched_at: '2026-12-20T07:46:38.282046Z'
+indexed_at: '2026-12-20T07:46:38.282050Z'
 ---

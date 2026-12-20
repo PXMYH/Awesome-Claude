@@ -20,18 +20,18 @@ prompt_preview: '---
   needed for insta...'
 full_prompt_length: 13091
 tools_mentioned:
-- Java
 - python
+- Java
 - Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pathml/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pathml/SKILL.md
-fetched_at: '2026-12-13T15:30:10.788728+00:00'
+fetched_at: '2026-12-20T07:35:54.547797+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.850761Z'
+  evaluated_at: '2026-12-20T07:46:34.449667Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.850765Z'
-indexed_at: '2026-12-13T15:40:10.850783Z'
+  fetched_at: '2026-12-20T07:46:34.449672Z'
+indexed_at: '2026-12-20T07:46:34.449677Z'
 ---

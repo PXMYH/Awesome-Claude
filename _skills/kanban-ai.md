@@ -29,10 +29,10 @@ category_display: Community
 source_repo: mattjoyce/kanban-skill
 source_path: skills/kanban-ai/SKILL.md
 source_url: https://github.com/mattjoyce/kanban-skill/blob/master/skills/kanban-ai/SKILL.md
-fetched_at: '2026-12-13T15:34:35.925781+00:00'
+fetched_at: '2026-12-20T07:40:37.069461+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.627267Z'
+  evaluated_at: '2026-12-20T07:46:37.929922Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.627271Z'
-indexed_at: '2026-12-13T15:40:13.627286Z'
+  fetched_at: '2026-12-20T07:46:37.929927Z'
+indexed_at: '2026-12-20T07:46:37.929932Z'
 ---

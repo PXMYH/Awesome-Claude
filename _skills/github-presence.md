@@ -13,9 +13,9 @@ prompt_preview: "---\nname: github-presence\ndescription: When the user wants to
 full_prompt_length: 12372
 tools_mentioned:
 - python
-- javascript
-- django
 - react
+- django
+- javascript
 - rust
 - go
 category: community
@@ -23,10 +23,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/github-presence/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/github-presence/SKILL.md
-fetched_at: '2026-12-13T15:34:21.604456+00:00'
+fetched_at: '2026-12-20T07:40:22.023005+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.528928Z'
+  evaluated_at: '2026-12-20T07:46:37.805461Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.528933Z'
-indexed_at: '2026-12-13T15:40:13.528955Z'
+  fetched_at: '2026-12-20T07:46:37.805467Z'
+indexed_at: '2026-12-20T07:46:37.805471Z'
 ---

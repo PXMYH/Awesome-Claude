@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/setting-up-sending-domain/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/setting-up-sending-domain/SKILL.md
-fetched_at: '2026-12-13T15:34:34.363827+00:00'
+fetched_at: '2026-12-20T07:40:35.372063+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.619712Z'
+  evaluated_at: '2026-12-20T07:46:37.920185Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.619716Z'
-indexed_at: '2026-12-13T15:40:13.619733Z'
+  fetched_at: '2026-12-20T07:46:37.920190Z'
+indexed_at: '2026-12-20T07:46:37.920195Z'
 ---

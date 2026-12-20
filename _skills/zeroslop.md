@@ -13,17 +13,17 @@ prompt_preview: "---\nname: zero-slop\nlicense: MIT\nmetadata:\n  version: \"2.1
   \ review. Preserve facts,..."
 full_prompt_length: 15056
 tools_mentioned:
-- rest
 - REST
+- rest
 category: community
 category_display: Community
 source_repo: manavmishra/ZeroSlop
 source_path: SKILL.md
 source_url: https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:34:35.222605+00:00'
+fetched_at: '2026-12-20T07:40:36.317771+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.625502Z'
+  evaluated_at: '2026-12-20T07:46:37.927620Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.625508Z'
-indexed_at: '2026-12-13T15:40:13.625534Z'
+  fetched_at: '2026-12-20T07:46:37.927625Z'
+indexed_at: '2026-12-20T07:46:37.927631Z'
 ---

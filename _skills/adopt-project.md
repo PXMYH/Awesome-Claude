@@ -35,18 +35,18 @@ prompt_preview: '---
   # Adopt agent-starter in an Existin...'
 full_prompt_length: 12373
 tools_mentioned:
-- JavaScript
 - TypeScript
 - Python
+- JavaScript
 category: community
 category_display: Community
 source_repo: sneg55/agent-starter
 source_path: skills/adopt-project/SKILL.md
 source_url: https://github.com/sneg55/agent-starter/blob/main/skills/adopt-project/SKILL.md
-fetched_at: '2026-12-13T15:38:10.453179+00:00'
+fetched_at: '2026-12-20T07:44:31.461573+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.420084Z'
+  evaluated_at: '2026-12-20T07:46:41.515511Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -60,6 +60,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.420088Z'
-indexed_at: '2026-12-13T15:40:16.420106Z'
+  fetched_at: '2026-12-20T07:46:41.515516Z'
+indexed_at: '2026-12-20T07:46:41.515521Z'
 ---

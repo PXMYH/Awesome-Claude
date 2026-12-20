@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/meta-ads-creative/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/meta-ads-creative/SKILL.md
-fetched_at: '2026-12-13T15:36:41.862112+00:00'
+fetched_at: '2026-12-20T07:42:55.287037+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.434709Z'
+  evaluated_at: '2026-12-20T07:46:40.255946Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.434713Z'
-indexed_at: '2026-12-13T15:40:15.434718Z'
+  fetched_at: '2026-12-20T07:46:40.255952Z'
+indexed_at: '2026-12-20T07:46:40.255961Z'
 ---

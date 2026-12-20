@@ -16,10 +16,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-stakeholder-sequence/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-stakeholder-sequence/SKILL.md
-fetched_at: '2026-12-13T15:33:10.683612+00:00'
+fetched_at: '2026-12-20T07:39:05.883079+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.720258Z'
+  evaluated_at: '2026-12-20T07:46:36.801235Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.720263Z'
-indexed_at: '2026-12-13T15:40:12.720281Z'
+  fetched_at: '2026-12-20T07:46:36.801240Z'
+indexed_at: '2026-12-20T07:46:36.801244Z'

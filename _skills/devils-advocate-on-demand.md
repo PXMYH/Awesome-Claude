@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/devils-advocate-on-demand/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/devils-advocate-on-demand/SKILL.md
-fetched_at: '2026-12-13T15:35:52.986990+00:00'
+fetched_at: '2026-12-20T07:42:02.493447+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.730276Z'
+  evaluated_at: '2026-12-20T07:46:39.369585Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.730294Z'
-indexed_at: '2026-12-13T15:40:14.730300Z'
+  fetched_at: '2026-12-20T07:46:39.369590Z'
+indexed_at: '2026-12-20T07:46:39.369595Z'
 ---

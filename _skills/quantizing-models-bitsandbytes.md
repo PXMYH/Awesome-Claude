@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/quantizing-models-bitsandbytes/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/quantizing-models-bitsandbytes/SKILL.md
-fetched_at: '2026-12-13T15:30:45.475337+00:00'
+fetched_at: '2026-12-20T07:36:32.222581+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.152654Z'
+  evaluated_at: '2026-12-20T07:46:34.826389Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.152680Z'
-indexed_at: '2026-12-13T15:40:11.152688Z'
+  fetched_at: '2026-12-20T07:46:34.826394Z'
+indexed_at: '2026-12-20T07:46:34.826399Z'
 ---

@@ -12,19 +12,19 @@ prompt_preview: "---\nname: test-cli-application\ndescription: >\n  Write integr
   \ CI for a CLI tool.\nlicense: MIT\nallowed-t..."
 full_prompt_length: 11475
 tools_mentioned:
+- javascript
+- TypeScript
 - docker
 - Node.js
-- TypeScript
-- javascript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/test-cli-application/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/test-cli-application/SKILL.md
-fetched_at: '2026-12-13T15:37:41.446584+00:00'
+fetched_at: '2026-12-20T07:44:00.712482+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.139012Z'
+  evaluated_at: '2026-12-20T07:46:41.152186Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.139016Z'
-indexed_at: '2026-12-13T15:40:16.139035Z'
+  fetched_at: '2026-12-20T07:46:41.152192Z'
+indexed_at: '2026-12-20T07:46:41.152196Z'
 ---

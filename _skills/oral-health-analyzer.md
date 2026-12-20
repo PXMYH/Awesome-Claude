@@ -87,10 +87,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/oral-health-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/oral-health-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:33:35.910064+00:00'
+fetched_at: '2026-12-20T07:39:33.900724+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.999460Z'
+  evaluated_at: '2026-12-20T07:46:37.149203Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -104,6 +104,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.999465Z'
-indexed_at: '2026-12-13T15:40:12.999485Z'
+  fetched_at: '2026-12-20T07:46:37.149208Z'
+indexed_at: '2026-12-20T07:46:37.149213Z'
 ---

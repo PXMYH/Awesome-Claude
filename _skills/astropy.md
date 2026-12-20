@@ -20,19 +20,19 @@ prompt_preview: '---
   site looku...'
 full_prompt_length: 17035
 tools_mentioned:
-- angular
-- Angular
 - python
 - Python
+- angular
+- Angular
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/astropy/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/astropy/SKILL.md
-fetched_at: '2026-12-13T15:29:58.817826+00:00'
+fetched_at: '2026-12-20T07:35:42.309485+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.681786Z'
+  evaluated_at: '2026-12-20T07:46:34.232943Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.681791Z'
-indexed_at: '2026-12-13T15:40:10.681810Z'
+  fetched_at: '2026-12-20T07:46:34.232947Z'
+indexed_at: '2026-12-20T07:46:34.232952Z'
 ---

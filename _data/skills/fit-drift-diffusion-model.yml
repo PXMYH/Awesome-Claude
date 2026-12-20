@@ -12,17 +12,17 @@ prompt_preview: "---\nname: fit-drift-diffusion-model\ndescription: >\n  Fit cog
   \ speed-accuracy tradeoff effects in..."
 full_prompt_length: 15720
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/fit-drift-diffusion-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/fit-drift-diffusion-model/SKILL.md
-fetched_at: '2026-12-13T15:37:17.608189+00:00'
+fetched_at: '2026-12-20T07:43:33.111834+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.789838Z'
+  evaluated_at: '2026-12-20T07:46:40.705484Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.789843Z'
-indexed_at: '2026-12-13T15:40:15.789866Z'
+  fetched_at: '2026-12-20T07:46:40.705490Z'
+indexed_at: '2026-12-20T07:46:40.705494Z'

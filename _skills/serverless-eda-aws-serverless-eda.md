@@ -16,21 +16,21 @@ prompt_preview: '---
   queues, pub/sub, or wants to build scal...'
 full_prompt_length: 12846
 tools_mentioned:
+- TypeScript
+- Python
+- AWS
+- typescript
 - aws
 - REST
-- AWS
-- TypeScript
-- typescript
-- Python
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/serverless-eda/skills/aws-serverless-eda/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/serverless-eda/skills/aws-serverless-eda/SKILL.md
-fetched_at: '2026-12-13T15:39:24.673512+00:00'
+fetched_at: '2026-12-20T07:45:49.344250+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.048541Z'
+  evaluated_at: '2026-12-20T07:46:42.321472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.048546Z'
-indexed_at: '2026-12-13T15:40:17.048564Z'
+  fetched_at: '2026-12-20T07:46:42.321477Z'
+indexed_at: '2026-12-20T07:46:42.321482Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/creator-weekly-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/creator-weekly-review/SKILL.md
-fetched_at: '2026-12-13T15:35:40.647217+00:00'
+fetched_at: '2026-12-20T07:41:48.063431+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.544185Z'
+  evaluated_at: '2026-12-20T07:46:39.129924Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.544190Z'
-indexed_at: '2026-12-13T15:40:14.544222Z'
+  fetched_at: '2026-12-20T07:46:39.129929Z'
+indexed_at: '2026-12-20T07:46:39.129933Z'
 ---

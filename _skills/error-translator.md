@@ -31,23 +31,23 @@ prompt_preview: '---
   1. **默认只读解释。** 除非用户明确要求直接...'
 full_prompt_length: 2509
 tools_mentioned:
-- JavaScript
-- Go
-- TypeScript
-- Rust
 - React
-- Node.js
+- TypeScript
+- Go
+- Rust
 - Java
 - Python
+- Node.js
+- JavaScript
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/error-translator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/error-translator/SKILL.md
-fetched_at: '2026-12-13T15:34:29.305412+00:00'
+fetched_at: '2026-12-20T07:40:29.906695+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.577551Z'
+  evaluated_at: '2026-12-20T07:46:37.866516Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,6 +61,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.577556Z'
-indexed_at: '2026-12-13T15:40:13.577578Z'
+  fetched_at: '2026-12-20T07:46:37.866521Z'
+indexed_at: '2026-12-20T07:46:37.866526Z'
 ---

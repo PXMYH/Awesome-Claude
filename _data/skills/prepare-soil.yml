@@ -12,17 +12,17 @@ prompt_preview: "---\nname: prepare-soil\ndescription: >\n  Assess and improve g
   \ when transitioning to\n  organ..."
 full_prompt_length: 16216
 tools_mentioned:
-- angular
 - Angular
+- angular
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/prepare-soil/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/prepare-soil/SKILL.md
-fetched_at: '2026-12-13T15:37:30.903455+00:00'
+fetched_at: '2026-12-20T07:43:48.372905+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.979339Z'
+  evaluated_at: '2026-12-20T07:46:40.946395Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.979345Z'
-indexed_at: '2026-12-13T15:40:15.979364Z'
+  fetched_at: '2026-12-20T07:46:40.946400Z'
+indexed_at: '2026-12-20T07:46:40.946408Z'

@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 15769
 tools_mentioned:
 - PostgreSQL
-- SQLite
 - MySQL
+- SQLite
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/database-schema-design/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/database-schema-design/SKILL.md
-fetched_at: '2026-12-13T15:35:45.494636+00:00'
+fetched_at: '2026-12-20T07:41:53.578126+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.612782Z'
+  evaluated_at: '2026-12-20T07:46:39.219184Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.612787Z'
-indexed_at: '2026-12-13T15:40:14.612805Z'
+  fetched_at: '2026-12-20T07:46:39.219190Z'
+indexed_at: '2026-12-20T07:46:39.219195Z'
 ---

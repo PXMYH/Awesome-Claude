@@ -21,10 +21,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-stakeholder-update/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-stakeholder-update/SKILL.md
-fetched_at: '2026-12-13T15:37:51.719533+00:00'
+fetched_at: '2026-12-20T07:44:12.012312+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.256531Z'
+  evaluated_at: '2026-12-20T07:46:41.308928Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.256536Z'
-indexed_at: '2026-12-13T15:40:16.256553Z'
+  fetched_at: '2026-12-20T07:46:41.308933Z'
+indexed_at: '2026-12-20T07:46:41.308937Z'
 ---

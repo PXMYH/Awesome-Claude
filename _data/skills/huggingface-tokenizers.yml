@@ -16,19 +16,19 @@ prompt_preview: '---
   vocabulary on a new corpus, tokenizing large text corpor...'
 full_prompt_length: 13561
 tools_mentioned:
-- Node.js
 - python
-- Rust
 - Python
+- Rust
+- Node.js
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/huggingface-tokenizers/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/huggingface-tokenizers/SKILL.md
-fetched_at: '2026-12-13T15:30:32.547365+00:00'
+fetched_at: '2026-12-20T07:36:17.666797+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.070794Z'
+  evaluated_at: '2026-12-20T07:46:34.723357Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.070799Z'
-indexed_at: '2026-12-13T15:40:11.070803Z'
+  fetched_at: '2026-12-20T07:46:34.723362Z'
+indexed_at: '2026-12-20T07:46:34.723367Z'

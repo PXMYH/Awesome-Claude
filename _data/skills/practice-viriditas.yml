@@ -12,18 +12,18 @@ prompt_preview: "---\nname: practice-viriditas\ndescription: >\n  Guide viridita
   \ that integrates body and..."
 full_prompt_length: 14872
 tools_mentioned:
-- rest
 - Rest
+- rest
 - go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/practice-viriditas/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/practice-viriditas/SKILL.md
-fetched_at: '2026-12-13T15:37:30.526711+00:00'
+fetched_at: '2026-12-20T07:43:47.952598+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.973893Z'
+  evaluated_at: '2026-12-20T07:46:40.939514Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.973897Z'
-indexed_at: '2026-12-13T15:40:15.973915Z'
+  fetched_at: '2026-12-20T07:46:40.939519Z'
+indexed_at: '2026-12-20T07:46:40.939523Z'

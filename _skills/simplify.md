@@ -18,10 +18,10 @@ category_display: Community
 source_repo: sneg55/agent-starter
 source_path: skills/simplify/SKILL.md
 source_url: https://github.com/sneg55/agent-starter/blob/main/skills/simplify/SKILL.md
-fetched_at: '2026-12-13T15:38:11.544002+00:00'
+fetched_at: '2026-12-20T07:44:32.757078+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.432272Z'
+  evaluated_at: '2026-12-20T07:46:41.535265Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.432277Z'
-indexed_at: '2026-12-13T15:40:16.432287Z'
+  fetched_at: '2026-12-20T07:46:41.535271Z'
+indexed_at: '2026-12-20T07:46:41.535275Z'
 ---

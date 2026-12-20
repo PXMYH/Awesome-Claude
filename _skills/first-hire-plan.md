@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/first-hire-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/first-hire-plan/SKILL.md
-fetched_at: '2026-12-13T15:36:12.511790+00:00'
+fetched_at: '2026-12-20T07:42:25.055641+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.031445Z'
+  evaluated_at: '2026-12-20T07:46:39.753651Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.031449Z'
-indexed_at: '2026-12-13T15:40:15.031456Z'
+  fetched_at: '2026-12-20T07:46:39.753656Z'
+indexed_at: '2026-12-20T07:46:39.753661Z'
 ---

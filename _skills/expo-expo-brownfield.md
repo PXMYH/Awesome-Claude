@@ -22,19 +22,19 @@ prompt_preview: '---
   Native incrementally, as opposed to a **greenfiel...'
 full_prompt_length: 6026
 tools_mentioned:
-- JavaScript
-- Go
 - React
+- Go
+- JavaScript
 - Node.js
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-brownfield/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-brownfield/SKILL.md
-fetched_at: '2026-12-13T15:33:21.840747+00:00'
+fetched_at: '2026-12-20T07:39:18.651301+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.865376Z'
+  evaluated_at: '2026-12-20T07:46:36.981752Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.865403Z'
-indexed_at: '2026-12-13T15:40:12.865420Z'
+  fetched_at: '2026-12-20T07:46:36.981757Z'
+indexed_at: '2026-12-20T07:46:36.981765Z'
 ---

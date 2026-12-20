@@ -21,10 +21,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/grok-build/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/grok-build/SKILL.md
-fetched_at: '2026-12-13T15:38:06.396576+00:00'
+fetched_at: '2026-12-20T07:44:27.118787+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.395046Z'
+  evaluated_at: '2026-12-20T07:46:41.484123Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.395075Z'
-indexed_at: '2026-12-13T15:40:16.395086Z'
+  fetched_at: '2026-12-20T07:46:41.484128Z'
+indexed_at: '2026-12-20T07:46:41.484133Z'
 ---

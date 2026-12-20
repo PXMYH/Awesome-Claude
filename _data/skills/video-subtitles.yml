@@ -23,10 +23,10 @@ category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-subtitles/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-subtitles/SKILL.md
-fetched_at: '2026-12-13T15:38:48.464974+00:00'
+fetched_at: '2026-12-20T07:45:10.468645+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.700652Z'
+  evaluated_at: '2026-12-20T07:46:41.878380Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.700657Z'
-indexed_at: '2026-12-13T15:40:16.700678Z'
+  fetched_at: '2026-12-20T07:46:41.878385Z'
+indexed_at: '2026-12-20T07:46:41.878389Z'

@@ -29,10 +29,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-communication-audience-modeling/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-communication-audience-modeling/SKILL.md
-fetched_at: '2026-12-13T15:33:39.620657+00:00'
+fetched_at: '2026-12-20T07:39:38.016246+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.043367Z'
+  evaluated_at: '2026-12-20T07:46:37.203606Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.043388Z'
-indexed_at: '2026-12-13T15:40:13.043404Z'
+  fetched_at: '2026-12-20T07:46:37.203612Z'
+indexed_at: '2026-12-20T07:46:37.203616Z'
 ---

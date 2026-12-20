@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-shiny-module/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-shiny-module/SKILL.md
-fetched_at: '2026-12-13T15:37:04.060446+00:00'
+fetched_at: '2026-12-20T07:43:18.281006+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.601027Z'
+  evaluated_at: '2026-12-20T07:46:40.465018Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.601031Z'
-indexed_at: '2026-12-13T15:40:15.601048Z'
+  fetched_at: '2026-12-20T07:46:40.465023Z'
+indexed_at: '2026-12-20T07:46:40.465028Z'
 ---

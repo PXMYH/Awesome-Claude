@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/co-parenting-messages/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/co-parenting-messages/SKILL.md
-fetched_at: '2026-12-13T15:35:31.315289+00:00'
+fetched_at: '2026-12-20T07:41:36.879071+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.408597Z'
+  evaluated_at: '2026-12-20T07:46:38.946356Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.408602Z'
-indexed_at: '2026-12-13T15:40:14.408627Z'
+  fetched_at: '2026-12-20T07:46:38.946361Z'
+indexed_at: '2026-12-20T07:46:38.946366Z'
 ---

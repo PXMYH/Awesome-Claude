@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/generate-tour-report/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/generate-tour-report/SKILL.md
-fetched_at: '2026-12-13T15:37:19.607786+00:00'
+fetched_at: '2026-12-20T07:43:35.318430+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.816887Z'
+  evaluated_at: '2026-12-20T07:46:40.739596Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.816892Z'
-indexed_at: '2026-12-13T15:40:15.816909Z'
+  fetched_at: '2026-12-20T07:46:40.739601Z'
+indexed_at: '2026-12-20T07:46:40.739610Z'
 ---

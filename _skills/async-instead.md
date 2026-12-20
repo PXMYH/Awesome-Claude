@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/async-instead/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/async-instead/SKILL.md
-fetched_at: '2026-12-13T15:34:49.558787+00:00'
+fetched_at: '2026-12-20T07:40:52.489752+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.818875Z'
+  evaluated_at: '2026-12-20T07:46:38.176217Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.818879Z'
-indexed_at: '2026-12-13T15:40:13.818896Z'
+  fetched_at: '2026-12-20T07:46:38.176222Z'
+indexed_at: '2026-12-20T07:46:38.176227Z'
 ---

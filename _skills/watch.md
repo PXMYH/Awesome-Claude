@@ -15,17 +15,17 @@ prompt_preview: '---
   they say "watch this", "watch the video", "what''s in this video", or si...'
 full_prompt_length: 19953
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: abe238/claude-video-plus
 source_path: skills/watch/SKILL.md
 source_url: https://github.com/abe238/claude-video-plus/blob/main/skills/watch/SKILL.md
-fetched_at: '2026-12-13T15:31:39.535025+00:00'
+fetched_at: '2026-12-20T07:37:29.692049+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.686290Z'
+  evaluated_at: '2026-12-20T07:46:35.508651Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.686295Z'
-indexed_at: '2026-12-13T15:40:11.686305Z'
+  fetched_at: '2026-12-20T07:46:35.508656Z'
+indexed_at: '2026-12-20T07:46:35.508665Z'
 ---

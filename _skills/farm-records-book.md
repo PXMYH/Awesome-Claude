@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/farm-records-book/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/farm-records-book/SKILL.md
-fetched_at: '2026-12-13T15:36:08.101143+00:00'
+fetched_at: '2026-12-20T07:42:20.091331+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.965542Z'
+  evaluated_at: '2026-12-20T07:46:39.670305Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.965546Z'
-indexed_at: '2026-12-13T15:40:14.965561Z'
+  fetched_at: '2026-12-20T07:46:39.670310Z'
+indexed_at: '2026-12-20T07:46:39.670315Z'
 ---

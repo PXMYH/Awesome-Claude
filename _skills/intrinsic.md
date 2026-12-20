@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/intrinsic/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/intrinsic/SKILL.md
-fetched_at: '2026-12-13T15:37:23.318283+00:00'
+fetched_at: '2026-12-20T07:43:39.493305+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.869682Z'
+  evaluated_at: '2026-12-20T07:46:40.806675Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.869686Z'
-indexed_at: '2026-12-13T15:40:15.869701Z'
+  fetched_at: '2026-12-20T07:46:40.806680Z'
+indexed_at: '2026-12-20T07:46:40.806685Z'
 ---

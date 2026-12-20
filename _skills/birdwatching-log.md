@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/birdwatching-log/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/birdwatching-log/SKILL.md
-fetched_at: '2026-12-13T15:34:53.769298+00:00'
+fetched_at: '2026-12-20T07:40:57.028559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.878771Z'
+  evaluated_at: '2026-12-20T07:46:38.252538Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.878775Z'
-indexed_at: '2026-12-13T15:40:13.878780Z'
+  fetched_at: '2026-12-20T07:46:38.252554Z'
+indexed_at: '2026-12-20T07:46:38.252559Z'
 ---

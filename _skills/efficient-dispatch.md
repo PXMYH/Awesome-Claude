@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/efficient-dispatch/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/efficient-dispatch/SKILL.md
-fetched_at: '2026-12-13T15:30:58.281166+00:00'
+fetched_at: '2026-12-20T07:36:45.919847+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.227432Z'
+  evaluated_at: '2026-12-20T07:46:34.921870Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.227437Z'
-indexed_at: '2026-12-13T15:40:11.227463Z'
+  fetched_at: '2026-12-20T07:46:34.921875Z'
+indexed_at: '2026-12-20T07:46:34.921880Z'
 ---

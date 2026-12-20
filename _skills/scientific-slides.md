@@ -21,18 +21,18 @@ prompt_preview: '---
   compatibility: Python 3.12+; requests for OpenRouter generation, Pillow fo...'
 full_prompt_length: 21512
 tools_mentioned:
-- Node.js
 - python
 - Python
+- Node.js
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scientific-slides/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-slides/SKILL.md
-fetched_at: '2026-12-13T15:30:15.860475+00:00'
+fetched_at: '2026-12-20T07:35:59.847528+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.930892Z'
+  evaluated_at: '2026-12-20T07:46:34.546363Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.930897Z'
-indexed_at: '2026-12-13T15:40:10.930924Z'
+  fetched_at: '2026-12-20T07:46:34.546368Z'
+indexed_at: '2026-12-20T07:46:34.546373Z'
 ---

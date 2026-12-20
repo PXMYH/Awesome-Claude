@@ -29,10 +29,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/goal-prompt/skills/goal-prompt/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/goal-prompt/skills/goal-prompt/SKILL.md
-fetched_at: '2026-12-13T15:38:30.323613+00:00'
+fetched_at: '2026-12-20T07:44:51.546158+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.549736Z'
+  evaluated_at: '2026-12-20T07:46:41.686824Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.549761Z'
-indexed_at: '2026-12-13T15:40:16.549774Z'
+  fetched_at: '2026-12-20T07:46:41.686829Z'
+indexed_at: '2026-12-20T07:46:41.686834Z'
 ---

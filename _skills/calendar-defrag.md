@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/calendar-defrag/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/calendar-defrag/SKILL.md
-fetched_at: '2026-12-13T15:35:00.617313+00:00'
+fetched_at: '2026-12-20T07:41:04.428231+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.974969Z'
+  evaluated_at: '2026-12-20T07:46:38.379623Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.974973Z'
-indexed_at: '2026-12-13T15:40:13.974977Z'
+  fetched_at: '2026-12-20T07:46:38.379629Z'
+indexed_at: '2026-12-20T07:46:38.379634Z'
 ---

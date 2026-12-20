@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-home-school-comms/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-home-school-comms/SKILL.md
-fetched_at: '2026-12-13T15:35:18.405356+00:00'
+fetched_at: '2026-12-20T07:41:22.625355+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.226852Z'
+  evaluated_at: '2026-12-20T07:46:38.707099Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.226856Z'
-indexed_at: '2026-12-13T15:40:14.226864Z'
+  fetched_at: '2026-12-20T07:46:38.707105Z'
+indexed_at: '2026-12-20T07:46:38.707110Z'
 ---

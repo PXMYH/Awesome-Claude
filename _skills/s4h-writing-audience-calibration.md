@@ -20,10 +20,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-writing-audience-calibration/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-writing-audience-calibration/SKILL.md
-fetched_at: '2026-12-13T15:34:03.086479+00:00'
+fetched_at: '2026-12-20T07:40:02.165100+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.366158Z'
+  evaluated_at: '2026-12-20T07:46:37.602056Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.366163Z'
-indexed_at: '2026-12-13T15:40:13.366185Z'
+  fetched_at: '2026-12-20T07:46:37.602061Z'
+indexed_at: '2026-12-20T07:46:37.602066Z'
 ---

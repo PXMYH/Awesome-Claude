@@ -1,9 +1,9 @@
 id: series-continuity
 slug: series-continuity
 name: Series Continuity
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: series-continuity
@@ -18,23 +18,23 @@ prompt_preview: '---
   # Series Continuity
 
 
-  For plans, notes, manual checks or pitches use `references/series-bible.md`. Save
-  `submission/series-pitch.md` in book one. Use submission for single books, genre-craft
-  for episodes.
+  Use the relevant section of `references/series-bible.md`. For notes alone use Writing
+  the Series Notes and Carry canon below. Save `submission/series-pitch.md` in book
+  one. Use submission for single books, genre-craft for episodes.
 
 
-  Read bible, cast and world indexes, timeline, state, open...'
-full_prompt_length: 3514
+  Read bib...'
+full_prompt_length: 3677
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/series-continuity/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/series-continuity/SKILL.md
-fetched_at: '2026-12-13T15:32:59.565580+00:00'
+fetched_at: '2026-12-20T07:38:53.401510+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.572925Z'
+  evaluated_at: '2026-12-20T07:46:36.620075Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.572929Z'
-indexed_at: '2026-12-13T15:40:12.572948Z'
+  fetched_at: '2026-12-20T07:46:36.620081Z'
+indexed_at: '2026-12-20T07:46:36.620089Z'

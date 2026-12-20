@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-xhs-cover-title-test/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-xhs-cover-title-test/SKILL.md
-fetched_at: '2026-12-13T15:35:30.335579+00:00'
+fetched_at: '2026-12-20T07:41:35.705391+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.396017Z'
+  evaluated_at: '2026-12-20T07:46:38.929831Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.396021Z'
-indexed_at: '2026-12-13T15:40:14.396025Z'
+  fetched_at: '2026-12-20T07:46:38.929837Z'
+indexed_at: '2026-12-20T07:46:38.929841Z'
 ---

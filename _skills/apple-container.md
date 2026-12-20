@@ -13,18 +13,18 @@ prompt_preview: "---\nname: apple-container\ndescription: |\n  Apple's open-sour
   \ or container networking on\n  ma..."
 full_prompt_length: 8701
 tools_mentioned:
-- Kubernetes
-- docker
 - Docker
+- docker
+- Kubernetes
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/apple-container/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/apple-container/SKILL.md
-fetched_at: '2026-12-13T15:38:04.662224+00:00'
+fetched_at: '2026-12-20T07:44:25.164176+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.369989Z'
+  evaluated_at: '2026-12-20T07:46:41.452429Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.369995Z'
-indexed_at: '2026-12-13T15:40:16.370015Z'
+  fetched_at: '2026-12-20T07:46:41.452434Z'
+indexed_at: '2026-12-20T07:46:41.452438Z'
 ---

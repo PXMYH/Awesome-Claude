@@ -24,10 +24,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/marketing-cro/skills/one-page-marketing/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/marketing-cro/skills/one-page-marketing/SKILL.md
-fetched_at: '2026-12-13T15:38:52.695407+00:00'
+fetched_at: '2026-12-20T07:45:15.306891+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.727233Z'
+  evaluated_at: '2026-12-20T07:46:41.910924Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.727238Z'
-indexed_at: '2026-12-13T15:40:16.727258Z'
+  fetched_at: '2026-12-20T07:46:41.910929Z'
+indexed_at: '2026-12-20T07:46:41.910933Z'
 ---

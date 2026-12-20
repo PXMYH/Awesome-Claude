@@ -12,17 +12,17 @@ prompt_preview: "---\nname: google-chat\ndescription: |\n  Interact with Google 
   \ standalone OAuth authentication...."
 full_prompt_length: 4990
 tools_mentioned:
-- react
 - python
+- react
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/google-chat/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/google-chat/SKILL.md
-fetched_at: '2026-12-13T15:38:05.660138+00:00'
+fetched_at: '2026-12-20T07:44:26.281855+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.384024Z'
+  evaluated_at: '2026-12-20T07:46:41.470560Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.384028Z'
-indexed_at: '2026-12-13T15:40:16.384047Z'
+  fetched_at: '2026-12-20T07:46:41.470567Z'
+indexed_at: '2026-12-20T07:46:41.470572Z'
 ---

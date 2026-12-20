@@ -15,18 +15,18 @@ prompt_preview: '---
   — Apify Actor Tasks pull raw dat...'
 full_prompt_length: 20357
 tools_mentioned:
-- REST
 - python
+- REST
 - Python
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-buying-signal-detection/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-buying-signal-detection/SKILL.md
-fetched_at: '2026-12-13T15:31:51.534733+00:00'
+fetched_at: '2026-12-20T07:37:41.656083+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.755672Z'
+  evaluated_at: '2026-12-20T07:46:35.594719Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.755708Z'
-indexed_at: '2026-12-13T15:40:11.755721Z'
+  fetched_at: '2026-12-20T07:46:35.594725Z'
+indexed_at: '2026-12-20T07:46:35.594730Z'
 ---

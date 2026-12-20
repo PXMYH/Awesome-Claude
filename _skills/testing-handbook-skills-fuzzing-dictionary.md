@@ -32,10 +32,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/fuzzing-dictionary/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/fuzzing-dictionary/SKILL.md
-fetched_at: '2026-12-13T15:38:37.735448+00:00'
+fetched_at: '2026-12-20T07:44:59.057698+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.619427Z'
+  evaluated_at: '2026-12-20T07:46:41.773770Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.619432Z'
-indexed_at: '2026-12-13T15:40:16.619447Z'
+  fetched_at: '2026-12-20T07:46:41.773776Z'
+indexed_at: '2026-12-20T07:46:41.773781Z'
 ---

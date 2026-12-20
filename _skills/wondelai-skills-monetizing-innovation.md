@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/monetizing-innovation/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/monetizing-innovation/SKILL.md
-fetched_at: '2026-12-13T15:39:06.589507+00:00'
+fetched_at: '2026-12-20T07:45:31.050046+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.915174Z'
+  evaluated_at: '2026-12-20T07:46:42.152668Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.915178Z'
-indexed_at: '2026-12-13T15:40:16.915196Z'
+  fetched_at: '2026-12-20T07:46:42.152673Z'
+indexed_at: '2026-12-20T07:46:42.152678Z'
 ---

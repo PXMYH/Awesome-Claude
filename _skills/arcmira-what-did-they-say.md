@@ -22,7 +22,7 @@ prompt_preview: '---
   id in `speakerIds` returns passages where they speak the topic words. When that
   is empty, `about` with the same id returns what others said about them, kept apart.
   A company speaks through i...'
-full_prompt_length: 5122
+full_prompt_length: 5452
 tools_mentioned:
 - javascript
 - go
@@ -31,10 +31,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/what-did-they-say/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/what-did-they-say/SKILL.md
-fetched_at: '2026-12-13T15:31:59.061086+00:00'
+fetched_at: '2026-12-20T07:37:49.271810+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.833373Z'
+  evaluated_at: '2026-12-20T07:46:35.690888Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.833398Z'
-indexed_at: '2026-12-13T15:40:11.833404Z'
+  fetched_at: '2026-12-20T07:46:35.690894Z'
+indexed_at: '2026-12-20T07:46:35.690903Z'
 ---

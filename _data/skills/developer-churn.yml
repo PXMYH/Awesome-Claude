@@ -16,10 +16,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-churn/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-churn/SKILL.md
-fetched_at: '2026-12-13T15:34:20.202236+00:00'
+fetched_at: '2026-12-20T07:40:20.385314+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.506967Z'
+  evaluated_at: '2026-12-20T07:46:37.777074Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.506972Z'
-indexed_at: '2026-12-13T15:40:13.506998Z'
+  fetched_at: '2026-12-20T07:46:37.777079Z'
+indexed_at: '2026-12-20T07:46:37.777084Z'

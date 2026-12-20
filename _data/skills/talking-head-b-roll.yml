@@ -17,18 +17,18 @@ prompt_preview: '---
 full_prompt_length: 10631
 tools_mentioned:
 - rest
-- JavaScript
 - Go
+- JavaScript
 - go
 category: community
 category_display: Community
 source_repo: iart-ai/motion-skills
 source_path: skills/talking-head-b-roll/SKILL.md
 source_url: https://github.com/iart-ai/motion-skills/blob/master/skills/talking-head-b-roll/SKILL.md
-fetched_at: '2026-12-13T15:34:07.640593+00:00'
+fetched_at: '2026-12-20T07:40:07.166043+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.420638Z'
+  evaluated_at: '2026-12-20T07:46:37.671327Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.420642Z'
-indexed_at: '2026-12-13T15:40:13.420650Z'
+  fetched_at: '2026-12-20T07:46:37.671332Z'
+indexed_at: '2026-12-20T07:46:37.671337Z'

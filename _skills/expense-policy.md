@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/expense-policy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/expense-policy/SKILL.md
-fetched_at: '2026-12-13T15:36:05.201605+00:00'
+fetched_at: '2026-12-20T07:42:16.891947+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.922316Z'
+  evaluated_at: '2026-12-20T07:46:39.615684Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.922335Z'
-indexed_at: '2026-12-13T15:40:14.922344Z'
+  fetched_at: '2026-12-20T07:46:39.615690Z'
+indexed_at: '2026-12-20T07:46:39.615700Z'
 ---

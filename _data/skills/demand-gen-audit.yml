@@ -16,10 +16,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/demand-gen-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/demand-gen-audit/SKILL.md
-fetched_at: '2026-12-13T15:32:43.970780+00:00'
+fetched_at: '2026-12-20T07:38:35.507189+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.362666Z'
+  evaluated_at: '2026-12-20T07:46:36.356472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.362671Z'
-indexed_at: '2026-12-13T15:40:12.362690Z'
+  fetched_at: '2026-12-20T07:46:36.356477Z'
+indexed_at: '2026-12-20T07:46:36.356483Z'

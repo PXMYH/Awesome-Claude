@@ -20,10 +20,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/umap-learn/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/umap-learn/SKILL.md
-fetched_at: '2026-12-13T15:30:18.741190+00:00'
+fetched_at: '2026-12-20T07:36:02.654488+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.973117Z'
+  evaluated_at: '2026-12-20T07:46:34.600363Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.973123Z'
-indexed_at: '2026-12-13T15:40:10.973144Z'
+  fetched_at: '2026-12-20T07:46:34.600368Z'
+indexed_at: '2026-12-20T07:46:34.600373Z'
 ---

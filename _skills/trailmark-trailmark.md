@@ -16,25 +16,25 @@ prompt_preview: '---
   paths, mapping attack surface, findi...'
 full_prompt_length: 17424
 tools_mentioned:
-- javascript
 - python
+- TypeScript
+- java
 - graphql
+- Python
+- typescript
+- javascript
 - PostgreSQL
 - rust
-- TypeScript
-- go
-- typescript
-- java
 - php
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/trailmark/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/trailmark/SKILL.md
-fetched_at: '2026-12-13T15:38:40.533069+00:00'
+fetched_at: '2026-12-20T07:45:01.966158+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.658845Z'
+  evaluated_at: '2026-12-20T07:46:41.824160Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.658851Z'
-indexed_at: '2026-12-13T15:40:16.658871Z'
+  fetched_at: '2026-12-20T07:46:41.824166Z'
+indexed_at: '2026-12-20T07:46:41.824171Z'
 ---

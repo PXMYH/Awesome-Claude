@@ -24,10 +24,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/text-to-music/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/text-to-music/SKILL.md
-fetched_at: '2026-12-13T15:31:00.892212+00:00'
+fetched_at: '2026-12-20T07:36:48.606841+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.254170Z'
+  evaluated_at: '2026-12-20T07:46:34.955973Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.254235Z'
-indexed_at: '2026-12-13T15:40:11.254247Z'
+  fetched_at: '2026-12-20T07:46:34.955978Z'
+indexed_at: '2026-12-20T07:46:34.955983Z'
 ---

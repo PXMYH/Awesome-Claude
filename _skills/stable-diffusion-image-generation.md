@@ -23,10 +23,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/stable-diffusion-image-generation/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/stable-diffusion-image-generation/SKILL.md
-fetched_at: '2026-12-13T15:30:51.085533+00:00'
+fetched_at: '2026-12-20T07:36:38.484015+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.192970Z'
+  evaluated_at: '2026-12-20T07:46:34.877877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.192975Z'
-indexed_at: '2026-12-13T15:40:11.192979Z'
+  fetched_at: '2026-12-20T07:46:34.877883Z'
+indexed_at: '2026-12-20T07:46:34.877888Z'
 ---

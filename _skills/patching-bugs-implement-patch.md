@@ -38,10 +38,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/patching-bugs/skills/implement-patch/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/patching-bugs/skills/implement-patch/SKILL.md
-fetched_at: '2026-12-13T15:38:32.381953+00:00'
+fetched_at: '2026-12-20T07:44:53.524932+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.562441Z'
+  evaluated_at: '2026-12-20T07:46:41.702947Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.562446Z'
-indexed_at: '2026-12-13T15:40:16.562464Z'
+  fetched_at: '2026-12-20T07:46:41.702952Z'
+indexed_at: '2026-12-20T07:46:41.702961Z'
 ---

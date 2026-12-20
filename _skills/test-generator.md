@@ -42,17 +42,17 @@ prompt_preview: '---
 full_prompt_length: 1710
 tools_mentioned:
 - REST
-- gRPC
 - GraphQL
+- gRPC
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/test-generator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/test-generator/SKILL.md
-fetched_at: '2026-12-13T15:34:30.624261+00:00'
+fetched_at: '2026-12-20T07:40:31.492021+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.598033Z'
+  evaluated_at: '2026-12-20T07:46:37.892282Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -66,6 +66,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.598037Z'
-indexed_at: '2026-12-13T15:40:13.598058Z'
+  fetched_at: '2026-12-20T07:46:37.892287Z'
+indexed_at: '2026-12-20T07:46:37.892297Z'
 ---

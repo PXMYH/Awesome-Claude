@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/flight-disruption-passenger-notice/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/flight-disruption-passenger-notice/SKILL.md
-fetched_at: '2026-12-13T15:36:13.799166+00:00'
+fetched_at: '2026-12-20T07:42:26.476294+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.050614Z'
+  evaluated_at: '2026-12-20T07:46:39.778631Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.050618Z'
-indexed_at: '2026-12-13T15:40:15.050635Z'
+  fetched_at: '2026-12-20T07:46:39.778636Z'
+indexed_at: '2026-12-20T07:46:39.778642Z'
 ---

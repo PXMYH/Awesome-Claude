@@ -35,10 +35,10 @@ category_display: Community
 source_repo: avifenesh/agnix
 source_path: skills/agnix/SKILL.md
 source_url: https://github.com/avifenesh/agnix/blob/main/skills/agnix/SKILL.md
-fetched_at: '2026-12-13T15:32:02.408253+00:00'
+fetched_at: '2026-12-20T07:37:52.549196+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.844496Z'
+  evaluated_at: '2026-12-20T07:46:35.706490Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.844501Z'
-indexed_at: '2026-12-13T15:40:11.844520Z'
+  fetched_at: '2026-12-20T07:46:35.706495Z'
+indexed_at: '2026-12-20T07:46:35.706500Z'
 ---

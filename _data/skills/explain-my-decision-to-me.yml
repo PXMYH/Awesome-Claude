@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/explain-my-decision-to-me/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/explain-my-decision-to-me/SKILL.md
-fetched_at: '2026-12-13T15:36:05.885326+00:00'
+fetched_at: '2026-12-20T07:42:17.687249+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.933107Z'
+  evaluated_at: '2026-12-20T07:46:39.629226Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.933112Z'
-indexed_at: '2026-12-13T15:40:14.933132Z'
+  fetched_at: '2026-12-20T07:46:39.629231Z'
+indexed_at: '2026-12-20T07:46:39.629235Z'

@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-innovation/skills/continuous-discovery/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-innovation/skills/continuous-discovery/SKILL.md
-fetched_at: '2026-12-13T15:38:55.153600+00:00'
+fetched_at: '2026-12-20T07:45:18.362040+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.760589Z'
+  evaluated_at: '2026-12-20T07:46:41.954351Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.760594Z'
-indexed_at: '2026-12-13T15:40:16.760616Z'
+  fetched_at: '2026-12-20T07:46:41.954356Z'
+indexed_at: '2026-12-20T07:46:41.954365Z'
 ---

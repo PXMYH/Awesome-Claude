@@ -51,10 +51,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/ai-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/ai-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:33:34.642542+00:00'
+fetched_at: '2026-12-20T07:39:32.418883+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.980968Z'
+  evaluated_at: '2026-12-20T07:46:37.126435Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -68,6 +68,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.980973Z'
-indexed_at: '2026-12-13T15:40:12.980997Z'
+  fetched_at: '2026-12-20T07:46:37.126439Z'
+indexed_at: '2026-12-20T07:46:37.126444Z'
 ---

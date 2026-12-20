@@ -14,17 +14,17 @@ prompt_preview: '---
   the app must work without...'
 full_prompt_length: 8513
 tools_mentioned:
-- SQLite
 - sqlite
+- SQLite
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-offline-first/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-offline-first/SKILL.md
-fetched_at: '2026-12-13T15:29:27.353795+00:00'
+fetched_at: '2026-12-20T07:35:07.046253+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.361265Z'
+  evaluated_at: '2026-12-20T07:46:33.830431Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.361286Z'
-indexed_at: '2026-12-13T15:40:10.361292Z'
+  fetched_at: '2026-12-20T07:46:33.830436Z'
+indexed_at: '2026-12-20T07:46:33.830441Z'

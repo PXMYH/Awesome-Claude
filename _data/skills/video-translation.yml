@@ -44,10 +44,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/video-translation/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/video-translation/SKILL.md
-fetched_at: '2026-12-13T15:31:01.187321+00:00'
+fetched_at: '2026-12-20T07:36:48.876494+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.257766Z'
+  evaluated_at: '2026-12-20T07:46:34.960334Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,5 +61,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.257771Z'
-indexed_at: '2026-12-13T15:40:11.257775Z'
+  fetched_at: '2026-12-20T07:46:34.960339Z'
+indexed_at: '2026-12-20T07:46:34.960344Z'

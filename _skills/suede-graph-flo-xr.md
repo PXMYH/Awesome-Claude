@@ -16,17 +16,17 @@ prompt_preview: '---
   bulk worker work, existing-diff review, CI setup, or copy-onl...'
 full_prompt_length: 19221
 tools_mentioned:
-- JavaScript
 - Node.js
+- JavaScript
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-graph-flo-xr/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-graph-flo-xr/SKILL.md
-fetched_at: '2026-12-13T15:29:47.098972+00:00'
+fetched_at: '2026-12-20T07:35:28.679145+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.552187Z'
+  evaluated_at: '2026-12-20T07:46:34.069079Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.552191Z'
-indexed_at: '2026-12-13T15:40:10.552195Z'
+  fetched_at: '2026-12-20T07:46:34.069085Z'
+indexed_at: '2026-12-20T07:46:34.069089Z'
 ---

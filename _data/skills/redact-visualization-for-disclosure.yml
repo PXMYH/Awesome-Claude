@@ -13,17 +13,17 @@ prompt_preview: "---\nname: redact-visualization-for-disclosure\ndescription: >\
   \ discrimination, re-renderin..."
 full_prompt_length: 12121
 tools_mentioned:
-- go
 - python
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/redact-visualization-for-disclosure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/redact-visualization-for-disclosure/SKILL.md
-fetched_at: '2026-12-13T15:37:32.456343+00:00'
+fetched_at: '2026-12-20T07:43:50.197978+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.002751Z'
+  evaluated_at: '2026-12-20T07:46:40.976271Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.002755Z'
-indexed_at: '2026-12-13T15:40:16.002765Z'
+  fetched_at: '2026-12-20T07:46:40.976276Z'
+indexed_at: '2026-12-20T07:46:40.976281Z'

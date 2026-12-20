@@ -2,9 +2,9 @@
 id: manuscript-bible
 slug: manuscript-bible
 name: Manuscript bible
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: manuscript-bible
@@ -25,17 +25,17 @@ prompt_preview: '---
 
 
   Run `story continuity . --json`. Read bible, indexe...'
-full_prompt_length: 2967
+full_prompt_length: 2911
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/manuscript-bible/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/manuscript-bible/SKILL.md
-fetched_at: '2026-12-13T15:32:58.697249+00:00'
+fetched_at: '2026-12-20T07:38:52.357042+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.560551Z'
+  evaluated_at: '2026-12-20T07:46:36.604026Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.560555Z'
-indexed_at: '2026-12-13T15:40:12.560573Z'
+  fetched_at: '2026-12-20T07:46:36.604031Z'
+indexed_at: '2026-12-20T07:46:36.604035Z'
 ---

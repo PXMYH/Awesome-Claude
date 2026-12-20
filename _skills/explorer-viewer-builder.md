@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/explorer-viewer-builder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/explorer-viewer-builder/SKILL.md
-fetched_at: '2026-12-13T15:36:06.489904+00:00'
+fetched_at: '2026-12-20T07:42:18.391420+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.942066Z'
+  evaluated_at: '2026-12-20T07:46:39.640500Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.942083Z'
-indexed_at: '2026-12-13T15:40:14.942092Z'
+  fetched_at: '2026-12-20T07:46:39.640506Z'
+indexed_at: '2026-12-20T07:46:39.640510Z'
 ---

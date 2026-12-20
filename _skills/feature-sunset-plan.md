@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/feature-sunset-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/feature-sunset-plan/SKILL.md
-fetched_at: '2026-12-13T15:36:08.669733+00:00'
+fetched_at: '2026-12-20T07:42:20.730389+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.974704Z'
+  evaluated_at: '2026-12-20T07:46:39.681465Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.974709Z'
-indexed_at: '2026-12-13T15:40:14.974729Z'
+  fetched_at: '2026-12-20T07:46:39.681469Z'
+indexed_at: '2026-12-20T07:46:39.681474Z'
 ---

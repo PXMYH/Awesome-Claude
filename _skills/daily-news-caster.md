@@ -19,10 +19,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/daily-news-caster/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/daily-news-caster/SKILL.md
-fetched_at: '2026-12-13T15:31:00.243414+00:00'
+fetched_at: '2026-12-20T07:36:47.916542+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.245090Z'
+  evaluated_at: '2026-12-20T07:46:34.943966Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.245095Z'
-indexed_at: '2026-12-13T15:40:11.245115Z'
+  fetched_at: '2026-12-20T07:46:34.943972Z'
+indexed_at: '2026-12-20T07:46:34.943977Z'
 ---

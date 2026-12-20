@@ -15,18 +15,18 @@ prompt_preview: '---
   Works on YouTube links, public URLs and the user''s VideoD...'
 full_prompt_length: 7251
 tools_mentioned:
-- go
 - python
 - Python
+- go
 category: community
 category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-search/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-search/SKILL.md
-fetched_at: '2026-12-13T15:38:48.331451+00:00'
+fetched_at: '2026-12-20T07:45:10.340117+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.698909Z'
+  evaluated_at: '2026-12-20T07:46:41.876157Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.698914Z'
-indexed_at: '2026-12-13T15:40:16.698939Z'
+  fetched_at: '2026-12-20T07:46:41.876162Z'
+indexed_at: '2026-12-20T07:46:41.876166Z'
 ---

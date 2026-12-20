@@ -15,20 +15,20 @@ prompt_preview: '---
   without running infrastructure, isolating per-user or per-tena...'
 full_prompt_length: 10253
 tools_mentioned:
-- aws
 - python
-- gcp
-- azure
 - Python
+- azure
+- aws
+- gcp
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pinecone/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pinecone/SKILL.md
-fetched_at: '2026-12-13T15:30:42.215638+00:00'
+fetched_at: '2026-12-20T07:36:28.523702+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.137633Z'
+  evaluated_at: '2026-12-20T07:46:34.807525Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.137672Z'
-indexed_at: '2026-12-13T15:40:11.137684Z'
+  fetched_at: '2026-12-20T07:46:34.807530Z'
+indexed_at: '2026-12-20T07:46:34.807536Z'

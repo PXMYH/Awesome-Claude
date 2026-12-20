@@ -13,20 +13,20 @@ prompt_preview: "---\nname: register-ml-model\ndescription: >\n  Register traine
 full_prompt_length: 9684
 tools_mentioned:
 - python
+- MySQL
+- Python
+- SQLite
 - PostgreSQL
 - postgresql
-- MySQL
-- SQLite
-- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/register-ml-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/register-ml-model/SKILL.md
-fetched_at: '2026-12-13T15:37:32.950536+00:00'
+fetched_at: '2026-12-20T07:43:50.759800+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.010297Z'
+  evaluated_at: '2026-12-20T07:46:40.985575Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.010318Z'
-indexed_at: '2026-12-13T15:40:16.010324Z'
+  fetched_at: '2026-12-20T07:46:40.985580Z'
+indexed_at: '2026-12-20T07:46:40.985585Z'
 ---

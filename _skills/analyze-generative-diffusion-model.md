@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/analyze-generative-diffusion-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/analyze-generative-diffusion-model/SKILL.md
-fetched_at: '2026-12-13T15:36:58.744913+00:00'
+fetched_at: '2026-12-20T07:43:12.581791+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.530481Z'
+  evaluated_at: '2026-12-20T07:46:40.375913Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.530485Z'
-indexed_at: '2026-12-13T15:40:15.530505Z'
+  fetched_at: '2026-12-20T07:46:40.375919Z'
+indexed_at: '2026-12-20T07:46:40.375924Z'
 ---

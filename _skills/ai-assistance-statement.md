@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/ai-assistance-statement/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/ai-assistance-statement/SKILL.md
-fetched_at: '2026-12-13T15:34:43.363913+00:00'
+fetched_at: '2026-12-20T07:40:45.557168+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.727656Z'
+  evaluated_at: '2026-12-20T07:46:38.060947Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.727661Z'
-indexed_at: '2026-12-13T15:40:13.727681Z'
+  fetched_at: '2026-12-20T07:46:38.060952Z'
+indexed_at: '2026-12-20T07:46:38.060957Z'
 ---

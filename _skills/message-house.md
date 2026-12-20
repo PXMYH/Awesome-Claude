@@ -12,17 +12,17 @@ prompt_preview: "---\nname: message-house\nargument-hint: \"[offering, target cu
   \ by proof, so the market hears value..."
 full_prompt_length: 14314
 tools_mentioned:
-- rest
 - react
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/message-house/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/message-house/SKILL.md
-fetched_at: '2026-12-13T15:33:12.454781+00:00'
+fetched_at: '2026-12-20T07:39:07.974984+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.752305Z'
+  evaluated_at: '2026-12-20T07:46:36.840346Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.752309Z'
-indexed_at: '2026-12-13T15:40:12.752327Z'
+  fetched_at: '2026-12-20T07:46:36.840351Z'
+indexed_at: '2026-12-20T07:46:36.840356Z'
 ---

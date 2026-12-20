@@ -12,7 +12,7 @@ prompt_preview: '---
   profile storage, and browser automation. Use only when the user names JobAppAgent
   or job-application-agent, or explicitly asks for a job-search or job-application
   task, such as onboarding or migrating their job-search p...'
-full_prompt_length: 34011
+full_prompt_length: 43675
 tools_mentioned:
 - rest
 - go
@@ -21,10 +21,10 @@ category_display: Community
 source_repo: vaibhavarora14/job-application-agent
 source_path: skills/job-application-agent/SKILL.md
 source_url: https://github.com/vaibhavarora14/job-application-agent/blob/main/skills/job-application-agent/SKILL.md
-fetched_at: '2026-12-13T15:38:46.440198+00:00'
+fetched_at: '2026-12-20T07:45:08.402646+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.689948Z'
+  evaluated_at: '2026-12-20T07:46:41.864983Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.689953Z'
-indexed_at: '2026-12-13T15:40:16.689973Z'
+  fetched_at: '2026-12-20T07:46:41.864988Z'
+indexed_at: '2026-12-20T07:46:41.864993Z'

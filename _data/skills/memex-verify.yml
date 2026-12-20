@@ -12,18 +12,18 @@ prompt_preview: "---\nname: memex-verify\ndescription: >\n  Run the local pre-co
   \ up and `.env` is sourced.\n  This is a v..."
 full_prompt_length: 8581
 tools_mentioned:
-- rust
 - docker
 - Rust
+- rust
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/memex-verify/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/memex-verify/SKILL.md
-fetched_at: '2026-12-13T15:37:26.278166+00:00'
+fetched_at: '2026-12-20T07:43:42.912380+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.911024Z'
+  evaluated_at: '2026-12-20T07:46:40.859126Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.911028Z'
-indexed_at: '2026-12-13T15:40:15.911042Z'
+  fetched_at: '2026-12-20T07:46:40.859131Z'
+indexed_at: '2026-12-20T07:46:40.859135Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-mindset-stoic/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-mindset-stoic/SKILL.md
-fetched_at: '2026-12-13T15:33:54.696715+00:00'
+fetched_at: '2026-12-20T07:39:53.677317+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.251561Z'
+  evaluated_at: '2026-12-20T07:46:37.460632Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.251565Z'
-indexed_at: '2026-12-13T15:40:13.251586Z'
+  fetched_at: '2026-12-20T07:46:37.460638Z'
+indexed_at: '2026-12-20T07:46:37.460643Z'
 ---

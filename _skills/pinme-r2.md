@@ -22,17 +22,17 @@ prompt_preview: '---
   Do not create credentials, choose...'
 full_prompt_length: 14403
 tools_mentioned:
-- typescript
 - TypeScript
+- typescript
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-r2/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-r2/SKILL.md
-fetched_at: '2026-12-13T15:33:28.412833+00:00'
+fetched_at: '2026-12-20T07:39:25.826654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.930926Z'
+  evaluated_at: '2026-12-20T07:46:37.062993Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.930931Z'
-indexed_at: '2026-12-13T15:40:12.930952Z'
+  fetched_at: '2026-12-20T07:46:37.062999Z'
+indexed_at: '2026-12-20T07:46:37.063003Z'
 ---

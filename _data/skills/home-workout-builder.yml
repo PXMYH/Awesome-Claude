@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/home-workout-builder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/home-workout-builder/SKILL.md
-fetched_at: '2026-12-13T15:36:26.128112+00:00'
+fetched_at: '2026-12-20T07:42:39.502662+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.223247Z'
+  evaluated_at: '2026-12-20T07:46:40.002381Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.223251Z'
-indexed_at: '2026-12-13T15:40:15.223267Z'
+  fetched_at: '2026-12-20T07:46:40.002387Z'
+indexed_at: '2026-12-20T07:46:40.002391Z'

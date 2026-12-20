@@ -30,10 +30,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-design/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-design/SKILL.md
-fetched_at: '2026-12-13T15:33:43.919721+00:00'
+fetched_at: '2026-12-20T07:39:42.385651+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.102003Z'
+  evaluated_at: '2026-12-20T07:46:37.275828Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.102008Z'
-indexed_at: '2026-12-13T15:40:13.102031Z'
+  fetched_at: '2026-12-20T07:46:37.275833Z'
+indexed_at: '2026-12-20T07:46:37.275842Z'
 ---

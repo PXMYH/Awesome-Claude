@@ -30,10 +30,10 @@ category_display: Community
 source_repo: junshi-research/research-junshi
 source_path: SKILL.md
 source_url: https://github.com/junshi-research/research-junshi/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:34:23.583993+00:00'
+fetched_at: '2026-12-20T07:40:24.081323+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.551007Z'
+  evaluated_at: '2026-12-20T07:46:37.833965Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.551012Z'
-indexed_at: '2026-12-13T15:40:13.551035Z'
+  fetched_at: '2026-12-20T07:46:37.833970Z'
+indexed_at: '2026-12-20T07:46:37.833975Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/define-hypothesis/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/define-hypothesis/SKILL.md
-fetched_at: '2026-12-13T15:37:47.772157+00:00'
+fetched_at: '2026-12-20T07:44:07.626342+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.203506Z'
+  evaluated_at: '2026-12-20T07:46:41.240020Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.203510Z'
-indexed_at: '2026-12-13T15:40:16.203530Z'
+  fetched_at: '2026-12-20T07:46:41.240026Z'
+indexed_at: '2026-12-20T07:46:41.240035Z'
 ---

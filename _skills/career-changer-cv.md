@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/career-changer-cv/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/career-changer-cv/SKILL.md
-fetched_at: '2026-12-13T15:35:02.084268+00:00'
+fetched_at: '2026-12-20T07:41:05.891322+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.996893Z'
+  evaluated_at: '2026-12-20T07:46:38.407244Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.996898Z'
-indexed_at: '2026-12-13T15:40:13.996919Z'
+  fetched_at: '2026-12-20T07:46:38.407250Z'
+indexed_at: '2026-12-20T07:46:38.407255Z'
 ---

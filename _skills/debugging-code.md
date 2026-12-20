@@ -23,21 +23,21 @@ prompt_preview: '---
   # Inter...'
 full_prompt_length: 11521
 tools_mentioned:
-- Go
 - TypeScript
+- Go
 - Rust
-- go
-- Node.js
 - Python
+- Node.js
+- go
 category: quality-security
 category_display: Quality Security
 source_repo: AlmogBaku/debug-skill
 source_path: skills/debugging-code/SKILL.md
 source_url: https://github.com/AlmogBaku/debug-skill/blob/master/skills/debugging-code/SKILL.md
-fetched_at: '2026-12-13T15:29:19.742136+00:00'
+fetched_at: '2026-12-20T07:34:58.933616+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.301277Z'
+  evaluated_at: '2026-12-20T07:46:33.755890Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.301296Z'
-indexed_at: '2026-12-13T15:40:10.301302Z'
+  fetched_at: '2026-12-20T07:46:33.755895Z'
+indexed_at: '2026-12-20T07:46:33.755900Z'
 ---

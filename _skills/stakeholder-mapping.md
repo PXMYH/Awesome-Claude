@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/stakeholder-mapping/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/stakeholder-mapping/SKILL.md
-fetched_at: '2026-12-13T15:33:16.411370+00:00'
+fetched_at: '2026-12-20T07:39:12.609907+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.816719Z'
+  evaluated_at: '2026-12-20T07:46:36.921224Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.816724Z'
-indexed_at: '2026-12-13T15:40:12.816744Z'
+  fetched_at: '2026-12-20T07:46:36.921229Z'
+indexed_at: '2026-12-20T07:46:36.921234Z'
 ---

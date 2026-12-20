@@ -13,19 +13,19 @@ prompt_preview: "---\nname: run-copilot-review-loop\ndescription: >\n  Drive a G
   \ slug, and how to read th..."
 full_prompt_length: 23329
 tools_mentioned:
-- graphql
 - REST
 - GraphQL
+- graphql
 - go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/run-copilot-review-loop/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/run-copilot-review-loop/SKILL.md
-fetched_at: '2026-12-13T15:37:35.924062+00:00'
+fetched_at: '2026-12-20T07:43:54.272857+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.056377Z'
+  evaluated_at: '2026-12-20T07:46:41.046849Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.056398Z'
-indexed_at: '2026-12-13T15:40:16.056404Z'
+  fetched_at: '2026-12-20T07:46:41.046854Z'
+indexed_at: '2026-12-20T07:46:41.046859Z'
 ---

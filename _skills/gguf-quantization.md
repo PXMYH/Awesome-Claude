@@ -13,17 +13,17 @@ prompt_preview: "---\nname: gguf-quantization\ndescription: GGUF format and llam
   ---\n\n# GGUF - Q..."
 full_prompt_length: 12618
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/gguf-quantization/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/gguf-quantization/SKILL.md
-fetched_at: '2026-12-13T15:30:31.381895+00:00'
+fetched_at: '2026-12-20T07:36:16.335911+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.060033Z'
+  evaluated_at: '2026-12-20T07:46:34.709554Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.060038Z'
-indexed_at: '2026-12-13T15:40:11.060043Z'
+  fetched_at: '2026-12-20T07:46:34.709560Z'
+indexed_at: '2026-12-20T07:46:34.709565Z'
 ---

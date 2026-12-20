@@ -12,18 +12,18 @@ prompt_preview: "---\nname: langchain\ndescription: Framework for building LLM-p
   \  maintainer: Kalar..."
 full_prompt_length: 13524
 tools_mentioned:
-- ReAct
 - python
 - Python
+- ReAct
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/langchain/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/langchain/SKILL.md
-fetched_at: '2026-12-13T15:30:34.236381+00:00'
+fetched_at: '2026-12-20T07:36:19.502708+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.081632Z'
+  evaluated_at: '2026-12-20T07:46:34.737310Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.081637Z'
-indexed_at: '2026-12-13T15:40:11.081661Z'
+  fetched_at: '2026-12-20T07:46:34.737315Z'
+indexed_at: '2026-12-20T07:46:34.737320Z'
 ---

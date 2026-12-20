@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/architecture-client-presentation/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/architecture-client-presentation/SKILL.md
-fetched_at: '2026-12-13T15:34:48.031849+00:00'
+fetched_at: '2026-12-20T07:40:50.854371+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.797665Z'
+  evaluated_at: '2026-12-20T07:46:38.148817Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.797703Z'
-indexed_at: '2026-12-13T15:40:13.797715Z'
+  fetched_at: '2026-12-20T07:46:38.148822Z'
+indexed_at: '2026-12-20T07:46:38.148826Z'
 ---

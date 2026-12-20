@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/acquisition-channel-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/acquisition-channel-advisor/SKILL.md
-fetched_at: '2026-12-13T15:33:07.010919+00:00'
+fetched_at: '2026-12-20T07:39:01.783507+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.664430Z'
+  evaluated_at: '2026-12-20T07:46:36.731246Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.664434Z'
-indexed_at: '2026-12-13T15:40:12.664454Z'
+  fetched_at: '2026-12-20T07:46:36.731252Z'
+indexed_at: '2026-12-20T07:46:36.731261Z'
 ---

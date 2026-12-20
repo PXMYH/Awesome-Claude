@@ -33,10 +33,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-tasks/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-tasks/SKILL.md
-fetched_at: '2026-12-13T15:33:05.372443+00:00'
+fetched_at: '2026-12-20T07:39:00.012070+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.650560Z'
+  evaluated_at: '2026-12-20T07:46:36.713463Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.650571Z'
-indexed_at: '2026-12-13T15:40:12.650576Z'
+  fetched_at: '2026-12-20T07:46:36.713468Z'
+indexed_at: '2026-12-20T07:46:36.713477Z'
 ---

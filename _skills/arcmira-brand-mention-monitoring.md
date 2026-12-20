@@ -21,7 +21,7 @@ prompt_preview: '---
   gives the verdict and the 7-day and 30-day mention counts, `occurrences` the shows
   that mention each brand most, and `search` quotes about the user''s brand. Alerts
   by email or Sl...'
-full_prompt_length: 5866
+full_prompt_length: 6078
 tools_mentioned:
 - javascript
 category: community
@@ -29,10 +29,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/brand-mention-monitoring/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/brand-mention-monitoring/SKILL.md
-fetched_at: '2026-12-13T15:31:58.109519+00:00'
+fetched_at: '2026-12-20T07:37:48.309028+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.820089Z'
+  evaluated_at: '2026-12-20T07:46:35.674916Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.820094Z'
-indexed_at: '2026-12-13T15:40:11.820112Z'
+  fetched_at: '2026-12-20T07:46:35.674922Z'
+indexed_at: '2026-12-20T07:46:35.674927Z'
 ---

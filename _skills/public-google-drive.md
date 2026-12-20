@@ -26,10 +26,10 @@ category_display: Community
 source_repo: zagmoai/public-google-drive
 source_path: SKILL.md
 source_url: https://github.com/zagmoai/public-google-drive/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:39:20.235675+00:00'
+fetched_at: '2026-12-20T07:45:44.918804+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.028488Z'
+  evaluated_at: '2026-12-20T07:46:42.296214Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.028493Z'
-indexed_at: '2026-12-13T15:40:17.028509Z'
+  fetched_at: '2026-12-20T07:46:42.296219Z'
+indexed_at: '2026-12-20T07:46:42.296224Z'
 ---

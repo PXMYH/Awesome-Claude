@@ -22,21 +22,21 @@ prompt_preview: '---
   Produces a tailored code review checklist for a specif...'
 full_prompt_length: 7594
 tools_mentioned:
-- JavaScript
+- React
+- TypeScript
 - Go
 - FastAPI
-- TypeScript
-- React
 - Python
+- JavaScript
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/code-review-checklist/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/code-review-checklist/SKILL.md
-fetched_at: '2026-12-13T15:35:31.919650+00:00'
+fetched_at: '2026-12-20T07:41:37.531892+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.417793Z'
+  evaluated_at: '2026-12-20T07:46:38.957675Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.417798Z'
-indexed_at: '2026-12-13T15:40:14.417819Z'
+  fetched_at: '2026-12-20T07:46:38.957681Z'
+indexed_at: '2026-12-20T07:46:38.957686Z'
 ---

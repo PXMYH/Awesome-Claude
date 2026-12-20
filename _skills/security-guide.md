@@ -31,19 +31,19 @@ prompt_preview: '---
   ### 1. Network Control / 网络控...'
 full_prompt_length: 2574
 tools_mentioned:
-- aws
+- Docker
 - docker
 - Node.js
-- Docker
+- aws
 category: community
 category_display: Community
 source_repo: jnMetaCode/shellward
 source_path: skills/security-guide/SKILL.md
 source_url: https://github.com/jnMetaCode/shellward/blob/main/skills/security-guide/SKILL.md
-fetched_at: '2026-12-13T15:34:18.238797+00:00'
+fetched_at: '2026-12-20T07:40:18.136488+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.486558Z'
+  evaluated_at: '2026-12-20T07:46:37.751386Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -57,6 +57,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.486563Z'
-indexed_at: '2026-12-13T15:40:13.486583Z'
+  fetched_at: '2026-12-20T07:46:37.751391Z'
+indexed_at: '2026-12-20T07:46:37.751401Z'
 ---

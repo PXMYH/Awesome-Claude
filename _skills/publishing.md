@@ -2,9 +2,9 @@
 id: publishing
 slug: publishing
 name: Publishing
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: publishing
@@ -21,19 +21,19 @@ prompt_preview: '---
   # Publishing
 
 
-  Read `story.md`. Ask countries. Use book language (default en), local agencies,
-  subjects, route...'
-full_prompt_length: 3869
+  Read `story.md`. Ask countries. Read only guides for requested outputs. Use book
+  language (defa...'
+full_prompt_length: 3870
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/publishing/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/publishing/SKILL.md
-fetched_at: '2026-12-13T15:32:59.007913+00:00'
+fetched_at: '2026-12-20T07:38:52.743008+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.565848Z'
+  evaluated_at: '2026-12-20T07:46:36.610998Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.565852Z'
-indexed_at: '2026-12-13T15:40:12.565871Z'
+  fetched_at: '2026-12-20T07:46:36.611004Z'
+indexed_at: '2026-12-20T07:46:36.611009Z'
 ---

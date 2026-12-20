@@ -19,10 +19,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/intel-discipline-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/intel-discipline-advisor/SKILL.md
-fetched_at: '2026-12-13T15:33:11.543044+00:00'
+fetched_at: '2026-12-20T07:39:06.929859+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.734671Z'
+  evaluated_at: '2026-12-20T07:46:36.819071Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.734675Z'
-indexed_at: '2026-12-13T15:40:12.734697Z'
+  fetched_at: '2026-12-20T07:46:36.819076Z'
+indexed_at: '2026-12-20T07:46:36.819081Z'
 ---

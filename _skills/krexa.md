@@ -18,10 +18,10 @@ category_display: Community
 source_repo: Krexa-xyz/skills
 source_path: skills/krexa/SKILL.md
 source_url: https://github.com/Krexa-xyz/skills/blob/main/skills/krexa/SKILL.md
-fetched_at: '2026-12-13T15:30:55.801489+00:00'
+fetched_at: '2026-12-20T07:36:43.368694+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.216786Z'
+  evaluated_at: '2026-12-20T07:46:34.908651Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.216792Z'
-indexed_at: '2026-12-13T15:40:11.216815Z'
+  fetched_at: '2026-12-20T07:46:34.908657Z'
+indexed_at: '2026-12-20T07:46:34.908665Z'
 ---

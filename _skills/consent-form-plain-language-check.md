@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/consent-form-plain-language-check/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/consent-form-plain-language-check/SKILL.md
-fetched_at: '2026-12-13T15:35:36.365074+00:00'
+fetched_at: '2026-12-20T07:41:42.513525+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.480824Z'
+  evaluated_at: '2026-12-20T07:46:39.037744Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.480829Z'
-indexed_at: '2026-12-13T15:40:14.480847Z'
+  fetched_at: '2026-12-20T07:46:39.037749Z'
+indexed_at: '2026-12-20T07:46:39.037754Z'
 ---

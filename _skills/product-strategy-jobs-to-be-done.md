@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-strategy/skills/jobs-to-be-done/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-strategy/skills/jobs-to-be-done/SKILL.md
-fetched_at: '2026-12-13T15:38:55.955722+00:00'
+fetched_at: '2026-12-20T07:45:19.235132+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.769992Z'
+  evaluated_at: '2026-12-20T07:46:41.966125Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.769997Z'
-indexed_at: '2026-12-13T15:40:16.770016Z'
+  fetched_at: '2026-12-20T07:46:41.966131Z'
+indexed_at: '2026-12-20T07:46:41.966136Z'
 ---

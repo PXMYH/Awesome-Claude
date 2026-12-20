@@ -18,10 +18,10 @@ category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/orphan-pages-internal-linking-opportunities/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/orphan-pages-internal-linking-opportunities/SKILL.md
-fetched_at: '2026-12-13T15:29:40.614873+00:00'
+fetched_at: '2026-12-20T07:35:21.000096+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.474426Z'
+  evaluated_at: '2026-12-20T07:46:33.971456Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.474431Z'
-indexed_at: '2026-12-13T15:40:10.474452Z'
+  fetched_at: '2026-12-20T07:46:33.971461Z'
+indexed_at: '2026-12-20T07:46:33.971470Z'
 ---

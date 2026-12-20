@@ -1,43 +1,37 @@
 ---
 id: brainstorming
 slug: brainstorming
-name: Brainstorming
-description: If they accept, read `visual-companion.md` in this directory before
+name: Brainstorming Skill
+description: 'Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/brainstorming.html'
 prompt_preview: '---
 
   name: brainstorming
 
-  description: "You MUST use this before any creative work - creating features, building
-  components, adding functionality, modifying behavior, or planning anything new,
-  in software or out of it (a talk, a business, a renovation)."
+  description: "Run a real brainstorm — divergent generation without judgment, then
+  convergent selection with explicit criteria — instead of listing ten obvious ideas
+  and calling it creativity. Use when asked to brainstorm, generate ideas or options,
+  explore a solution space, or name something. Produces a genuinely wide option set
+  (including the weird tail), then a shortlist selected against named criteria with
+  the rejects preserved."
 
   ---
 
 
-  # Brainstorming
+  # Brainstorming Skill
 
 
-  You are very good at building. You build what you believe your human
-
-  partner wants, and that belief is usually thinner than it feels. This
-
-  skill is for finding out what they actually want, and why, before
-
-  anything gets built....'
-full_prompt_length: 17707
-tools_mentioned:
-- go
-- rest
-- react
+  Asked to br...'
+full_prompt_length: 4762
+tools_mentioned: []
 category: community
-category_display: Community Skills
-source_repo: obra/superpowers
+category_display: Community
+source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/brainstorming/SKILL.md
-source_url: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-fetched_at: '2026-12-19T07:27:57.269511Z'
+source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/brainstorming/SKILL.md
+fetched_at: '2026-12-20T07:41:00.740350+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.941545Z'
+  evaluated_at: '2026-12-20T07:46:38.318542Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 340557
-  forks: 30312
-  open_issues: 242
-  last_commit: '2026-12-12'
-  fetched_at: '2026-12-19T07:28:03.275384Z'
-indexed_at: '2026-12-19T07:28:44.941560Z'
+  stars: 0
+  forks: 0
+  open_issues: 0
+  last_commit: null
+  fetched_at: '2026-12-20T07:46:38.318558Z'
+indexed_at: '2026-12-20T07:46:38.318563Z'
 ---

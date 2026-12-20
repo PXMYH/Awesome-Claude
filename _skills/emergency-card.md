@@ -47,17 +47,17 @@ prompt_preview: '---
   3. **P2 - 一般信息**：血型、年龄、...'
 full_prompt_length: 10841
 tools_mentioned:
-- javascript
 - python
+- javascript
 category: community
 category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/emergency-card/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/emergency-card/SKILL.md
-fetched_at: '2026-12-13T15:33:34.763132+00:00'
+fetched_at: '2026-12-20T07:39:32.565105+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.982762Z'
+  evaluated_at: '2026-12-20T07:46:37.128655Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -71,6 +71,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.982768Z'
-indexed_at: '2026-12-13T15:40:12.982790Z'
+  fetched_at: '2026-12-20T07:46:37.128660Z'
+indexed_at: '2026-12-20T07:46:37.128664Z'
 ---

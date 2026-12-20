@@ -24,17 +24,17 @@ prompt_preview: '---
   (one WAV per script line) and `timing_narrator.js` (a start and end for every word...'
 full_prompt_length: 7335
 tools_mentioned:
-- go
 - Python
+- go
 category: community
 category_display: Community
 source_repo: 0xS4N4TG/papercut-explainer
 source_path: skills/papercut-voice/SKILL.md
 source_url: https://github.com/0xS4N4TG/papercut-explainer/blob/main/skills/papercut-voice/SKILL.md
-fetched_at: '2026-12-13T15:29:13.683342+00:00'
+fetched_at: '2026-12-20T07:34:52.812952+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.279505Z'
+  evaluated_at: '2026-12-20T07:46:33.728871Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.279509Z'
-indexed_at: '2026-12-13T15:40:10.279513Z'
+  fetched_at: '2026-12-20T07:46:33.728876Z'
+indexed_at: '2026-12-20T07:46:33.728881Z'
 ---

@@ -30,10 +30,10 @@ category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo-experiments/skills/expo-mascot/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo-experiments/skills/expo-mascot/SKILL.md
-fetched_at: '2026-12-13T15:33:20.512332+00:00'
+fetched_at: '2026-12-20T07:39:17.096811+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.845569Z'
+  evaluated_at: '2026-12-20T07:46:36.957140Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.845574Z'
-indexed_at: '2026-12-13T15:40:12.845594Z'
+  fetched_at: '2026-12-20T07:46:36.957146Z'
+indexed_at: '2026-12-20T07:46:36.957150Z'
 ---

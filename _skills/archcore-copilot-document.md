@@ -18,20 +18,20 @@ prompt_preview: '---
   reference material, how-to instructions, a repeated agent...'
 full_prompt_length: 15350
 tools_mentioned:
-- REST
 - gRPC
 - PostgreSQL
-- go
+- REST
 - Kubernetes
+- go
 category: community
 category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore-copilot/skills/document/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore-copilot/skills/document/SKILL.md
-fetched_at: '2026-12-13T15:31:55.869628+00:00'
+fetched_at: '2026-12-20T07:37:45.995141+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.803515Z'
+  evaluated_at: '2026-12-20T07:46:35.654362Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.803519Z'
-indexed_at: '2026-12-13T15:40:11.803543Z'
+  fetched_at: '2026-12-20T07:46:35.654367Z'
+indexed_at: '2026-12-20T07:46:35.654373Z'
 ---

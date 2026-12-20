@@ -24,10 +24,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/code-craftsmanship/skills/clean-code/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/clean-code/SKILL.md
-fetched_at: '2026-12-13T15:38:51.403354+00:00'
+fetched_at: '2026-12-20T07:45:13.711555+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.707707Z'
+  evaluated_at: '2026-12-20T07:46:41.887222Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.707711Z'
-indexed_at: '2026-12-13T15:40:16.707730Z'
+  fetched_at: '2026-12-20T07:46:41.887227Z'
+indexed_at: '2026-12-20T07:46:41.887231Z'
 ---

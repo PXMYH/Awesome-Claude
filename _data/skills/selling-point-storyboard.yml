@@ -29,10 +29,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/selling-point-storyboard/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/selling-point-storyboard/SKILL.md
-fetched_at: '2026-12-13T15:39:14.334090+00:00'
+fetched_at: '2026-12-20T07:45:39.078644+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.998857Z'
+  evaluated_at: '2026-12-20T07:46:42.258489Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.998862Z'
-indexed_at: '2026-12-13T15:40:16.998881Z'
+  fetched_at: '2026-12-20T07:46:42.258494Z'
+indexed_at: '2026-12-20T07:46:42.258498Z'

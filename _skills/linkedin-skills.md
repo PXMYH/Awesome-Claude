@@ -26,10 +26,10 @@ category_display: Community
 source_repo: sergebulaev/linkedin-skills
 source_path: SKILL.md
 source_url: https://github.com/sergebulaev/linkedin-skills/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:38:08.165107+00:00'
+fetched_at: '2026-12-20T07:44:29.158494+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.414813Z'
+  evaluated_at: '2026-12-20T07:46:41.508779Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.414817Z'
-indexed_at: '2026-12-13T15:40:16.414837Z'
+  fetched_at: '2026-12-20T07:46:41.508784Z'
+indexed_at: '2026-12-20T07:46:41.508793Z'
 ---

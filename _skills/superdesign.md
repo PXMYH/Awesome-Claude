@@ -16,19 +16,19 @@ prompt_preview: '---
   presentations; or create posters and marketing graphics, eve...'
 full_prompt_length: 16440
 tools_mentioned:
+- react
 - angular
 - vue
-- react
 - go
 category: community
 category_display: Community
 source_repo: superdesigndev/superdesign-skill
 source_path: skills/superdesign/SKILL.md
 source_url: https://github.com/superdesigndev/superdesign-skill/blob/main/skills/superdesign/SKILL.md
-fetched_at: '2026-12-13T15:38:13.250091+00:00'
+fetched_at: '2026-12-20T07:44:34.461543+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.437442Z'
+  evaluated_at: '2026-12-20T07:46:41.541968Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.437447Z'
-indexed_at: '2026-12-13T15:40:16.437468Z'
+  fetched_at: '2026-12-20T07:46:41.541973Z'
+indexed_at: '2026-12-20T07:46:41.541978Z'
 ---

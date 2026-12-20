@@ -17,10 +17,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/image/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/image/SKILL.md
-fetched_at: '2026-12-13T15:32:53.512641+00:00'
+fetched_at: '2026-12-20T07:38:46.179898+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.489046Z'
+  evaluated_at: '2026-12-20T07:46:36.515892Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.489051Z'
-indexed_at: '2026-12-13T15:40:12.489070Z'
+  fetched_at: '2026-12-20T07:46:36.515897Z'
+indexed_at: '2026-12-20T07:46:36.515902Z'

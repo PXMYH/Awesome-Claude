@@ -12,25 +12,25 @@ prompt_preview: "---\nname: sdk-dx\ndescription: |\n  Design SDKs that developer
   \ \"migration guides\", \"client library design\", \"making SDKs f..."
 full_prompt_length: 13369
 tools_mentioned:
-- Django
-- javascript
 - python
-- JavaScript
-- Go
 - TypeScript
-- Ruby
-- go
-- typescript
+- Go
 - Python
+- typescript
+- javascript
+- Django
+- Ruby
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/sdk-dx/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/sdk-dx/SKILL.md
-fetched_at: '2026-12-13T15:34:22.422829+00:00'
+fetched_at: '2026-12-20T07:40:22.943954+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.541779Z'
+  evaluated_at: '2026-12-20T07:46:37.822023Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.541802Z'
-indexed_at: '2026-12-13T15:40:13.541809Z'
+  fetched_at: '2026-12-20T07:46:37.822028Z'
+indexed_at: '2026-12-20T07:46:37.822039Z'
 ---

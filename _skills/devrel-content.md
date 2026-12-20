@@ -12,25 +12,25 @@ prompt_preview: "---\nname: devrel-content\ndescription: When the user wants to 
   \ posts, tutorials, documentation, and..."
 full_prompt_length: 11258
 tools_mentioned:
-- javascript
 - python
-- JavaScript
-- Go
-- PostgreSQL
 - react
-- rust
 - TypeScript
+- Go
 - Rust
-- go
+- Python
+- typescript
+- javascript
+- PostgreSQL
+- rust
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/devrel-content/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/devrel-content/SKILL.md
-fetched_at: '2026-12-13T15:34:21.248660+00:00'
+fetched_at: '2026-12-20T07:40:21.629574+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.523359Z'
+  evaluated_at: '2026-12-20T07:46:37.798209Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.523364Z'
-indexed_at: '2026-12-13T15:40:13.523382Z'
+  fetched_at: '2026-12-20T07:46:37.798215Z'
+indexed_at: '2026-12-20T07:46:37.798224Z'
 ---

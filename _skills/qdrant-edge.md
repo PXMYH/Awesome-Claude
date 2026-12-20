@@ -17,18 +17,18 @@ prompt_preview: '---
   versu...'
 full_prompt_length: 5847
 tools_mentioned:
-- go
-- Rust
 - Python
+- Rust
+- go
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-edge/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-edge/SKILL.md
-fetched_at: '2026-12-13T15:37:58.134676+00:00'
+fetched_at: '2026-12-20T07:44:18.506293+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.332095Z'
+  evaluated_at: '2026-12-20T07:46:41.404721Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.332100Z'
-indexed_at: '2026-12-13T15:40:16.332117Z'
+  fetched_at: '2026-12-20T07:46:41.404727Z'
+indexed_at: '2026-12-20T07:46:41.404731Z'
 ---

@@ -15,19 +15,19 @@ prompt_preview: '---
   network traces, and co...'
 full_prompt_length: 6205
 tools_mentioned:
-- JavaScript
-- Go
 - React
+- Go
+- JavaScript
 - react
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/eas-observe/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/eas-observe/SKILL.md
-fetched_at: '2026-12-13T15:33:21.088681+00:00'
+fetched_at: '2026-12-20T07:39:17.742068+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.852904Z'
+  evaluated_at: '2026-12-20T07:46:36.966073Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.852908Z'
-indexed_at: '2026-12-13T15:40:12.852929Z'
+  fetched_at: '2026-12-20T07:46:36.966078Z'
+indexed_at: '2026-12-20T07:46:36.966082Z'
 ---

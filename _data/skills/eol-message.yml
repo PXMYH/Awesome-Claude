@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-message/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-message/SKILL.md
-fetched_at: '2026-12-13T15:33:10.338614+00:00'
+fetched_at: '2026-12-20T07:39:05.501993+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.714972Z'
+  evaluated_at: '2026-12-20T07:46:36.794525Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.714977Z'
-indexed_at: '2026-12-13T15:40:12.714993Z'
+  fetched_at: '2026-12-20T07:46:36.794530Z'
+indexed_at: '2026-12-20T07:46:36.794534Z'

@@ -24,10 +24,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/team-motivation/skills/high-output-management/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/team-motivation/skills/high-output-management/SKILL.md
-fetched_at: '2026-12-13T15:38:59.322738+00:00'
+fetched_at: '2026-12-20T07:45:22.920559+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.811659Z'
+  evaluated_at: '2026-12-20T07:46:42.017784Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.811664Z'
-indexed_at: '2026-12-13T15:40:16.811687Z'
+  fetched_at: '2026-12-20T07:46:42.017789Z'
+indexed_at: '2026-12-20T07:46:42.017794Z'
 ---

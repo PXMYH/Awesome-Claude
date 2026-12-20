@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/interview-me/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/interview-me/SKILL.md
-fetched_at: '2026-12-13T15:36:32.873133+00:00'
+fetched_at: '2026-12-20T07:42:46.608370+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.319007Z'
+  evaluated_at: '2026-12-20T07:46:40.123120Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.319011Z'
-indexed_at: '2026-12-13T15:40:15.319030Z'
+  fetched_at: '2026-12-20T07:46:40.123125Z'
+indexed_at: '2026-12-20T07:46:40.123130Z'
 ---

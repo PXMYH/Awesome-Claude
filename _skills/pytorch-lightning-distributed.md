@@ -14,17 +14,17 @@ prompt_preview: "---\nname: pytorch-lightning-distributed\ndescription: High-lev
   \ DDP, FSDP, DeepSpeed,..."
 full_prompt_length: 11511
 tools_mentioned:
-- rest
 - python
+- rest
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pytorch-lightning-distributed/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pytorch-lightning-distributed/SKILL.md
-fetched_at: '2026-12-13T15:30:44.732861+00:00'
+fetched_at: '2026-12-20T07:36:31.412749+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.146799Z'
+  evaluated_at: '2026-12-20T07:46:34.819127Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.146805Z'
-indexed_at: '2026-12-13T15:40:11.146810Z'
+  fetched_at: '2026-12-20T07:46:34.819132Z'
+indexed_at: '2026-12-20T07:46:34.819137Z'
 ---

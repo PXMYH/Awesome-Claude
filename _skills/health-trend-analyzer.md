@@ -42,10 +42,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/health-trend-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/health-trend-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:33:35.416670+00:00'
+fetched_at: '2026-12-20T07:39:33.314799+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.992149Z'
+  evaluated_at: '2026-12-20T07:46:37.140145Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -59,6 +59,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.992154Z'
-indexed_at: '2026-12-13T15:40:12.992175Z'
+  fetched_at: '2026-12-20T07:46:37.140150Z'
+indexed_at: '2026-12-20T07:46:37.140159Z'
 ---

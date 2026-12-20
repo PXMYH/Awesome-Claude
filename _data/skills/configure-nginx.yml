@@ -13,21 +13,21 @@ prompt_preview: "---\nname: configure-nginx\ndescription: >\n  Configure Nginx a
 full_prompt_length: 7244
 tools_mentioned:
 - docker
-- Docker
 - Go
-- WebSocket
-- Kubernetes
-- Node.js
+- Docker
 - Python
+- WebSocket
+- Node.js
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-nginx/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-nginx/SKILL.md
-fetched_at: '2026-12-13T15:37:07.140058+00:00'
+fetched_at: '2026-12-20T07:43:21.601946+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.642988Z'
+  evaluated_at: '2026-12-20T07:46:40.519853Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.642993Z'
-indexed_at: '2026-12-13T15:40:15.643018Z'
+  fetched_at: '2026-12-20T07:46:40.519860Z'
+indexed_at: '2026-12-20T07:46:40.519865Z'

@@ -30,17 +30,17 @@ prompt_preview: '---
   - Install: **Standard** or Full. N...'
 full_prompt_length: 7555
 tools_mentioned:
-- rest
 - Python
+- rest
 category: community
 category_display: Community
 source_repo: 0xS4N4TG/papercut-explainer
 source_path: skills/papercut-build/SKILL.md
 source_url: https://github.com/0xS4N4TG/papercut-explainer/blob/main/skills/papercut-build/SKILL.md
-fetched_at: '2026-12-13T15:29:12.581169+00:00'
+fetched_at: '2026-12-20T07:34:51.826084+00:00'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-13T15:39:52.244236Z'
+  evaluated_at: '2026-12-20T07:46:17.136903Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.264548Z'
-indexed_at: '2026-12-13T15:40:10.264553Z'
+  fetched_at: '2026-12-20T07:46:33.709090Z'
+indexed_at: '2026-12-20T07:46:33.709094Z'
 ---

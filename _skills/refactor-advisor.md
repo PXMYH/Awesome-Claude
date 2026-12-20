@@ -39,10 +39,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/refactor-advisor/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/refactor-advisor/SKILL.md
-fetched_at: '2026-12-13T15:34:30.142563+00:00'
+fetched_at: '2026-12-20T07:40:30.909071+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.590706Z'
+  evaluated_at: '2026-12-20T07:46:37.882947Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,6 +56,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.590711Z'
-indexed_at: '2026-12-13T15:40:13.590732Z'
+  fetched_at: '2026-12-20T07:46:37.882952Z'
+indexed_at: '2026-12-20T07:46:37.882957Z'
 ---

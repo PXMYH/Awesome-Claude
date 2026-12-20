@@ -13,18 +13,18 @@ prompt_preview: "---\nname: implement-pharma-serialisation\ndescription: >\n  Im
   \ EPCIS event repository, or e..."
 full_prompt_length: 12037
 tools_mentioned:
-- fastapi
-- FastAPI
 - python
+- FastAPI
+- fastapi
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/implement-pharma-serialisation/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/implement-pharma-serialisation/SKILL.md
-fetched_at: '2026-12-13T15:37:21.913368+00:00'
+fetched_at: '2026-12-20T07:43:37.918323+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.849787Z'
+  evaluated_at: '2026-12-20T07:46:40.780879Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.849792Z'
-indexed_at: '2026-12-13T15:40:15.849814Z'
+  fetched_at: '2026-12-20T07:46:40.780883Z'
+indexed_at: '2026-12-20T07:46:40.780888Z'
 ---

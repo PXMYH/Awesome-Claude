@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/approval-ux-teardown/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/approval-ux-teardown/SKILL.md
-fetched_at: '2026-12-13T15:34:47.656782+00:00'
+fetched_at: '2026-12-20T07:40:50.446816+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.792267Z'
+  evaluated_at: '2026-12-20T07:46:38.141985Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.792271Z'
-indexed_at: '2026-12-13T15:40:13.792288Z'
+  fetched_at: '2026-12-20T07:46:38.141991Z'
+indexed_at: '2026-12-20T07:46:38.141995Z'
 ---

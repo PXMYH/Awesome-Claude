@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/executive-onboarding-playbook/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/executive-onboarding-playbook/SKILL.md
-fetched_at: '2026-12-13T15:33:10.996380+00:00'
+fetched_at: '2026-12-20T07:39:06.267038+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.725492Z'
+  evaluated_at: '2026-12-20T07:46:36.807867Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.725498Z'
-indexed_at: '2026-12-13T15:40:12.725518Z'
+  fetched_at: '2026-12-20T07:46:36.807872Z'
+indexed_at: '2026-12-20T07:46:36.807877Z'
 ---

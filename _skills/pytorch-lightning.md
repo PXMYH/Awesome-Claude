@@ -28,10 +28,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pytorch-lightning/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pytorch-lightning/SKILL.md
-fetched_at: '2026-12-13T15:30:14.020102+00:00'
+fetched_at: '2026-12-20T07:35:57.892827+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.899567Z'
+  evaluated_at: '2026-12-20T07:46:34.510308Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.899571Z'
-indexed_at: '2026-12-13T15:40:10.899576Z'
+  fetched_at: '2026-12-20T07:46:34.510313Z'
+indexed_at: '2026-12-20T07:46:34.510318Z'
 ---

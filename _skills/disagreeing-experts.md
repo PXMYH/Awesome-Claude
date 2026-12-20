@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/disagreeing-experts/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/disagreeing-experts/SKILL.md
-fetched_at: '2026-12-13T15:35:54.391982+00:00'
+fetched_at: '2026-12-20T07:42:04.024894+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.752166Z'
+  evaluated_at: '2026-12-20T07:46:39.399886Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.752170Z'
-indexed_at: '2026-12-13T15:40:14.752186Z'
+  fetched_at: '2026-12-20T07:46:39.399891Z'
+indexed_at: '2026-12-20T07:46:39.399896Z'
 ---

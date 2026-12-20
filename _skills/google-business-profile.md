@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-business-profile/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-business-profile/SKILL.md
-fetched_at: '2026-12-13T15:36:41.034654+00:00'
+fetched_at: '2026-12-20T07:42:54.524065+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.423521Z'
+  evaluated_at: '2026-12-20T07:46:40.241991Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.423526Z'
-indexed_at: '2026-12-13T15:40:15.423539Z'
+  fetched_at: '2026-12-20T07:46:40.241996Z'
+indexed_at: '2026-12-20T07:46:40.242001Z'
 ---

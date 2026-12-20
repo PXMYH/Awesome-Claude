@@ -18,10 +18,10 @@ category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/imagen/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/imagen/SKILL.md
-fetched_at: '2026-12-13T15:38:06.544410+00:00'
+fetched_at: '2026-12-20T07:44:27.267014+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.396831Z'
+  evaluated_at: '2026-12-20T07:46:41.486375Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.396835Z'
-indexed_at: '2026-12-13T15:40:16.396855Z'
+  fetched_at: '2026-12-20T07:46:41.486380Z'
+indexed_at: '2026-12-20T07:46:41.486384Z'

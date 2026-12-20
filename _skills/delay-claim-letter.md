@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/delay-claim-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/delay-claim-letter/SKILL.md
-fetched_at: '2026-12-13T15:35:49.415271+00:00'
+fetched_at: '2026-12-20T07:41:58.249085+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.674115Z'
+  evaluated_at: '2026-12-20T07:46:39.298476Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.674120Z'
-indexed_at: '2026-12-13T15:40:14.674139Z'
+  fetched_at: '2026-12-20T07:46:39.298481Z'
+indexed_at: '2026-12-20T07:46:39.298486Z'
 ---

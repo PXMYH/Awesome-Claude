@@ -17,18 +17,18 @@ prompt_preview: '---
   Chat channels and messages, views and view tasks, webhooks, exporting or a...'
 full_prompt_length: 33039
 tools_mentioned:
-- Node.js
 - react
+- Node.js
 - go
 category: community
 category_display: Community
 source_repo: krodak/clickup-cli
 source_path: skills/clickup-cli/SKILL.md
 source_url: https://github.com/krodak/clickup-cli/blob/main/skills/clickup-cli/SKILL.md
-fetched_at: '2026-12-13T15:34:25.872019+00:00'
+fetched_at: '2026-12-20T07:40:26.396599+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.556639Z'
+  evaluated_at: '2026-12-20T07:46:37.840773Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.556692Z'
-indexed_at: '2026-12-13T15:40:13.556701Z'
+  fetched_at: '2026-12-20T07:46:37.840778Z'
+indexed_at: '2026-12-20T07:46:37.840783Z'
 ---

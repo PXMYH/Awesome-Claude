@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/investor-pitch-deck/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/investor-pitch-deck/SKILL.md
-fetched_at: '2026-12-13T15:36:34.221538+00:00'
+fetched_at: '2026-12-20T07:42:48.106314+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.338509Z'
+  evaluated_at: '2026-12-20T07:46:40.148149Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.338514Z'
-indexed_at: '2026-12-13T15:40:15.338529Z'
+  fetched_at: '2026-12-20T07:46:40.148155Z'
+indexed_at: '2026-12-20T07:46:40.148160Z'

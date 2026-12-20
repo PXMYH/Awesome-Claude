@@ -33,25 +33,25 @@ prompt_preview: '---
   2. **先读框架与已有迁移历史。** 沿用项目既有版本号格式、命名规范、目录结构与锁定...'
 full_prompt_length: 3993
 tools_mentioned:
-- Django
 - python
-- PostgreSQL
-- ruby
-- Go
-- django
-- Ruby
 - TypeScript
+- Go
+- Java
 - MySQL
+- Python
 - SQLite
+- django
+- Django
+- PostgreSQL
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/db-migrator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/db-migrator/SKILL.md
-fetched_at: '2026-12-13T15:34:28.793871+00:00'
+fetched_at: '2026-12-20T07:40:29.350308+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.569631Z'
+  evaluated_at: '2026-12-20T07:46:37.857003Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -65,6 +65,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.569636Z'
-indexed_at: '2026-12-13T15:40:13.569654Z'
+  fetched_at: '2026-12-20T07:46:37.857008Z'
+indexed_at: '2026-12-20T07:46:37.857014Z'
 ---

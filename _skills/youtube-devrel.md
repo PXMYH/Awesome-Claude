@@ -12,23 +12,23 @@ prompt_preview: "---\nname: youtube-devrel\ndescription: When the user wants to 
   \ covers tutorial structure, screen reco..."
 full_prompt_length: 11858
 tools_mentioned:
-- REST
-- Docker
-- JavaScript
-- AWS
-- Rust
-- go
 - React
+- Rust
+- Docker
+- AWS
+- REST
 - Node.js
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/youtube-devrel/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/youtube-devrel/SKILL.md
-fetched_at: '2026-12-13T15:34:22.906444+00:00'
+fetched_at: '2026-12-20T07:40:23.452646+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.549180Z'
+  evaluated_at: '2026-12-20T07:46:37.831577Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.549184Z'
-indexed_at: '2026-12-13T15:40:13.549215Z'
+  fetched_at: '2026-12-20T07:46:37.831582Z'
+indexed_at: '2026-12-20T07:46:37.831588Z'
 ---

@@ -13,17 +13,17 @@ prompt_preview: "---\nname: verify-agent-output\ndescription: >\n  Validate deli
   \ reporting on\n  verification fail..."
 full_prompt_length: 24678
 tools_mentioned:
-- rest
 - Docker
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/verify-agent-output/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/verify-agent-output/SKILL.md
-fetched_at: '2026-12-13T15:37:43.674467+00:00'
+fetched_at: '2026-12-20T07:44:03.294353+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.172488Z'
+  evaluated_at: '2026-12-20T07:46:41.198405Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.172492Z'
-indexed_at: '2026-12-13T15:40:16.172509Z'
+  fetched_at: '2026-12-20T07:46:41.198411Z'
+indexed_at: '2026-12-20T07:46:41.198418Z'
 ---

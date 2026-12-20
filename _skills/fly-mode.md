@@ -27,18 +27,18 @@ prompt_preview: '---
   ## Set...'
 full_prompt_length: 4028
 tools_mentioned:
-- go
-- react
 - python
+- react
+- go
 category: community
 category_display: Community
 source_repo: alextitonis/fly.ai
 source_path: skills/fly-mode/SKILL.md
 source_url: https://github.com/alextitonis/fly.ai/blob/main/skills/fly-mode/SKILL.md
-fetched_at: '2026-12-13T15:31:45.614861+00:00'
+fetched_at: '2026-12-20T07:37:35.899265+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.700229Z'
+  evaluated_at: '2026-12-20T07:46:35.526306Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.700234Z'
-indexed_at: '2026-12-13T15:40:11.700254Z'
+  fetched_at: '2026-12-20T07:46:35.526311Z'
+indexed_at: '2026-12-20T07:46:35.526316Z'
 ---

@@ -15,17 +15,17 @@ prompt_preview: '---
   (use suede-ai-seo), or conversion-path changes (use suede...'
 full_prompt_length: 18899
 tools_mentioned:
-- JavaScript
 - Node.js
+- JavaScript
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-seo-audit/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-seo-audit/SKILL.md
-fetched_at: '2026-12-13T15:29:51.244978+00:00'
+fetched_at: '2026-12-20T07:35:33.736150+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.615148Z'
+  evaluated_at: '2026-12-20T07:46:34.148835Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.615153Z'
-indexed_at: '2026-12-13T15:40:10.615158Z'
+  fetched_at: '2026-12-20T07:46:34.148840Z'
+indexed_at: '2026-12-20T07:46:34.148848Z'
 ---

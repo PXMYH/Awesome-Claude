@@ -13,17 +13,17 @@ prompt_preview: "---\nname: sglang\ndescription: Fast structured generation and 
   \ Pre..."
 full_prompt_length: 13561
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/sglang/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/sglang/SKILL.md
-fetched_at: '2026-12-13T15:30:49.768261+00:00'
+fetched_at: '2026-12-20T07:36:37.113152+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.180035Z'
+  evaluated_at: '2026-12-20T07:46:34.861215Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.180039Z'
-indexed_at: '2026-12-13T15:40:11.180059Z'
+  fetched_at: '2026-12-20T07:46:34.861220Z'
+indexed_at: '2026-12-20T07:46:34.861225Z'
 ---

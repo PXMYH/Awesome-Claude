@@ -12,17 +12,17 @@ prompt_preview: "---\nname: run-chaos-experiment\ndescription: >\n  Design and e
   \ MIT\nallowed-tools:..."
 full_prompt_length: 9977
 tools_mentioned:
-- Kubernetes
 - Redis
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/run-chaos-experiment/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/run-chaos-experiment/SKILL.md
-fetched_at: '2026-12-13T15:37:35.807240+00:00'
+fetched_at: '2026-12-20T07:43:54.142109+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.054518Z'
+  evaluated_at: '2026-12-20T07:46:41.044603Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.054523Z'
-indexed_at: '2026-12-13T15:40:16.054542Z'
+  fetched_at: '2026-12-20T07:46:41.044609Z'
+indexed_at: '2026-12-20T07:46:41.044614Z'
 ---

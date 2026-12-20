@@ -12,18 +12,18 @@ prompt_preview: "---\nname: detect-anomalies-aiops\ndescription: >\n  Implement 
   \ patterns make thresholds i..."
 full_prompt_length: 9059
 tools_mentioned:
+- python
 - Python
 - go
-- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/detect-anomalies-aiops/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/detect-anomalies-aiops/SKILL.md
-fetched_at: '2026-12-13T15:37:14.584947+00:00'
+fetched_at: '2026-12-20T07:43:29.654682+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.746482Z'
+  evaluated_at: '2026-12-20T07:46:40.649685Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.746488Z'
-indexed_at: '2026-12-13T15:40:15.746493Z'
+  fetched_at: '2026-12-20T07:46:40.649691Z'
+indexed_at: '2026-12-20T07:46:40.649696Z'
 ---

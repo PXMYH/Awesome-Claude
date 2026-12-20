@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/feature-definition-spec/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/feature-definition-spec/SKILL.md
-fetched_at: '2026-12-13T15:36:08.328613+00:00'
+fetched_at: '2026-12-20T07:42:20.348633+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.969046Z'
+  evaluated_at: '2026-12-20T07:46:39.674778Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.969051Z'
-indexed_at: '2026-12-13T15:40:14.969075Z'
+  fetched_at: '2026-12-20T07:46:39.674784Z'
+indexed_at: '2026-12-20T07:46:39.674788Z'
 ---

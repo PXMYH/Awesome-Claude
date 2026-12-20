@@ -13,17 +13,17 @@ prompt_preview: "---\nname: suede-app-rea\ndescription: \"Inspect local Android 
   # Suede App REA Skills\n\nS..."
 full_prompt_length: 5511
 tools_mentioned:
-- java
 - Python
+- java
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-app-rea/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-app-rea/SKILL.md
-fetched_at: '2026-12-13T15:29:44.396436+00:00'
+fetched_at: '2026-12-20T07:35:25.193855+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.509183Z'
+  evaluated_at: '2026-12-20T07:46:34.016392Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.509187Z'
-indexed_at: '2026-12-13T15:40:10.509194Z'
+  fetched_at: '2026-12-20T07:46:34.016397Z'
+indexed_at: '2026-12-20T07:46:34.016406Z'
 ---

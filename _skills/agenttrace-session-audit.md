@@ -18,10 +18,10 @@ category_display: Community
 source_repo: luoyuctl/agenttrace
 source_path: skills/agenttrace-session-audit/SKILL.md
 source_url: https://github.com/luoyuctl/agenttrace/blob/master/skills/agenttrace-session-audit/SKILL.md
-fetched_at: '2026-12-13T15:34:32.895944+00:00'
+fetched_at: '2026-12-20T07:40:33.888845+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.608693Z'
+  evaluated_at: '2026-12-20T07:46:37.905936Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.608699Z'
-indexed_at: '2026-12-13T15:40:13.608720Z'
+  fetched_at: '2026-12-20T07:46:37.905941Z'
+indexed_at: '2026-12-20T07:46:37.905946Z'
 ---

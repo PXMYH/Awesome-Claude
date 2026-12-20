@@ -11,25 +11,25 @@ prompt_preview: "---\nname: track-ml-experiments\ndescription: >\n  Set up MLflo
   \ or\n  building reproducible ML..."
 full_prompt_length: 9908
 tools_mentioned:
-- aws
+- python
+- Azure
 - docker
 - Docker
-- python
-- PostgreSQL
 - MySQL
-- sqlite
-- SQLite
-- Azure
 - Python
+- SQLite
+- sqlite
+- PostgreSQL
+- aws
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/track-ml-experiments/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/track-ml-experiments/SKILL.md
-fetched_at: '2026-12-13T15:37:42.036094+00:00'
+fetched_at: '2026-12-20T07:44:01.400875+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.148564Z'
+  evaluated_at: '2026-12-20T07:46:41.163865Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.148568Z'
-indexed_at: '2026-12-13T15:40:16.148588Z'
+  fetched_at: '2026-12-20T07:46:41.163870Z'
+indexed_at: '2026-12-20T07:46:41.163875Z'

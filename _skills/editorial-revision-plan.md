@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/editorial-revision-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/editorial-revision-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:57.898454+00:00'
+fetched_at: '2026-12-20T07:42:08.269735+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.808289Z'
+  evaluated_at: '2026-12-20T07:46:39.469965Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.808293Z'
-indexed_at: '2026-12-13T15:40:14.808311Z'
+  fetched_at: '2026-12-20T07:46:39.469970Z'
+indexed_at: '2026-12-20T07:46:39.469974Z'
 ---

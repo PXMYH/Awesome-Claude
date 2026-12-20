@@ -17,20 +17,20 @@ prompt_preview: '---
 full_prompt_length: 12901
 tools_mentioned:
 - python
-- Go
-- rust
 - TypeScript
 - Rust
+- Go
 - Python
+- rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/genotoxic/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/genotoxic/SKILL.md
-fetched_at: '2026-12-13T15:38:39.280684+00:00'
+fetched_at: '2026-12-20T07:45:00.717137+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.641319Z'
+  evaluated_at: '2026-12-20T07:46:41.801734Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.641323Z'
-indexed_at: '2026-12-13T15:40:16.641342Z'
+  fetched_at: '2026-12-20T07:46:41.801740Z'
+indexed_at: '2026-12-20T07:46:41.801744Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/eulogy-and-obituary-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/eulogy-and-obituary-writer/SKILL.md
-fetched_at: '2026-12-13T15:36:02.002798+00:00'
+fetched_at: '2026-12-20T07:42:13.142399+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.871610Z'
+  evaluated_at: '2026-12-20T07:46:39.552311Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.871615Z'
-indexed_at: '2026-12-13T15:40:14.871630Z'
+  fetched_at: '2026-12-20T07:46:39.552316Z'
+indexed_at: '2026-12-20T07:46:39.552321Z'

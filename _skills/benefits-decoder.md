@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/benefits-decoder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/benefits-decoder/SKILL.md
-fetched_at: '2026-12-13T15:34:52.742718+00:00'
+fetched_at: '2026-12-20T07:40:56.025049+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.864599Z'
+  evaluated_at: '2026-12-20T07:46:38.234472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.864604Z'
-indexed_at: '2026-12-13T15:40:13.864625Z'
+  fetched_at: '2026-12-20T07:46:38.234478Z'
+indexed_at: '2026-12-20T07:46:38.234489Z'
 ---

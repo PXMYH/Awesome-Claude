@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/conscientiousness/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/conscientiousness/SKILL.md
-fetched_at: '2026-12-13T15:37:07.533599+00:00'
+fetched_at: '2026-12-20T07:43:22.056917+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.648974Z'
+  evaluated_at: '2026-12-20T07:46:40.527654Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.649028Z'
-indexed_at: '2026-12-13T15:40:15.649039Z'
+  fetched_at: '2026-12-20T07:46:40.527659Z'
+indexed_at: '2026-12-20T07:46:40.527663Z'
 ---

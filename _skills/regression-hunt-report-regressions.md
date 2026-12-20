@@ -39,10 +39,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/regression-hunt/skills/report-regressions/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/regression-hunt/skills/report-regressions/SKILL.md
-fetched_at: '2026-12-13T15:38:34.197994+00:00'
+fetched_at: '2026-12-20T07:44:55.349353+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.584182Z'
+  evaluated_at: '2026-12-20T07:46:41.729927Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,6 +56,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.584187Z'
-indexed_at: '2026-12-13T15:40:16.584218Z'
+  fetched_at: '2026-12-20T07:46:41.729932Z'
+indexed_at: '2026-12-20T07:46:41.729937Z'
 ---

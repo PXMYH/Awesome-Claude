@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/car-tco/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/car-tco/SKILL.md
-fetched_at: '2026-12-13T15:35:01.466315+00:00'
+fetched_at: '2026-12-20T07:41:05.245346+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.987835Z'
+  evaluated_at: '2026-12-20T07:46:38.395698Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.987839Z'
-indexed_at: '2026-12-13T15:40:13.987853Z'
+  fetched_at: '2026-12-20T07:46:38.395703Z'
+indexed_at: '2026-12-20T07:46:38.395713Z'
 ---

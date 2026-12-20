@@ -24,19 +24,19 @@ prompt_preview: '---
   Resolve four parameters, make one `Workflow` call, return the report....'
 full_prompt_length: 12542
 tools_mentioned:
-- Rust
-- Go
 - Java
+- Rust
 - Python
+- Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/c-review/skills/c-review/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/c-review/skills/c-review/SKILL.md
-fetched_at: '2026-12-13T15:38:25.805360+00:00'
+fetched_at: '2026-12-20T07:44:47.006717+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.518486Z'
+  evaluated_at: '2026-12-20T07:46:41.644100Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.518491Z'
-indexed_at: '2026-12-13T15:40:16.518509Z'
+  fetched_at: '2026-12-20T07:46:41.644106Z'
+indexed_at: '2026-12-20T07:46:41.644111Z'
 ---

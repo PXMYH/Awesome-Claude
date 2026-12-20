@@ -13,17 +13,17 @@ prompt_preview: "---\nname: configure-alerting-rules\ndescription: >\n  Configur
   \ like PagerDuty, or migrating from lega..."
 full_prompt_length: 11971
 tools_mentioned:
-- docker
 - Docker
+- docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-alerting-rules/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-alerting-rules/SKILL.md
-fetched_at: '2026-12-13T15:37:06.304489+00:00'
+fetched_at: '2026-12-20T07:43:20.726695+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.632067Z'
+  evaluated_at: '2026-12-20T07:46:40.503859Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.632071Z'
-indexed_at: '2026-12-13T15:40:15.632091Z'
+  fetched_at: '2026-12-20T07:46:40.503864Z'
+indexed_at: '2026-12-20T07:46:40.503868Z'
 ---

@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fortnightly-release-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fortnightly-release-planner/SKILL.md
-fetched_at: '2026-12-13T15:36:15.282107+00:00'
+fetched_at: '2026-12-20T07:42:28.059688+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.071785Z'
+  evaluated_at: '2026-12-20T07:46:39.806946Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.071789Z'
-indexed_at: '2026-12-13T15:40:15.071807Z'
+  fetched_at: '2026-12-20T07:46:39.806952Z'
+indexed_at: '2026-12-20T07:46:39.806957Z'
 ---

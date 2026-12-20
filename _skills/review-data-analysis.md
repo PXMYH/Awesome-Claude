@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/review-data-analysis/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/review-data-analysis/SKILL.md
-fetched_at: '2026-12-13T15:37:34.746827+00:00'
+fetched_at: '2026-12-20T07:43:52.897890+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.037893Z'
+  evaluated_at: '2026-12-20T07:46:41.021277Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.037898Z'
-indexed_at: '2026-12-13T15:40:16.037921Z'
+  fetched_at: '2026-12-20T07:46:41.021282Z'
+indexed_at: '2026-12-20T07:46:41.021287Z'
 ---

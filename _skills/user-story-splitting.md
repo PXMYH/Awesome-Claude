@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/user-story-splitting/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/user-story-splitting/SKILL.md
-fetched_at: '2026-12-13T15:33:17.288112+00:00'
+fetched_at: '2026-12-20T07:39:13.672073+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.831377Z'
+  evaluated_at: '2026-12-20T07:46:36.939799Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.831382Z'
-indexed_at: '2026-12-13T15:40:12.831405Z'
+  fetched_at: '2026-12-20T07:46:36.939804Z'
+indexed_at: '2026-12-20T07:46:36.939809Z'
 ---

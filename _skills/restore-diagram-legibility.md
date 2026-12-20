@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/restore-diagram-legibility/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/restore-diagram-legibility/SKILL.md
-fetched_at: '2026-12-13T15:37:34.516718+00:00'
+fetched_at: '2026-12-20T07:43:52.615766+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.034279Z'
+  evaluated_at: '2026-12-20T07:46:41.016686Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.034284Z'
-indexed_at: '2026-12-13T15:40:16.034304Z'
+  fetched_at: '2026-12-20T07:46:41.016692Z'
+indexed_at: '2026-12-20T07:46:41.016700Z'
 ---

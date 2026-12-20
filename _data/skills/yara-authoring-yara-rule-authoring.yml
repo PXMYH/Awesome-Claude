@@ -13,18 +13,18 @@ prompt_preview: "---\nname: yara-rule-authoring\ndescription: >\n  Guides author
   \ detection rules that catch malware with..."
 full_prompt_length: 24678
 tools_mentioned:
-- rest
 - JavaScript
+- rest
 - Rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/yara-authoring/skills/yara-rule-authoring/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/yara-authoring/skills/yara-rule-authoring/SKILL.md
-fetched_at: '2026-12-13T15:38:41.728030+00:00'
+fetched_at: '2026-12-20T07:45:03.244541+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.668405Z'
+  evaluated_at: '2026-12-20T07:46:41.835593Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.668410Z'
-indexed_at: '2026-12-13T15:40:16.668429Z'
+  fetched_at: '2026-12-20T07:46:41.835598Z'
+indexed_at: '2026-12-20T07:46:41.835602Z'

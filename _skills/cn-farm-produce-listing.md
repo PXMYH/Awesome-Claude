@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-farm-produce-listing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-farm-produce-listing/SKILL.md
-fetched_at: '2026-12-13T15:35:15.816313+00:00'
+fetched_at: '2026-12-20T07:41:19.902801+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.190552Z'
+  evaluated_at: '2026-12-20T07:46:38.659035Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.190556Z'
-indexed_at: '2026-12-13T15:40:14.190560Z'
+  fetched_at: '2026-12-20T07:46:38.659041Z'
+indexed_at: '2026-12-20T07:46:38.659046Z'
 ---

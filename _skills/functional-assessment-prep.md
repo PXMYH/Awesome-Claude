@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/functional-assessment-prep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/functional-assessment-prep/SKILL.md
-fetched_at: '2026-12-13T15:36:17.488585+00:00'
+fetched_at: '2026-12-20T07:42:30.363013+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.101141Z'
+  evaluated_at: '2026-12-20T07:46:39.845059Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.101145Z'
-indexed_at: '2026-12-13T15:40:15.101167Z'
+  fetched_at: '2026-12-20T07:46:39.845064Z'
+indexed_at: '2026-12-20T07:46:39.845069Z'
 ---

@@ -31,17 +31,17 @@ prompt_preview: '---
   // backend/src/worker...'
 full_prompt_length: 4827
 tools_mentioned:
-- typescript
 - TypeScript
+- typescript
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-email/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-email/SKILL.md
-fetched_at: '2026-12-13T15:33:28.167470+00:00'
+fetched_at: '2026-12-20T07:39:25.533354+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.927417Z'
+  evaluated_at: '2026-12-20T07:46:37.058664Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.927423Z'
-indexed_at: '2026-12-13T15:40:12.927444Z'
+  fetched_at: '2026-12-20T07:46:37.058670Z'
+indexed_at: '2026-12-20T07:46:37.058674Z'
 ---

@@ -24,17 +24,17 @@ prompt_preview: '---
 full_prompt_length: 8150
 tools_mentioned:
 - kubernetes
-- docker
 - Docker
+- docker
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/docker-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/docker-expert.md
-fetched_at: '2026-12-19T07:27:29.433455Z'
+fetched_at: '2026-12-20T07:37:07.300107+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.538535Z'
+  evaluated_at: '2026-12-20T07:46:35.190301Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27406
-  forks: 3144
+  stars: 27425
+  forks: 3143
   open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-19T07:28:02.181612Z'
-indexed_at: '2026-12-19T07:28:44.538549Z'
+  fetched_at: '2026-12-20T07:45:51.227802Z'
+indexed_at: '2026-12-20T07:46:35.190315Z'
 ---

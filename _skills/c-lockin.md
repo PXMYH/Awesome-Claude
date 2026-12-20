@@ -33,10 +33,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-lockin/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-lockin/SKILL.md
-fetched_at: '2026-12-13T15:33:03.369164+00:00'
+fetched_at: '2026-12-20T07:38:57.710911+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.619560Z'
+  evaluated_at: '2026-12-20T07:46:36.678255Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.619568Z'
-indexed_at: '2026-12-13T15:40:12.619575Z'
+  fetched_at: '2026-12-20T07:46:36.678260Z'
+indexed_at: '2026-12-20T07:46:36.678265Z'
 ---

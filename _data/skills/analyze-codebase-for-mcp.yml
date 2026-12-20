@@ -12,21 +12,21 @@ prompt_preview: "---\nname: analyze-codebase-for-mcp\ndescription: >\n  Analyze 
   license: MIT\nallowed..."
 full_prompt_length: 11021
 tools_mentioned:
+- TypeScript
+- Go
+- Python
 - REST
 - JavaScript
-- Go
-- TypeScript
 - go
-- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/analyze-codebase-for-mcp/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/analyze-codebase-for-mcp/SKILL.md
-fetched_at: '2026-12-13T15:36:58.365964+00:00'
+fetched_at: '2026-12-20T07:43:12.134320+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.524922Z'
+  evaluated_at: '2026-12-20T07:46:40.369004Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.524926Z'
-indexed_at: '2026-12-13T15:40:15.524945Z'
+  fetched_at: '2026-12-20T07:46:40.369010Z'
+indexed_at: '2026-12-20T07:46:40.369018Z'

@@ -12,20 +12,20 @@ prompt_preview: "---\nname: x-devs\ndescription: When the user wants to build a 
 full_prompt_length: 11125
 tools_mentioned:
 - python
-- javascript
-- AWS
-- TypeScript
-- Kubernetes
 - React
+- TypeScript
+- AWS
+- javascript
+- Kubernetes
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/x-devs/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/x-devs/SKILL.md
-fetched_at: '2026-12-13T15:34:22.778784+00:00'
+fetched_at: '2026-12-20T07:40:23.322281+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.547401Z'
+  evaluated_at: '2026-12-20T07:46:37.829201Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.547405Z'
-indexed_at: '2026-12-13T15:40:13.547426Z'
+  fetched_at: '2026-12-20T07:46:37.829206Z'
+indexed_at: '2026-12-20T07:46:37.829211Z'

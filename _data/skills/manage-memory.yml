@@ -13,19 +13,19 @@ prompt_preview: "---\nname: manage-memory\ndescription: >\n  Organize, extract, 
   \ section has grown beyond\n  1..."
 full_prompt_length: 22985
 tools_mentioned:
-- JavaScript
-- Python
-- go
 - python
+- Python
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-memory/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-memory/SKILL.md
-fetched_at: '2026-12-13T15:37:25.259599+00:00'
+fetched_at: '2026-12-20T07:43:41.754834+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.896929Z'
+  evaluated_at: '2026-12-20T07:46:40.840803Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.896933Z'
-indexed_at: '2026-12-13T15:40:15.896950Z'
+  fetched_at: '2026-12-20T07:46:40.840809Z'
+indexed_at: '2026-12-20T07:46:40.840813Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/citation-hygiene/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/citation-hygiene/SKILL.md
-fetched_at: '2026-12-13T15:35:06.160166+00:00'
+fetched_at: '2026-12-20T07:41:10.255692+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.058725Z'
+  evaluated_at: '2026-12-20T07:46:38.485288Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.058730Z'
-indexed_at: '2026-12-13T15:40:14.058748Z'
+  fetched_at: '2026-12-20T07:46:38.485293Z'
+indexed_at: '2026-12-20T07:46:38.485298Z'
 ---

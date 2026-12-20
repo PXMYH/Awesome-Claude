@@ -37,10 +37,10 @@ category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/resourceful-problem-solving/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/resourceful-problem-solving/SKILL.md
-fetched_at: '2026-12-13T15:38:14.852488+00:00'
+fetched_at: '2026-12-20T07:44:36.088698+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.450443Z'
+  evaluated_at: '2026-12-20T07:46:41.558009Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.450449Z'
-indexed_at: '2026-12-13T15:40:16.450473Z'
+  fetched_at: '2026-12-20T07:46:41.558015Z'
+indexed_at: '2026-12-20T07:46:41.558020Z'
 ---

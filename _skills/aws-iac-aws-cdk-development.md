@@ -14,25 +14,25 @@ prompt_preview: "---\nname: aws-cdk-development\ndescription: AWS Cloud Developm
   skills:\n  - aws-mcp-setup\nallowe..."
 full_prompt_length: 9990
 tools_mentioned:
-- aws
-- REST
 - python
-- JavaScript
-- Go
-- AWS
 - TypeScript
-- typescript
+- Go
 - Java
 - Python
+- AWS
+- typescript
+- aws
+- REST
+- JavaScript
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-iac/skills/aws-cdk-development/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-iac/skills/aws-cdk-development/SKILL.md
-fetched_at: '2026-12-13T15:39:24.282344+00:00'
+fetched_at: '2026-12-20T07:45:48.928070+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.044732Z'
+  evaluated_at: '2026-12-20T07:46:42.316733Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.044737Z'
-indexed_at: '2026-12-13T15:40:17.044753Z'
+  fetched_at: '2026-12-20T07:46:42.316738Z'
+indexed_at: '2026-12-20T07:46:42.316743Z'
 ---

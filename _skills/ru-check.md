@@ -18,10 +18,10 @@ category_display: Community
 source_repo: talkstream/ru-text
 source_path: skills/ru-check/SKILL.md
 source_url: https://github.com/talkstream/ru-text/blob/main/skills/ru-check/SKILL.md
-fetched_at: '2026-12-13T15:38:19.491829+00:00'
+fetched_at: '2026-12-20T07:44:40.796000+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.465060Z'
+  evaluated_at: '2026-12-20T07:46:41.576894Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.465066Z'
-indexed_at: '2026-12-13T15:40:16.465096Z'
+  fetched_at: '2026-12-20T07:46:41.576901Z'
+indexed_at: '2026-12-20T07:46:41.576905Z'
 ---

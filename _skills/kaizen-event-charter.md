@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/kaizen-event-charter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/kaizen-event-charter/SKILL.md
-fetched_at: '2026-12-13T15:36:37.278023+00:00'
+fetched_at: '2026-12-20T07:42:51.421229+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.380667Z'
+  evaluated_at: '2026-12-20T07:46:40.202679Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.380671Z'
-indexed_at: '2026-12-13T15:40:15.380691Z'
+  fetched_at: '2026-12-20T07:46:40.202685Z'
+indexed_at: '2026-12-20T07:46:40.202689Z'
 ---

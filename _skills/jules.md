@@ -12,22 +12,22 @@ prompt_preview: "---\nname: jules\ndescription: \"Delegate coding tasks to Googl
   \ sanjay3290\n  version: \"1.0\"\n---\n\n# Jules Ta..."
 full_prompt_length: 8469
 tools_mentioned:
-- Go
-- FastAPI
-- TypeScript
-- go
 - React
+- TypeScript
+- Go
 - java
+- FastAPI
 - Python
+- go
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/jules/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/jules/SKILL.md
-fetched_at: '2026-12-13T15:38:06.651308+00:00'
+fetched_at: '2026-12-20T07:44:27.398360+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.398616Z'
+  evaluated_at: '2026-12-20T07:46:41.488618Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.398621Z'
-indexed_at: '2026-12-13T15:40:16.398626Z'
+  fetched_at: '2026-12-20T07:46:41.488624Z'
+indexed_at: '2026-12-20T07:46:41.488629Z'
 ---

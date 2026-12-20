@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/first-article-inspection-summary/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/first-article-inspection-summary/SKILL.md
-fetched_at: '2026-12-13T15:36:12.261305+00:00'
+fetched_at: '2026-12-20T07:42:24.777621+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.027988Z'
+  evaluated_at: '2026-12-20T07:46:39.749225Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.027992Z'
-indexed_at: '2026-12-13T15:40:15.028011Z'
+  fetched_at: '2026-12-20T07:46:39.749231Z'
+indexed_at: '2026-12-20T07:46:39.749235Z'
 ---

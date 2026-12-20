@@ -21,10 +21,10 @@ category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-search-quality/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-search-quality/SKILL.md
-fetched_at: '2026-12-13T15:37:59.347559+00:00'
+fetched_at: '2026-12-20T07:44:19.771223+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.348862Z'
+  evaluated_at: '2026-12-20T07:46:41.425313Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.348867Z'
-indexed_at: '2026-12-13T15:40:16.348889Z'
+  fetched_at: '2026-12-20T07:46:41.425318Z'
+indexed_at: '2026-12-20T07:46:41.425322Z'
 ---

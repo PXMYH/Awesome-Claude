@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/family-emergency-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/family-emergency-plan/SKILL.md
-fetched_at: '2026-12-13T15:36:07.591114+00:00'
+fetched_at: '2026-12-20T07:42:19.563145+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.958531Z'
+  evaluated_at: '2026-12-20T07:46:39.661274Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.958536Z'
-indexed_at: '2026-12-13T15:40:14.958558Z'
+  fetched_at: '2026-12-20T07:46:39.661279Z'
+indexed_at: '2026-12-20T07:46:39.661288Z'
 ---

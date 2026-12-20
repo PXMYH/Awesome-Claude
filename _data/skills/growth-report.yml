@@ -17,10 +17,10 @@ category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/growth-report/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/growth-report/SKILL.md
-fetched_at: '2026-12-13T15:29:40.216864+00:00'
+fetched_at: '2026-12-20T07:35:20.581446+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.468845Z'
+  evaluated_at: '2026-12-20T07:46:33.964397Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.468850Z'
-indexed_at: '2026-12-13T15:40:10.468854Z'
+  fetched_at: '2026-12-20T07:46:33.964402Z'
+indexed_at: '2026-12-20T07:46:33.964410Z'

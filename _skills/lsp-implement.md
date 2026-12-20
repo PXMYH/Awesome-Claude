@@ -23,19 +23,19 @@ prompt_preview: '---
   license: MIT...'
 full_prompt_length: 4683
 tools_mentioned:
-- Rust
-- Go
-- TypeScript
 - Java
+- TypeScript
+- Go
+- Rust
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-implement/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-implement/SKILL.md
-fetched_at: '2026-12-13T15:32:14.013046+00:00'
+fetched_at: '2026-12-20T07:38:04.069830+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.980709Z'
+  evaluated_at: '2026-12-20T07:46:35.877684Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.980714Z'
-indexed_at: '2026-12-13T15:40:11.980733Z'
+  fetched_at: '2026-12-20T07:46:35.877689Z'
+indexed_at: '2026-12-20T07:46:35.877694Z'
 ---

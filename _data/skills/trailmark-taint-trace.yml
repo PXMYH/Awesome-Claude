@@ -24,18 +24,18 @@ prompt_preview: '---
   Trailmark su...'
 full_prompt_length: 9617
 tools_mentioned:
-- PHP
 - Java
 - Python
+- PHP
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/taint-trace/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/taint-trace/SKILL.md
-fetched_at: '2026-12-13T15:38:39.785497+00:00'
+fetched_at: '2026-12-20T07:45:01.231873+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.648395Z'
+  evaluated_at: '2026-12-20T07:46:41.810773Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.648400Z'
-indexed_at: '2026-12-13T15:40:16.648404Z'
+  fetched_at: '2026-12-20T07:46:41.810778Z'
+indexed_at: '2026-12-20T07:46:41.810782Z'

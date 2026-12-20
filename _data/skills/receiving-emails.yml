@@ -12,23 +12,23 @@ prompt_preview: "---\nname: receiving-emails\ndescription: >-\n  Use when an app
 full_prompt_length: 15758
 tools_mentioned:
 - python
-- Node.js
-- Java
-- PHP
-- Ruby
 - java
-- php
-- ruby
+- Java
 - Python
+- PHP
+- php
+- Ruby
+- ruby
+- Node.js
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/receiving-emails/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/receiving-emails/SKILL.md
-fetched_at: '2026-12-13T15:34:34.099258+00:00'
+fetched_at: '2026-12-20T07:40:35.082769+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.615934Z'
+  evaluated_at: '2026-12-20T07:46:37.915309Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.615938Z'
-indexed_at: '2026-12-13T15:40:13.615960Z'
+  fetched_at: '2026-12-20T07:46:37.915314Z'
+indexed_at: '2026-12-20T07:46:37.915323Z'

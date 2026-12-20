@@ -21,10 +21,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/google-ads-landing/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/google-ads-landing/SKILL.md
-fetched_at: '2026-12-13T15:36:40.648375+00:00'
+fetched_at: '2026-12-20T07:42:54.103098+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.418040Z'
+  evaluated_at: '2026-12-20T07:46:40.235116Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.418045Z'
-indexed_at: '2026-12-13T15:40:15.418065Z'
+  fetched_at: '2026-12-20T07:46:40.235121Z'
+indexed_at: '2026-12-20T07:46:40.235126Z'

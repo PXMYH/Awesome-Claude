@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/discovery-eyes/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/discovery-eyes/SKILL.md
-fetched_at: '2026-12-13T15:35:54.829496+00:00'
+fetched_at: '2026-12-20T07:42:04.586768+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.759639Z'
+  evaluated_at: '2026-12-20T07:46:39.409156Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.759672Z'
-indexed_at: '2026-12-13T15:40:14.759688Z'
+  fetched_at: '2026-12-20T07:46:39.409161Z'
+indexed_at: '2026-12-20T07:46:39.409165Z'
 ---

@@ -20,18 +20,18 @@ prompt_preview: '---
   # Dependency Audit Sk...'
 full_prompt_length: 15004
 tools_mentioned:
-- Go
 - Python
+- Go
 - go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dependency-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dependency-audit/SKILL.md
-fetched_at: '2026-12-13T15:35:51.257681+00:00'
+fetched_at: '2026-12-20T07:42:00.419848+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.702968Z'
+  evaluated_at: '2026-12-20T07:46:39.335106Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.702973Z'
-indexed_at: '2026-12-13T15:40:14.702992Z'
+  fetched_at: '2026-12-20T07:46:39.335111Z'
+indexed_at: '2026-12-20T07:46:39.335115Z'
 ---

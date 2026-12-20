@@ -10,18 +10,18 @@ prompt_preview: "---\nname: sales-enablement\ndescription: \"When the user wants
   \ battle cards, proposals, win-loss. For public comparison pages, see competitors.\
   \ For buyer research, see customer-research. For website copy, see copywriting.\
   \ For cold emails, see cold-email. For the offer, see offers.\"\nmetadata:\n  version:\
-  \ 2.4.4\n---\n\n# Sales Enablem..."
-full_prompt_length: 20807
+  \ 2.4.5\n---\n\n# Sales Enablem..."
+full_prompt_length: 21178
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/sales-enablement/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md
-fetched_at: '2026-12-13T15:32:55.569793+00:00'
+fetched_at: '2026-12-20T07:38:48.673393+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.529679Z'
+  evaluated_at: '2026-12-20T07:46:36.565517Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.529685Z'
-indexed_at: '2026-12-13T15:40:12.529702Z'
+  fetched_at: '2026-12-20T07:46:36.565522Z'
+indexed_at: '2026-12-20T07:46:36.565527Z'
 ---

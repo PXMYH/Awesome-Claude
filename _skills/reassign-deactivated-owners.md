@@ -12,18 +12,18 @@ prompt_preview: "---\nname: reassign-deactivated-owners\ndescription: \"Reassign
   \ HubSpot-owned contacts and companies be..."
 full_prompt_length: 19602
 tools_mentioned:
-- go
 - python
 - Python
+- go
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/reassign-deactivated-owners/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/reassign-deactivated-owners/SKILL.md
-fetched_at: '2026-12-13T15:31:09.967258+00:00'
+fetched_at: '2026-12-20T07:36:57.023786+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.324456Z'
+  evaluated_at: '2026-12-20T07:46:35.046354Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.324461Z'
-indexed_at: '2026-12-13T15:40:11.324477Z'
+  fetched_at: '2026-12-20T07:46:35.046359Z'
+indexed_at: '2026-12-20T07:46:35.046364Z'
 ---

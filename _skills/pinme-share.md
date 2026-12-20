@@ -34,10 +34,10 @@ category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme-share/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme-share/SKILL.md
-fetched_at: '2026-12-13T15:33:28.526929+00:00'
+fetched_at: '2026-12-20T07:39:25.969793+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.932704Z'
+  evaluated_at: '2026-12-20T07:46:37.065144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.932729Z'
-indexed_at: '2026-12-13T15:40:12.932735Z'
+  fetched_at: '2026-12-20T07:46:37.065149Z'
+indexed_at: '2026-12-20T07:46:37.065154Z'
 ---

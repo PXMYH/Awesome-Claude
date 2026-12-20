@@ -30,10 +30,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/content-planner/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/content-planner/SKILL.md
-fetched_at: '2026-12-13T15:36:39.648334+00:00'
+fetched_at: '2026-12-20T07:42:53.098136+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.405182Z'
+  evaluated_at: '2026-12-20T07:46:40.219297Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.405188Z'
-indexed_at: '2026-12-13T15:40:15.405225Z'
+  fetched_at: '2026-12-20T07:46:40.219303Z'
+indexed_at: '2026-12-20T07:46:40.219307Z'
 ---

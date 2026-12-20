@@ -28,10 +28,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/executive/skills/business-growth-consultant/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/executive/skills/business-growth-consultant/SKILL.md
-fetched_at: '2026-12-13T15:32:20.685103+00:00'
+fetched_at: '2026-12-20T07:38:11.488769+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.064992Z'
+  evaluated_at: '2026-12-20T07:46:35.985341Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.065046Z'
-indexed_at: '2026-12-13T15:40:12.065058Z'
+  fetched_at: '2026-12-20T07:46:35.985346Z'
+indexed_at: '2026-12-20T07:46:35.985351Z'

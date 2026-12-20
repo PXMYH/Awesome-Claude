@@ -30,10 +30,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-lesson-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-lesson-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:19.993529+00:00'
+fetched_at: '2026-12-20T07:41:24.284397+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.250438Z'
+  evaluated_at: '2026-12-20T07:46:38.737385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.250443Z'
-indexed_at: '2026-12-13T15:40:14.250447Z'
+  fetched_at: '2026-12-20T07:46:38.737390Z'
+indexed_at: '2026-12-20T07:46:38.737395Z'
 ---

@@ -12,21 +12,21 @@ prompt_preview: "---\nname: tidy-project-structure\ndescription: >\n  Organize p
   \ directories.\nlicense:..."
 full_prompt_length: 9995
 tools_mentioned:
-- Django
-- JavaScript
+- React
 - TypeScript
 - Rust
-- React
 - Python
+- Django
+- JavaScript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/tidy-project-structure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/tidy-project-structure/SKILL.md
-fetched_at: '2026-12-13T15:37:41.916546+00:00'
+fetched_at: '2026-12-20T07:44:01.268393+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.146726Z'
+  evaluated_at: '2026-12-20T07:46:41.161474Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.146730Z'
-indexed_at: '2026-12-13T15:40:16.146747Z'
+  fetched_at: '2026-12-20T07:46:41.161480Z'
+indexed_at: '2026-12-20T07:46:41.161485Z'

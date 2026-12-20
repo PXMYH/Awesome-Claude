@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-innovation/skills/lean-startup/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-innovation/skills/lean-startup/SKILL.md
-fetched_at: '2026-12-13T15:38:55.693062+00:00'
+fetched_at: '2026-12-20T07:45:18.903399+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.768161Z'
+  evaluated_at: '2026-12-20T07:46:41.963825Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.768165Z'
-indexed_at: '2026-12-13T15:40:16.768183Z'
+  fetched_at: '2026-12-20T07:46:41.963830Z'
+indexed_at: '2026-12-20T07:46:41.963835Z'
 ---

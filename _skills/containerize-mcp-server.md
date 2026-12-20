@@ -12,17 +12,17 @@ prompt_preview: "---\nname: containerize-mcp-server\ndescription: >\n  Container
   \ an MCP server to other developers.\nlice..."
 full_prompt_length: 6911
 tools_mentioned:
-- docker
 - Docker
+- docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/containerize-mcp-server/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/containerize-mcp-server/SKILL.md
-fetched_at: '2026-12-13T15:37:08.096157+00:00'
+fetched_at: '2026-12-20T07:43:22.618770+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.658308Z'
+  evaluated_at: '2026-12-20T07:46:40.536887Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.658313Z'
-indexed_at: '2026-12-13T15:40:15.658329Z'
+  fetched_at: '2026-12-20T07:46:40.536893Z'
+indexed_at: '2026-12-20T07:46:40.536898Z'
 ---

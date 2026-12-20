@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fleet-compliance-audit-prep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fleet-compliance-audit-prep/SKILL.md
-fetched_at: '2026-12-13T15:36:13.451551+00:00'
+fetched_at: '2026-12-20T07:42:26.070668+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.045316Z'
+  evaluated_at: '2026-12-20T07:46:39.771593Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.045321Z'
-indexed_at: '2026-12-13T15:40:15.045341Z'
+  fetched_at: '2026-12-20T07:46:39.771598Z'
+indexed_at: '2026-12-20T07:46:39.771603Z'
 ---

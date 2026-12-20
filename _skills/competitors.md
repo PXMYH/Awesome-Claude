@@ -7,10 +7,10 @@ prompt_preview: "---\nname: competitors\ndescription: \"When the user wants to c
   \ or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X\
   \ alternatives'), or asks what a public page may say about a competitor: page formats,\
   \ fair claims, and outdated pages. For researching competitors, see competitor-profiling.\
-  \ For internal battle cards, see sales-enablement.\"\nmetadata:\n  version: 2.3.3\n\
+  \ For internal battle cards, see sales-enablement.\"\nmetadata:\n  version: 2.3.4\n\
   ---\n\n# Competitor & Alternative Pages\n\nYou are an expert in creating competitor\
   \ comparison and alternative..."
-full_prompt_length: 11499
+full_prompt_length: 12013
 tools_mentioned:
 - Go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/competitors/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitors/SKILL.md
-fetched_at: '2026-12-13T15:32:52.472769+00:00'
+fetched_at: '2026-12-20T07:38:44.876253+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.469568Z'
+  evaluated_at: '2026-12-20T07:46:36.491257Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.469573Z'
-indexed_at: '2026-12-13T15:40:12.469591Z'
+  fetched_at: '2026-12-20T07:46:36.491262Z'
+indexed_at: '2026-12-20T07:46:36.491266Z'
 ---

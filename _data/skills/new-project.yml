@@ -38,24 +38,24 @@ prompt_preview: '---
 full_prompt_length: 17326
 tools_mentioned:
 - python
-- JavaScript
-- Go
 - React
-- rest
 - TypeScript
 - Rust
-- go
-- typescript
+- Go
 - Python
+- rest
+- typescript
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: sneg55/agent-starter
 source_path: skills/new-project/SKILL.md
 source_url: https://github.com/sneg55/agent-starter/blob/main/skills/new-project/SKILL.md
-fetched_at: '2026-12-13T15:38:11.168837+00:00'
+fetched_at: '2026-12-20T07:44:32.307571+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.427051Z'
+  evaluated_at: '2026-12-20T07:46:41.528246Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -69,5 +69,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.427056Z'
-indexed_at: '2026-12-13T15:40:16.427073Z'
+  fetched_at: '2026-12-20T07:46:41.528252Z'
+indexed_at: '2026-12-20T07:46:41.528258Z'

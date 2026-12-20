@@ -17,10 +17,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/onboarding/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/onboarding/SKILL.md
-fetched_at: '2026-12-13T15:32:54.477631+00:00'
+fetched_at: '2026-12-20T07:38:47.426052+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.509678Z'
+  evaluated_at: '2026-12-20T07:46:36.540832Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.509719Z'
-indexed_at: '2026-12-13T15:40:12.509736Z'
+  fetched_at: '2026-12-20T07:46:36.540837Z'
+indexed_at: '2026-12-20T07:46:36.540841Z'
 ---

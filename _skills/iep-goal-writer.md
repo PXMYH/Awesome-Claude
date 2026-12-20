@@ -14,21 +14,20 @@ prompt_preview: '---
   and a set of accommodations tied to the student''s needs — written to be legally
   defensible and progress-monitorable."
 
-  ---
+  deprecated: 2026-12-18
 
-
-  # IEP Goal Writer Skil...'
-full_prompt_length: 3214
+  supe...'
+full_prompt_length: 3268
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/iep-goal-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/iep-goal-writer/SKILL.md
-fetched_at: '2026-12-13T15:36:28.448693+00:00'
+fetched_at: '2026-12-20T07:42:41.917619+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.255762Z'
+  evaluated_at: '2026-12-20T07:46:40.044200Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.255768Z'
-indexed_at: '2026-12-13T15:40:15.255790Z'
+  fetched_at: '2026-12-20T07:46:40.044205Z'
+indexed_at: '2026-12-20T07:46:40.044210Z'
 ---

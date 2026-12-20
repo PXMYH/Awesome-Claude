@@ -19,10 +19,10 @@ category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/suppress-ghost-contacts/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/suppress-ghost-contacts/SKILL.md
-fetched_at: '2026-12-13T15:31:10.486246+00:00'
+fetched_at: '2026-12-20T07:36:57.585106+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.331736Z'
+  evaluated_at: '2026-12-20T07:46:35.056080Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.331741Z'
-indexed_at: '2026-12-13T15:40:11.331764Z'
+  fetched_at: '2026-12-20T07:46:35.056085Z'
+indexed_at: '2026-12-20T07:46:35.056090Z'
 ---

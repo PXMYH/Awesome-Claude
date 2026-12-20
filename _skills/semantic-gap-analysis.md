@@ -30,10 +30,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/semantic-gap-analysis/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/semantic-gap-analysis/SKILL.md
-fetched_at: '2026-12-13T15:34:10.963816+00:00'
+fetched_at: '2026-12-20T07:40:10.837868+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.442603Z'
+  evaluated_at: '2026-12-20T07:46:37.698468Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.442607Z'
-indexed_at: '2026-12-13T15:40:13.442617Z'
+  fetched_at: '2026-12-20T07:46:37.698473Z'
+indexed_at: '2026-12-20T07:46:37.698478Z'
 ---

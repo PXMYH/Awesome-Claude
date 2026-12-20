@@ -21,10 +21,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/decompose-into-pointer-units/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/decompose-into-pointer-units/SKILL.md
-fetched_at: '2026-12-13T15:37:11.841940+00:00'
+fetched_at: '2026-12-20T07:43:26.688999+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.708736Z'
+  evaluated_at: '2026-12-20T07:46:40.601740Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.708741Z'
-indexed_at: '2026-12-13T15:40:15.708764Z'
+  fetched_at: '2026-12-20T07:46:40.601746Z'
+indexed_at: '2026-12-20T07:46:40.601754Z'
 ---

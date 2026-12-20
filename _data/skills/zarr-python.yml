@@ -20,17 +20,17 @@ prompt_preview: '---
   cr...'
 full_prompt_length: 8954
 tools_mentioned:
-- Python
 - python
+- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/zarr-python/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/zarr-python/SKILL.md
-fetched_at: '2026-12-13T15:30:19.676780+00:00'
+fetched_at: '2026-12-20T07:36:03.487869+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.986062Z'
+  evaluated_at: '2026-12-20T07:46:34.616967Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.986066Z'
-indexed_at: '2026-12-13T15:40:10.986075Z'
+  fetched_at: '2026-12-20T07:46:34.616973Z'
+indexed_at: '2026-12-20T07:46:34.616977Z'

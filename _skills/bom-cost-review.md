@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bom-cost-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bom-cost-review/SKILL.md
-fetched_at: '2026-12-13T15:34:55.000800+00:00'
+fetched_at: '2026-12-20T07:40:58.372815+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.896503Z'
+  evaluated_at: '2026-12-20T07:46:38.275357Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.896507Z'
-indexed_at: '2026-12-13T15:40:13.896526Z'
+  fetched_at: '2026-12-20T07:46:38.275362Z'
+indexed_at: '2026-12-20T07:46:38.275367Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/plan-hiking-tour/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/plan-hiking-tour/SKILL.md
-fetched_at: '2026-12-13T15:37:29.682241+00:00'
+fetched_at: '2026-12-20T07:43:46.957174+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.961445Z'
+  evaluated_at: '2026-12-20T07:46:40.923513Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.961449Z'
-indexed_at: '2026-12-13T15:40:15.961465Z'
+  fetched_at: '2026-12-20T07:46:40.923518Z'
+indexed_at: '2026-12-20T07:46:40.923522Z'
 ---

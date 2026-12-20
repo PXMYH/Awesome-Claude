@@ -24,10 +24,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/strategy-growth/skills/obviously-awesome/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/strategy-growth/skills/obviously-awesome/SKILL.md
-fetched_at: '2026-12-13T15:38:57.891681+00:00'
+fetched_at: '2026-12-20T07:45:21.376956+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.794563Z'
+  evaluated_at: '2026-12-20T07:46:41.996569Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.794568Z'
-indexed_at: '2026-12-13T15:40:16.794577Z'
+  fetched_at: '2026-12-20T07:46:41.996575Z'
+indexed_at: '2026-12-20T07:46:41.996580Z'

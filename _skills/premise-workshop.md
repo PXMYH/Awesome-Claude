@@ -2,9 +2,9 @@
 id: premise-workshop
 slug: premise-workshop
 name: Premise Workshop
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: premise-workshop
@@ -18,23 +18,24 @@ prompt_preview: '---
   # Premise Workshop
 
 
-  Respect format, length, facts and mysteries. Preserve author decisions and reasons.
-  Before setup save only on request outside future folder in `premise-notes.md`.
+  For a logline alone use step 2. Respect format, length, facts and mysteries. Preserve
+  author decisions and reasons. Before setup save only on request outside future folder
+  in `premise-notes.md`.
 
 
   1. Ask spark verbatim, appeal and language. Match market. Use `references/what-if-generation.md`
-  for 8–12 numbered variations with confl...'
-full_prompt_length: 2791
+  for 8–1...'
+full_prompt_length: 2767
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/premise-workshop/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/premise-workshop/SKILL.md
-fetched_at: '2026-12-13T15:32:58.918788+00:00'
+fetched_at: '2026-12-20T07:38:52.602732+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.564064Z'
+  evaluated_at: '2026-12-20T07:46:36.608650Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.564069Z'
-indexed_at: '2026-12-13T15:40:12.564090Z'
+  fetched_at: '2026-12-20T07:46:36.608655Z'
+indexed_at: '2026-12-20T07:46:36.608660Z'
 ---

@@ -14,19 +14,19 @@ prompt_preview: '---
   the WebView. Covers CSS and meta-tag fixes plus C...'
 full_prompt_length: 19059
 tools_mentioned:
+- react
 - rest
 - JavaScript
-- react
 - go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-native-feel/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-native-feel/SKILL.md
-fetched_at: '2026-12-13T15:29:27.223420+00:00'
+fetched_at: '2026-12-20T07:35:06.914762+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.359462Z'
+  evaluated_at: '2026-12-20T07:46:33.828173Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.359468Z'
-indexed_at: '2026-12-13T15:40:10.359472Z'
+  fetched_at: '2026-12-20T07:46:33.828178Z'
+indexed_at: '2026-12-20T07:46:33.828186Z'

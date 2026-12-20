@@ -13,8 +13,8 @@ prompt_preview: "---\nname: developer-signup-flow\ndescription: |\n  Design fric
   \ them to code as fast as..."
 full_prompt_length: 11665
 tools_mentioned:
-- JavaScript
 - Python
+- JavaScript
 - Go
 - go
 category: community
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-signup-flow/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-signup-flow/SKILL.md
-fetched_at: '2026-12-13T15:34:21.134017+00:00'
+fetched_at: '2026-12-20T07:40:21.487311+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.521518Z'
+  evaluated_at: '2026-12-20T07:46:37.795882Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.521522Z'
-indexed_at: '2026-12-13T15:40:13.521541Z'
+  fetched_at: '2026-12-20T07:46:37.795887Z'
+indexed_at: '2026-12-20T07:46:37.795892Z'
 ---

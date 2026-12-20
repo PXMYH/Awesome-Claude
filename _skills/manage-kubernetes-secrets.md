@@ -12,24 +12,24 @@ prompt_preview: "---\nname: manage-kubernetes-secrets\ndescription: >\n  Impleme
   \ AWS Secrets Manager or Azure\n  Key V..."
 full_prompt_length: 17608
 tools_mentioned:
-- aws
+- Azure
 - kubernetes
-- Rest
 - GCP
 - AWS
 - rest
-- Kubernetes
 - azure
-- Azure
+- Rest
+- aws
+- Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-kubernetes-secrets/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-kubernetes-secrets/SKILL.md
-fetched_at: '2026-12-13T15:37:25.129089+00:00'
+fetched_at: '2026-12-20T07:43:41.603616+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.895125Z'
+  evaluated_at: '2026-12-20T07:46:40.838440Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.895129Z'
-indexed_at: '2026-12-13T15:40:15.895147Z'
+  fetched_at: '2026-12-20T07:46:40.838445Z'
+indexed_at: '2026-12-20T07:46:40.838449Z'
 ---

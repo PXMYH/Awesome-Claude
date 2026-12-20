@@ -24,7 +24,7 @@ prompt_preview: '---
 
 
   Run each program wi...'
-full_prompt_length: 6238
+full_prompt_length: 6450
 tools_mentioned:
 - javascript
 category: community
@@ -32,10 +32,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/person-research/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/person-research/SKILL.md
-fetched_at: '2026-12-13T15:31:58.652747+00:00'
+fetched_at: '2026-12-20T07:37:48.858990+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.827755Z'
+  evaluated_at: '2026-12-20T07:46:35.684060Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.827760Z'
-indexed_at: '2026-12-13T15:40:11.827781Z'
+  fetched_at: '2026-12-20T07:46:35.684065Z'
+indexed_at: '2026-12-20T07:46:35.684070Z'
 ---

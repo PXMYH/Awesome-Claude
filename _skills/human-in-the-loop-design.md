@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/human-in-the-loop-design/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/human-in-the-loop-design/SKILL.md
-fetched_at: '2026-12-13T15:36:27.410899+00:00'
+fetched_at: '2026-12-20T07:42:40.852487+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.241546Z'
+  evaluated_at: '2026-12-20T07:46:40.025946Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.241551Z'
-indexed_at: '2026-12-13T15:40:15.241556Z'
+  fetched_at: '2026-12-20T07:46:40.025951Z'
+indexed_at: '2026-12-20T07:46:40.025956Z'
 ---

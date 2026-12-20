@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-equipment-maintenance-log/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-equipment-maintenance-log/SKILL.md
-fetched_at: '2026-12-13T15:35:14.104326+00:00'
+fetched_at: '2026-12-20T07:41:18.088852+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.166623Z'
+  evaluated_at: '2026-12-20T07:46:38.626683Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.166628Z'
-indexed_at: '2026-12-13T15:40:14.166632Z'
+  fetched_at: '2026-12-20T07:46:38.626688Z'
+indexed_at: '2026-12-20T07:46:38.626698Z'

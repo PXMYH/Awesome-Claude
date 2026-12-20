@@ -17,10 +17,10 @@ category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/coding-agent/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/coding-agent/SKILL.md
-fetched_at: '2026-12-13T15:38:14.033244+00:00'
+fetched_at: '2026-12-20T07:44:35.247444+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.439416Z'
+  evaluated_at: '2026-12-20T07:46:41.544292Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.439456Z'
-indexed_at: '2026-12-13T15:40:16.439469Z'
+  fetched_at: '2026-12-20T07:46:41.544297Z'
+indexed_at: '2026-12-20T07:46:41.544301Z'
 ---

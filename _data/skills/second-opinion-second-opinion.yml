@@ -30,10 +30,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/second-opinion/skills/second-opinion/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/second-opinion/skills/second-opinion/SKILL.md
-fetched_at: '2026-12-13T15:38:35.031032+00:00'
+fetched_at: '2026-12-20T07:44:56.216397+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.591406Z'
+  evaluated_at: '2026-12-20T07:46:41.739078Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.591411Z'
-indexed_at: '2026-12-13T15:40:16.591430Z'
+  fetched_at: '2026-12-20T07:46:41.739083Z'
+indexed_at: '2026-12-20T07:46:41.739092Z'

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/behavioral-marketing/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/behavioral-marketing/SKILL.md
-fetched_at: '2026-12-13T15:32:26.995412+00:00'
+fetched_at: '2026-12-20T07:38:17.270037+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.139848Z'
+  evaluated_at: '2026-12-20T07:46:36.078578Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.139852Z'
-indexed_at: '2026-12-13T15:40:12.139873Z'
+  fetched_at: '2026-12-20T07:46:36.078583Z'
+indexed_at: '2026-12-20T07:46:36.078589Z'
 ---

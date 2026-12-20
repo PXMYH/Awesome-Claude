@@ -18,10 +18,10 @@ category_display: Community
 source_repo: Alisa0808/vox-director
 source_path: SKILL.md
 source_url: https://github.com/Alisa0808/vox-director/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:29:18.997047+00:00'
+fetched_at: '2026-12-20T07:34:58.228644+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.299424Z'
+  evaluated_at: '2026-12-20T07:46:33.753668Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.299430Z'
-indexed_at: '2026-12-13T15:40:10.299449Z'
+  fetched_at: '2026-12-20T07:46:33.753673Z'
+indexed_at: '2026-12-20T07:46:33.753677Z'
 ---

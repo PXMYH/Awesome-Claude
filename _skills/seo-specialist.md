@@ -22,15 +22,15 @@ prompt_preview: '---
   organic search rankings, enhancing site architecture for crawlabili...'
 full_prompt_length: 5296
 tools_mentioned: []
-category: 07-specialized-domains
-category_display: 07 Specialized Domains
+category: specialized-domains
+category_display: Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/seo-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/seo-specialist.md
-fetched_at: '2026-12-19T07:27:43.316659Z'
+fetched_at: '2026-12-20T07:37:17.991754+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-19T07:28:44.756456Z'
+  evaluated_at: '2026-12-20T07:46:35.365430Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27406
-  forks: 3144
+  stars: 27425
+  forks: 3143
   open_issues: 6
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-19T07:28:02.181612Z'
-indexed_at: '2026-12-19T07:28:44.756470Z'
+  fetched_at: '2026-12-20T07:45:51.227802Z'
+indexed_at: '2026-12-20T07:46:35.365443Z'
 ---

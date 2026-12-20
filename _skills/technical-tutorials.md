@@ -12,21 +12,21 @@ prompt_preview: "---\nname: technical-tutorials\ndescription: When the user want
   \ handling, progressive complexity, troubleshooting se..."
 full_prompt_length: 11467
 tools_mentioned:
-- REST
-- javascript
-- JavaScript
 - Go
-- go
+- javascript
+- REST
 - Node.js
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/technical-tutorials/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/technical-tutorials/SKILL.md
-fetched_at: '2026-12-13T15:34:22.531249+00:00'
+fetched_at: '2026-12-20T07:40:23.078460+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.543719Z'
+  evaluated_at: '2026-12-20T07:46:37.824468Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.543725Z'
-indexed_at: '2026-12-13T15:40:13.543748Z'
+  fetched_at: '2026-12-20T07:46:37.824473Z'
+indexed_at: '2026-12-20T07:46:37.824478Z'
 ---

@@ -23,20 +23,20 @@ prompt_preview: '---
   app ico...'
 full_prompt_length: 26385
 tools_mentioned:
-- vue
 - python
-- typescript
 - Vue
+- vue
 - Python
+- typescript
 category: community
 category_display: Community
 source_repo: alonw0/web-asset-generator
 source_path: skills/web-asset-generator/SKILL.md
 source_url: https://github.com/alonw0/web-asset-generator/blob/main/skills/web-asset-generator/SKILL.md
-fetched_at: '2026-12-13T15:31:47.262929+00:00'
+fetched_at: '2026-12-20T07:37:37.523894+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.705633Z'
+  evaluated_at: '2026-12-20T07:46:35.533275Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.705638Z'
-indexed_at: '2026-12-13T15:40:11.705659Z'
+  fetched_at: '2026-12-20T07:46:35.533280Z'
+indexed_at: '2026-12-20T07:46:35.533285Z'
 ---

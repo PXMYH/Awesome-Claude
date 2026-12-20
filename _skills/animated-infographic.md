@@ -22,10 +22,10 @@ category_display: Community
 source_repo: iart-ai/motion-skills
 source_path: skills/animated-infographic/SKILL.md
 source_url: https://github.com/iart-ai/motion-skills/blob/master/skills/animated-infographic/SKILL.md
-fetched_at: '2026-12-13T15:34:06.911892+00:00'
+fetched_at: '2026-12-20T07:40:06.038659+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.404471Z'
+  evaluated_at: '2026-12-20T07:46:37.650285Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.404476Z'
-indexed_at: '2026-12-13T15:40:13.404493Z'
+  fetched_at: '2026-12-20T07:46:37.650291Z'
+indexed_at: '2026-12-20T07:46:37.650296Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-impersonation-check/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-impersonation-check/SKILL.md
-fetched_at: '2026-12-13T15:34:39.887764+00:00'
+fetched_at: '2026-12-20T07:40:41.569479+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.677408Z'
+  evaluated_at: '2026-12-20T07:46:37.993748Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.677414Z'
-indexed_at: '2026-12-13T15:40:13.677437Z'
+  fetched_at: '2026-12-20T07:46:37.993754Z'
+indexed_at: '2026-12-20T07:46:37.993759Z'
 ---

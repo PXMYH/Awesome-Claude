@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/assumption-bounty/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/assumption-bounty/SKILL.md
-fetched_at: '2026-12-13T15:34:49.186611+00:00'
+fetched_at: '2026-12-20T07:40:52.095673+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.813571Z'
+  evaluated_at: '2026-12-20T07:46:38.169453Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.813576Z'
-indexed_at: '2026-12-13T15:40:13.813592Z'
+  fetched_at: '2026-12-20T07:46:38.169458Z'
+indexed_at: '2026-12-20T07:46:38.169463Z'
 ---

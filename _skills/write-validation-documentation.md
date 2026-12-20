@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/write-validation-documentation/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/write-validation-documentation/SKILL.md
-fetched_at: '2026-12-13T15:37:45.302216+00:00'
+fetched_at: '2026-12-20T07:44:05.114099+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.196380Z'
+  evaluated_at: '2026-12-20T07:46:41.230776Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.196384Z'
-indexed_at: '2026-12-13T15:40:16.196399Z'
+  fetched_at: '2026-12-20T07:46:41.230782Z'
+indexed_at: '2026-12-20T07:46:41.230786Z'
 ---

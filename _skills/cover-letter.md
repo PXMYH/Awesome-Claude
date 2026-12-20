@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cover-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cover-letter/SKILL.md
-fetched_at: '2026-12-13T15:35:40.034772+00:00'
+fetched_at: '2026-12-20T07:41:47.388420+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.535414Z'
+  evaluated_at: '2026-12-20T07:46:39.118404Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.535419Z'
-indexed_at: '2026-12-13T15:40:14.535423Z'
+  fetched_at: '2026-12-20T07:46:39.118410Z'
+indexed_at: '2026-12-20T07:46:39.118414Z'
 ---

@@ -39,10 +39,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-voice/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-voice/SKILL.md
-fetched_at: '2026-12-13T15:33:06.143579+00:00'
+fetched_at: '2026-12-20T07:39:00.849501+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.660914Z'
+  evaluated_at: '2026-12-20T07:46:36.726874Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,6 +56,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.660918Z'
-indexed_at: '2026-12-13T15:40:12.660935Z'
+  fetched_at: '2026-12-20T07:46:36.726880Z'
+indexed_at: '2026-12-20T07:46:36.726885Z'
 ---

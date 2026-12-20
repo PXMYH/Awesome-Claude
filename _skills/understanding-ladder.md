@@ -21,10 +21,10 @@ category_display: Community
 source_repo: ChangWenC/understanding-ladder
 source_path: skills/understanding-ladder/SKILL.md
 source_url: https://github.com/ChangWenC/understanding-ladder/blob/main/skills/understanding-ladder/SKILL.md
-fetched_at: '2026-12-13T15:29:34.619012+00:00'
+fetched_at: '2026-12-20T07:35:14.701714+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.444565Z'
+  evaluated_at: '2026-12-20T07:46:33.933741Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.444569Z'
-indexed_at: '2026-12-13T15:40:10.444590Z'
+  fetched_at: '2026-12-20T07:46:33.933746Z'
+indexed_at: '2026-12-20T07:46:33.933751Z'
 ---

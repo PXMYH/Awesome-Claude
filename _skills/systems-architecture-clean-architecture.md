@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/systems-architecture/skills/clean-architecture/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/systems-architecture/skills/clean-architecture/SKILL.md
-fetched_at: '2026-12-13T15:38:58.327697+00:00'
+fetched_at: '2026-12-20T07:45:21.808195+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.798605Z'
+  evaluated_at: '2026-12-20T07:46:42.001250Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.798609Z'
-indexed_at: '2026-12-13T15:40:16.798629Z'
+  fetched_at: '2026-12-20T07:46:42.001255Z'
+indexed_at: '2026-12-20T07:46:42.001263Z'
 ---

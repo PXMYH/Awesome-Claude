@@ -19,10 +19,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/reverse-engineer-marketing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/SKILL.md
-fetched_at: '2026-12-13T15:32:55.365144+00:00'
+fetched_at: '2026-12-20T07:38:48.466184+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.526158Z'
+  evaluated_at: '2026-12-20T07:46:36.561071Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.526162Z'
-indexed_at: '2026-12-13T15:40:12.526182Z'
+  fetched_at: '2026-12-20T07:46:36.561076Z'
+indexed_at: '2026-12-20T07:46:36.561080Z'

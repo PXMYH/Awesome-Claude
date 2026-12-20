@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/pmo/skills/portfolio-governance/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/pmo/skills/portfolio-governance/SKILL.md
-fetched_at: '2026-12-13T15:32:33.231081+00:00'
+fetched_at: '2026-12-20T07:38:24.100178+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.231590Z'
+  evaluated_at: '2026-12-20T07:46:36.192794Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.231595Z'
-indexed_at: '2026-12-13T15:40:12.231607Z'
+  fetched_at: '2026-12-20T07:46:36.192800Z'
+indexed_at: '2026-12-20T07:46:36.192805Z'
 ---

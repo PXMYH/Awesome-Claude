@@ -12,18 +12,18 @@ prompt_preview: "---\nname: render-icon-pipeline\ndescription: >\n  Run the viz 
   \  complexity: basic\n  language: multi..."
 full_prompt_length: 8138
 tools_mentioned:
+- Docker
 - docker
 - Node.js
-- Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/render-icon-pipeline/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/render-icon-pipeline/SKILL.md
-fetched_at: '2026-12-13T15:37:33.577764+00:00'
+fetched_at: '2026-12-20T07:43:51.480615+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.019696Z'
+  evaluated_at: '2026-12-20T07:46:40.996983Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.019716Z'
-indexed_at: '2026-12-13T15:40:16.019723Z'
+  fetched_at: '2026-12-20T07:46:40.996988Z'
+indexed_at: '2026-12-20T07:46:40.996993Z'

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-fleet-cost-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-fleet-cost-review/SKILL.md
-fetched_at: '2026-12-13T15:34:39.657952+00:00'
+fetched_at: '2026-12-20T07:40:41.325396+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.673893Z'
+  evaluated_at: '2026-12-20T07:46:37.989216Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.673899Z'
-indexed_at: '2026-12-13T15:40:13.673921Z'
+  fetched_at: '2026-12-20T07:46:37.989222Z'
+indexed_at: '2026-12-20T07:46:37.989226Z'
 ---

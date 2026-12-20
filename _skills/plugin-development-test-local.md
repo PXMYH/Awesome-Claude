@@ -37,10 +37,10 @@ category_display: Community
 source_repo: ivan-magda/claude-code-plugin-template
 source_path: plugins/plugin-development/skills/test-local/SKILL.md
 source_url: https://github.com/ivan-magda/claude-code-plugin-template/blob/main/plugins/plugin-development/skills/test-local/SKILL.md
-fetched_at: '2026-12-13T15:34:13.236556+00:00'
+fetched_at: '2026-12-20T07:40:12.998443+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.458298Z'
+  evaluated_at: '2026-12-20T07:46:37.718779Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.458303Z'
-indexed_at: '2026-12-13T15:40:13.458335Z'
+  fetched_at: '2026-12-20T07:46:37.718785Z'
+indexed_at: '2026-12-20T07:46:37.718789Z'
 ---

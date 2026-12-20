@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/research-synthesis/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/research-synthesis/SKILL.md
-fetched_at: '2026-12-13T15:33:15.330545+00:00'
+fetched_at: '2026-12-20T07:39:11.321346+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.798893Z'
+  evaluated_at: '2026-12-20T07:46:36.898705Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.798897Z'
-indexed_at: '2026-12-13T15:40:12.798916Z'
+  fetched_at: '2026-12-20T07:46:36.898710Z'
+indexed_at: '2026-12-20T07:46:36.898715Z'

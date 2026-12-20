@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-ios-resizability/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-ios-resizability/SKILL.md
-fetched_at: '2026-12-13T15:29:26.694816+00:00'
+fetched_at: '2026-12-20T07:35:06.312940+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.352565Z'
+  evaluated_at: '2026-12-20T07:46:33.819358Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.352570Z'
-indexed_at: '2026-12-13T15:40:10.352574Z'
+  fetched_at: '2026-12-20T07:46:33.819364Z'
+indexed_at: '2026-12-20T07:46:33.819369Z'
 ---

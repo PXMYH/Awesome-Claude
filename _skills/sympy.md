@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/sympy/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/sympy/SKILL.md
-fetched_at: '2026-12-13T15:30:17.660264+00:00'
+fetched_at: '2026-12-20T07:36:01.590756+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.957200Z'
+  evaluated_at: '2026-12-20T07:46:34.580064Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.957228Z'
-indexed_at: '2026-12-13T15:40:10.957232Z'
+  fetched_at: '2026-12-20T07:46:34.580069Z'
+indexed_at: '2026-12-20T07:46:34.580074Z'
 ---

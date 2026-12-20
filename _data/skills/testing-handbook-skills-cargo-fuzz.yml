@@ -23,17 +23,17 @@ prompt_preview: '---
   cargo-fuzz is the de fac...'
 full_prompt_length: 11771
 tools_mentioned:
-- rust
 - Rust
+- rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/cargo-fuzz/SKILL.md
-fetched_at: '2026-12-13T15:38:37.399242+00:00'
+fetched_at: '2026-12-20T07:44:58.668518+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.613917Z'
+  evaluated_at: '2026-12-20T07:46:41.766901Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.613922Z'
-indexed_at: '2026-12-13T15:40:16.613941Z'
+  fetched_at: '2026-12-20T07:46:41.766907Z'
+indexed_at: '2026-12-20T07:46:41.766912Z'

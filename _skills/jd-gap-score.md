@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/jd-gap-score/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/jd-gap-score/SKILL.md
-fetched_at: '2026-12-13T15:36:35.523486+00:00'
+fetched_at: '2026-12-20T07:42:49.505239+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.356095Z'
+  evaluated_at: '2026-12-20T07:46:40.171074Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.356099Z'
-indexed_at: '2026-12-13T15:40:15.356116Z'
+  fetched_at: '2026-12-20T07:46:40.171079Z'
+indexed_at: '2026-12-20T07:46:40.171084Z'
 ---

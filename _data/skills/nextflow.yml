@@ -18,23 +18,23 @@ prompt_preview: '---
   Python 3.10+. Containers, scheduler access and network or...'
 full_prompt_length: 14905
 tools_mentioned:
+- Azure
 - docker
-- Docker
+- java
 - Java
+- Docker
+- Python
 - AWS
 - Kubernetes
-- java
-- Azure
-- Python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/nextflow/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/nextflow/SKILL.md
-fetched_at: '2026-12-13T15:30:08.832198+00:00'
+fetched_at: '2026-12-20T07:35:52.486483+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.823758Z'
+  evaluated_at: '2026-12-20T07:46:34.415623Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.823763Z'
-indexed_at: '2026-12-13T15:40:10.823783Z'
+  fetched_at: '2026-12-20T07:46:34.415628Z'
+indexed_at: '2026-12-20T07:46:34.415634Z'

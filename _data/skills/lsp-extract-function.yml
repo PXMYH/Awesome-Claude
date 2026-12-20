@@ -19,21 +19,21 @@ prompt_preview: '---
   allowed-tools: mcp__agent-lsp__list_symbols mcp__agent-lsp__suggest_fixes mcp__agent-lsp__ex...'
 full_prompt_length: 8097
 tools_mentioned:
-- JavaScript
-- Go
 - TypeScript
-- go
-- typescript
+- Go
 - Python
+- typescript
+- JavaScript
+- go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-extract-function/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-extract-function/SKILL.md
-fetched_at: '2026-12-13T15:32:13.364122+00:00'
+fetched_at: '2026-12-20T07:38:03.370950+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.971596Z'
+  evaluated_at: '2026-12-20T07:46:35.866162Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.971638Z'
-indexed_at: '2026-12-13T15:40:11.971651Z'
+  fetched_at: '2026-12-20T07:46:35.866168Z'
+indexed_at: '2026-12-20T07:46:35.866173Z'

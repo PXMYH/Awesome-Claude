@@ -12,21 +12,21 @@ prompt_preview: "---\nname: aws-agentic-ai\naliases:\n  - bedrock-agentcore\ndes
   \ when user mentions Agent..."
 full_prompt_length: 10059
 tools_mentioned:
+- Docker
+- FastAPI
+- AWS
+- fastapi
 - aws
 - REST
-- Docker
-- AWS
-- FastAPI
-- fastapi
 category: infrastructure
 category_display: Infrastructure
 source_repo: zxkane/aws-skills
 source_path: plugins/aws-agentic-ai/skills/aws-agentic-ai/SKILL.md
 source_url: https://github.com/zxkane/aws-skills/blob/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/SKILL.md
-fetched_at: '2026-12-13T15:39:23.475238+00:00'
+fetched_at: '2026-12-20T07:45:48.133241+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.039343Z'
+  evaluated_at: '2026-12-20T07:46:42.309773Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.039347Z'
-indexed_at: '2026-12-13T15:40:17.039362Z'
+  fetched_at: '2026-12-20T07:46:42.309778Z'
+indexed_at: '2026-12-20T07:46:42.309783Z'
 ---

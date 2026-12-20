@@ -19,10 +19,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-splash-screen/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-splash-screen/SKILL.md
-fetched_at: '2026-12-13T15:29:28.944520+00:00'
+fetched_at: '2026-12-20T07:35:08.774582+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.383349Z'
+  evaluated_at: '2026-12-20T07:46:33.857690Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.383354Z'
-indexed_at: '2026-12-13T15:40:10.383372Z'
+  fetched_at: '2026-12-20T07:46:33.857695Z'
+indexed_at: '2026-12-20T07:46:33.857700Z'

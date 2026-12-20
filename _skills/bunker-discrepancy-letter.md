@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bunker-discrepancy-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bunker-discrepancy-letter/SKILL.md
-fetched_at: '2026-12-13T15:34:58.998540+00:00'
+fetched_at: '2026-12-20T07:41:02.592716+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.950919Z'
+  evaluated_at: '2026-12-20T07:46:38.347986Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.950943Z'
-indexed_at: '2026-12-13T15:40:13.950949Z'
+  fetched_at: '2026-12-20T07:46:38.347991Z'
+indexed_at: '2026-12-20T07:46:38.347995Z'
 ---

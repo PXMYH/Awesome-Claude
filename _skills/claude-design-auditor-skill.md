@@ -18,20 +18,20 @@ prompt_preview: '---
   Nielsen''s heuristi...'
 full_prompt_length: 144972
 tools_mentioned:
-- vue
-- react
-- go
 - React
 - Vue
+- react
+- vue
+- go
 category: community
 category_display: Community
 source_repo: Ashutos1997/claude-design-auditor-skill
 source_path: SKILL.md
 source_url: https://github.com/Ashutos1997/claude-design-auditor-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:29:20.410603+00:00'
+fetched_at: '2026-12-20T07:34:59.617155+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.303170Z'
+  evaluated_at: '2026-12-20T07:46:33.758224Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.303175Z'
-indexed_at: '2026-12-13T15:40:10.303191Z'
+  fetched_at: '2026-12-20T07:46:33.758229Z'
+indexed_at: '2026-12-20T07:46:33.758234Z'
 ---

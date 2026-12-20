@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/arboreto/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/arboreto/SKILL.md
-fetched_at: '2026-12-13T15:29:58.713680+00:00'
+fetched_at: '2026-12-20T07:35:42.192025+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.680052Z'
+  evaluated_at: '2026-12-20T07:46:34.230750Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.680056Z'
-indexed_at: '2026-12-13T15:40:10.680061Z'
+  fetched_at: '2026-12-20T07:46:34.230755Z'
+indexed_at: '2026-12-20T07:46:34.230760Z'
 ---

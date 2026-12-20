@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/app-review-rejection-response/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/app-review-rejection-response/SKILL.md
-fetched_at: '2026-12-13T15:34:46.986028+00:00'
+fetched_at: '2026-12-20T07:40:49.620943+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.781707Z'
+  evaluated_at: '2026-12-20T07:46:38.128485Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.781711Z'
-indexed_at: '2026-12-13T15:40:13.781732Z'
+  fetched_at: '2026-12-20T07:46:38.128490Z'
+indexed_at: '2026-12-20T07:46:38.128495Z'
 ---

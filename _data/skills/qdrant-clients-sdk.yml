@@ -12,25 +12,25 @@ prompt_preview: "---\nname: qdrant-clients-sdk\ndescription: \"Qdrant provides c
   \ · In..."
 full_prompt_length: 2239
 tools_mentioned:
-- REST
-- gRPC
 - python
-- JavaScript
-- Go
-- grpc
-- rest
-- rust
 - TypeScript
 - Rust
+- Go
+- java
+- gRPC
+- grpc
+- Java
+- Python
+- rest
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-clients-sdk/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-clients-sdk/SKILL.md
-fetched_at: '2026-12-13T15:37:57.729336+00:00'
+fetched_at: '2026-12-20T07:44:18.099098+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.326618Z'
+  evaluated_at: '2026-12-20T07:46:41.397624Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.326623Z'
-indexed_at: '2026-12-13T15:40:16.326638Z'
+  fetched_at: '2026-12-20T07:46:41.397629Z'
+indexed_at: '2026-12-20T07:46:41.397638Z'

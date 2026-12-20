@@ -25,17 +25,17 @@ prompt_preview: '---
   LibAFL is a modular fuzzing library that implements f...'
 full_prompt_length: 17143
 tools_mentioned:
-- rust
 - Rust
+- rust
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/libafl/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/libafl/SKILL.md
-fetched_at: '2026-12-13T15:38:38.078216+00:00'
+fetched_at: '2026-12-20T07:44:59.400732+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.624910Z'
+  evaluated_at: '2026-12-20T07:46:41.780747Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.624915Z'
-indexed_at: '2026-12-13T15:40:16.624936Z'
+  fetched_at: '2026-12-20T07:46:41.780752Z'
+indexed_at: '2026-12-20T07:46:41.780757Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/immigration-document-checklist/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/immigration-document-checklist/SKILL.md
-fetched_at: '2026-12-13T15:36:28.678420+00:00'
+fetched_at: '2026-12-20T07:42:42.216744+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.259611Z'
+  evaluated_at: '2026-12-20T07:46:40.048621Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.259619Z'
-indexed_at: '2026-12-13T15:40:15.259625Z'
+  fetched_at: '2026-12-20T07:46:40.048626Z'
+indexed_at: '2026-12-20T07:46:40.048631Z'
 ---

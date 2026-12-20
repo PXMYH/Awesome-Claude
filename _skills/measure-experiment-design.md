@@ -18,10 +18,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/measure-experiment-design/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/measure-experiment-design/SKILL.md
-fetched_at: '2026-12-13T15:37:52.575718+00:00'
+fetched_at: '2026-12-20T07:44:12.850308+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.267351Z'
+  evaluated_at: '2026-12-20T07:46:41.322469Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.267355Z'
-indexed_at: '2026-12-13T15:40:16.267373Z'
+  fetched_at: '2026-12-20T07:46:41.322474Z'
+indexed_at: '2026-12-20T07:46:41.322478Z'
 ---

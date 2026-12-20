@@ -21,10 +21,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/sales-influence/skills/made-to-stick/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/sales-influence/skills/made-to-stick/SKILL.md
-fetched_at: '2026-12-13T15:38:57.055813+00:00'
+fetched_at: '2026-12-20T07:45:20.373292+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.783450Z'
+  evaluated_at: '2026-12-20T07:46:41.982489Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.783454Z'
-indexed_at: '2026-12-13T15:40:16.783472Z'
+  fetched_at: '2026-12-20T07:46:41.982494Z'
+indexed_at: '2026-12-20T07:46:41.982499Z'

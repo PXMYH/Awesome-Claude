@@ -17,10 +17,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/cvss-scoring/skills/cvss-scoring/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/cvss-scoring/skills/cvss-scoring/SKILL.md
-fetched_at: '2026-12-13T15:38:27.425009+00:00'
+fetched_at: '2026-12-20T07:44:48.591981+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.531380Z'
+  evaluated_at: '2026-12-20T07:46:41.661509Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.531384Z'
-indexed_at: '2026-12-13T15:40:16.531405Z'
+  fetched_at: '2026-12-20T07:46:41.661516Z'
+indexed_at: '2026-12-20T07:46:41.661523Z'

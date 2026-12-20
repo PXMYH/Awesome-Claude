@@ -13,23 +13,23 @@ prompt_preview: '---
   TLS, strict mode on new collections, Cloud Inference, and what to set before relying
   on a cluster. Use when someone says ''getting started with Qdrant Cloud'', ''create
   a Qdrant Cloud cluster'', ''is the free tier enoug...'
-full_prompt_length: 11712
+full_prompt_length: 12044
 tools_mentioned:
-- REST
+- Azure
 - gRPC
 - GCP
 - AWS
+- REST
 - go
-- Azure
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-managed-cloud-quickstart/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-managed-cloud-quickstart/SKILL.md
-fetched_at: '2026-12-13T15:37:58.432829+00:00'
+fetched_at: '2026-12-20T07:44:18.799035+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.335968Z'
+  evaluated_at: '2026-12-20T07:46:41.409355Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.335973Z'
-indexed_at: '2026-12-13T15:40:16.335993Z'
+  fetched_at: '2026-12-20T07:46:41.409362Z'
+indexed_at: '2026-12-20T07:46:41.409366Z'

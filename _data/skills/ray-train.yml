@@ -12,19 +12,19 @@ prompt_preview: "---\nname: ray-train\ndescription: Distributed training orchest
 full_prompt_length: 13002
 tools_mentioned:
 - python
+- Azure
 - GCP
 - AWS
 - Kubernetes
-- Azure
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/ray-train/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/ray-train/SKILL.md
-fetched_at: '2026-12-13T15:30:45.834044+00:00'
+fetched_at: '2026-12-20T07:36:32.645352+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.156269Z'
+  evaluated_at: '2026-12-20T07:46:34.831103Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.156274Z'
-indexed_at: '2026-12-13T15:40:11.156279Z'
+  fetched_at: '2026-12-20T07:46:34.831108Z'
+indexed_at: '2026-12-20T07:46:34.831113Z'

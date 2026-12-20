@@ -21,19 +21,19 @@ prompt_preview: '---
   optional extras enable Excel, databas...'
 full_prompt_length: 13139
 tools_mentioned:
-- Azure
 - python
-- Rust
+- Azure
 - Python
+- Rust
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/polars/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/polars/SKILL.md
-fetched_at: '2026-12-13T15:30:11.822400+00:00'
+fetched_at: '2026-12-20T07:35:55.691525+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.867063Z'
+  evaluated_at: '2026-12-20T07:46:34.469938Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.867069Z'
-indexed_at: '2026-12-13T15:40:10.867074Z'
+  fetched_at: '2026-12-20T07:46:34.469943Z'
+indexed_at: '2026-12-20T07:46:34.469951Z'
 ---

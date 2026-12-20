@@ -14,18 +14,18 @@ prompt_preview: "---\nname: fix-lifecycle-stages\ndescription: \"Ensure all cont
   \ missing stages, correcting disallowed stage..."
 full_prompt_length: 11606
 tools_mentioned:
-- Go
 - python
 - Python
+- Go
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/fix-lifecycle-stages/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/fix-lifecycle-stages/SKILL.md
-fetched_at: '2026-12-13T15:31:08.010812+00:00'
+fetched_at: '2026-12-20T07:36:55.740060+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.308068Z'
+  evaluated_at: '2026-12-20T07:46:35.024972Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.308072Z'
-indexed_at: '2026-12-13T15:40:11.308093Z'
+  fetched_at: '2026-12-20T07:46:35.024977Z'
+indexed_at: '2026-12-20T07:46:35.024985Z'
 ---

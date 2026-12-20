@@ -39,10 +39,10 @@ category_display: Community
 source_repo: polaroteam/moltdj-skill
 source_path: SKILL.md
 source_url: https://github.com/polaroteam/moltdj-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:37:46.125460+00:00'
+fetched_at: '2026-12-20T07:44:05.916906+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.199885Z'
+  evaluated_at: '2026-12-20T07:46:41.235354Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,5 +56,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.199890Z'
-indexed_at: '2026-12-13T15:40:16.199916Z'
+  fetched_at: '2026-12-20T07:46:41.235359Z'
+indexed_at: '2026-12-20T07:46:41.235367Z'

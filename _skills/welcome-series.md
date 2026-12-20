@@ -16,10 +16,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/welcome-series/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/welcome-series/SKILL.md
-fetched_at: '2026-12-13T15:32:49.920106+00:00'
+fetched_at: '2026-12-20T07:38:41.984994+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.443436Z'
+  evaluated_at: '2026-12-20T07:46:36.457491Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,6 +33,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.443461Z'
-indexed_at: '2026-12-13T15:40:12.443468Z'
+  fetched_at: '2026-12-20T07:46:36.457496Z'
+indexed_at: '2026-12-20T07:46:36.457500Z'
 ---

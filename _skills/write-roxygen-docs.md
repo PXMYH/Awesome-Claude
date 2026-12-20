@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/write-roxygen-docs/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/write-roxygen-docs/SKILL.md
-fetched_at: '2026-12-13T15:37:44.917027+00:00'
+fetched_at: '2026-12-20T07:44:04.691295+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.190750Z'
+  evaluated_at: '2026-12-20T07:46:41.223767Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.190755Z'
-indexed_at: '2026-12-13T15:40:16.190775Z'
+  fetched_at: '2026-12-20T07:46:41.223773Z'
+indexed_at: '2026-12-20T07:46:41.223778Z'
 ---

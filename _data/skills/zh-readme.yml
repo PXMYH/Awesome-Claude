@@ -34,17 +34,17 @@ prompt_preview: '---
   3. 首...'
 full_prompt_length: 1979
 tools_mentioned:
-- go
 - python
+- go
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/zh-readme/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/zh-readme/SKILL.md
-fetched_at: '2026-12-13T15:34:30.969301+00:00'
+fetched_at: '2026-12-20T07:40:31.914796+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.603355Z'
+  evaluated_at: '2026-12-20T07:46:37.899190Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -58,5 +58,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.603360Z'
-indexed_at: '2026-12-13T15:40:13.603378Z'
+  fetched_at: '2026-12-20T07:46:37.899195Z'
+indexed_at: '2026-12-20T07:46:37.899200Z'

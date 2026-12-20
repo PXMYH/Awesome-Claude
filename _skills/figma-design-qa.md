@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/figma-design-qa/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/figma-design-qa/SKILL.md
-fetched_at: '2026-12-13T15:36:09.955309+00:00'
+fetched_at: '2026-12-20T07:42:22.188373+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.993903Z'
+  evaluated_at: '2026-12-20T07:46:39.706493Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.993908Z'
-indexed_at: '2026-12-13T15:40:14.993919Z'
+  fetched_at: '2026-12-20T07:46:39.706499Z'
+indexed_at: '2026-12-20T07:46:39.706507Z'
 ---

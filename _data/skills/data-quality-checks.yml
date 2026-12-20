@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/data-quality-checks/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/data-quality-checks/SKILL.md
-fetched_at: '2026-12-13T15:35:44.998173+00:00'
+fetched_at: '2026-12-20T07:41:52.995654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.605739Z'
+  evaluated_at: '2026-12-20T07:46:39.209907Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.605744Z'
-indexed_at: '2026-12-13T15:40:14.605763Z'
+  fetched_at: '2026-12-20T07:46:39.209912Z'
+indexed_at: '2026-12-20T07:46:39.209920Z'

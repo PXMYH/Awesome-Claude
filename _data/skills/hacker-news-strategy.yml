@@ -11,19 +11,19 @@ prompt_preview: "---\nname: hacker-news-strategy\ndescription: When the user wan
   \ works, what gets you flagged, and how to bui..."
 full_prompt_length: 10846
 tools_mentioned:
-- SQLite
-- Node.js
 - TypeScript
+- Node.js
 - Rust
+- SQLite
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/hacker-news-strategy/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/hacker-news-strategy/SKILL.md
-fetched_at: '2026-12-13T15:34:21.822287+00:00'
+fetched_at: '2026-12-20T07:40:22.302216+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.532576Z'
+  evaluated_at: '2026-12-20T07:46:37.810086Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.532581Z'
-indexed_at: '2026-12-13T15:40:13.532601Z'
+  fetched_at: '2026-12-20T07:46:37.810091Z'
+indexed_at: '2026-12-20T07:46:37.810096Z'

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: zhuyansen/new-term-radar
 source_path: skills/new-term-radar/SKILL.md
 source_url: https://github.com/zhuyansen/new-term-radar/blob/main/skills/new-term-radar/SKILL.md
-fetched_at: '2026-12-13T15:39:22.459332+00:00'
+fetched_at: '2026-12-20T07:45:47.114615+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:17.035806Z'
+  evaluated_at: '2026-12-20T07:46:42.305228Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:17.035812Z'
-indexed_at: '2026-12-13T15:40:17.035833Z'
+  fetched_at: '2026-12-20T07:46:42.305234Z'
+indexed_at: '2026-12-20T07:46:42.305242Z'
 ---

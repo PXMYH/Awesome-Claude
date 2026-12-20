@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/capacity-planning/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/capacity-planning/SKILL.md
-fetched_at: '2026-12-13T15:35:00.989308+00:00'
+fetched_at: '2026-12-20T07:41:04.801262+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.980365Z'
+  evaluated_at: '2026-12-20T07:46:38.386466Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.980370Z'
-indexed_at: '2026-12-13T15:40:13.980391Z'
+  fetched_at: '2026-12-20T07:46:38.386471Z'
+indexed_at: '2026-12-20T07:46:38.386476Z'
 ---

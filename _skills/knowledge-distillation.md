@@ -19,10 +19,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/knowledge-distillation/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/knowledge-distillation/SKILL.md
-fetched_at: '2026-12-13T15:30:33.626493+00:00'
+fetched_at: '2026-12-20T07:36:18.852854+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.078006Z'
+  evaluated_at: '2026-12-20T07:46:34.732679Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.078011Z'
-indexed_at: '2026-12-13T15:40:11.078015Z'
+  fetched_at: '2026-12-20T07:46:34.732684Z'
+indexed_at: '2026-12-20T07:46:34.732689Z'
 ---

@@ -21,10 +21,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-design-sprint-brief/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-design-sprint-brief/SKILL.md
-fetched_at: '2026-12-13T15:37:53.246678+00:00'
+fetched_at: '2026-12-20T07:44:13.574449+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.276516Z'
+  evaluated_at: '2026-12-20T07:46:41.333950Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.276521Z'
-indexed_at: '2026-12-13T15:40:16.276541Z'
+  fetched_at: '2026-12-20T07:46:41.333956Z'
+indexed_at: '2026-12-20T07:46:41.333960Z'
 ---

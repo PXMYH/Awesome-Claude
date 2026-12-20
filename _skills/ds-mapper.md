@@ -11,20 +11,20 @@ prompt_preview: "---\nname: ds-mapper\ndescription: 项目目录结构地图生�
   \  - Git 仓库：`git -c core.quotepath=false..."
 full_prompt_length: 2014
 tools_mentioned:
+- TypeScript
 - Go
 - FastAPI
-- TypeScript
-- go
 - Python
+- go
 category: community
 category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/ds-mapper/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/ds-mapper/SKILL.md
-fetched_at: '2026-12-13T15:34:29.045522+00:00'
+fetched_at: '2026-12-20T07:40:29.623187+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.573832Z'
+  evaluated_at: '2026-12-20T07:46:37.861797Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.573837Z'
-indexed_at: '2026-12-13T15:40:13.573859Z'
+  fetched_at: '2026-12-20T07:46:37.861802Z'
+indexed_at: '2026-12-20T07:46:37.861807Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-store-listing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-store-listing/SKILL.md
-fetched_at: '2026-12-13T15:34:41.974600+00:00'
+fetched_at: '2026-12-20T07:40:44.064397+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.708540Z'
+  evaluated_at: '2026-12-20T07:46:38.036490Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.708545Z'
-indexed_at: '2026-12-13T15:40:13.708563Z'
+  fetched_at: '2026-12-20T07:46:38.036496Z'
+indexed_at: '2026-12-20T07:46:38.036501Z'

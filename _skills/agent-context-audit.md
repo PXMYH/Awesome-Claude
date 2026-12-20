@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/agent-context-audit/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/agent-context-audit/SKILL.md
-fetched_at: '2026-12-13T15:29:24.847514+00:00'
+fetched_at: '2026-12-20T07:35:04.321616+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.327172Z'
+  evaluated_at: '2026-12-20T07:46:33.787951Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.327177Z'
-indexed_at: '2026-12-13T15:40:10.327200Z'
+  fetched_at: '2026-12-20T07:46:33.787957Z'
+indexed_at: '2026-12-20T07:46:33.787962Z'
 ---

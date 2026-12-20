@@ -30,10 +30,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/data-analytics/skills/data-engineering/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/data-analytics/skills/data-engineering/SKILL.md
-fetched_at: '2026-12-13T15:32:18.302266+00:00'
+fetched_at: '2026-12-20T07:38:08.897893+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.030908Z'
+  evaluated_at: '2026-12-20T07:46:35.941100Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.030914Z'
-indexed_at: '2026-12-13T15:40:12.030938Z'
+  fetched_at: '2026-12-20T07:46:35.941106Z'
+indexed_at: '2026-12-20T07:46:35.941111Z'
 ---

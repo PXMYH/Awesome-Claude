@@ -28,10 +28,10 @@ category_display: Community
 source_repo: unbrowse-ai/unbrowse
 source_path: skills/unbrowse-map/SKILL.md
 source_url: https://github.com/unbrowse-ai/unbrowse/blob/main/skills/unbrowse-map/SKILL.md
-fetched_at: '2026-12-13T15:38:45.443239+00:00'
+fetched_at: '2026-12-20T07:45:07.323294+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.684608Z'
+  evaluated_at: '2026-12-20T07:46:41.858323Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.684612Z'
-indexed_at: '2026-12-13T15:40:16.684626Z'
+  fetched_at: '2026-12-20T07:46:41.858328Z'
+indexed_at: '2026-12-20T07:46:41.858332Z'

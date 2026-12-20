@@ -15,19 +15,19 @@ prompt_preview: '---
   or Semgrep query for its whole pattern family, and for triaging...'
 full_prompt_length: 3867
 tools_mentioned:
-- javascript
-- go
-- java
 - python
+- javascript
+- java
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/variant-analysis/skills/variant-analysis/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/variant-analysis/skills/variant-analysis/SKILL.md
-fetched_at: '2026-12-13T15:38:40.922553+00:00'
+fetched_at: '2026-12-20T07:45:02.352493+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.662936Z'
+  evaluated_at: '2026-12-20T07:46:41.828692Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.662941Z'
-indexed_at: '2026-12-13T15:40:16.662966Z'
+  fetched_at: '2026-12-20T07:46:41.828699Z'
+indexed_at: '2026-12-20T07:46:41.828707Z'
 ---

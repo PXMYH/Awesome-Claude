@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dental-referral-letter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dental-referral-letter/SKILL.md
-fetched_at: '2026-12-13T15:35:51.145837+00:00'
+fetched_at: '2026-12-20T07:42:00.288218+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.701231Z'
+  evaluated_at: '2026-12-20T07:46:39.332789Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.701236Z'
-indexed_at: '2026-12-13T15:40:14.701255Z'
+  fetched_at: '2026-12-20T07:46:39.332794Z'
+indexed_at: '2026-12-20T07:46:39.332799Z'
 ---

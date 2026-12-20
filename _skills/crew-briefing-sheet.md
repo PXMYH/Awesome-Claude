@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/crew-briefing-sheet/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/crew-briefing-sheet/SKILL.md
-fetched_at: '2026-12-13T15:35:41.120766+00:00'
+fetched_at: '2026-12-20T07:41:48.556989+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.551162Z'
+  evaluated_at: '2026-12-20T07:46:39.138864Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.551167Z'
-indexed_at: '2026-12-13T15:40:14.551185Z'
+  fetched_at: '2026-12-20T07:46:39.138869Z'
+indexed_at: '2026-12-20T07:46:39.138874Z'
 ---

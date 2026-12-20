@@ -12,17 +12,17 @@ prompt_preview: "---\nname: open-source-marketing\ndescription: When the user wa
   \ optimization, community building, contributor exper..."
 full_prompt_length: 11542
 tools_mentioned:
-- TypeScript
 - javascript
+- TypeScript
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/open-source-marketing/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/open-source-marketing/SKILL.md
-fetched_at: '2026-12-13T15:34:22.064091+00:00'
+fetched_at: '2026-12-20T07:40:22.566065+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.536248Z'
+  evaluated_at: '2026-12-20T07:46:37.814928Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.536253Z'
-indexed_at: '2026-12-13T15:40:13.536271Z'
+  fetched_at: '2026-12-20T07:46:37.814933Z'
+indexed_at: '2026-12-20T07:46:37.814938Z'
 ---

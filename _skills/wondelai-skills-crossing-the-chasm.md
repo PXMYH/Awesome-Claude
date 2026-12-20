@@ -23,10 +23,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/crossing-the-chasm/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/crossing-the-chasm/SKILL.md
-fetched_at: '2026-12-13T15:39:02.868744+00:00'
+fetched_at: '2026-12-20T07:45:26.718390+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.857196Z'
+  evaluated_at: '2026-12-20T07:46:42.076227Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.857228Z'
-indexed_at: '2026-12-13T15:40:16.857234Z'
+  fetched_at: '2026-12-20T07:46:42.076232Z'
+indexed_at: '2026-12-20T07:46:42.076236Z'
 ---

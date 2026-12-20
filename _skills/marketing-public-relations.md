@@ -32,10 +32,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/public-relations/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/public-relations/SKILL.md
-fetched_at: '2026-12-13T15:32:28.630624+00:00'
+fetched_at: '2026-12-20T07:38:19.138115+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.166694Z'
+  evaluated_at: '2026-12-20T07:46:36.111988Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.166716Z'
-indexed_at: '2026-12-13T15:40:12.166722Z'
+  fetched_at: '2026-12-20T07:46:36.111993Z'
+indexed_at: '2026-12-20T07:46:36.112002Z'
 ---

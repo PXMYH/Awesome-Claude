@@ -15,19 +15,19 @@ prompt_preview: '---
   when filtering user prompts before an LLM call, moderating model outp...'
 full_prompt_length: 11776
 tools_mentioned:
-- Kubernetes
-- FastAPI
-- fastapi
 - python
+- FastAPI
+- Kubernetes
+- fastapi
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/llamaguard/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/llamaguard/SKILL.md
-fetched_at: '2026-12-13T15:30:35.164119+00:00'
+fetched_at: '2026-12-20T07:36:20.527490+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.088879Z'
+  evaluated_at: '2026-12-20T07:46:34.746507Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.088885Z'
-indexed_at: '2026-12-13T15:40:11.088905Z'
+  fetched_at: '2026-12-20T07:46:34.746512Z'
+indexed_at: '2026-12-20T07:46:34.746517Z'

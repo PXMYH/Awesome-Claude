@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/insurance-claim/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/insurance-claim/SKILL.md
-fetched_at: '2026-12-13T15:36:32.124975+00:00'
+fetched_at: '2026-12-20T07:42:45.844299+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.308619Z'
+  evaluated_at: '2026-12-20T07:46:40.109793Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.308624Z'
-indexed_at: '2026-12-13T15:40:15.308644Z'
+  fetched_at: '2026-12-20T07:46:40.109798Z'
+indexed_at: '2026-12-20T07:46:40.109802Z'
 ---

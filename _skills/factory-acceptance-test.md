@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/factory-acceptance-test/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/factory-acceptance-test/SKILL.md
-fetched_at: '2026-12-13T15:36:06.863985+00:00'
+fetched_at: '2026-12-20T07:42:18.795489+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.947600Z'
+  evaluated_at: '2026-12-20T07:46:39.647257Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.947638Z'
-indexed_at: '2026-12-13T15:40:14.947650Z'
+  fetched_at: '2026-12-20T07:46:39.647262Z'
+indexed_at: '2026-12-20T07:46:39.647267Z'
 ---

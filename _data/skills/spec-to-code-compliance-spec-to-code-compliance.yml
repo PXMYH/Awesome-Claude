@@ -31,10 +31,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/spec-to-code-compliance/skills/spec-to-code-compliance/SKILL.md
-fetched_at: '2026-12-13T15:38:35.994894+00:00'
+fetched_at: '2026-12-20T07:44:57.259781+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.598971Z'
+  evaluated_at: '2026-12-20T07:46:41.748311Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.599000Z'
-indexed_at: '2026-12-13T15:40:16.599013Z'
+  fetched_at: '2026-12-20T07:46:41.748316Z'
+indexed_at: '2026-12-20T07:46:41.748325Z'

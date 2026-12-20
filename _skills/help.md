@@ -39,17 +39,17 @@ prompt_preview: '---
   -...'
 full_prompt_length: 8389
 tools_mentioned:
-- rest
 - AWS
+- rest
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/help/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/help/SKILL.md
-fetched_at: '2026-12-13T15:32:05.271127+00:00'
+fetched_at: '2026-12-20T07:37:55.429181+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.875167Z'
+  evaluated_at: '2026-12-20T07:46:35.745613Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -63,6 +63,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.875171Z'
-indexed_at: '2026-12-13T15:40:11.875188Z'
+  fetched_at: '2026-12-20T07:46:35.745618Z'
+indexed_at: '2026-12-20T07:46:35.745624Z'
 ---

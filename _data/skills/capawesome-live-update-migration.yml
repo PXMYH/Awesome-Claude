@@ -14,19 +14,19 @@ prompt_preview: '---
   custom update glue, repla...'
 full_prompt_length: 10226
 tools_mentioned:
-- JavaScript
-- TypeScript
 - Java
+- TypeScript
+- JavaScript
 - go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capawesome-live-update-migration/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capawesome-live-update-migration/SKILL.md
-fetched_at: '2026-12-13T15:29:29.335795+00:00'
+fetched_at: '2026-12-20T07:35:09.195495+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.388761Z'
+  evaluated_at: '2026-12-20T07:46:33.864428Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.388767Z'
-indexed_at: '2026-12-13T15:40:10.388771Z'
+  fetched_at: '2026-12-20T07:46:33.864433Z'
+indexed_at: '2026-12-20T07:46:33.864438Z'

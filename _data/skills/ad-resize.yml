@@ -15,17 +15,17 @@ prompt_preview: '---
   ad, adapting a creative to other placements or aspect ratios, m...'
 full_prompt_length: 16397
 tools_mentioned:
-- rest
 - Python
+- rest
 category: community
 category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/ad-resize/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/ad-resize/SKILL.md
-fetched_at: '2026-12-13T15:29:23.257172+00:00'
+fetched_at: '2026-12-20T07:35:02.616924+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.313937Z'
+  evaluated_at: '2026-12-20T07:46:33.771810Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.313941Z'
-indexed_at: '2026-12-13T15:40:10.313946Z'
+  fetched_at: '2026-12-20T07:46:33.771816Z'
+indexed_at: '2026-12-20T07:46:33.771820Z'

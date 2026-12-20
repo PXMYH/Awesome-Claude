@@ -6,28 +6,28 @@ description: '- Using the API wallet''s address as `HYPERLIQUID_ACCOUNT_ADDRESS`
   address.'
 prompt_preview: "---\nname: hyperliquid-setup\ndescription: Prepare the desk computer\
   \ to work with Hyperliquid - install the SDKs, pick testnet or mainnet, verify connectivity,\
-  \ and (only when the user asks) provision a trade-only API wallet through the secure\
-  \ secret store and verify it is approved. Use during desk setup, when moving between\
-  \ research, testnet and mainnet levels, when a key is rotated, or when any Hyperliquid\
-  \ call fails with an environment problem.\nlicense: MIT\nmetadata:\n  version: \"\
-  1.0.4\"\n  author:..."
-full_prompt_length: 10745
+  \ and (only when the user asks) provision an API wallet through the secure secret\
+  \ store and verify it is approved. Use during desk setup, when moving between research,\
+  \ testnet and mainnet levels, when a key is rotated, or when any Hyperliquid call\
+  \ fails with an environment problem.\nlicense: MIT\nmetadata:\n  version: \"1.0.6\"\
+  \n  author: Galleon L..."
+full_prompt_length: 11110
 tools_mentioned:
-- REST
 - python
-- WebSocket
 - TypeScript
-- go
 - Python
+- WebSocket
+- REST
+- go
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-setup/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-setup/SKILL.md
-fetched_at: '2026-12-13T15:33:25.785414+00:00'
+fetched_at: '2026-12-20T07:39:23.082516+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.918026Z'
+  evaluated_at: '2026-12-20T07:46:37.047202Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.918031Z'
-indexed_at: '2026-12-13T15:40:12.918049Z'
+  fetched_at: '2026-12-20T07:46:37.047207Z'
+indexed_at: '2026-12-20T07:46:37.047211Z'

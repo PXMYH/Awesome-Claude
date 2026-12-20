@@ -27,19 +27,19 @@ prompt_preview: '---
   > **Reposi...'
 full_prompt_length: 9646
 tools_mentioned:
+- Docker
 - aws
 - docker
 - AWS
-- Docker
 category: community
 category_display: Community
 source_repo: wrsmith108/varlock-claude-skill
 source_path: skills/varlock/SKILL.md
 source_url: https://github.com/wrsmith108/varlock-claude-skill/blob/main/skills/varlock/SKILL.md
-fetched_at: '2026-12-13T15:39:10.391165+00:00'
+fetched_at: '2026-12-20T07:45:35.282561+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.958149Z'
+  evaluated_at: '2026-12-20T07:46:42.207877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.958153Z'
-indexed_at: '2026-12-13T15:40:16.958173Z'
+  fetched_at: '2026-12-20T07:46:42.207882Z'
+indexed_at: '2026-12-20T07:46:42.207887Z'
 ---

@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/coverage-gap-analysis/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/coverage-gap-analysis/SKILL.md
-fetched_at: '2026-12-13T15:35:40.164781+00:00'
+fetched_at: '2026-12-20T07:41:47.532538+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.537123Z'
+  evaluated_at: '2026-12-20T07:46:39.120687Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.537127Z'
-indexed_at: '2026-12-13T15:40:14.537145Z'
+  fetched_at: '2026-12-20T07:46:39.120692Z'
+indexed_at: '2026-12-20T07:46:39.120701Z'

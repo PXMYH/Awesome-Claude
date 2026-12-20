@@ -17,10 +17,10 @@ category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-monitoring/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-monitoring/SKILL.md
-fetched_at: '2026-12-13T15:37:58.841617+00:00'
+fetched_at: '2026-12-20T07:44:19.236864+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.341598Z'
+  evaluated_at: '2026-12-20T07:46:41.416338Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.341604Z'
-indexed_at: '2026-12-13T15:40:16.341623Z'
+  fetched_at: '2026-12-20T07:46:41.416343Z'
+indexed_at: '2026-12-20T07:46:41.416347Z'

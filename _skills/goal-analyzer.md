@@ -11,17 +11,17 @@ prompt_preview: "---\nname: goal-analyzer\ndescription: 分析健康目标数据
   \  - 是否在合理时间范围内\n  - 减重目标:建议每周0.5-1公斤\n  - 运动目标:建议每周3-5次,每次30-60分钟\n\n- **R*..."
 full_prompt_length: 8104
 tools_mentioned:
-- python
 - javascript
+- python
 category: community
 category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/goal-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/goal-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:33:35.291403+00:00'
+fetched_at: '2026-12-20T07:39:33.170891+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.990274Z'
+  evaluated_at: '2026-12-20T07:46:37.137838Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.990301Z'
-indexed_at: '2026-12-13T15:40:12.990306Z'
+  fetched_at: '2026-12-20T07:46:37.137843Z'
+indexed_at: '2026-12-20T07:46:37.137849Z'
 ---

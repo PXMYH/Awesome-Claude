@@ -13,25 +13,25 @@ prompt_preview: "---\nname: codeql\ndescription: >-\n  Scans a codebase for secu
   \ and \"important only\"\n  (high-preci..."
 full_prompt_length: 18470
 tools_mentioned:
-- Django
 - python
-- JavaScript
-- Go
-- rest
 - TypeScript
-- Ruby
-- go
+- Go
 - Java
 - Python
+- rest
+- Django
+- Ruby
+- JavaScript
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/static-analysis/skills/codeql/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/static-analysis/skills/codeql/SKILL.md
-fetched_at: '2026-12-13T15:38:36.226788+00:00'
+fetched_at: '2026-12-20T07:44:57.515285+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.600839Z'
+  evaluated_at: '2026-12-20T07:46:41.750663Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.600843Z'
-indexed_at: '2026-12-13T15:40:16.600864Z'
+  fetched_at: '2026-12-20T07:46:41.750668Z'
+indexed_at: '2026-12-20T07:46:41.750672Z'
 ---

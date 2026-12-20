@@ -34,10 +34,10 @@ category_display: Community
 source_repo: ateymoori/oh-my-android
 source_path: skills/android-ui-check/SKILL.md
 source_url: https://github.com/ateymoori/oh-my-android/blob/main/skills/android-ui-check/SKILL.md
-fetched_at: '2026-12-13T15:32:01.525586+00:00'
+fetched_at: '2026-12-20T07:37:51.717932+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.842734Z'
+  evaluated_at: '2026-12-20T07:46:35.704251Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.842739Z'
-indexed_at: '2026-12-13T15:40:11.842760Z'
+  fetched_at: '2026-12-20T07:46:35.704257Z'
+indexed_at: '2026-12-20T07:46:35.704262Z'
 ---

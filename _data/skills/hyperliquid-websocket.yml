@@ -3,30 +3,33 @@ slug: hyperliquid-websocket
 name: Hyperliquid WebSocket
 description: '- Treating the first `userFills` message as new fills; it is a snapshot
   (`isSnapshot: true`).'
-prompt_preview: "---\nname: hyperliquid-websocket\ndescription: Subscribe to live\
-  \ Hyperliquid data over WebSocket from the desk computer - mids, order book, trades,\
-  \ candles, best bid/offer, and per-account fills, order updates and events - with\
-  \ raw JSON, Python SDK and TypeScript examples, plus how to run a supervised watch\
-  \ that logs to a file and alerts. Read-only. Use for monitoring, fill notifications\
-  \ and any watch that polling would make expensive.\nlicense: MIT\nmetadata:\n  version:\
-  \ \"1.0.3\"\n  author: Galleon La..."
-full_prompt_length: 10917
+prompt_preview: '---
+
+  name: hyperliquid-websocket
+
+  description: Subscribe to every documented Hyperliquid WebSocket feed from the desk
+  computer - compressed asset contexts and diff books, order book, trades, candles,
+  best bid/offer, outcome updates, and per-account fills, orders, events, balances
+  and TWAPs - with raw JSON, Python SDK and TypeScript examples, plus how to run a
+  supervised watch that logs to a file and alerts. Read-only. Use for monitoring,
+  fill notifications and any watch that polling would make exp...'
+full_prompt_length: 13541
 tools_mentioned:
-- REST
 - python
-- WebSocket
-- websocket
 - TypeScript
+- websocket
 - Python
+- WebSocket
+- REST
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-websocket/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-websocket/SKILL.md
-fetched_at: '2026-12-13T15:33:25.920849+00:00'
+fetched_at: '2026-12-20T07:39:23.210251+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.919943Z'
+  evaluated_at: '2026-12-20T07:46:37.049762Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.919948Z'
-indexed_at: '2026-12-13T15:40:12.919963Z'
+  fetched_at: '2026-12-20T07:46:37.049767Z'
+indexed_at: '2026-12-20T07:46:37.049778Z'

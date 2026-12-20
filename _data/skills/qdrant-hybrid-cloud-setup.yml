@@ -13,20 +13,22 @@ prompt_preview: '---
   mirroring, and secret rotation. Use when someone wants to set up, install, deploy,
   or configure Hybrid Cloud on their own infrastructure; is running Qdrant on their
   own EKS, GKE, AKS, OpenShift, or other Kubernete...'
-full_prompt_length: 6830
+full_prompt_length: 9459
 tools_mentioned:
-- Kubernetes
-- gRPC
 - grpc
+- gRPC
+- kubernetes
+- Kubernetes
+- go
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-hybrid-cloud-setup/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-hybrid-cloud-setup/SKILL.md
-fetched_at: '2026-12-13T15:37:58.284239+00:00'
+fetched_at: '2026-12-20T07:44:18.653206+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.334116Z'
+  evaluated_at: '2026-12-20T07:46:41.407014Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.334123Z'
-indexed_at: '2026-12-13T15:40:16.334158Z'
+  fetched_at: '2026-12-20T07:46:41.407019Z'
+indexed_at: '2026-12-20T07:46:41.407023Z'

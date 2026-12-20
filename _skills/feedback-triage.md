@@ -2,9 +2,9 @@
 id: feedback-triage
 slug: feedback-triage
 name: Feedback Triage
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: feedback-triage
@@ -20,25 +20,19 @@ prompt_preview: '---
 
 
   Require `story.md` and drafts. Agree range and readers (typically 2–4). **Do not
-  revise until all notes arrive or the user formally closes the round.** Record missing
-  readers in synthesis.
-
-
-  ## Start a round
-
-
-  Check priva...'
-full_prompt_length: 5147
+  revise until all notes arrive or the user formally closes the round.** For mapped,
+  closed rounds start at synthesis. Record missing reader...'
+full_prompt_length: 5142
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/feedback-triage/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/feedback-triage/SKILL.md
-fetched_at: '2026-12-13T15:32:58.249562+00:00'
+fetched_at: '2026-12-20T07:38:51.798864+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.553492Z'
+  evaluated_at: '2026-12-20T07:46:36.594894Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.553497Z'
-indexed_at: '2026-12-13T15:40:12.553513Z'
+  fetched_at: '2026-12-20T07:46:36.594899Z'
+indexed_at: '2026-12-20T07:46:36.594904Z'
 ---

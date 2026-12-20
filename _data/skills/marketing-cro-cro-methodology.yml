@@ -22,10 +22,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/marketing-cro/skills/cro-methodology/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/marketing-cro/skills/cro-methodology/SKILL.md
-fetched_at: '2026-12-13T15:38:52.569261+00:00'
+fetched_at: '2026-12-20T07:45:15.152300+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.725404Z'
+  evaluated_at: '2026-12-20T07:46:41.908611Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.725409Z'
-indexed_at: '2026-12-13T15:40:16.725431Z'
+  fetched_at: '2026-12-20T07:46:41.908617Z'
+indexed_at: '2026-12-20T07:46:41.908625Z'

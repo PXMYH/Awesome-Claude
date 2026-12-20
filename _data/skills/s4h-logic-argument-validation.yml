@@ -19,10 +19,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-logic-argument-validation/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-logic-argument-validation/SKILL.md
-fetched_at: '2026-12-13T15:33:53.055464+00:00'
+fetched_at: '2026-12-20T07:39:51.989924+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.229799Z'
+  evaluated_at: '2026-12-20T07:46:37.433798Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.229845Z'
-indexed_at: '2026-12-13T15:40:13.229858Z'
+  fetched_at: '2026-12-20T07:46:37.433803Z'
+indexed_at: '2026-12-20T07:46:37.433811Z'

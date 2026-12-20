@@ -23,10 +23,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/constant-time-testing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/constant-time-testing/SKILL.md
-fetched_at: '2026-12-13T15:38:37.520414+00:00'
+fetched_at: '2026-12-20T07:44:58.806619+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.615747Z'
+  evaluated_at: '2026-12-20T07:46:41.769128Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.615771Z'
-indexed_at: '2026-12-13T15:40:16.615777Z'
+  fetched_at: '2026-12-20T07:46:41.769133Z'
+indexed_at: '2026-12-20T07:46:41.769137Z'

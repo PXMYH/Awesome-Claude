@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-work-permit-document-list/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-work-permit-document-list/SKILL.md
-fetched_at: '2026-12-13T15:35:29.718023+00:00'
+fetched_at: '2026-12-20T07:41:34.993252+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.387619Z'
+  evaluated_at: '2026-12-20T07:46:38.918588Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.387624Z'
-indexed_at: '2026-12-13T15:40:14.387628Z'
+  fetched_at: '2026-12-20T07:46:38.918593Z'
+indexed_at: '2026-12-20T07:46:38.918598Z'

@@ -15,21 +15,21 @@ prompt_preview: '---
   compatibility: Requires network access for hosted APIs, index fetching, citations...'
 full_prompt_length: 31332
 tools_mentioned:
-- REST
 - python
 - GCP
-- AWS
-- go
 - Python
+- AWS
+- REST
+- go
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/imaging-data-commons/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/imaging-data-commons/SKILL.md
-fetched_at: '2026-12-13T15:30:05.601582+00:00'
+fetched_at: '2026-12-20T07:35:49.197077+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.777171Z'
+  evaluated_at: '2026-12-20T07:46:34.357072Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.777175Z'
-indexed_at: '2026-12-13T15:40:10.777180Z'
+  fetched_at: '2026-12-20T07:46:34.357077Z'
+indexed_at: '2026-12-20T07:46:34.357086Z'

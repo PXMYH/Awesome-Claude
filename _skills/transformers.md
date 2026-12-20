@@ -28,10 +28,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/transformers/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/transformers/SKILL.md
-fetched_at: '2026-12-13T15:30:18.489578+00:00'
+fetched_at: '2026-12-20T07:36:02.417571+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.969596Z'
+  evaluated_at: '2026-12-20T07:46:34.595887Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.969601Z'
-indexed_at: '2026-12-13T15:40:10.969622Z'
+  fetched_at: '2026-12-20T07:46:34.595892Z'
+indexed_at: '2026-12-20T07:46:34.595901Z'
 ---

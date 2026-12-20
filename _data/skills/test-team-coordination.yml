@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/test-team-coordination/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/test-team-coordination/SKILL.md
-fetched_at: '2026-12-13T15:37:41.675314+00:00'
+fetched_at: '2026-12-20T07:44:00.970719+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.143095Z'
+  evaluated_at: '2026-12-20T07:46:41.156855Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.143123Z'
-indexed_at: '2026-12-13T15:40:16.143133Z'
+  fetched_at: '2026-12-20T07:46:41.156861Z'
+indexed_at: '2026-12-20T07:46:41.156865Z'

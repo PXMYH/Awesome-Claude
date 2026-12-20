@@ -20,10 +20,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/let-fate-decide/skills/let-fate-decide/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/let-fate-decide/skills/let-fate-decide/SKILL.md
-fetched_at: '2026-12-13T15:38:30.749459+00:00'
+fetched_at: '2026-12-20T07:44:51.948422+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.551458Z'
+  evaluated_at: '2026-12-20T07:46:41.689078Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.551463Z'
-indexed_at: '2026-12-13T15:40:16.551482Z'
+  fetched_at: '2026-12-20T07:46:41.689083Z'
+indexed_at: '2026-12-20T07:46:41.689088Z'
 ---

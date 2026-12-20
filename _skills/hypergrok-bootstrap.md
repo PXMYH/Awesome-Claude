@@ -9,19 +9,19 @@ prompt_preview: "---\nname: hypergrok-bootstrap\ndescription: Build and verify a
   \ or a readiness check. Starts with a live zero-key Opening Bell, installs the seven\
   \ role profiles and seventeen shared skills, prepares the Trading Floor, and returns\
   \ an evidence receipt. Read-only by default; never requests a wallet or places an\
-  \ order.\nlicense: MIT\nmetadata:\n  version: \"1.0.19\"\n  author: Galleon Labs\n\
+  \ order.\nlicense: MIT\nmetadata:\n  version: \"1.0.21\"\n  author: Galleon Labs\n\
   \  category: desk\n---\n\n# HyperGr..."
-full_prompt_length: 10154
+full_prompt_length: 10341
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hypergrok-bootstrap/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hypergrok-bootstrap/SKILL.md
-fetched_at: '2026-12-13T15:33:24.932670+00:00'
+fetched_at: '2026-12-20T07:39:22.140865+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.904835Z'
+  evaluated_at: '2026-12-20T07:46:37.030992Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.904840Z'
-indexed_at: '2026-12-13T15:40:12.904861Z'
+  fetched_at: '2026-12-20T07:46:37.030997Z'
+indexed_at: '2026-12-20T07:46:37.031002Z'
 ---

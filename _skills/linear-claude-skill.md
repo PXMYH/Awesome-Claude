@@ -12,21 +12,21 @@ prompt_preview: "---\nname: Linear\ndescription: Managing Linear issues, project
   \ and teams in Linear.\n\n--..."
 full_prompt_length: 23201
 tools_mentioned:
-- javascript
-- graphql
-- Go
 - TypeScript
 - Rust
+- Go
+- graphql
 - GraphQL
+- javascript
 category: community
 category_display: Community
 source_repo: wrsmith108/linear-claude-skill
 source_path: SKILL.md
 source_url: https://github.com/wrsmith108/linear-claude-skill/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:39:09.691588+00:00'
+fetched_at: '2026-12-20T07:45:34.573298+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.956323Z'
+  evaluated_at: '2026-12-20T07:46:42.205466Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.956329Z'
-indexed_at: '2026-12-13T15:40:16.956351Z'
+  fetched_at: '2026-12-20T07:46:42.205471Z'
+indexed_at: '2026-12-20T07:46:42.205477Z'
 ---

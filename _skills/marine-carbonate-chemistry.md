@@ -23,10 +23,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/marine-carbonate-chemistry/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/marine-carbonate-chemistry/SKILL.md
-fetched_at: '2026-12-13T15:30:06.923921+00:00'
+fetched_at: '2026-12-20T07:35:50.599287+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.797125Z'
+  evaluated_at: '2026-12-20T07:46:34.381999Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.797129Z'
-indexed_at: '2026-12-13T15:40:10.797147Z'
+  fetched_at: '2026-12-20T07:46:34.382004Z'
+indexed_at: '2026-12-20T07:46:34.382009Z'
 ---

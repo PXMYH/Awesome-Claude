@@ -13,17 +13,17 @@ prompt_preview: "---\nname: observe-insect-behavior\ndescription: >\n  Conduct s
   \ timestamped event\n  r..."
 full_prompt_length: 21420
 tools_mentioned:
-- rest
 - Rest
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/observe-insect-behavior/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/observe-insect-behavior/SKILL.md
-fetched_at: '2026-12-13T15:37:27.886847+00:00'
+fetched_at: '2026-12-20T07:43:44.754106+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.934499Z'
+  evaluated_at: '2026-12-20T07:46:40.888805Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.934504Z'
-indexed_at: '2026-12-13T15:40:15.934529Z'
+  fetched_at: '2026-12-20T07:46:40.888810Z'
+indexed_at: '2026-12-20T07:46:40.888815Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/family-health-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/family-health-analyzer/SKILL.md
-fetched_at: '2026-12-13T15:33:34.892137+00:00'
+fetched_at: '2026-12-20T07:39:32.728585+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.984724Z'
+  evaluated_at: '2026-12-20T07:46:37.130922Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.984731Z'
-indexed_at: '2026-12-13T15:40:12.984753Z'
+  fetched_at: '2026-12-20T07:46:37.130928Z'
+indexed_at: '2026-12-20T07:46:37.130932Z'

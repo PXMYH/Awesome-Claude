@@ -20,10 +20,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/apa7/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/apa7/SKILL.md
-fetched_at: '2026-12-13T15:30:21.622081+00:00'
+fetched_at: '2026-12-20T07:36:05.530628+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.993180Z'
+  evaluated_at: '2026-12-20T07:46:34.626019Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.993185Z'
-indexed_at: '2026-12-13T15:40:10.993219Z'
+  fetched_at: '2026-12-20T07:46:34.626025Z'
+indexed_at: '2026-12-20T07:46:34.626029Z'

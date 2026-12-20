@@ -16,10 +16,10 @@ category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/github/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/github/SKILL.md
-fetched_at: '2026-12-13T15:38:14.151815+00:00'
+fetched_at: '2026-12-20T07:44:35.390454+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.441354Z'
+  evaluated_at: '2026-12-20T07:46:41.546559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.441359Z'
-indexed_at: '2026-12-13T15:40:16.441391Z'
+  fetched_at: '2026-12-20T07:46:41.546566Z'
+indexed_at: '2026-12-20T07:46:41.546571Z'

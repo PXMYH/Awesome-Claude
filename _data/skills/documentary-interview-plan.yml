@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/documentary-interview-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/documentary-interview-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:56.392537+00:00'
+fetched_at: '2026-12-20T07:42:06.534193+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.784820Z'
+  evaluated_at: '2026-12-20T07:46:39.440567Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.784825Z'
-indexed_at: '2026-12-13T15:40:14.784847Z'
+  fetched_at: '2026-12-20T07:46:39.440572Z'
+indexed_at: '2026-12-20T07:46:39.440577Z'

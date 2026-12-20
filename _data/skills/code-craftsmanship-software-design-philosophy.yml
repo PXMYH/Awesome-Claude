@@ -16,19 +16,19 @@ prompt_preview: '---
   evaluating whether an abstraction is pulling its w...'
 full_prompt_length: 16249
 tools_mentioned:
-- rest
-- gRPC
-- java
 - Java
+- gRPC
+- rest
+- java
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/code-craftsmanship/skills/software-design-philosophy/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/software-design-philosophy/SKILL.md
-fetched_at: '2026-12-13T15:38:52.006696+00:00'
+fetched_at: '2026-12-20T07:45:14.416254+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.717741Z'
+  evaluated_at: '2026-12-20T07:46:41.899086Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.717746Z'
-indexed_at: '2026-12-13T15:40:16.717766Z'
+  fetched_at: '2026-12-20T07:46:41.899092Z'
+indexed_at: '2026-12-20T07:46:41.899096Z'

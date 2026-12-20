@@ -13,17 +13,17 @@ prompt_preview: "---\nname: stale-proof-rendered-numbers\ndescription: >\n  Make
   \ and\n  hard-fails on any missing key. Co..."
 full_prompt_length: 16969
 tools_mentioned:
-- Python
 - python
+- Python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/stale-proof-rendered-numbers/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/stale-proof-rendered-numbers/SKILL.md
-fetched_at: '2026-12-13T15:37:40.242095+00:00'
+fetched_at: '2026-12-20T07:43:59.221555+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.120702Z'
+  evaluated_at: '2026-12-20T07:46:41.128968Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.120707Z'
-indexed_at: '2026-12-13T15:40:16.120727Z'
+  fetched_at: '2026-12-20T07:46:41.128974Z'
+indexed_at: '2026-12-20T07:46:41.128979Z'
 ---

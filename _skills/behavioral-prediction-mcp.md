@@ -20,23 +20,23 @@ prompt_preview: '---
   th...'
 full_prompt_length: 40833
 tools_mentioned:
-- aws
 - python
-- javascript
 - Go
-- AWS
-- go
-- Node.js
 - Python
+- AWS
+- javascript
+- aws
+- Node.js
+- go
 category: community
 category_display: Community
 source_repo: ChainAware/behavioral-prediction-mcp
 source_path: SKILL.md
 source_url: https://github.com/ChainAware/behavioral-prediction-mcp/blob/main/SKILL.md
-fetched_at: '2026-12-13T15:29:33.798996+00:00'
+fetched_at: '2026-12-20T07:35:13.792795+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.440853Z'
+  evaluated_at: '2026-12-20T07:46:33.929074Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.440858Z'
-indexed_at: '2026-12-13T15:40:10.440881Z'
+  fetched_at: '2026-12-20T07:46:33.929079Z'
+indexed_at: '2026-12-20T07:46:33.929084Z'
 ---

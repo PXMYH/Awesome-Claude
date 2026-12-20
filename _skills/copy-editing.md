@@ -8,9 +8,9 @@ prompt_preview: "---\nname: copy-editing\ndescription: \"When the user wants to 
   \ change a line in it, without rewriting from scratch. Every edit removes AI tells:\
   \ 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail\
   \ into extra comma clauses. A request to fix one line gets a point edit to that\
-  \ line only. For new copy, see copywriting.\"\nmetadata:\n  version: 2.2.4\n---\n\
+  \ line only. For new copy, see copywriting.\"\nmetadata:\n  version: 2.2.5\n---\n\
   \n# Copy Editing\n\nYou are an expert copy..."
-full_prompt_length: 17939
+full_prompt_length: 18589
 tools_mentioned:
 - go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/copy-editing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md
-fetched_at: '2026-12-13T15:32:52.764961+00:00'
+fetched_at: '2026-12-20T07:38:45.219218+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.474920Z'
+  evaluated_at: '2026-12-20T07:46:36.498017Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.474925Z'
-indexed_at: '2026-12-13T15:40:12.474948Z'
+  fetched_at: '2026-12-20T07:46:36.498022Z'
+indexed_at: '2026-12-20T07:46:36.498026Z'
 ---

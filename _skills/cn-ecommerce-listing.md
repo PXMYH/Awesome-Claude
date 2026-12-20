@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-ecommerce-listing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-ecommerce-listing/SKILL.md
-fetched_at: '2026-12-13T15:35:13.729683+00:00'
+fetched_at: '2026-12-20T07:41:17.712477+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.161334Z'
+  evaluated_at: '2026-12-20T07:46:38.619785Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.161339Z'
-indexed_at: '2026-12-13T15:40:14.161344Z'
+  fetched_at: '2026-12-20T07:46:38.619790Z'
+indexed_at: '2026-12-20T07:46:38.619795Z'
 ---

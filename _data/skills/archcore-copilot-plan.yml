@@ -23,10 +23,10 @@ category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore-copilot/skills/plan/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore-copilot/skills/plan/SKILL.md
-fetched_at: '2026-12-13T15:31:56.171553+00:00'
+fetched_at: '2026-12-20T07:37:46.286938+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.807463Z'
+  evaluated_at: '2026-12-20T07:46:35.658996Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.807467Z'
-indexed_at: '2026-12-13T15:40:11.807472Z'
+  fetched_at: '2026-12-20T07:46:35.659001Z'
+indexed_at: '2026-12-20T07:46:35.659007Z'

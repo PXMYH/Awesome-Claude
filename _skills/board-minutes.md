@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/board-minutes/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/board-minutes/SKILL.md
-fetched_at: '2026-12-13T15:34:54.507740+00:00'
+fetched_at: '2026-12-20T07:40:57.859893+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.889399Z'
+  evaluated_at: '2026-12-20T07:46:38.266102Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.889404Z'
-indexed_at: '2026-12-13T15:40:13.889424Z'
+  fetched_at: '2026-12-20T07:46:38.266107Z'
+indexed_at: '2026-12-20T07:46:38.266113Z'
 ---

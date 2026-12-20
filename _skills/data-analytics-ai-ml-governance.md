@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/data-analytics/skills/ai-ml-governance/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/data-analytics/skills/ai-ml-governance/SKILL.md
-fetched_at: '2026-12-13T15:32:17.978193+00:00'
+fetched_at: '2026-12-20T07:38:08.495657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.025241Z'
+  evaluated_at: '2026-12-20T07:46:35.933844Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.025268Z'
-indexed_at: '2026-12-13T15:40:12.025279Z'
+  fetched_at: '2026-12-20T07:46:35.933849Z'
+indexed_at: '2026-12-20T07:46:35.933854Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/appraise-gemstone/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/appraise-gemstone/SKILL.md
-fetched_at: '2026-12-13T15:36:59.964752+00:00'
+fetched_at: '2026-12-20T07:43:13.892435+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.547044Z'
+  evaluated_at: '2026-12-20T07:46:40.396454Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.547048Z'
-indexed_at: '2026-12-13T15:40:15.547067Z'
+  fetched_at: '2026-12-20T07:46:40.396459Z'
+indexed_at: '2026-12-20T07:46:40.396464Z'
 ---

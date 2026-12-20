@@ -11,21 +11,21 @@ prompt_preview: "---\nname: nemo-evaluator-sdk\ndescription: Evaluates LLMs acro
   \ architecture for reproducible benchmarking.\nlicense: MIT\nmetadata:\n  version:\
   \ 1.0.0\n  category: ml-evaluation-and-safety\n  maintainer: Kalaris Labs\n  tags:\
   \ Evaluation, NeMo, NVIDIA, Benchmarki..."
-full_prompt_length: 13668
+full_prompt_length: 14511
 tools_mentioned:
+- python
 - Docker
 - docker
-- python
 - Python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/nemo-evaluator-sdk/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/nemo-evaluator-sdk/SKILL.md
-fetched_at: '2026-12-13T15:30:38.371065+00:00'
+fetched_at: '2026-12-20T07:36:24.135155+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.118064Z'
+  evaluated_at: '2026-12-20T07:46:34.783802Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.118069Z'
-indexed_at: '2026-12-13T15:40:11.118073Z'
+  fetched_at: '2026-12-20T07:46:34.783807Z'
+indexed_at: '2026-12-20T07:46:34.783812Z'
 ---

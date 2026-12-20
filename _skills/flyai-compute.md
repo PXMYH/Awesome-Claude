@@ -24,10 +24,10 @@ category_display: Community
 source_repo: alextitonis/fly.ai
 source_path: skills/flyai-compute/SKILL.md
 source_url: https://github.com/alextitonis/fly.ai/blob/main/skills/flyai-compute/SKILL.md
-fetched_at: '2026-12-13T15:31:45.735827+00:00'
+fetched_at: '2026-12-20T07:37:36.026277+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.702028Z'
+  evaluated_at: '2026-12-20T07:46:35.528606Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.702033Z'
-indexed_at: '2026-12-13T15:40:11.702054Z'
+  fetched_at: '2026-12-20T07:46:35.528612Z'
+indexed_at: '2026-12-20T07:46:35.528618Z'
 ---

@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/observe-guidance/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/observe-guidance/SKILL.md
-fetched_at: '2026-12-13T15:37:27.767746+00:00'
+fetched_at: '2026-12-20T07:43:44.614478+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.932689Z'
+  evaluated_at: '2026-12-20T07:46:40.886559Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.932694Z'
-indexed_at: '2026-12-13T15:40:15.932719Z'
+  fetched_at: '2026-12-20T07:46:40.886564Z'
+indexed_at: '2026-12-20T07:46:40.886568Z'
 ---

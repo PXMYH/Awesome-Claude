@@ -12,17 +12,17 @@ prompt_preview: "---\nname: atlassian\ndescription: |\n  Manage Jira issues and 
   \nFull Jira and Confluence integratio..."
 full_prompt_length: 6326
 tools_mentioned:
-- REST
 - python
+- REST
 category: community
 category_display: Community
 source_repo: sanjay3290/ai-skills
 source_path: skills/atlassian/SKILL.md
 source_url: https://github.com/sanjay3290/ai-skills/blob/main/skills/atlassian/SKILL.md
-fetched_at: '2026-12-13T15:38:04.784604+00:00'
+fetched_at: '2026-12-20T07:44:25.289392+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.371794Z'
+  evaluated_at: '2026-12-20T07:46:41.454767Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.371799Z'
-indexed_at: '2026-12-13T15:40:16.371823Z'
+  fetched_at: '2026-12-20T07:46:41.454772Z'
+indexed_at: '2026-12-20T07:46:41.454777Z'
 ---

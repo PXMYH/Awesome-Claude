@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bug-diagnosis/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bug-diagnosis/SKILL.md
-fetched_at: '2026-12-13T15:34:58.451943+00:00'
+fetched_at: '2026-12-20T07:41:02.040842+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.943652Z'
+  evaluated_at: '2026-12-20T07:46:38.338822Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.943657Z'
-indexed_at: '2026-12-13T15:40:13.943675Z'
+  fetched_at: '2026-12-20T07:46:38.338827Z'
+indexed_at: '2026-12-20T07:46:38.338832Z'
 ---

@@ -13,20 +13,20 @@ prompt_preview: "---\nname: sarif-parsing\ndescription: >-\n  Parses and process
 full_prompt_length: 17755
 tools_mentioned:
 - python
-- JavaScript
 - Go
-- go
-- Node.js
 - Python
+- Node.js
+- JavaScript
+- go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/static-analysis/skills/sarif-parsing/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/static-analysis/skills/sarif-parsing/SKILL.md
-fetched_at: '2026-12-13T15:38:36.379979+00:00'
+fetched_at: '2026-12-20T07:44:57.656103+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.602764Z'
+  evaluated_at: '2026-12-20T07:46:41.753054Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.602768Z'
-indexed_at: '2026-12-13T15:40:16.602784Z'
+  fetched_at: '2026-12-20T07:46:41.753059Z'
+indexed_at: '2026-12-20T07:46:41.753064Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/assess-trail-conditions/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/assess-trail-conditions/SKILL.md
-fetched_at: '2026-12-13T15:37:00.964593+00:00'
+fetched_at: '2026-12-20T07:43:14.911359+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.559376Z'
+  evaluated_at: '2026-12-20T07:46:40.412491Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.559380Z'
-indexed_at: '2026-12-13T15:40:15.559394Z'
+  fetched_at: '2026-12-20T07:46:40.412496Z'
+indexed_at: '2026-12-20T07:46:40.412500Z'

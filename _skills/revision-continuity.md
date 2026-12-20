@@ -2,9 +2,9 @@
 id: revision-continuity
 slug: revision-continuity
 name: Revision Continuity
-description: Before creation, renames or links read [conventions](../story-maintenance/references/conventions.md)
+description: Before creation, renames or links consult relevant [conventions](../story-maintenance/references/conventions.md)
   if available. Use kebab-case ids/filenames, YAML frontmatter, reciprocal links,
-  `characters` for pr...
+  `charac...
 prompt_preview: '---
 
   name: revision-continuity
@@ -22,18 +22,17 @@ prompt_preview: '---
 
 
   Verify `story.md` and `story report .`. Use book lan...'
-full_prompt_length: 4771
-tools_mentioned:
-- go
+full_prompt_length: 4777
+tools_mentioned: []
 category: community
 category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/revision-continuity/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/revision-continuity/SKILL.md
-fetched_at: '2026-12-13T15:32:59.347704+00:00'
+fetched_at: '2026-12-20T07:38:53.137524+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.569400Z'
+  evaluated_at: '2026-12-20T07:46:36.615502Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.569405Z'
-indexed_at: '2026-12-13T15:40:12.569427Z'
+  fetched_at: '2026-12-20T07:46:36.615508Z'
+indexed_at: '2026-12-20T07:46:36.615512Z'
 ---

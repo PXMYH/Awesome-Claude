@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-chuhai-gtm-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-chuhai-gtm-plan/SKILL.md
-fetched_at: '2026-12-13T15:35:11.133272+00:00'
+fetched_at: '2026-12-20T07:41:15.001603+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.125135Z'
+  evaluated_at: '2026-12-20T07:46:38.570819Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.125139Z'
-indexed_at: '2026-12-13T15:40:14.125144Z'
+  fetched_at: '2026-12-20T07:46:38.570824Z'
+indexed_at: '2026-12-20T07:46:38.570829Z'
 ---

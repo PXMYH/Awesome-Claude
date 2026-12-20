@@ -14,18 +14,18 @@ prompt_preview: '---
   of a video with no captions, 3 credits per minute of video), wan...'
 full_prompt_length: 24685
 tools_mentioned:
-- rest
 - REST
+- rest
 - go
 category: community
 category_display: Community
 source_repo: tubeagentkit/youtube-transcript-skills
 source_path: skills/youtube-transcript/SKILL.md
 source_url: https://github.com/tubeagentkit/youtube-transcript-skills/blob/main/skills/youtube-transcript/SKILL.md
-fetched_at: '2026-12-13T15:38:42.712569+00:00'
+fetched_at: '2026-12-20T07:45:04.266045+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.672100Z'
+  evaluated_at: '2026-12-20T07:46:41.840355Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.672105Z'
-indexed_at: '2026-12-13T15:40:16.672125Z'
+  fetched_at: '2026-12-20T07:46:41.840360Z'
+indexed_at: '2026-12-20T07:46:41.840369Z'

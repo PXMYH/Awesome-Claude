@@ -29,19 +29,19 @@ prompt_preview: '---
   For a new rule r...'
 full_prompt_length: 13771
 tools_mentioned:
+- python
+- Java
 - Go
 - go
-- Java
-- python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator/SKILL.md
-fetched_at: '2026-12-13T15:38:35.498982+00:00'
+fetched_at: '2026-12-20T07:44:56.709644+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.594997Z'
+  evaluated_at: '2026-12-20T07:46:41.743625Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -55,6 +55,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.595002Z'
-indexed_at: '2026-12-13T15:40:16.595023Z'
+  fetched_at: '2026-12-20T07:46:41.743630Z'
+indexed_at: '2026-12-20T07:46:41.743634Z'
 ---

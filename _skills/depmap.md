@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/depmap/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/depmap/SKILL.md
-fetched_at: '2026-12-13T15:30:01.813419+00:00'
+fetched_at: '2026-12-20T07:35:45.449462+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.724683Z'
+  evaluated_at: '2026-12-20T07:46:34.287410Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.724688Z'
-indexed_at: '2026-12-13T15:40:10.724692Z'
+  fetched_at: '2026-12-20T07:46:34.287415Z'
+indexed_at: '2026-12-20T07:46:34.287419Z'
 ---

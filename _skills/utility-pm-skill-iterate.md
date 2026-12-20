@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/utility-pm-skill-iterate/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-skill-iterate/SKILL.md
-fetched_at: '2026-12-13T15:37:56.191172+00:00'
+fetched_at: '2026-12-20T07:44:16.577092+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.316031Z'
+  evaluated_at: '2026-12-20T07:46:41.383960Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.316057Z'
-indexed_at: '2026-12-13T15:40:16.316069Z'
+  fetched_at: '2026-12-20T07:46:41.383965Z'
+indexed_at: '2026-12-20T07:46:41.383970Z'
 ---

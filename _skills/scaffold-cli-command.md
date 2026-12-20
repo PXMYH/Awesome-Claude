@@ -13,17 +13,17 @@ prompt_preview: "---\nname: scaffold-cli-command\ndescription: >\n  Scaffold a n
   \ CLI.\nlicense: MIT\nallowed..."
 full_prompt_length: 11183
 tools_mentioned:
-- TypeScript
 - javascript
+- TypeScript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/scaffold-cli-command/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/scaffold-cli-command/SKILL.md
-fetched_at: '2026-12-13T15:37:36.150755+00:00'
+fetched_at: '2026-12-20T07:43:54.542645+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.059963Z'
+  evaluated_at: '2026-12-20T07:46:41.051389Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.059967Z'
-indexed_at: '2026-12-13T15:40:16.059985Z'
+  fetched_at: '2026-12-20T07:46:41.051396Z'
+indexed_at: '2026-12-20T07:46:41.051401Z'
 ---

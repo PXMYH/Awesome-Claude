@@ -20,10 +20,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/ax-extract-workflow/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/ax-extract-workflow/SKILL.md
-fetched_at: '2026-12-13T15:30:57.893061+00:00'
+fetched_at: '2026-12-20T07:36:45.492959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.222135Z'
+  evaluated_at: '2026-12-20T07:46:34.915265Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.222171Z'
-indexed_at: '2026-12-13T15:40:11.222177Z'
+  fetched_at: '2026-12-20T07:46:34.915270Z'
+indexed_at: '2026-12-20T07:46:34.915275Z'
 ---

@@ -24,10 +24,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/edit-take/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/edit-take/SKILL.md
-fetched_at: '2026-12-13T15:32:04.452025+00:00'
+fetched_at: '2026-12-20T07:37:54.644126+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.864435Z'
+  evaluated_at: '2026-12-20T07:46:35.732115Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.864439Z'
-indexed_at: '2026-12-13T15:40:11.864458Z'
+  fetched_at: '2026-12-20T07:46:35.732120Z'
+indexed_at: '2026-12-20T07:46:35.732125Z'
 ---

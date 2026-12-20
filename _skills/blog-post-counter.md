@@ -16,17 +16,17 @@ prompt_preview: '---
   many blog posts does X have vs Y", "how fresh is conte...'
 full_prompt_length: 15435
 tools_mentioned:
-- JavaScript
 - python
+- JavaScript
 category: community
 category_display: Community
 source_repo: Infrasity-Labs/dev-gtm-claude-skills
 source_path: skills/blog-post-counter/SKILL.md
 source_url: https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/main/skills/blog-post-counter/SKILL.md
-fetched_at: '2026-12-13T15:29:39.701236+00:00'
+fetched_at: '2026-12-20T07:35:20.011735+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.461525Z'
+  evaluated_at: '2026-12-20T07:46:33.955124Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.461529Z'
-indexed_at: '2026-12-13T15:40:10.461534Z'
+  fetched_at: '2026-12-20T07:46:33.955130Z'
+indexed_at: '2026-12-20T07:46:33.955134Z'
 ---

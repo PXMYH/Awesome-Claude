@@ -25,19 +25,19 @@ prompt_preview: '---
   Atheris is a coverage-guided Python fuzzer built on libFuzzer. It...'
 full_prompt_length: 14728
 tools_mentioned:
+- python
 - Docker
 - docker
-- python
 - Python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/testing-handbook-skills/skills/atheris/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/testing-handbook-skills/skills/atheris/SKILL.md
-fetched_at: '2026-12-13T15:38:37.286491+00:00'
+fetched_at: '2026-12-20T07:44:58.551762+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.612141Z'
+  evaluated_at: '2026-12-20T07:46:41.764617Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.612145Z'
-indexed_at: '2026-12-13T15:40:16.612163Z'
+  fetched_at: '2026-12-20T07:46:41.764622Z'
+indexed_at: '2026-12-20T07:46:41.764627Z'
 ---

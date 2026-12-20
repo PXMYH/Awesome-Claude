@@ -26,10 +26,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pydeseq2/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pydeseq2/SKILL.md
-fetched_at: '2026-12-13T15:30:12.779442+00:00'
+fetched_at: '2026-12-20T07:35:56.692705+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.881287Z'
+  evaluated_at: '2026-12-20T07:46:34.487902Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.881293Z'
-indexed_at: '2026-12-13T15:40:10.881313Z'
+  fetched_at: '2026-12-20T07:46:34.487908Z'
+indexed_at: '2026-12-20T07:46:34.487913Z'
 ---

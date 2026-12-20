@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-level-mapper/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-level-mapper/SKILL.md
-fetched_at: '2026-12-13T15:35:20.239306+00:00'
+fetched_at: '2026-12-20T07:41:24.533131+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.254053Z'
+  evaluated_at: '2026-12-20T07:46:38.742054Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.254058Z'
-indexed_at: '2026-12-13T15:40:14.254077Z'
+  fetched_at: '2026-12-20T07:46:38.742060Z'
+indexed_at: '2026-12-20T07:46:38.742071Z'
 ---

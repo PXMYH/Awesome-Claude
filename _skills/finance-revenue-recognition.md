@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/revenue-recognition/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/revenue-recognition/SKILL.md
-fetched_at: '2026-12-13T15:32:23.638825+00:00'
+fetched_at: '2026-12-20T07:38:13.608509+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.093267Z'
+  evaluated_at: '2026-12-20T07:46:36.020837Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.093289Z'
-indexed_at: '2026-12-13T15:40:12.093295Z'
+  fetched_at: '2026-12-20T07:46:36.020842Z'
+indexed_at: '2026-12-20T07:46:36.020847Z'
 ---

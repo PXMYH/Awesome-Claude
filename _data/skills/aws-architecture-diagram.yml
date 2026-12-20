@@ -30,10 +30,10 @@ category_display: Infrastructure
 source_repo: vidanov/aws-architecture-diagram-skill
 source_path: skills/aws-architecture-diagram/SKILL.md
 source_url: https://github.com/vidanov/aws-architecture-diagram-skill/blob/main/skills/aws-architecture-diagram/SKILL.md
-fetched_at: '2026-12-13T15:38:47.161142+00:00'
+fetched_at: '2026-12-20T07:45:09.182148+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.691752Z'
+  evaluated_at: '2026-12-20T07:46:41.867241Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,5 +47,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.691757Z'
-indexed_at: '2026-12-13T15:40:16.691780Z'
+  fetched_at: '2026-12-20T07:46:41.867246Z'
+indexed_at: '2026-12-20T07:46:41.867251Z'

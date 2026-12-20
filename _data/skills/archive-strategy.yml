@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/archive-strategy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/archive-strategy/SKILL.md
-fetched_at: '2026-12-13T15:34:48.531896+00:00'
+fetched_at: '2026-12-20T07:40:51.424244+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.804885Z'
+  evaluated_at: '2026-12-20T07:46:38.158203Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.804889Z'
-indexed_at: '2026-12-13T15:40:13.804893Z'
+  fetched_at: '2026-12-20T07:46:38.158208Z'
+indexed_at: '2026-12-20T07:46:38.158212Z'

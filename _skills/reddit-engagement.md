@@ -12,25 +12,25 @@ prompt_preview: "---\nname: reddit-engagement\ndescription: When the user wants 
   \ engagement across developer subredd..."
 full_prompt_length: 10828
 tools_mentioned:
-- aws
 - docker
-- javascript
-- kubernetes
 - angular
-- django
-- rust
-- typescript
 - java
+- kubernetes
 - Python
+- django
+- typescript
+- javascript
+- aws
+- rust
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/reddit-engagement/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/reddit-engagement/SKILL.md
-fetched_at: '2026-12-13T15:34:22.304595+00:00'
+fetched_at: '2026-12-20T07:40:22.812401+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.539832Z'
+  evaluated_at: '2026-12-20T07:46:37.819596Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.539837Z'
-indexed_at: '2026-12-13T15:40:13.539854Z'
+  fetched_at: '2026-12-20T07:46:37.819602Z'
+indexed_at: '2026-12-20T07:46:37.819607Z'
 ---

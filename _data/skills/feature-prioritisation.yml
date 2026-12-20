@@ -21,17 +21,17 @@ prompt_preview: '---
   Apply the right prioritisation f...'
 full_prompt_length: 8259
 tools_mentioned:
-- go
 - Python
+- go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/feature-prioritisation/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/feature-prioritisation/SKILL.md
-fetched_at: '2026-12-13T15:36:08.553024+00:00'
+fetched_at: '2026-12-20T07:42:20.604091+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.972858Z'
+  evaluated_at: '2026-12-20T07:46:39.679210Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.972888Z'
-indexed_at: '2026-12-13T15:40:14.972899Z'
+  fetched_at: '2026-12-20T07:46:39.679214Z'
+indexed_at: '2026-12-20T07:46:39.679219Z'

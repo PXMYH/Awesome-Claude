@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/it-operations/skills/collaboration-platform-administration/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/it-operations/skills/collaboration-platform-administration/SKILL.md
-fetched_at: '2026-12-13T15:32:24.625318+00:00'
+fetched_at: '2026-12-20T07:38:14.723829+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.107369Z'
+  evaluated_at: '2026-12-20T07:46:36.037311Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.107374Z'
-indexed_at: '2026-12-13T15:40:12.107394Z'
+  fetched_at: '2026-12-20T07:46:36.037316Z'
+indexed_at: '2026-12-20T07:46:36.037320Z'
 ---

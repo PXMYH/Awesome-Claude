@@ -17,10 +17,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/deliverability-check/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/deliverability-check/SKILL.md
-fetched_at: '2026-12-13T15:32:43.844699+00:00'
+fetched_at: '2026-12-20T07:38:35.358813+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.360873Z'
+  evaluated_at: '2026-12-20T07:46:36.354198Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.360878Z'
-indexed_at: '2026-12-13T15:40:12.360898Z'
+  fetched_at: '2026-12-20T07:46:36.354203Z'
+indexed_at: '2026-12-20T07:46:36.354207Z'
 ---

@@ -12,17 +12,17 @@ prompt_preview: "---\nname: create-spatial-visualization\ndescription: >\n  Crea
   \ overlaying\n  waypoints and PO..."
 full_prompt_length: 12076
 tools_mentioned:
-- JavaScript
 - javascript
+- JavaScript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-spatial-visualization/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-spatial-visualization/SKILL.md
-fetched_at: '2026-12-13T15:37:10.450728+00:00'
+fetched_at: '2026-12-20T07:43:25.255215+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.690878Z'
+  evaluated_at: '2026-12-20T07:46:40.577723Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.690882Z'
-indexed_at: '2026-12-13T15:40:15.690903Z'
+  fetched_at: '2026-12-20T07:46:40.577728Z'
+indexed_at: '2026-12-20T07:46:40.577738Z'
 ---

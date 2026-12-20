@@ -24,10 +24,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/strategy-growth/skills/traction-eos/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/strategy-growth/skills/traction-eos/SKILL.md
-fetched_at: '2026-12-13T15:38:58.016378+00:00'
+fetched_at: '2026-12-20T07:45:21.504936+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.796638Z'
+  evaluated_at: '2026-12-20T07:46:41.998927Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.796678Z'
-indexed_at: '2026-12-13T15:40:16.796690Z'
+  fetched_at: '2026-12-20T07:46:41.998932Z'
+indexed_at: '2026-12-20T07:46:41.998937Z'
 ---

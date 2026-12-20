@@ -16,17 +16,17 @@ prompt_preview: '---
   app. Use for "upgrade my plugin to the latest Capacito...'
 full_prompt_length: 5123
 tools_mentioned:
-- TypeScript
 - Java
+- TypeScript
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-plugin-upgrades/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-plugin-upgrades/SKILL.md
-fetched_at: '2026-12-13T15:29:28.386415+00:00'
+fetched_at: '2026-12-20T07:35:08.213122+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.376013Z'
+  evaluated_at: '2026-12-20T07:46:33.848642Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.376019Z'
-indexed_at: '2026-12-13T15:40:10.376039Z'
+  fetched_at: '2026-12-20T07:46:33.848648Z'
+indexed_at: '2026-12-20T07:46:33.848653Z'
 ---

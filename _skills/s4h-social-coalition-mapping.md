@@ -27,10 +27,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-social-coalition-mapping/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-social-coalition-mapping/SKILL.md
-fetched_at: '2026-12-13T15:33:59.741769+00:00'
+fetched_at: '2026-12-20T07:39:58.730200+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:13.318685Z'
+  evaluated_at: '2026-12-20T07:46:37.543880Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:13.318691Z'
-indexed_at: '2026-12-13T15:40:13.318710Z'
+  fetched_at: '2026-12-20T07:46:37.543886Z'
+indexed_at: '2026-12-20T07:46:37.543890Z'
 ---

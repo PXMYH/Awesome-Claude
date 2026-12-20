@@ -18,10 +18,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/utility-pm-workflow-orchestrator/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/utility-pm-workflow-orchestrator/SKILL.md
-fetched_at: '2026-12-13T15:37:56.671449+00:00'
+fetched_at: '2026-12-20T07:44:16.983985+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.321321Z'
+  evaluated_at: '2026-12-20T07:46:41.390761Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.321326Z'
-indexed_at: '2026-12-13T15:40:16.321346Z'
+  fetched_at: '2026-12-20T07:46:41.390766Z'
+indexed_at: '2026-12-20T07:46:41.390771Z'
 ---

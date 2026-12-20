@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/design-system-generate/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/design-system-generate/SKILL.md
-fetched_at: '2026-12-13T15:35:52.275927+00:00'
+fetched_at: '2026-12-20T07:42:01.691435+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:14.719267Z'
+  evaluated_at: '2026-12-20T07:46:39.355864Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:14.719277Z'
-indexed_at: '2026-12-13T15:40:14.719284Z'
+  fetched_at: '2026-12-20T07:46:39.355869Z'
+indexed_at: '2026-12-20T07:46:39.355874Z'
 ---

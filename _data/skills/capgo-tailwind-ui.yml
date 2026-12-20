@@ -15,22 +15,22 @@ prompt_preview: '---
   theme (ios/material) and dark mode, safe-area utilities (`sa...'
 full_prompt_length: 14150
 tools_mentioned:
-- vue
-- angular
-- Angular
-- react
-- React
-- go
 - Vue
+- React
+- react
+- angular
+- vue
+- Angular
+- go
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-tailwind-ui/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-tailwind-ui/SKILL.md
-fetched_at: '2026-12-13T15:29:30.977161+00:00'
+fetched_at: '2026-12-20T07:35:10.888337+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.410383Z'
+  evaluated_at: '2026-12-20T07:46:33.891057Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.410388Z'
-indexed_at: '2026-12-13T15:40:10.410408Z'
+  fetched_at: '2026-12-20T07:46:33.891063Z'
+indexed_at: '2026-12-20T07:46:33.891067Z'

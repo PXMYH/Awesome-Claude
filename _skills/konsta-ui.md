@@ -16,18 +16,18 @@ prompt_preview: '---
 full_prompt_length: 7551
 tools_mentioned:
 - React
+- Vue
 - vue
 - react
-- Vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/konsta-ui/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/konsta-ui/SKILL.md
-fetched_at: '2026-12-13T15:29:32.325341+00:00'
+fetched_at: '2026-12-20T07:35:12.267070+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.428583Z'
+  evaluated_at: '2026-12-20T07:46:33.913470Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.428588Z'
-indexed_at: '2026-12-13T15:40:10.428592Z'
+  fetched_at: '2026-12-20T07:46:33.913475Z'
+indexed_at: '2026-12-20T07:46:33.913480Z'
 ---

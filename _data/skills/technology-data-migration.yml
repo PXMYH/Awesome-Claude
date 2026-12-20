@@ -21,10 +21,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/technology/skills/data-migration/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/technology/skills/data-migration/SKILL.md
-fetched_at: '2026-12-13T15:32:38.585402+00:00'
+fetched_at: '2026-12-20T07:38:29.760297+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.306406Z'
+  evaluated_at: '2026-12-20T07:46:36.287272Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.306411Z'
-indexed_at: '2026-12-13T15:40:12.306428Z'
+  fetched_at: '2026-12-20T07:46:36.287277Z'
+indexed_at: '2026-12-20T07:46:36.287282Z'

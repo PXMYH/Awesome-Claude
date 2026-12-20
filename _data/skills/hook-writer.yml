@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hook-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hook-writer/SKILL.md
-fetched_at: '2026-12-13T15:36:26.262358+00:00'
+fetched_at: '2026-12-20T07:42:39.635915+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.225290Z'
+  evaluated_at: '2026-12-20T07:46:40.004643Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.225328Z'
-indexed_at: '2026-12-13T15:40:15.225339Z'
+  fetched_at: '2026-12-20T07:46:40.004648Z'
+indexed_at: '2026-12-20T07:46:40.004657Z'

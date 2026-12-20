@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hall-hire-booking-reply/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hall-hire-booking-reply/SKILL.md
-fetched_at: '2026-12-13T15:36:22.884809+00:00'
+fetched_at: '2026-12-20T07:42:36.148005+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.178615Z'
+  evaluated_at: '2026-12-20T07:46:39.944929Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.178620Z'
-indexed_at: '2026-12-13T15:40:15.178640Z'
+  fetched_at: '2026-12-20T07:46:39.944936Z'
+indexed_at: '2026-12-20T07:46:39.944942Z'
 ---

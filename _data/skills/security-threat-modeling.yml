@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/security/skills/threat-modeling/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/security/skills/threat-modeling/SKILL.md
-fetched_at: '2026-12-13T15:32:37.408657+00:00'
+fetched_at: '2026-12-20T07:38:28.443085+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.289014Z'
+  evaluated_at: '2026-12-20T07:46:36.265426Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,5 +48,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.289019Z'
-indexed_at: '2026-12-13T15:40:12.289041Z'
+  fetched_at: '2026-12-20T07:46:36.265432Z'
+indexed_at: '2026-12-20T07:46:36.265436Z'

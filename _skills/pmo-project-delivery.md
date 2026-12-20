@@ -37,10 +37,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/pmo/skills/project-delivery/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/pmo/skills/project-delivery/SKILL.md
-fetched_at: '2026-12-13T15:32:33.458282+00:00'
+fetched_at: '2026-12-20T07:38:24.375620+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.235288Z'
+  evaluated_at: '2026-12-20T07:46:36.197429Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.235293Z'
-indexed_at: '2026-12-13T15:40:12.235312Z'
+  fetched_at: '2026-12-20T07:46:36.197434Z'
+indexed_at: '2026-12-20T07:46:36.197439Z'
 ---

@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/saas-revenue-growth-metrics/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/saas-revenue-growth-metrics/SKILL.md
-fetched_at: '2026-12-13T15:33:15.747599+00:00'
+fetched_at: '2026-12-20T07:39:11.852886+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.805871Z'
+  evaluated_at: '2026-12-20T07:46:36.907621Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.805876Z'
-indexed_at: '2026-12-13T15:40:12.805896Z'
+  fetched_at: '2026-12-20T07:46:36.907626Z'
+indexed_at: '2026-12-20T07:46:36.907631Z'
 ---

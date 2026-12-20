@@ -24,19 +24,19 @@ prompt_preview: '---
 full_prompt_length: 15190
 tools_mentioned:
 - React
+- Vue
 - SQLite
 - typescript
 - Node.js
-- Vue
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme/SKILL.md
-fetched_at: '2026-12-13T15:33:28.749469+00:00'
+fetched_at: '2026-12-20T07:39:26.253021+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:12.936352Z'
+  evaluated_at: '2026-12-20T07:46:37.069613Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:12.936357Z'
-indexed_at: '2026-12-13T15:40:12.936375Z'
+  fetched_at: '2026-12-20T07:46:37.069619Z'
+indexed_at: '2026-12-20T07:46:37.069624Z'
 ---

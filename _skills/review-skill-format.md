@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/review-skill-format/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/review-skill-format/SKILL.md
-fetched_at: '2026-12-13T15:37:35.106981+00:00'
+fetched_at: '2026-12-20T07:43:53.294607+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.043256Z'
+  evaluated_at: '2026-12-20T07:46:41.029358Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.043278Z'
-indexed_at: '2026-12-13T15:40:16.043288Z'
+  fetched_at: '2026-12-20T07:46:41.029364Z'
+indexed_at: '2026-12-20T07:46:41.029370Z'
 ---

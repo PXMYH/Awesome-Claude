@@ -16,19 +16,19 @@ prompt_preview: '---
   building classifiers or structured-output programs, or when sa...'
 full_prompt_length: 13962
 tools_mentioned:
-- Python
-- ReAct
-- react
 - python
+- Python
+- react
+- ReAct
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/dspy/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/dspy/SKILL.md
-fetched_at: '2026-12-13T15:30:27.769359+00:00'
+fetched_at: '2026-12-20T07:36:12.261845+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:11.035753Z'
+  evaluated_at: '2026-12-20T07:46:34.679149Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:11.035758Z'
-indexed_at: '2026-12-13T15:40:11.035778Z'
+  fetched_at: '2026-12-20T07:46:34.679154Z'
+indexed_at: '2026-12-20T07:46:34.679159Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/preserve-materials/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/preserve-materials/SKILL.md
-fetched_at: '2026-12-13T15:37:31.025225+00:00'
+fetched_at: '2026-12-20T07:43:48.519125+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:15.981058Z'
+  evaluated_at: '2026-12-20T07:46:40.948694Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:15.981062Z'
-indexed_at: '2026-12-13T15:40:15.981081Z'
+  fetched_at: '2026-12-20T07:46:40.948699Z'
+indexed_at: '2026-12-20T07:46:40.948704Z'
 ---

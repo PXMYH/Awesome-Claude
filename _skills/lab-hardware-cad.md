@@ -16,18 +16,18 @@ prompt_preview: '---
   optical table, a cage system, or a printer, CNC, or laser p...'
 full_prompt_length: 22782
 tools_mentioned:
-- go
 - python
 - Python
+- go
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/lab-hardware-cad/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/lab-hardware-cad/SKILL.md
-fetched_at: '2026-12-13T15:30:05.966247+00:00'
+fetched_at: '2026-12-20T07:35:49.582446+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.782589Z'
+  evaluated_at: '2026-12-20T07:46:34.363884Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.782594Z'
-indexed_at: '2026-12-13T15:40:10.782598Z'
+  fetched_at: '2026-12-20T07:46:34.363889Z'
+indexed_at: '2026-12-20T07:46:34.363894Z'
 ---

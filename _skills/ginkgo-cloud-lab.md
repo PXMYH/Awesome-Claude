@@ -19,18 +19,18 @@ prompt_preview: '---
   compatibility: Requires network access and a browser for Ginkg...'
 full_prompt_length: 11256
 tools_mentioned:
-- Go
 - REST
+- Go
 - go
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/ginkgo-cloud-lab/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/ginkgo-cloud-lab/SKILL.md
-fetched_at: '2026-12-13T15:30:04.776914+00:00'
+fetched_at: '2026-12-20T07:35:48.253424+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:10.764552Z'
+  evaluated_at: '2026-12-20T07:46:34.341102Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:10.764556Z'
-indexed_at: '2026-12-13T15:40:10.764560Z'
+  fetched_at: '2026-12-20T07:46:34.341107Z'
+indexed_at: '2026-12-20T07:46:34.341112Z'
 ---

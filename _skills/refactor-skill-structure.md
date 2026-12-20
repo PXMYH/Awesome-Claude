@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/refactor-skill-structure/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/refactor-skill-structure/SKILL.md
-fetched_at: '2026-12-13T15:37:32.832540+00:00'
+fetched_at: '2026-12-20T07:43:50.618671+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-13T15:40:16.008448Z'
+  evaluated_at: '2026-12-20T07:46:40.983292Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-13T15:40:16.008454Z'
-indexed_at: '2026-12-13T15:40:16.008475Z'
+  fetched_at: '2026-12-20T07:46:40.983298Z'
+indexed_at: '2026-12-20T07:46:40.983302Z'
 ---
