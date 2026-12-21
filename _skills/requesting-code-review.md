@@ -37,14 +37,14 @@ prompt_preview: '---
 full_prompt_length: 2518
 tools_mentioned: []
 category: community
-category_display: Community
+category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/requesting-code-review/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md
-fetched_at: '2026-12-20T07:43:06.395239+00:00'
+fetched_at: '2026-12-21T08:24:01.050731Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.321512Z'
+  evaluated_at: '2026-12-21T08:24:48.158792Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 341005
-  forks: 30346
+  stars: 341486
+  forks: 30380
   open_issues: 242
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-20T07:45:52.318177Z'
-indexed_at: '2026-12-20T07:46:40.321522Z'
+  fetched_at: '2026-12-21T08:24:06.709042Z'
+indexed_at: '2026-12-21T08:24:48.158800Z'
 ---

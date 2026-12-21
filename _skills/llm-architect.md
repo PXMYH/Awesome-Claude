@@ -23,15 +23,15 @@ prompt_preview: '---
   RAG implementation, and production deployment with emp...'
 full_prompt_length: 6520
 tools_mentioned: []
-category: data-ai
-category_display: Data Ai
+category: 05-data-ai
+category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/llm-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/llm-architect.md
-fetched_at: '2026-12-20T07:37:12.438022+00:00'
+fetched_at: '2026-12-21T08:23:28.356308Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.272644Z'
+  evaluated_at: '2026-12-21T08:24:47.962563Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27425
-  forks: 3143
-  open_issues: 6
+  stars: 27438
+  forks: 3145
+  open_issues: 8
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-20T07:45:51.227802Z'
-indexed_at: '2026-12-20T07:46:35.272654Z'
+  fetched_at: '2026-12-21T08:24:05.152873Z'
+indexed_at: '2026-12-21T08:24:47.962571Z'
 ---

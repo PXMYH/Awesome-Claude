@@ -14,15 +14,15 @@ full_prompt_length: 2557
 tools_mentioned:
 - Azure
 - azure
-category: meta-orchestration
-category_display: Meta Orchestration
+category: 09-meta-orchestration
+category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/it-ops-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/it-ops-orchestrator.md
-fetched_at: '2026-12-20T07:37:21.805400+00:00'
+fetched_at: '2026-12-21T08:23:45.785405Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.429292Z'
+  evaluated_at: '2026-12-21T08:24:48.085290Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27425
-  forks: 3143
-  open_issues: 6
+  stars: 27438
+  forks: 3145
+  open_issues: 8
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-20T07:45:51.227802Z'
-indexed_at: '2026-12-20T07:46:35.429303Z'
+  fetched_at: '2026-12-21T08:24:05.152873Z'
+indexed_at: '2026-12-21T08:24:48.085301Z'
 ---

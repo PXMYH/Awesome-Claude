@@ -23,15 +23,15 @@ prompt_preview: '---
 full_prompt_length: 6876
 tools_mentioned:
 - Python
-category: data-ai
-category_display: Data Ai
+category: 05-data-ai
+category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/data-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/data-analyst.md
-fetched_at: '2026-12-20T07:37:11.943424+00:00'
+fetched_at: '2026-12-21T08:23:27.391954Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.263705Z'
+  evaluated_at: '2026-12-21T08:24:47.955720Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27425
-  forks: 3143
-  open_issues: 6
+  stars: 27438
+  forks: 3145
+  open_issues: 8
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-20T07:45:51.227802Z'
-indexed_at: '2026-12-20T07:46:35.263715Z'
+  fetched_at: '2026-12-21T08:24:05.152873Z'
+indexed_at: '2026-12-21T08:24:47.955727Z'
 ---

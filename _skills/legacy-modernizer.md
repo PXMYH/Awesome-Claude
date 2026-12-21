@@ -22,15 +22,15 @@ prompt_preview: '---
   and risk mitigation with emphasis on maintaining bu...'
 full_prompt_length: 6782
 tools_mentioned: []
-category: developer-experience
-category_display: Developer Experience
+category: 06-developer-experience
+category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/legacy-modernizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/legacy-modernizer.md
-fetched_at: '2026-12-20T07:37:14.475725+00:00'
+fetched_at: '2026-12-21T08:23:32.472751Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.306791Z'
+  evaluated_at: '2026-12-21T08:24:47.992840Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27425
-  forks: 3143
-  open_issues: 6
+  stars: 27438
+  forks: 3145
+  open_issues: 8
   last_commit: '2026-12-13'
-  fetched_at: '2026-12-20T07:45:51.227802Z'
-indexed_at: '2026-12-20T07:46:35.306802Z'
+  fetched_at: '2026-12-21T08:24:05.152873Z'
+indexed_at: '2026-12-21T08:24:47.992848Z'
 ---

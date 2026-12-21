@@ -43,16 +43,18 @@ prompt_preview: '---
   - Behavior...'
 full_prompt_length: 9556
 tools_mentioned:
+- jest
 - typescript
+- pytest
 category: community
-category_display: Community
+category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/test-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md
-fetched_at: '2026-12-20T07:43:06.635955+00:00'
+fetched_at: '2026-12-21T08:24:02.278303Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.328193Z'
+  evaluated_at: '2026-12-21T08:24:48.163860Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -62,10 +64,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 341005
-  forks: 30346
+  stars: 341486
+  forks: 30380
   open_issues: 242
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-20T07:45:52.318177Z'
-indexed_at: '2026-12-20T07:46:40.328203Z'
+  fetched_at: '2026-12-21T08:24:06.709042Z'
+indexed_at: '2026-12-21T08:24:48.163868Z'
 ---
