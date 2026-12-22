@@ -30,10 +30,10 @@ category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/powershell-ui-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/powershell-ui-architect.md
-fetched_at: '2026-12-21T08:23:33.185984Z'
+fetched_at: '2026-12-22T08:28:14.608695Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:47.998021Z'
+  evaluated_at: '2026-12-22T08:29:35.546454Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27438
-  forks: 3145
-  open_issues: 8
-  last_commit: '2026-12-13'
-  fetched_at: '2026-12-21T08:24:05.152873Z'
-indexed_at: '2026-12-21T08:24:47.998029Z'
+  stars: 27455
+  forks: 3152
+  open_issues: 11
+  last_commit: '2026-12-21'
+  fetched_at: '2026-12-22T08:28:51.622037Z'
+indexed_at: '2026-12-22T08:29:35.546466Z'
 ---

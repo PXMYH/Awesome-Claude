@@ -28,10 +28,10 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/incident-responder.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/incident-responder.md
-fetched_at: '2026-12-21T08:23:19.525995Z'
+fetched_at: '2026-12-22T08:27:59.684610Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:47.903571Z'
+  evaluated_at: '2026-12-22T08:29:35.395959Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27438
-  forks: 3145
-  open_issues: 8
-  last_commit: '2026-12-13'
-  fetched_at: '2026-12-21T08:24:05.152873Z'
-indexed_at: '2026-12-21T08:24:47.903579Z'
+  stars: 27455
+  forks: 3152
+  open_issues: 11
+  last_commit: '2026-12-21'
+  fetched_at: '2026-12-22T08:28:51.622037Z'
+indexed_at: '2026-12-22T08:29:35.395972Z'
 ---

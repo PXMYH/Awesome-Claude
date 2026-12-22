@@ -23,25 +23,25 @@ prompt_preview: '---
   You are a senior WordPre...'
 full_prompt_length: 7559
 tools_mentioned:
-- REST
 - MySQL
+- REST
 - PHP
-- Javascript
 - Docker
 - Vue
-- Redis
-- React
-- Kubernetes
 - GraphQL
+- Javascript
+- React
+- Redis
+- Kubernetes
 category: 08-business-product
 category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/wordpress-master.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/wordpress-master.md
-fetched_at: '2026-12-21T08:23:44.015048Z'
+fetched_at: '2026-12-22T08:28:26.324902Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:48.074817Z'
+  evaluated_at: '2026-12-22T08:29:35.667855Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27438
-  forks: 3145
-  open_issues: 8
-  last_commit: '2026-12-13'
-  fetched_at: '2026-12-21T08:24:05.152873Z'
-indexed_at: '2026-12-21T08:24:48.074825Z'
+  stars: 27455
+  forks: 3152
+  open_issues: 11
+  last_commit: '2026-12-21'
+  fetched_at: '2026-12-22T08:28:51.622037Z'
+indexed_at: '2026-12-22T08:29:35.667868Z'
 ---

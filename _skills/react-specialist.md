@@ -23,22 +23,22 @@ prompt_preview: '---
   and production architectur...'
 full_prompt_length: 6730
 tools_mentioned:
-- JavaScript
+- typescript
+- javascript
+- Jest
 - TypeScript
 - React
 - react
-- javascript
-- Jest
-- typescript
+- JavaScript
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/react-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/react-specialist.md
-fetched_at: '2026-12-21T08:23:15.452563Z'
+fetched_at: '2026-12-22T08:27:55.561059Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:47.876930Z'
+  evaluated_at: '2026-12-22T08:29:35.355037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +48,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27438
-  forks: 3145
-  open_issues: 8
-  last_commit: '2026-12-13'
-  fetched_at: '2026-12-21T08:24:05.152873Z'
-indexed_at: '2026-12-21T08:24:47.876938Z'
+  stars: 27455
+  forks: 3152
+  open_issues: 11
+  last_commit: '2026-12-21'
+  fetched_at: '2026-12-22T08:28:51.622037Z'
+indexed_at: '2026-12-22T08:29:35.355051Z'
 ---

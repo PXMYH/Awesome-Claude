@@ -12,17 +12,17 @@ prompt_preview: "---\nname: discernment-nudge\ndescription: >\n  After you give 
   \  tied to something specific in what y..."
 full_prompt_length: 10492
 tools_mentioned:
-- go
 - rest
+- go
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/discernment-nudge/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md
-fetched_at: '2026-12-21T08:23:52.587839Z'
+fetched_at: '2026-12-22T08:28:36.449714Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:48.124322Z'
+  evaluated_at: '2026-12-22T08:29:35.751530Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 210358
-  forks: 24620
-  open_issues: 1644
+  stars: 210692
+  forks: 24599
+  open_issues: 1649
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-21T08:24:05.864917Z'
-indexed_at: '2026-12-21T08:24:48.124342Z'
+  fetched_at: '2026-12-22T08:28:52.547960Z'
+indexed_at: '2026-12-22T08:29:35.751545Z'
 ---

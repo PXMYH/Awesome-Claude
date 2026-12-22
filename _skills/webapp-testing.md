@@ -27,17 +27,17 @@ prompt_preview: '---
   - `scripts/with_server.py` - Manages server lifecycle (supports multiple servers)...'
 full_prompt_length: 3861
 tools_mentioned:
-- python
 - Python
+- python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/webapp-testing/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md
-fetched_at: '2026-12-21T08:23:57.573393Z'
+fetched_at: '2026-12-22T08:28:42.330900Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:48.144898Z'
+  evaluated_at: '2026-12-22T08:29:35.783425Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 210358
-  forks: 24620
-  open_issues: 1644
+  stars: 210692
+  forks: 24599
+  open_issues: 1649
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-21T08:24:05.864917Z'
-indexed_at: '2026-12-21T08:24:48.144906Z'
+  fetched_at: '2026-12-22T08:28:52.547960Z'
+indexed_at: '2026-12-22T08:29:35.783448Z'
 ---

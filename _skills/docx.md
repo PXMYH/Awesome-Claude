@@ -22,10 +22,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/docx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md
-fetched_at: '2026-12-21T08:23:53.399068Z'
+fetched_at: '2026-12-22T08:28:37.373684Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-21T08:24:48.127659Z'
+  evaluated_at: '2026-12-22T08:29:35.756815Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,10 +35,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 210358
-  forks: 24620
-  open_issues: 1644
+  stars: 210692
+  forks: 24599
+  open_issues: 1649
   last_commit: '2026-12-04'
-  fetched_at: '2026-12-21T08:24:05.864917Z'
-indexed_at: '2026-12-21T08:24:48.127667Z'
+  fetched_at: '2026-12-22T08:28:52.547960Z'
+indexed_at: '2026-12-22T08:29:35.756829Z'
 ---
