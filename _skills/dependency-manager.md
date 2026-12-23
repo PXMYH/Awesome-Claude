@@ -22,18 +22,18 @@ prompt_preview: '---
   update strategies, and optimization with emphasis on maint...'
 full_prompt_length: 6870
 tools_mentioned:
-- Go
 - Python
 - PHP
+- Go
 category: 06-developer-experience
 category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/dependency-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/dependency-manager.md
-fetched_at: '2026-12-22T08:28:12.658730Z'
+fetched_at: '2026-12-23T08:19:23.190631Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-22T08:29:35.525184Z'
+  evaluated_at: '2026-12-23T08:20:37.398716Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27455
-  forks: 3152
-  open_issues: 11
+  stars: 27478
+  forks: 3153
+  open_issues: 12
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-22T08:28:51.622037Z'
-indexed_at: '2026-12-22T08:29:35.525198Z'
+  fetched_at: '2026-12-23T08:19:54.640697Z'
+indexed_at: '2026-12-23T08:20:37.398731Z'
 ---

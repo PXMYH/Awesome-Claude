@@ -23,10 +23,10 @@ prompt_preview: '---
   specializing in enterprise applications using Laravel...'
 full_prompt_length: 7030
 tools_mentioned:
-- docker
+- PHP
 - redis
 - php
-- PHP
+- docker
 - GraphQL
 - WebSocket
 - mysql
@@ -35,10 +35,10 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/php-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/php-pro.md
-fetched_at: '2026-12-22T08:27:54.229549Z'
+fetched_at: '2026-12-23T08:19:07.058171Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-22T08:29:35.340794Z'
+  evaluated_at: '2026-12-23T08:20:37.213617Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +48,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27455
-  forks: 3152
-  open_issues: 11
+  stars: 27478
+  forks: 3153
+  open_issues: 12
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-22T08:28:51.622037Z'
-indexed_at: '2026-12-22T08:29:35.340808Z'
+  fetched_at: '2026-12-23T08:19:54.640697Z'
+indexed_at: '2026-12-23T08:20:37.213631Z'
 ---

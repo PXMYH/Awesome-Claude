@@ -30,10 +30,10 @@ category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/codebase-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/codebase-orchestrator.md
-fetched_at: '2026-12-22T08:28:27.399776Z'
+fetched_at: '2026-12-23T08:19:36.746238Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-22T08:29:35.676257Z'
+  evaluated_at: '2026-12-23T08:20:37.559375Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27455
-  forks: 3152
-  open_issues: 11
+  stars: 27478
+  forks: 3153
+  open_issues: 12
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-22T08:28:51.622037Z'
-indexed_at: '2026-12-22T08:29:35.676270Z'
+  fetched_at: '2026-12-23T08:19:54.640697Z'
+indexed_at: '2026-12-23T08:20:37.559389Z'
 ---

@@ -23,17 +23,17 @@ prompt_preview: '---
   monitoring with emphasis on building production-ready ML syst...'
 full_prompt_length: 6463
 tools_mentioned:
-- gRPC
 - REST
+- gRPC
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/ml-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/ml-engineer.md
-fetched_at: '2026-12-22T08:28:10.173386Z'
+fetched_at: '2026-12-23T08:19:21.157716Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-22T08:29:35.503664Z'
+  evaluated_at: '2026-12-23T08:20:37.376037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27455
-  forks: 3152
-  open_issues: 11
+  stars: 27478
+  forks: 3153
+  open_issues: 12
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-22T08:28:51.622037Z'
-indexed_at: '2026-12-22T08:29:35.503677Z'
+  fetched_at: '2026-12-23T08:19:54.640697Z'
+indexed_at: '2026-12-23T08:20:37.376051Z'
 ---
