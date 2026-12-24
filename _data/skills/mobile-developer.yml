@@ -22,22 +22,22 @@ prompt_preview: '---
   deep expertise i...'
 full_prompt_length: 11067
 tools_mentioned:
-- rest
-- TypeScript
-- Jest
-- GraphQL
-- REST
-- SQLite
 - React
+- SQLite
+- Jest
+- REST
+- TypeScript
+- GraphQL
+- rest
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/mobile-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/mobile-developer.md
-fetched_at: '2026-12-23T08:19:01.919777Z'
+fetched_at: '2026-12-24T08:17:36.540033Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.155550Z'
+  evaluated_at: '2026-12-24T08:19:00.815690Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,9 +47,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27478
+  stars: 27492
   forks: 3153
-  open_issues: 12
+  open_issues: 13
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-23T08:19:54.640697Z'
-indexed_at: '2026-12-23T08:20:37.155565Z'
+  fetched_at: '2026-12-24T08:18:18.623720Z'
+indexed_at: '2026-12-24T08:19:00.815702Z'

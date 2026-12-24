@@ -30,10 +30,10 @@ category_display: Quality & Security
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/04-quality-security/launch-readiness-auditor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/launch-readiness-auditor.md
-fetched_at: '2026-12-23T08:19:16.991908Z'
+fetched_at: '2026-12-24T08:17:48.996312Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.329265Z'
+  evaluated_at: '2026-12-24T08:19:01.000447Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27478
+  stars: 27492
   forks: 3153
-  open_issues: 12
+  open_issues: 13
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-23T08:19:54.640697Z'
-indexed_at: '2026-12-23T08:20:37.329279Z'
+  fetched_at: '2026-12-24T08:18:18.623720Z'
+indexed_at: '2026-12-24T08:19:01.000461Z'
 ---

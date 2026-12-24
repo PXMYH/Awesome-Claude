@@ -27,10 +27,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/canvas-design/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md
-fetched_at: '2026-12-23T08:19:43.063694Z'
+fetched_at: '2026-12-24T08:18:09.162141Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.622886Z'
+  evaluated_at: '2026-12-24T08:19:01.317914Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 211058
-  forks: 24640
-  open_issues: 1664
+  stars: 211444
+  forks: 24675
+  open_issues: 1672
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-23T08:19:55.287678Z'
-indexed_at: '2026-12-23T08:20:37.622900Z'
+  fetched_at: '2026-12-24T08:18:19.220961Z'
+indexed_at: '2026-12-24T08:19:01.317927Z'
 ---

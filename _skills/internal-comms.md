@@ -30,10 +30,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/internal-comms/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md
-fetched_at: '2026-12-23T08:19:45.287324Z'
+fetched_at: '2026-12-24T08:18:10.794051Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.639095Z'
+  evaluated_at: '2026-12-24T08:19:01.336191Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 211058
-  forks: 24640
-  open_issues: 1664
+  stars: 211444
+  forks: 24675
+  open_issues: 1672
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-23T08:19:55.287678Z'
-indexed_at: '2026-12-23T08:20:37.639109Z'
+  fetched_at: '2026-12-24T08:18:19.220961Z'
+indexed_at: '2026-12-24T08:19:01.336203Z'
 ---

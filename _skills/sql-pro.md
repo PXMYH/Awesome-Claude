@@ -23,20 +23,20 @@ prompt_preview: '---
   MySQL, SQL Server, Oracle), specializing in complex query d...'
 full_prompt_length: 7410
 tools_mentioned:
-- PostgreSQL
-- rest
-- MySQL
 - python
 - java
+- PostgreSQL
+- MySQL
+- rest
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/sql-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/sql-pro.md
-fetched_at: '2026-12-23T08:19:08.925864Z'
+fetched_at: '2026-12-24T08:17:43.045114Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.240575Z'
+  evaluated_at: '2026-12-24T08:19:00.904020Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27478
+  stars: 27492
   forks: 3153
-  open_issues: 12
+  open_issues: 13
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-23T08:19:54.640697Z'
-indexed_at: '2026-12-23T08:20:37.240589Z'
+  fetched_at: '2026-12-24T08:18:18.623720Z'
+indexed_at: '2026-12-24T08:19:00.904032Z'
 ---

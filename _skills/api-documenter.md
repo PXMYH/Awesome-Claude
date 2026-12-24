@@ -24,18 +24,18 @@ prompt_preview: '---
 full_prompt_length: 6328
 tools_mentioned:
 - WebSocket
+- gRPC
 - REST
 - GraphQL
-- gRPC
 category: 07-specialized-domains
 category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/api-documenter.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/api-documenter.md
-fetched_at: '2026-12-23T08:19:26.815096Z'
+fetched_at: '2026-12-24T08:17:56.606340Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.440723Z'
+  evaluated_at: '2026-12-24T08:19:01.122488Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27478
+  stars: 27492
   forks: 3153
-  open_issues: 12
+  open_issues: 13
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-23T08:19:54.640697Z'
-indexed_at: '2026-12-23T08:20:37.440737Z'
+  fetched_at: '2026-12-24T08:18:18.623720Z'
+indexed_at: '2026-12-24T08:19:01.122501Z'
 ---

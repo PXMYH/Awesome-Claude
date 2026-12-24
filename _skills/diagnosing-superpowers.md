@@ -30,10 +30,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/diagnosing-superpowers/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md
-fetched_at: '2026-12-23T08:19:49.200420Z'
+fetched_at: '2026-12-24T08:18:13.921735Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-23T08:20:37.669015Z'
+  evaluated_at: '2026-12-24T08:19:01.369064Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,10 +43,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 342560
-  forks: 30342
-  open_issues: 244
+  stars: 343053
+  forks: 30367
+  open_issues: 253
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-23T08:19:55.978362Z'
-indexed_at: '2026-12-23T08:20:37.669029Z'
+  fetched_at: '2026-12-24T08:18:19.873551Z'
+indexed_at: '2026-12-24T08:19:01.369076Z'
 ---
