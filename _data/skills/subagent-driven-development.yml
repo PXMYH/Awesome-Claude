@@ -24,17 +24,17 @@ prompt_preview: '---
   By precisely crafting their instructions and context, you ensure they sta...'
 full_prompt_length: 19865
 tools_mentioned:
-- go
 - rest
+- go
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/subagent-driven-development/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md
-fetched_at: '2026-12-24T08:18:15.733534Z'
+fetched_at: '2026-12-25T08:34:52.407390Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-24T08:19:01.388194Z'
+  evaluated_at: '2026-12-25T08:35:40.515542Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,9 +44,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 343053
-  forks: 30367
-  open_issues: 253
+  stars: 343463
+  forks: 30411
+  open_issues: 254
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-24T08:18:19.873551Z'
-indexed_at: '2026-12-24T08:19:01.388206Z'
+  fetched_at: '2026-12-25T08:34:58.521341Z'
+indexed_at: '2026-12-25T08:35:40.515550Z'

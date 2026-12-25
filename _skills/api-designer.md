@@ -30,10 +30,10 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/api-designer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/api-designer.md
-fetched_at: '2026-12-24T08:17:34.802455Z'
+fetched_at: '2026-12-25T08:33:52.563336Z'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-24T08:18:28.193752Z'
+  evaluated_at: '2026-12-25T08:35:07.007688Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -44,10 +44,10 @@ evaluation:
   summary: Evaluation failed
   tags_suggested: []
 github_metrics:
-  stars: 27492
-  forks: 3153
+  stars: 27508
+  forks: 3159
   open_issues: 13
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-24T08:18:18.623720Z'
-indexed_at: '2026-12-24T08:19:00.786015Z'
+  fetched_at: '2026-12-25T08:34:56.890638Z'
+indexed_at: '2026-12-25T08:35:40.098608Z'
 ---
