@@ -27,10 +27,10 @@ category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/documentation-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/documentation-engineer.md
-fetched_at: '2026-12-25T08:34:19.938825Z'
+fetched_at: '2026-12-26T08:09:34.214774Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-25T08:35:40.268511Z'
+  evaluated_at: '2026-12-26T08:10:48.490414Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27508
-  forks: 3159
-  open_issues: 13
+  stars: 27529
+  forks: 3161
+  open_issues: 14
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-25T08:34:56.890638Z'
-indexed_at: '2026-12-25T08:35:40.268519Z'
+  fetched_at: '2026-12-26T08:10:06.098693Z'
+indexed_at: '2026-12-26T08:10:48.490437Z'
 ---

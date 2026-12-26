@@ -24,24 +24,24 @@ prompt_preview: '---
 full_prompt_length: 13459
 tools_mentioned:
 - ruby
-- JavaScript
 - react
-- Docker
-- GraphQL
-- Redis
-- WebSocket
+- JavaScript
+- graphql
 - PostgreSQL
+- WebSocket
+- SQLite
 - Mocha
-- Ruby
+- Docker
+- Redis
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/rails-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/rails-expert.md
-fetched_at: '2026-12-25T08:34:02.161207Z'
+fetched_at: '2026-12-26T08:09:18.469030Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-25T08:35:40.157895Z'
+  evaluated_at: '2026-12-26T08:10:48.381107Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27508
-  forks: 3159
-  open_issues: 13
+  stars: 27529
+  forks: 3161
+  open_issues: 14
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-25T08:34:56.890638Z'
-indexed_at: '2026-12-25T08:35:40.157906Z'
+  fetched_at: '2026-12-26T08:10:06.098693Z'
+indexed_at: '2026-12-26T08:10:48.381130Z'
 ---

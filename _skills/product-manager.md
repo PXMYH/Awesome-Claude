@@ -22,17 +22,17 @@ prompt_preview: '---
   user research, feature prioritization, and go-to-market execution...'
 full_prompt_length: 6541
 tools_mentioned:
-- go
 - Go
+- go
 category: 08-business-product
 category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/product-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/product-manager.md
-fetched_at: '2026-12-25T08:34:31.381570Z'
+fetched_at: '2026-12-26T08:09:44.452848Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-25T08:35:40.343884Z'
+  evaluated_at: '2026-12-26T08:10:48.565242Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27508
-  forks: 3159
-  open_issues: 13
+  stars: 27529
+  forks: 3161
+  open_issues: 14
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-25T08:34:56.890638Z'
-indexed_at: '2026-12-25T08:35:40.343898Z'
+  fetched_at: '2026-12-26T08:10:06.098693Z'
+indexed_at: '2026-12-26T08:10:48.565267Z'
 ---

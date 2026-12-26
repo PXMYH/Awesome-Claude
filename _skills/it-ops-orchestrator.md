@@ -19,10 +19,10 @@ category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/it-ops-orchestrator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/it-ops-orchestrator.md
-fetched_at: '2026-12-25T08:34:35.218892Z'
+fetched_at: '2026-12-26T08:09:47.955838Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-25T08:35:40.371300Z'
+  evaluated_at: '2026-12-26T08:10:48.589060Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27508
-  forks: 3159
-  open_issues: 13
+  stars: 27529
+  forks: 3161
+  open_issues: 14
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-25T08:34:56.890638Z'
-indexed_at: '2026-12-25T08:35:40.371316Z'
+  fetched_at: '2026-12-26T08:10:06.098693Z'
+indexed_at: '2026-12-26T08:10:48.589081Z'
 ---
