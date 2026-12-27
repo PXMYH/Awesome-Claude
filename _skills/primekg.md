@@ -19,17 +19,17 @@ prompt_preview: '---
   obtain public metadata/data; local queries need a do...'
 full_prompt_length: 9659
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/primekg/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/primekg/SKILL.md
-fetched_at: '2026-12-20T07:35:55.940327+00:00'
+fetched_at: '2026-12-27T08:13:47.357086+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.474460Z'
+  evaluated_at: '2026-12-27T08:34:20.471337Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.474465Z'
-indexed_at: '2026-12-20T07:46:34.474470Z'
+  fetched_at: '2026-12-27T08:34:20.471343Z'
+indexed_at: '2026-12-27T08:34:20.471349Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-1688-wholesale-listing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-1688-wholesale-listing/SKILL.md
-fetched_at: '2026-12-20T07:41:13.047179+00:00'
+fetched_at: '2026-12-27T08:24:30.025655+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.536093Z'
+  evaluated_at: '2026-12-27T08:34:22.685051Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.536098Z'
-indexed_at: '2026-12-20T07:46:38.536104Z'
+  fetched_at: '2026-12-27T08:34:22.685056Z'
+indexed_at: '2026-12-27T08:34:22.685061Z'

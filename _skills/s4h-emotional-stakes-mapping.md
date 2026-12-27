@@ -29,10 +29,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-emotional-stakes-mapping/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-emotional-stakes-mapping/SKILL.md
-fetched_at: '2026-12-20T07:39:44.271017+00:00'
+fetched_at: '2026-12-27T08:21:17.907970+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.307749Z'
+  evaluated_at: '2026-12-27T08:34:21.987532Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.307754Z'
-indexed_at: '2026-12-20T07:46:37.307759Z'
+  fetched_at: '2026-12-27T08:34:21.987537Z'
+indexed_at: '2026-12-27T08:34:21.987542Z'
 ---

@@ -20,17 +20,17 @@ prompt_preview: '---
   compatib...'
 full_prompt_length: 16615
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/matplotlib/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/matplotlib/SKILL.md
-fetched_at: '2026-12-20T07:35:51.376775+00:00'
+fetched_at: '2026-12-27T08:13:37.519741+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.395537Z'
+  evaluated_at: '2026-12-27T08:34:20.427078Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.395542Z'
-indexed_at: '2026-12-20T07:46:34.395558Z'
+  fetched_at: '2026-12-27T08:34:20.427083Z'
+indexed_at: '2026-12-27T08:34:20.427088Z'

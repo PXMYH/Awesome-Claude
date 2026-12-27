@@ -12,17 +12,17 @@ prompt_preview: "---\nname: terraform-search-import\ndescription: Discover exist
   \n# Terraform Search and Bulk Import..."
 full_prompt_length: 9925
 tools_mentioned:
-- aws
 - AWS
+- aws
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/terraform-search-import/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/terraform-search-import/SKILL.md
-fetched_at: '2026-12-20T07:39:30.081115+00:00'
+fetched_at: '2026-12-27T08:20:43.098435+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.110614Z'
+  evaluated_at: '2026-12-27T08:34:21.900526Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.110619Z'
-indexed_at: '2026-12-20T07:46:37.110623Z'
+  fetched_at: '2026-12-27T08:34:21.900532Z'
+indexed_at: '2026-12-27T08:34:21.900541Z'
 ---

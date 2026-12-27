@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bilibili-video-script/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bilibili-video-script/SKILL.md
-fetched_at: '2026-12-20T07:40:56.663072+00:00'
+fetched_at: '2026-12-27T08:23:54.417544+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.245787Z'
+  evaluated_at: '2026-12-27T08:34:22.528710Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.245792Z'
-indexed_at: '2026-12-20T07:46:38.245797Z'
+  fetched_at: '2026-12-27T08:34:22.528715Z'
+indexed_at: '2026-12-27T08:34:22.528720Z'
 ---

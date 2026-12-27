@@ -18,18 +18,18 @@ prompt_preview: '---
   plots. Optional PDBFixer and OpenFF need separate in...'
 full_prompt_length: 18961
 tools_mentioned:
-- python
-- Python
 - php
+- Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/molecular-dynamics/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/molecular-dynamics/SKILL.md
-fetched_at: '2026-12-20T07:35:51.741519+00:00'
+fetched_at: '2026-12-27T08:13:38.344276+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.402215Z'
+  evaluated_at: '2026-12-27T08:34:20.431587Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.402220Z'
-indexed_at: '2026-12-20T07:46:34.402229Z'
+  fetched_at: '2026-12-27T08:34:20.431592Z'
+indexed_at: '2026-12-27T08:34:20.431597Z'
 ---

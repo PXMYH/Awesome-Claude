@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/architecture-diagram/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/architecture-diagram/SKILL.md
-fetched_at: '2026-12-20T07:40:51.138912+00:00'
+fetched_at: '2026-12-27T08:23:41.409421+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.153747Z'
+  evaluated_at: '2026-12-27T08:34:22.473597Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.153753Z'
-indexed_at: '2026-12-20T07:46:38.153758Z'
+  fetched_at: '2026-12-27T08:34:22.473603Z'
+indexed_at: '2026-12-27T08:34:22.473608Z'

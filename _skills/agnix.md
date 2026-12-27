@@ -9,7 +9,7 @@ prompt_preview: '---
 
   description: "Use when user asks to ''lint agent configs'', ''validate skills'',
   ''check CLAUDE.md'', ''validate hooks'', ''lint MCP''. Validates agent configuration
-  files against 788 rules."
+  files against 789 rules."
 
   allowed-tools: Bash(agnix:*), Bash(cargo:*), Read, Glob, Grep
 
@@ -35,10 +35,10 @@ category_display: Community
 source_repo: avifenesh/agnix
 source_path: skills/agnix/SKILL.md
 source_url: https://github.com/avifenesh/agnix/blob/main/skills/agnix/SKILL.md
-fetched_at: '2026-12-20T07:37:52.549196+00:00'
+fetched_at: '2026-12-27T08:17:31.537075+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.706490Z'
+  evaluated_at: '2026-12-27T08:34:21.190158Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,6 +52,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.706495Z'
-indexed_at: '2026-12-20T07:46:35.706500Z'
+  fetched_at: '2026-12-27T08:34:21.190163Z'
+indexed_at: '2026-12-27T08:34:21.190168Z'
 ---

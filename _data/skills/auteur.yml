@@ -19,10 +19,10 @@ category_display: Community
 source_repo: agiwhitelist/auteur
 source_path: SKILL.md
 source_url: https://github.com/agiwhitelist/auteur/blob/main/SKILL.md
-fetched_at: '2026-12-20T07:37:33.684186+00:00'
+fetched_at: '2026-12-27T08:16:54.139497+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.519802Z'
+  evaluated_at: '2026-12-27T08:34:21.071418Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.519807Z'
-indexed_at: '2026-12-20T07:46:35.519812Z'
+  fetched_at: '2026-12-27T08:34:21.071424Z'
+indexed_at: '2026-12-27T08:34:21.071429Z'

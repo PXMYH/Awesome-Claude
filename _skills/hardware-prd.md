@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hardware-prd/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hardware-prd/SKILL.md
-fetched_at: '2026-12-20T07:42:36.419730+00:00'
+fetched_at: '2026-12-27T08:27:34.990358+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.950591Z'
+  evaluated_at: '2026-12-27T08:34:23.640817Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.950597Z'
-indexed_at: '2026-12-20T07:46:39.950601Z'
+  fetched_at: '2026-12-27T08:34:23.640821Z'
+indexed_at: '2026-12-27T08:34:23.640826Z'
 ---

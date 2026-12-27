@@ -14,17 +14,17 @@ prompt_preview: '---
   first problem that n...'
 full_prompt_length: 11386
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: ZeKaiNie/universal-examprep-skill
 source_path: skills/universal-exam-cram-coach/SKILL.md
 source_url: https://github.com/ZeKaiNie/universal-examprep-skill/blob/main/skills/universal-exam-cram-coach/SKILL.md
-fetched_at: '2026-12-20T07:37:26.606221+00:00'
+fetched_at: '2026-12-27T08:16:41.969207+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.478749Z'
+  evaluated_at: '2026-12-27T08:34:21.046146Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.478754Z'
-indexed_at: '2026-12-20T07:46:35.478758Z'
+  fetched_at: '2026-12-27T08:34:21.046151Z'
+indexed_at: '2026-12-27T08:34:21.046159Z'

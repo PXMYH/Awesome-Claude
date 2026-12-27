@@ -12,21 +12,21 @@ prompt_preview: "---\nname: developer-ads\ndescription: |\n  Paid advertising st
   \ sponsorships\n  - Developer ad..."
 full_prompt_length: 11746
 tools_mentioned:
-- python
-- Python
-- javascript
-- PostgreSQL
 - JavaScript
+- PostgreSQL
+- javascript
 - go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/developer-ads/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/developer-ads/SKILL.md
-fetched_at: '2026-12-20T07:40:19.959951+00:00'
+fetched_at: '2026-12-27T08:22:37.575492+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.770038Z'
+  evaluated_at: '2026-12-27T08:34:22.251268Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.770043Z'
-indexed_at: '2026-12-20T07:46:37.770049Z'
+  fetched_at: '2026-12-27T08:34:22.251273Z'
+indexed_at: '2026-12-27T08:34:22.251278Z'
 ---

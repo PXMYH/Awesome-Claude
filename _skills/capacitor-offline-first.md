@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-offline-first/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-offline-first/SKILL.md
-fetched_at: '2026-12-20T07:35:07.046253+00:00'
+fetched_at: '2026-12-27T08:12:03.305300+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.830431Z'
+  evaluated_at: '2026-12-27T08:34:20.098618Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.830436Z'
-indexed_at: '2026-12-20T07:46:33.830441Z'
+  fetched_at: '2026-12-27T08:34:20.098624Z'
+indexed_at: '2026-12-27T08:34:20.098629Z'
 ---

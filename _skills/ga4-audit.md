@@ -17,10 +17,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/ga4-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/ga4-audit/SKILL.md
-fetched_at: '2026-12-20T07:38:35.939538+00:00'
+fetched_at: '2026-12-27T08:18:53.327228+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.363207Z'
+  evaluated_at: '2026-12-27T08:34:21.538895Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.363213Z'
-indexed_at: '2026-12-20T07:46:36.363217Z'
+  fetched_at: '2026-12-27T08:34:21.538900Z'
+indexed_at: '2026-12-27T08:34:21.538908Z'
 ---

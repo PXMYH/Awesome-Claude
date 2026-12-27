@@ -17,19 +17,19 @@ prompt_preview: '---
   alone with alpha for an editor. Use when someone has...'
 full_prompt_length: 10631
 tools_mentioned:
-- rest
 - Go
 - JavaScript
 - go
+- rest
 category: community
 category_display: Community
 source_repo: iart-ai/motion-skills
 source_path: skills/talking-head-b-roll/SKILL.md
 source_url: https://github.com/iart-ai/motion-skills/blob/master/skills/talking-head-b-roll/SKILL.md
-fetched_at: '2026-12-20T07:40:07.166043+00:00'
+fetched_at: '2026-12-27T08:22:14.458653+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.671327Z'
+  evaluated_at: '2026-12-27T08:34:22.196586Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.671332Z'
-indexed_at: '2026-12-20T07:46:37.671337Z'
+  fetched_at: '2026-12-27T08:34:22.196591Z'
+indexed_at: '2026-12-27T08:34:22.196596Z'
 ---

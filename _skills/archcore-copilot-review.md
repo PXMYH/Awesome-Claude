@@ -16,17 +16,17 @@ prompt_preview: '---
   the changes before merge'', or ''review before merge'': it checks the changed code
   against the project''s recorded canon and the changed documents against the code,
   and reports which side is wrong — spec-wrong or...'
-full_prompt_length: 17145
+full_prompt_length: 18160
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: archcore-ai/archcore
 source_path: plugins/archcore-copilot/skills/review/SKILL.md
 source_url: https://github.com/archcore-ai/archcore/blob/main/plugins/archcore-copilot/skills/review/SKILL.md
-fetched_at: '2026-12-20T07:37:46.467849+00:00'
+fetched_at: '2026-12-27T08:17:24.050717+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.661232Z'
+  evaluated_at: '2026-12-27T08:34:21.164647Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.661237Z'
-indexed_at: '2026-12-20T07:46:35.661243Z'
+  fetched_at: '2026-12-27T08:34:21.164653Z'
+indexed_at: '2026-12-27T08:34:21.164657Z'
 ---

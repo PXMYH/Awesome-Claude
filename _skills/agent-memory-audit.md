@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-memory-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-memory-audit/SKILL.md
-fetched_at: '2026-12-20T07:40:42.158907+00:00'
+fetched_at: '2026-12-27T08:23:22.741257+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.002834Z'
+  evaluated_at: '2026-12-27T08:34:22.386529Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.002840Z'
-indexed_at: '2026-12-20T07:46:38.002845Z'
+  fetched_at: '2026-12-27T08:34:22.386534Z'
+indexed_at: '2026-12-27T08:34:22.386540Z'
 ---

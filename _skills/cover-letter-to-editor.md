@@ -20,10 +20,10 @@ category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/cover-letter-to-editor/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/cover-letter-to-editor/SKILL.md
-fetched_at: '2026-12-20T07:36:10.201184+00:00'
+fetched_at: '2026-12-27T08:14:19.821937+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.667475Z'
+  evaluated_at: '2026-12-27T08:34:20.574921Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.667480Z'
-indexed_at: '2026-12-20T07:46:34.667485Z'
+  fetched_at: '2026-12-27T08:34:20.574926Z'
+indexed_at: '2026-12-27T08:34:20.574931Z'
 ---

@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/job-costing-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/job-costing-review/SKILL.md
-fetched_at: '2026-12-20T07:42:49.932502+00:00'
+fetched_at: '2026-12-27T08:28:07.872293+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.177735Z'
+  evaluated_at: '2026-12-27T08:34:23.759157Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.177741Z'
-indexed_at: '2026-12-20T07:46:40.177746Z'
+  fetched_at: '2026-12-27T08:34:23.759163Z'
+indexed_at: '2026-12-27T08:34:23.759171Z'
 ---

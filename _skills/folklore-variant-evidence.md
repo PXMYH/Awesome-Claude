@@ -2,28 +2,29 @@
 id: folklore-variant-evidence
 slug: folklore-variant-evidence
 name: Folklore Variant Evidence
-description: '- Integration setup: <https://folklore.helena.bio/integrations>'
+description: '- `bgpt-paper-search`: Search scientific papers and retrieve structured
+  experimental data extracted from full-text studies via the BGPT MCP server.'
 prompt_preview: '---
 
   name: folklore-variant-evidence
 
-  description: "Retrieves ClinGen gene-disease validity assertions for a public gene
-  or disease, and reviews source-linked public evidence and literature for one supported
+  description: Retrieve ClinGen gene-disease validity assertions for a public gene
+  or disease, and review source-linked public evidence and literature for one supported
   GRCh38 germline nuclear SNV or simple indel through Folklore Clinical Variant Interpretation
-  MCP. Used when a scientific agent must branch deterministically on resolved, ambiguous,
+  MCP. Use when a scientific agent must branch deterministically on resolved, ambiguous,
   not-found, invalid, unsupported, or unavailable variant outcomes; chain a resolved
-  public variant into related li...'
-full_prompt_length: 13534
+  public variant into related litera...'
+full_prompt_length: 11188
 tools_mentioned: []
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/folklore-variant-evidence/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/folklore-variant-evidence/SKILL.md
-fetched_at: '2026-12-20T07:35:47.123161+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/folklore-variant-evidence/SKILL.md
+fetched_at: '2026-12-27T08:14:33.123580+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.320226Z'
+  evaluated_at: '2026-12-27T08:34:20.601193Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.320232Z'
-indexed_at: '2026-12-20T07:46:34.320238Z'
+  fetched_at: '2026-12-27T08:34:20.601198Z'
+indexed_at: '2026-12-27T08:34:20.601203Z'
 ---

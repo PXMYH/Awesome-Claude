@@ -31,10 +31,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/compare-shows/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/compare-shows/SKILL.md
-fetched_at: '2026-12-20T07:37:48.586822+00:00'
+fetched_at: '2026-12-27T08:17:26.520655+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.679470Z'
+  evaluated_at: '2026-12-27T08:34:21.171649Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.679475Z'
-indexed_at: '2026-12-20T07:46:35.679480Z'
+  fetched_at: '2026-12-27T08:34:21.171654Z'
+indexed_at: '2026-12-27T08:34:21.171659Z'
 ---

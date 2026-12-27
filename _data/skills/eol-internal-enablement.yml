@@ -17,10 +17,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/eol-internal-enablement/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/eol-internal-enablement/SKILL.md
-fetched_at: '2026-12-20T07:39:05.376367+00:00'
+fetched_at: '2026-12-27T08:19:54.679542+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.792308Z'
+  evaluated_at: '2026-12-27T08:34:21.733059Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +34,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.792313Z'
-indexed_at: '2026-12-20T07:46:36.792317Z'
+  fetched_at: '2026-12-27T08:34:21.733064Z'
+indexed_at: '2026-12-27T08:34:21.733069Z'

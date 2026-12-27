@@ -27,10 +27,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/chief-financial-officer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/chief-financial-officer/SKILL.md
-fetched_at: '2026-12-20T07:38:12.831562+00:00'
+fetched_at: '2026-12-27T08:18:12.641349+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.006630Z'
+  evaluated_at: '2026-12-27T08:34:21.354448Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.006635Z'
-indexed_at: '2026-12-20T07:46:36.006640Z'
+  fetched_at: '2026-12-27T08:34:21.354453Z'
+indexed_at: '2026-12-27T08:34:21.354458Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-hospital-visit-prep/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-hospital-visit-prep/SKILL.md
-fetched_at: '2026-12-20T07:41:23.001647+00:00'
+fetched_at: '2026-12-27T08:24:57.112048+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.714136Z'
+  evaluated_at: '2026-12-27T08:34:22.786705Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.714141Z'
-indexed_at: '2026-12-20T07:46:38.714146Z'
+  fetched_at: '2026-12-27T08:34:22.786710Z'
+indexed_at: '2026-12-27T08:34:22.786715Z'
 ---

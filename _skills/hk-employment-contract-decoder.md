@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hk-employment-contract-decoder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hk-employment-contract-decoder/SKILL.md
-fetched_at: '2026-12-20T07:42:37.843118+00:00'
+fetched_at: '2026-12-27T08:27:37.902919+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.975371Z'
+  evaluated_at: '2026-12-27T08:34:23.652316Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.975377Z'
-indexed_at: '2026-12-20T07:46:39.975382Z'
+  fetched_at: '2026-12-27T08:34:23.652321Z'
+indexed_at: '2026-12-27T08:34:23.652325Z'
 ---

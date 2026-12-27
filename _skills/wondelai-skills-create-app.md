@@ -2,30 +2,29 @@
 id: wondelai-skills-create-app
 slug: wondelai-skills-create-app
 name: Create an App
-description: '- When the idea underneath the app turns out to be unvalidated, or is
-  really a commercial-model question, continue with the `create-business` skill.'
-prompt_preview: '---
-
-  name: create-app
-
-  description: ''Guided journey from a raw app idea to a validated, cleanly architected
-  first version that ships on a sustainable cadence. Orchestrates ten skills phase
-  by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design,
-  clean-code, pragmatic-programmer, system-design, ios-hig-design, 37signals-way,
-  software-design-philosophy - asking the user questions at every decision point and
-  recording results in the project docs/ folder (PRODUCT.md, ARCHITECT...'
-full_prompt_length: 24494
+description: '- When the first version is in users'' hands, continue with the `improve-app`
+  skill if it works but feels rough, or the `grow-app` skill if people sign up and
+  do not come back.'
+prompt_preview: "---\nname: create-app\ndescription: 'Load before you start a new\
+  \ app, test demand for it, choose its first features and structure, or judge an\
+  \ MVP or launch plan, even when the user supplies all the facts. Use for \"I have\
+  \ an app idea\" or \"help me build my app the right way\". App already live but\
+  \ clumsy: improve-app.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.2.0\"\n---\n\n# Create an App\n\nTake a raw app idea to a validated, cleanly\
+  \ architected first version that ships on a sustainable ca..."
+full_prompt_length: 29587
 tools_mentioned:
 - go
+- Go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/create-app/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/create-app/SKILL.md
-fetched_at: '2026-12-20T07:45:26.171424+00:00'
+fetched_at: '2026-12-27T08:32:57.265168+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.066925Z'
+  evaluated_at: '2026-12-27T08:34:24.792144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.066930Z'
-indexed_at: '2026-12-20T07:46:42.066934Z'
+  fetched_at: '2026-12-27T08:34:24.792149Z'
+indexed_at: '2026-12-27T08:34:24.792153Z'
 ---

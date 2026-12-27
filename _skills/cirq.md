@@ -2,38 +2,31 @@
 id: cirq
 slug: cirq
 name: Cirq - Quantum Computing with Python
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
-prompt_preview: '---
-
-  name: cirq
-
-  description: Google quantum computing framework. Use when targeting Google Quantum
-  AI hardware, designing noise-aware circuits, or running quantum characterization
-  experiments. Best for Google hardware, noise modeling, and low-level circuit design.
-  For IBM hardware use qiskit; for quantum ML with autodiff use pennylane; for physics
-  simulations use qutip.
-
-  license: Apache-2.0 license
-
-  compatibility: Requires Python 3.11+ and Cirq 1.7.0 for local examples. Cloud execution
-  requires pro...'
-full_prompt_length: 13863
+description: '- `pennylane`: Hardware-agnostic quantum ML framework with automatic
+  differentiation.'
+prompt_preview: "---\nname: cirq\ndescription: Google quantum computing framework.\
+  \ Use when targeting Google Quantum AI hardware, designing noise-aware circuits,\
+  \ or running quantum characterization experiments. Best for Google hardware, noise\
+  \ modeling, and low-level circuit design. For IBM hardware use qiskit; for quantum\
+  \ ML with autodiff use pennylane; for physics simulations use qutip.\nlicense: Apache-2.0\
+  \ license\nallowed-tools: Read Write Edit Bash\nmetadata:\n  version: '1.1'\n  category:\
+  \ physical-sciences\n  maint..."
+full_prompt_length: 14256
 tools_mentioned:
-- python
 - Azure
 - GCP
 - Python
 - azure
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/cirq/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/cirq/SKILL.md
-fetched_at: '2026-12-20T07:35:43.723219+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/cirq/SKILL.md
+fetched_at: '2026-12-27T08:14:16.390080+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.257964Z'
+  evaluated_at: '2026-12-27T08:34:20.570397Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.257969Z'
-indexed_at: '2026-12-20T07:46:34.257973Z'
+  fetched_at: '2026-12-27T08:34:20.570402Z'
+indexed_at: '2026-12-27T08:34:20.570407Z'
 ---

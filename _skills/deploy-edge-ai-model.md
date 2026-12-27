@@ -13,17 +13,17 @@ prompt_preview: "---\nname: deploy-edge-ai-model\ndescription: >\n  Deploy machi
   \ or embedded systems where cloud inference..."
 full_prompt_length: 17430
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-edge-ai-model/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-edge-ai-model/SKILL.md
-fetched_at: '2026-12-20T07:43:27.104086+00:00'
+fetched_at: '2026-12-27T08:29:28.433748+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.608674Z'
+  evaluated_at: '2026-12-27T08:34:24.048541Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.608679Z'
-indexed_at: '2026-12-20T07:46:40.608684Z'
+  fetched_at: '2026-12-27T08:34:24.048546Z'
+indexed_at: '2026-12-27T08:34:24.048551Z'
 ---

@@ -25,10 +25,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/firebase-apk-scanner/skills/firebase-apk-scanner/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/firebase-apk-scanner/skills/firebase-apk-scanner/SKILL.md
-fetched_at: '2026-12-20T07:44:50.254282+00:00'
+fetched_at: '2026-12-27T08:32:05.661161+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.677561Z'
+  evaluated_at: '2026-12-27T08:34:24.588796Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.677567Z'
-indexed_at: '2026-12-20T07:46:41.677571Z'
+  fetched_at: '2026-12-27T08:34:24.588802Z'
+indexed_at: '2026-12-27T08:34:24.588807Z'
 ---

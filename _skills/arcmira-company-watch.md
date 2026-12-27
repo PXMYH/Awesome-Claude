@@ -23,17 +23,17 @@ prompt_preview: '---
   entity. Then it turns "keep me posted on X" into a moni...'
 full_prompt_length: 7536
 tools_mentioned:
-- javascript
 - go
+- javascript
 category: community
 category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/company-watch/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/company-watch/SKILL.md
-fetched_at: '2026-12-20T07:37:48.445095+00:00'
+fetched_at: '2026-12-27T08:17:26.213061+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.677204Z'
+  evaluated_at: '2026-12-27T08:34:21.169346Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.677209Z'
-indexed_at: '2026-12-20T07:46:35.677214Z'
+  fetched_at: '2026-12-27T08:34:21.169351Z'
+indexed_at: '2026-12-27T08:34:21.169356Z'
 ---

@@ -19,10 +19,10 @@ category_display: Community
 source_repo: salespeak-ai/buyer-eval-skill
 source_path: SKILL.md
 source_url: https://github.com/salespeak-ai/buyer-eval-skill/blob/main/SKILL.md
-fetched_at: '2026-12-20T07:44:24.432722+00:00'
+fetched_at: '2026-12-27T08:31:27.172086+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.450181Z'
+  evaluated_at: '2026-12-27T08:34:24.475155Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.450186Z'
-indexed_at: '2026-12-20T07:46:41.450191Z'
+  fetched_at: '2026-12-27T08:34:24.475161Z'
+indexed_at: '2026-12-27T08:34:24.475166Z'
 ---

@@ -19,17 +19,17 @@ prompt_preview: '---
   compatibility: Requires MAFFT and IQ-TREE 3 or FastTree executables. Optional...'
 full_prompt_length: 9387
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/phylogenetics/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/phylogenetics/SKILL.md
-fetched_at: '2026-12-20T07:35:55.200425+00:00'
+fetched_at: '2026-12-27T08:13:45.907364+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.460932Z'
+  evaluated_at: '2026-12-27T08:34:20.459630Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.460937Z'
-indexed_at: '2026-12-20T07:46:34.460942Z'
+  fetched_at: '2026-12-27T08:34:20.459635Z'
+indexed_at: '2026-12-27T08:34:20.459640Z'
 ---

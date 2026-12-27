@@ -4,27 +4,27 @@ name: Lean UX Framework
 description: '**Jeff Gothelf** is an organizational designer, coach, and author who
   spent over 15 years leading UX teams at companies including TheLadders and Neo Innovation;
   watching teams waste months on unvalida...'
-prompt_preview: '---
-
-  name: lean-ux
-
-  description: ''Apply lean thinking to UX: hypothesis-driven design, collaborative
-  sketching, and rapid experiments instead of heavy deliverables. Use when the user
-  mentions "Lean UX", "design hypothesis", "outcome over output", "design studio method",
-  "assumption mapping", "lightweight research", "too much design documentation", or
-  "get the team designing together". Also trigger when reducing design-documentation
-  overhead, getting cross-functional teams to co-design, or running...'
-full_prompt_length: 16039
-tools_mentioned: []
+prompt_preview: "---\nname: lean-ux\ndescription: 'Load before you settle a design\
+  \ debate, turn a design idea into a quick test, run a group sketching session, or\
+  \ fit user research into sprints, even with all the facts given. Use for \"we keep\
+  \ arguing about designs\", \"nobody reads our specs\". Business idea or MVP: lean-startup.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.6.0\"\n---\n\n# Lean\
+  \ UX Framework\n\nA practice-driven approach to UX that replaces heavy deliverables\
+  \ with rapid experimentation, cross-fu..."
+full_prompt_length: 22444
+tools_mentioned:
+- go
+- Rest
+- Go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/lean-ux/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/lean-ux/SKILL.md
-fetched_at: '2026-12-20T07:45:30.523643+00:00'
+fetched_at: '2026-12-27T08:33:03.614148+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.143304Z'
+  evaluated_at: '2026-12-27T08:34:24.841075Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.143310Z'
-indexed_at: '2026-12-20T07:46:42.143319Z'
+  fetched_at: '2026-12-27T08:34:24.841081Z'
+indexed_at: '2026-12-27T08:34:24.841087Z'

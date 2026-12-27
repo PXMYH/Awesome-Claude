@@ -33,10 +33,10 @@ category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/discovery-drafting/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/discovery-drafting/SKILL.md
-fetched_at: '2026-12-20T07:38:51.518860+00:00'
+fetched_at: '2026-12-27T08:19:25.741539+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.590376Z'
+  evaluated_at: '2026-12-27T08:34:21.643433Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.590382Z'
-indexed_at: '2026-12-20T07:46:36.590386Z'
+  fetched_at: '2026-12-27T08:34:21.643439Z'
+indexed_at: '2026-12-27T08:34:21.643445Z'
 ---

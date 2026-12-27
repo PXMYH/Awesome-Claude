@@ -12,17 +12,17 @@ prompt_preview: "---\nname: customer-research\ndescription: \"When the user want
   \ Your goal is to help uncover what..."
 full_prompt_length: 14449
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/customer-research/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md
-fetched_at: '2026-12-20T07:38:45.568958+00:00'
+fetched_at: '2026-12-27T08:19:14.409504+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.504646Z'
+  evaluated_at: '2026-12-27T08:34:21.604941Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.504651Z'
-indexed_at: '2026-12-20T07:46:36.504657Z'
+  fetched_at: '2026-12-27T08:34:21.604945Z'
+indexed_at: '2026-12-27T08:34:21.604956Z'
 ---

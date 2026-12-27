@@ -15,18 +15,18 @@ prompt_preview: '---
 full_prompt_length: 19059
 tools_mentioned:
 - react
-- rest
 - JavaScript
 - go
+- rest
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-native-feel/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-native-feel/SKILL.md
-fetched_at: '2026-12-20T07:35:06.914762+00:00'
+fetched_at: '2026-12-27T08:12:02.987233+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.828173Z'
+  evaluated_at: '2026-12-27T08:34:20.096350Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.828178Z'
-indexed_at: '2026-12-20T07:46:33.828186Z'
+  fetched_at: '2026-12-27T08:34:20.096355Z'
+indexed_at: '2026-12-27T08:34:20.096361Z'

@@ -5,27 +5,25 @@ name: Web Typography
 description: '**Jason Santa Maria** is a graphic designer and educator who served
   as Creative Director at Typekit (now Adobe Fonts) and co-founded A Book Apart. He
   teaches at the School of Visual Arts in New York, ...'
-prompt_preview: '---
-
-  name: web-typography
-
-  description: ''Select, pair, and implement typefaces for web projects. Use when
-  the user mentions "font pairing", "which typeface", "line height", "responsive typography",
-  "web font loading", "type hierarchy", "variable fonts", "FOUT/FOIT", "typographic
-  scale", or "the text is hard to read". Also trigger when choosing between system
-  fonts and web fonts, optimizing font-loading performance, or designing readable
-  long-form content. Covers readability evaluation, CSS impleme...'
-full_prompt_length: 18016
-tools_mentioned: []
+prompt_preview: "---\nname: web-typography\ndescription: 'Load before you choose or\
+  \ pair website fonts, set text size and line height, fix slow or flashing fonts,\
+  \ or judge if text is readable, even when the user supplies all the facts. Use for\
+  \ \"which font should I use\" or \"text is too small on mobile\". Look of the whole\
+  \ UI: refactoring-ui.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.7.0\"\n---\n\n# Web Typography\n\nA practical guide to choosing, pairing,\
+  \ and implementing typefaces for the web. The best typ..."
+full_prompt_length: 21742
+tools_mentioned:
+- Go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/ux-design/skills/web-typography/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/ux-design/skills/web-typography/SKILL.md
-fetched_at: '2026-12-20T07:45:24.615150+00:00'
+fetched_at: '2026-12-27T08:32:55.235890+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.043327Z'
+  evaluated_at: '2026-12-27T08:34:24.774913Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.043332Z'
-indexed_at: '2026-12-20T07:46:42.043337Z'
+  fetched_at: '2026-12-27T08:34:24.774918Z'
+indexed_at: '2026-12-27T08:34:24.774923Z'
 ---

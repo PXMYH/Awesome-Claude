@@ -5,28 +5,27 @@ name: Architecture Optimization
 description: 'Close the tracker: remaining Next Actions carried into the PERFORMANCE.md
   ledger and TECH-DEBT.md so nothing is lost. Then route forward: when the pain is
   fear of change rather than speed, continue wi...'
-prompt_preview: '---
-
-  name: architecture-optimization
-
-  description: ''Guided journey from a working codebase grown slow and tangled to
-  one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase
-  by phase - working-with-legacy-code, clean-architecture, software-design-philosophy,
-  refactoring-patterns, system-design, ddia-systems, release-it, pragmatic-programmer
-  - every phase carries its method inline so it runs standalone, asking the user questions
-  at every decision point and recording resul...'
-full_prompt_length: 29405
+prompt_preview: "---\nname: architecture-optimization\ndescription: 'Load before you\
+  \ speed up a slow API or query, untangle a working app''s code, or review a fix\
+  \ for heavy load, even when the user supplies all the facts. Use for \"the site\
+  \ falls over at peak load\" or \"pages time out as data grows\". Code nobody dares\
+  \ change: remove-technical-debt.'\nlicense: MIT\nmetadata:\n  author: wondelai\n\
+  \  version: \"1.2.0\"\n---\n\n# Architecture Optimization\n\nOptimize a working\
+  \ codebase on three axes at once — architecture, code qua..."
+full_prompt_length: 35807
 tools_mentioned:
+- Go
+- go
 - rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/architecture-optimization/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/architecture-optimization/SKILL.md
-fetched_at: '2026-12-20T07:45:15.936398+00:00'
+fetched_at: '2026-12-27T08:32:45.281958+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.917880Z'
+  evaluated_at: '2026-12-27T08:34:24.714045Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.917885Z'
-indexed_at: '2026-12-20T07:46:41.917894Z'
+  fetched_at: '2026-12-27T08:34:24.714050Z'
+indexed_at: '2026-12-27T08:34:24.714055Z'
 ---

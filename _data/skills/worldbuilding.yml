@@ -28,10 +28,10 @@ category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/worldbuilding/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/worldbuilding/SKILL.md
-fetched_at: '2026-12-20T07:38:54.343872+00:00'
+fetched_at: '2026-12-27T08:19:30.710576+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.636217Z'
+  evaluated_at: '2026-12-27T08:34:21.670750Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.636222Z'
-indexed_at: '2026-12-20T07:46:36.636226Z'
+  fetched_at: '2026-12-27T08:34:21.670755Z'
+indexed_at: '2026-12-27T08:34:21.670760Z'

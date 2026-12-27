@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-organic-gap-research/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-organic-gap-research/SKILL.md
-fetched_at: '2026-12-20T07:35:31.020903+00:00'
+fetched_at: '2026-12-27T08:12:48.814846+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.108029Z'
+  evaluated_at: '2026-12-27T08:34:20.268181Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.108034Z'
-indexed_at: '2026-12-20T07:46:34.108039Z'
+  fetched_at: '2026-12-27T08:34:20.268186Z'
+indexed_at: '2026-12-27T08:34:20.268192Z'
 ---

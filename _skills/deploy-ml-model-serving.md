@@ -12,24 +12,24 @@ prompt_preview: "---\nname: deploy-ml-model-serving\ndescription: >\n  Deploy ma
   \ between model\n  versions, or migrati..."
 full_prompt_length: 13356
 tools_mentioned:
-- python
+- REST
 - docker
 - grpc
+- rest
 - gRPC
 - kubernetes
-- Docker
-- rest
-- REST
 - Kubernetes
+- Docker
+- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-ml-model-serving/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-ml-model-serving/SKILL.md
-fetched_at: '2026-12-20T07:43:27.253801+00:00'
+fetched_at: '2026-12-27T08:29:28.607477+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.610947Z'
+  evaluated_at: '2026-12-27T08:34:24.050789Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.610952Z'
-indexed_at: '2026-12-20T07:46:40.610957Z'
+  fetched_at: '2026-12-27T08:34:24.050794Z'
+indexed_at: '2026-12-27T08:34:24.050799Z'
 ---

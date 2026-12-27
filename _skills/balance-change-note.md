@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/balance-change-note/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/balance-change-note/SKILL.md
-fetched_at: '2026-12-20T07:40:55.077530+00:00'
+fetched_at: '2026-12-27T08:23:50.439626+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.218608Z'
+  evaluated_at: '2026-12-27T08:34:22.512728Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.218613Z'
-indexed_at: '2026-12-20T07:46:38.218618Z'
+  fetched_at: '2026-12-27T08:34:22.512734Z'
+indexed_at: '2026-12-27T08:34:22.512738Z'
 ---

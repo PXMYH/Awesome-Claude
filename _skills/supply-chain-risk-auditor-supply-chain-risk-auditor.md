@@ -24,17 +24,17 @@ prompt_preview: '---
   Genera...'
 full_prompt_length: 6963
 tools_mentioned:
-- Go
 - go
+- Go
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor/SKILL.md
-fetched_at: '2026-12-20T07:44:58.040673+00:00'
+fetched_at: '2026-12-27T08:32:18.495356+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.757767Z'
+  evaluated_at: '2026-12-27T08:34:24.632695Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.757772Z'
-indexed_at: '2026-12-20T07:46:41.757776Z'
+  fetched_at: '2026-12-27T08:34:24.632700Z'
+indexed_at: '2026-12-27T08:34:24.632705Z'
 ---

@@ -50,10 +50,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/git-workflow/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/git-workflow/SKILL.md
-fetched_at: '2026-12-20T07:40:30.207127+00:00'
+fetched_at: '2026-12-27T08:22:57.804066+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.871210Z'
+  evaluated_at: '2026-12-27T08:34:22.309077Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -67,5 +67,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.871215Z'
-indexed_at: '2026-12-20T07:46:37.871219Z'
+  fetched_at: '2026-12-27T08:34:22.309082Z'
+indexed_at: '2026-12-27T08:34:22.309087Z'

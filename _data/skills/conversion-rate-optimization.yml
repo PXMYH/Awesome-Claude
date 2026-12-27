@@ -26,10 +26,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/conversion-rate-optimization/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/conversion-rate-optimization/SKILL.md
-fetched_at: '2026-12-20T07:41:45.587935+00:00'
+fetched_at: '2026-12-27T08:25:42.541988+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.090769Z'
+  evaluated_at: '2026-12-27T08:34:22.996647Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.090774Z'
-indexed_at: '2026-12-20T07:46:39.090779Z'
+  fetched_at: '2026-12-27T08:34:22.996652Z'
+indexed_at: '2026-12-27T08:34:22.996656Z'

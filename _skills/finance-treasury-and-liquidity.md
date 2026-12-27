@@ -31,10 +31,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/treasury-and-liquidity/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/treasury-and-liquidity/SKILL.md
-fetched_at: '2026-12-20T07:38:13.883482+00:00'
+fetched_at: '2026-12-27T08:18:15.172129+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.025447Z'
+  evaluated_at: '2026-12-27T08:34:21.366279Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.025452Z'
-indexed_at: '2026-12-20T07:46:36.025457Z'
+  fetched_at: '2026-12-27T08:34:21.366284Z'
+indexed_at: '2026-12-27T08:34:21.366290Z'
 ---

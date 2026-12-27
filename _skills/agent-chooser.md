@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-chooser/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-chooser/SKILL.md
-fetched_at: '2026-12-20T07:40:40.925856+00:00'
+fetched_at: '2026-12-27T08:23:19.880851+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.982378Z'
+  evaluated_at: '2026-12-27T08:34:22.372862Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.982383Z'
-indexed_at: '2026-12-20T07:46:37.982388Z'
+  fetched_at: '2026-12-27T08:34:22.372867Z'
+indexed_at: '2026-12-27T08:34:22.372872Z'
 ---

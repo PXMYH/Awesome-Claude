@@ -19,17 +19,17 @@ prompt_preview: '---
   compatibility: Requires Python 3.13 with flowkit==1.3.2 for th...'
 full_prompt_length: 8745
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/flowkit/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/flowkit/SKILL.md
-fetched_at: '2026-12-20T07:35:46.877560+00:00'
+fetched_at: '2026-12-27T08:13:24.343558+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.314332Z'
+  evaluated_at: '2026-12-27T08:34:20.381312Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.314338Z'
-indexed_at: '2026-12-20T07:46:34.314345Z'
+  fetched_at: '2026-12-27T08:34:20.381317Z'
+indexed_at: '2026-12-27T08:34:20.381322Z'
 ---

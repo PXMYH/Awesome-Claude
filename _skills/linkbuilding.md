@@ -27,10 +27,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/linkbuilding/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/linkbuilding/SKILL.md
-fetched_at: '2026-12-20T07:40:10.560504+00:00'
+fetched_at: '2026-12-27T08:22:19.813167+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.694018Z'
+  evaluated_at: '2026-12-27T08:34:22.214707Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.694023Z'
-indexed_at: '2026-12-20T07:46:37.694028Z'
+  fetched_at: '2026-12-27T08:34:22.214712Z'
+indexed_at: '2026-12-27T08:34:22.214717Z'
 ---

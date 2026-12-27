@@ -1,32 +1,32 @@
 id: database-lookup
 slug: database-lookup
 name: Database Lookup
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
-prompt_preview: "---\nname: database-lookup\ndescription: Queries documented public\
-  \ database APIs with explicit endpoints, filters, pagination, and provenance. Used\
+description: '- `protocolsio-integration`: Reads, validates, and exports protocols.io
+  data using the documented REST v3/v4 endpoints and the official MCP endpoint, and
+  builds non-exe…'
+prompt_preview: "---\nname: database-lookup\ndescription: Query documented public\
+  \ database APIs with explicit endpoints, filters, pagination, and provenance. Use\
   \ when a scientific, regulatory, financial, or other database-backed fact must be\
   \ retrieved reproducibly from a named source rather than inferred from general knowledge.\n\
-  allowed-tools: Read Bash\nlicense: MIT\nmetadata:\n  version: \"1.8\"\n  last-reviewed:\
-  \ \"2026-09-30\"\n  skill-author: \"K-Dense Inc.\"\n---\n\n# Database Lookup\n\n\
-  This skill catalogs 80 databases wit..."
-full_prompt_length: 27516
+  license: MIT\nallowed-tools: Read Bash\nmetadata:\n  version: '1.6'\n  category:\
+  \ scientific-databases\n  maintainer: Kalaris Labs\n  tags: scientific databases,\
+  \ APIs, data retrieval, reproducibil..."
+full_prompt_length: 26796
 tools_mentioned:
-- GO
-- GraphQL
+- REST
 - graphql
 - Python
-- rest
-- REST
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- GO
+- GraphQL
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/database-lookup/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/database-lookup/SKILL.md
-fetched_at: '2026-12-20T07:35:44.655824+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/database-lookup/SKILL.md
+fetched_at: '2026-12-27T08:14:21.513938+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.273878Z'
+  evaluated_at: '2026-12-27T08:34:20.580995Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.273883Z'
-indexed_at: '2026-12-20T07:46:34.273888Z'
+  fetched_at: '2026-12-27T08:34:20.580999Z'
+indexed_at: '2026-12-27T08:34:20.581014Z'

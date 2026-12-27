@@ -12,17 +12,17 @@ prompt_preview: "---\nname: directory-submissions\ndescription: \"When the user 
   \ distribution for..."
 full_prompt_length: 32384
 tools_mentioned:
-- rest
 - JavaScript
+- rest
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/directory-submissions/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/SKILL.md
-fetched_at: '2026-12-20T07:38:45.685471+00:00'
+fetched_at: '2026-12-27T08:19:14.747481+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.506859Z'
+  evaluated_at: '2026-12-27T08:34:21.607210Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.506865Z'
-indexed_at: '2026-12-20T07:46:36.506873Z'
+  fetched_at: '2026-12-27T08:34:21.607216Z'
+indexed_at: '2026-12-27T08:34:21.607221Z'
 ---

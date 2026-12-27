@@ -18,10 +18,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/crm-icp-analysis/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/crm-icp-analysis/SKILL.md
-fetched_at: '2026-12-20T07:38:34.781882+00:00'
+fetched_at: '2026-12-27T08:18:50.833905+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.344986Z'
+  evaluated_at: '2026-12-27T08:34:21.529809Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.344991Z'
-indexed_at: '2026-12-20T07:46:36.344996Z'
+  fetched_at: '2026-12-27T08:34:21.529814Z'
+indexed_at: '2026-12-27T08:34:21.529819Z'
 ---

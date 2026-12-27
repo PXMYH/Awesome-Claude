@@ -15,22 +15,22 @@ prompt_preview: '---
   momentum, focus trap, inert outside, safe areas, keyboard...'
 full_prompt_length: 11763
 tools_mentioned:
+- angular
+- Angular
 - React
 - Vue
 - react
-- angular
-- vue
-- Angular
 - go
+- vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-sheets/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-sheets/SKILL.md
-fetched_at: '2026-12-20T07:35:10.740945+00:00'
+fetched_at: '2026-12-27T08:12:10.924865+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.888828Z'
+  evaluated_at: '2026-12-27T08:34:20.141715Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.888833Z'
-indexed_at: '2026-12-20T07:46:33.888838Z'
+  fetched_at: '2026-12-27T08:34:20.141721Z'
+indexed_at: '2026-12-27T08:34:20.141725Z'
 ---

@@ -11,19 +11,19 @@ prompt_preview: "---\nname: sparse-autoencoder-training\ndescription: Provides g
   \ features, analyzing superposition, or studying monosemantic representations in\
   \ language models.\nlicense: MIT\nmetadata:\n  version: 1.0.0\n  category: ml-evaluation-and-safety\n\
   \  maintainer: Kalaris Labs\n  tags: Sparse Autoencoders, SAE, Mechanistic Interpretabil..."
-full_prompt_length: 15026
+full_prompt_length: 14872
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/sparse-autoencoder-training/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/sparse-autoencoder-training/SKILL.md
-fetched_at: '2026-12-20T07:36:37.944134+00:00'
+fetched_at: '2026-12-27T08:15:22.194925+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.870817Z'
+  evaluated_at: '2026-12-27T08:34:20.729769Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.870822Z'
-indexed_at: '2026-12-20T07:46:34.870827Z'
+  fetched_at: '2026-12-27T08:34:20.729775Z'
+indexed_at: '2026-12-27T08:34:20.729780Z'
 ---

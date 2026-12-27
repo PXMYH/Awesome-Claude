@@ -19,17 +19,17 @@ prompt_preview: '---
   library and require no network, credentials, API keys, LLMs, or image...'
 full_prompt_length: 14156
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/clinical-decision-support/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/clinical-decision-support/SKILL.md
-fetched_at: '2026-12-20T07:35:43.965316+00:00'
+fetched_at: '2026-12-27T08:13:13.406750+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.262523Z'
+  evaluated_at: '2026-12-27T08:34:20.349256Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.262529Z'
-indexed_at: '2026-12-20T07:46:34.262537Z'
+  fetched_at: '2026-12-27T08:34:20.349261Z'
+indexed_at: '2026-12-27T08:34:20.349266Z'
 ---

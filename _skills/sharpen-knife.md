@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/sharpen-knife/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/sharpen-knife/SKILL.md
-fetched_at: '2026-12-20T07:43:57.944001+00:00'
+fetched_at: '2026-12-27T08:30:35.876647+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.108336Z'
+  evaluated_at: '2026-12-27T08:34:24.308558Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.108341Z'
-indexed_at: '2026-12-20T07:46:41.108345Z'
+  fetched_at: '2026-12-27T08:34:24.308563Z'
+indexed_at: '2026-12-27T08:34:24.308571Z'
 ---

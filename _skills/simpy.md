@@ -21,17 +21,17 @@ prompt_preview: '---
   all...'
 full_prompt_length: 14379
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/simpy/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/simpy/SKILL.md
-fetched_at: '2026-12-20T07:36:00.985806+00:00'
+fetched_at: '2026-12-27T08:13:59.371811+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.568790Z'
+  evaluated_at: '2026-12-27T08:34:20.512001Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.568795Z'
-indexed_at: '2026-12-20T07:46:34.568800Z'
+  fetched_at: '2026-12-27T08:34:20.512017Z'
+indexed_at: '2026-12-27T08:34:20.512022Z'
 ---

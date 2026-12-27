@@ -12,17 +12,17 @@ prompt_preview: "---\nname: lyric-writer\ndescription: Writes or reviews lyrics 
   ---\n\n## Your Task\n\nIn Codex, first follow the [direct-entry guide](../../reference/runtime-compatibility...."
 full_prompt_length: 27052
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/lyric-writer/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-writer/SKILL.md
-fetched_at: '2026-12-20T07:37:56.429570+00:00'
+fetched_at: '2026-12-27T08:17:39.773316+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.763662Z'
+  evaluated_at: '2026-12-27T08:34:21.233636Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.763667Z'
-indexed_at: '2026-12-20T07:46:35.763672Z'
+  fetched_at: '2026-12-27T08:34:21.233641Z'
+indexed_at: '2026-12-27T08:34:21.233647Z'

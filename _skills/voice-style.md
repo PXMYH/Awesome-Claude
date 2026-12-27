@@ -32,10 +32,10 @@ category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/voice-style/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/voice-style/SKILL.md
-fetched_at: '2026-12-20T07:38:54.220127+00:00'
+fetched_at: '2026-12-27T08:19:30.414776+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.633901Z'
+  evaluated_at: '2026-12-27T08:34:21.668483Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.633906Z'
-indexed_at: '2026-12-20T07:46:36.633910Z'
+  fetched_at: '2026-12-27T08:34:21.668488Z'
+indexed_at: '2026-12-27T08:34:21.668492Z'
 ---

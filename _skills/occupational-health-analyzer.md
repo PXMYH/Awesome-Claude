@@ -44,10 +44,10 @@ category_display: Community
 source_repo: huifer/Claude-Ally-Health
 source_path: skills/occupational-health-analyzer/SKILL.md
 source_url: https://github.com/huifer/Claude-Ally-Health/blob/main/skills/occupational-health-analyzer/SKILL.md
-fetched_at: '2026-12-20T07:39:33.751416+00:00'
+fetched_at: '2026-12-27T08:20:49.228137+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.146924Z'
+  evaluated_at: '2026-12-27T08:34:21.911981Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,6 +61,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.146929Z'
-indexed_at: '2026-12-20T07:46:37.146934Z'
+  fetched_at: '2026-12-27T08:34:21.911987Z'
+indexed_at: '2026-12-27T08:34:21.911992Z'
 ---

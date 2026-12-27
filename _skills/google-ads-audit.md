@@ -19,10 +19,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/google-ads-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/google-ads-audit/SKILL.md
-fetched_at: '2026-12-20T07:38:36.838352+00:00'
+fetched_at: '2026-12-27T08:18:55.522498+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.376951Z'
+  evaluated_at: '2026-12-27T08:34:21.545768Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.376956Z'
-indexed_at: '2026-12-20T07:46:36.376961Z'
+  fetched_at: '2026-12-27T08:34:21.545773Z'
+indexed_at: '2026-12-27T08:34:21.545778Z'
 ---

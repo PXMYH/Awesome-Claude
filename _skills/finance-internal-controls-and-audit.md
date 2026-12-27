@@ -28,10 +28,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/finance/skills/internal-controls-and-audit/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/finance/skills/internal-controls-and-audit/SKILL.md
-fetched_at: '2026-12-20T07:38:13.483616+00:00'
+fetched_at: '2026-12-27T08:18:14.786860+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.018456Z'
+  evaluated_at: '2026-12-27T08:34:21.363894Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.018461Z'
-indexed_at: '2026-12-20T07:46:36.018466Z'
+  fetched_at: '2026-12-27T08:34:21.363899Z'
+indexed_at: '2026-12-27T08:34:21.363905Z'
 ---

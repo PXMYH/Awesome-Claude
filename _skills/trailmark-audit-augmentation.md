@@ -12,18 +12,18 @@ prompt_preview: "---\nname: audit-augmentation\ndescription: >\n  Augments Trail
   \ code graph, overlaying weAudit\n  ann..."
 full_prompt_length: 9329
 tools_mentioned:
-- python
-- Python
 - rust
+- Python
+- python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/trailmark/skills/audit-augmentation/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/trailmark/skills/audit-augmentation/SKILL.md
-fetched_at: '2026-12-20T07:45:00.347278+00:00'
+fetched_at: '2026-12-27T08:32:22.742593+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.794605Z'
+  evaluated_at: '2026-12-27T08:34:24.651564Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.794610Z'
-indexed_at: '2026-12-20T07:46:41.794619Z'
+  fetched_at: '2026-12-27T08:34:24.651569Z'
+indexed_at: '2026-12-27T08:34:24.651574Z'
 ---

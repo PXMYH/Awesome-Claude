@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/energy-scheduling/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/energy-scheduling/SKILL.md
-fetched_at: '2026-12-20T07:42:10.504819+00:00'
+fetched_at: '2026-12-27T08:26:31.455613+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.509329Z'
+  evaluated_at: '2026-12-27T08:34:23.229042Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.509334Z'
-indexed_at: '2026-12-20T07:46:39.509339Z'
+  fetched_at: '2026-12-27T08:34:23.229048Z'
+indexed_at: '2026-12-27T08:34:23.229053Z'
 ---

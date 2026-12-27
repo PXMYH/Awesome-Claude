@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/athanor/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/athanor/SKILL.md
-fetched_at: '2026-12-20T07:43:15.058525+00:00'
+fetched_at: '2026-12-27T08:29:03.800585+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.414871Z'
+  evaluated_at: '2026-12-27T08:34:23.940966Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.414876Z'
-indexed_at: '2026-12-20T07:46:40.414886Z'
+  fetched_at: '2026-12-27T08:34:23.940971Z'
+indexed_at: '2026-12-27T08:34:23.940980Z'
 ---

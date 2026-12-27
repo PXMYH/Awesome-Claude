@@ -17,10 +17,10 @@ category_display: Community
 source_repo: JayPokale/Chisle
 source_path: skills/chisle-help/SKILL.md
 source_url: https://github.com/JayPokale/Chisle/blob/main/skills/chisle-help/SKILL.md
-fetched_at: '2026-12-20T07:35:36.395457+00:00'
+fetched_at: '2026-12-27T08:12:58.482566+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.183429Z'
+  evaluated_at: '2026-12-27T08:34:20.308708Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.183435Z'
-indexed_at: '2026-12-20T07:46:34.183439Z'
+  fetched_at: '2026-12-27T08:34:20.308713Z'
+indexed_at: '2026-12-27T08:34:20.308718Z'
 ---

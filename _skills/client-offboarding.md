@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/client-offboarding/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/client-offboarding/SKILL.md
-fetched_at: '2026-12-20T07:41:11.534746+00:00'
+fetched_at: '2026-12-27T08:24:27.165035+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.508267Z'
+  evaluated_at: '2026-12-27T08:34:22.671322Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.508272Z'
-indexed_at: '2026-12-20T07:46:38.508278Z'
+  fetched_at: '2026-12-27T08:34:22.671327Z'
+indexed_at: '2026-12-27T08:34:22.671332Z'
 ---

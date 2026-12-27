@@ -20,17 +20,17 @@ prompt_preview: '---
   access and ESM_API_KEY....'
 full_prompt_length: 10740
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/esm/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/esm/SKILL.md
-fetched_at: '2026-12-20T07:35:45.958273+00:00'
+fetched_at: '2026-12-27T08:13:21.710089+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.296518Z'
+  evaluated_at: '2026-12-27T08:34:20.372135Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.296523Z'
-indexed_at: '2026-12-20T07:46:34.296528Z'
+  fetched_at: '2026-12-27T08:34:20.372141Z'
+indexed_at: '2026-12-27T08:34:20.372145Z'
 ---

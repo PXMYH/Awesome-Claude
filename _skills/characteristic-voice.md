@@ -21,10 +21,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/characteristic-voice/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/characteristic-voice/SKILL.md
-fetched_at: '2026-12-20T07:36:47.643244+00:00'
+fetched_at: '2026-12-27T08:15:36.910552+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.939443Z'
+  evaluated_at: '2026-12-27T08:34:20.769752Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.939448Z'
-indexed_at: '2026-12-20T07:46:34.939453Z'
+  fetched_at: '2026-12-27T08:34:20.769757Z'
+indexed_at: '2026-12-27T08:34:20.769767Z'
 ---

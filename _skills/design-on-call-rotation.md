@@ -12,19 +12,19 @@ prompt_preview: "---\nname: design-on-call-rotation\ndescription: >\n  Design su
   \ issues.\nlicense: MIT\nallowed-too..."
 full_prompt_length: 11000
 tools_mentioned:
+- AWS
 - Rest
 - Redis
-- AWS
 - Kubernetes
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/design-on-call-rotation/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/design-on-call-rotation/SKILL.md
-fetched_at: '2026-12-20T07:43:29.096864+00:00'
+fetched_at: '2026-12-27T08:29:32.722591+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.640536Z'
+  evaluated_at: '2026-12-27T08:34:24.066912Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.640541Z'
-indexed_at: '2026-12-20T07:46:40.640557Z'
+  fetched_at: '2026-12-27T08:34:24.066918Z'
+indexed_at: '2026-12-27T08:34:24.066922Z'
 ---

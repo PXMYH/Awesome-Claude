@@ -14,19 +14,19 @@ prompt_preview: '---
   tier, rate-limit budget, builder approvals, staking, lending, outcome balances,
   sub-accounts and vaults - with curl and Python SDK examples. Read-only, needs only
   the account address. Use for sizing inputs, book checks,...'
-full_prompt_length: 11482
+full_prompt_length: 16592
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-account/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-account/SKILL.md
-fetched_at: '2026-12-20T07:39:22.288967+00:00'
+fetched_at: '2026-12-27T08:20:29.729371+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.033262Z'
+  evaluated_at: '2026-12-27T08:34:21.861660Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.033267Z'
-indexed_at: '2026-12-20T07:46:37.033272Z'
+  fetched_at: '2026-12-27T08:34:21.861665Z'
+indexed_at: '2026-12-27T08:34:21.861670Z'
 ---

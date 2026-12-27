@@ -27,10 +27,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-game-theory-auction/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-game-theory-auction/SKILL.md
-fetched_at: '2026-12-20T07:39:47.422696+00:00'
+fetched_at: '2026-12-27T08:21:26.022110+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.358970Z'
+  evaluated_at: '2026-12-27T08:34:22.023508Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.358975Z'
-indexed_at: '2026-12-20T07:46:37.358980Z'
+  fetched_at: '2026-12-27T08:34:22.023513Z'
+indexed_at: '2026-12-27T08:34:22.023518Z'
 ---

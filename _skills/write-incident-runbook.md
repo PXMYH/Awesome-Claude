@@ -20,10 +20,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/write-incident-runbook/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/write-incident-runbook/SKILL.md
-fetched_at: '2026-12-20T07:44:04.544459+00:00'
+fetched_at: '2026-12-27T08:30:49.198075+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.221426Z'
+  evaluated_at: '2026-12-27T08:34:24.350016Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.221432Z'
-indexed_at: '2026-12-20T07:46:41.221437Z'
+  fetched_at: '2026-12-27T08:34:24.350021Z'
+indexed_at: '2026-12-27T08:34:24.350026Z'
 ---

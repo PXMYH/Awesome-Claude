@@ -15,18 +15,18 @@ prompt_preview: '---
   plugin and CSS env vars), `bridge_lay...'
 full_prompt_length: 8695
 tools_mentioned:
-- Java
-- Node.js
 - java
+- Node.js
+- Java
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-app-upgrade-v7-to-v8/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-app-upgrade-v7-to-v8/SKILL.md
-fetched_at: '2026-12-20T07:35:05.291928+00:00'
+fetched_at: '2026-12-27T08:12:00.345626+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.803695Z'
+  evaluated_at: '2026-12-27T08:34:20.082518Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.803700Z'
-indexed_at: '2026-12-20T07:46:33.803705Z'
+  fetched_at: '2026-12-27T08:34:20.082524Z'
+indexed_at: '2026-12-27T08:34:20.082530Z'
 ---

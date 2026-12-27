@@ -5,28 +5,26 @@ name: Refactoring Patterns Framework
 description: '**Martin Fowler** is Chief Scientist at Thoughtworks, a signatory of
   the Agile Manifesto, and author of *Refactoring: Improving the Design of Existing
   Code* (1999; 2nd edition 2018), which introduced ...'
-prompt_preview: '---
-
-  name: refactoring-patterns
-
-  description: ''Apply named refactoring transformations to improve code structure
-  without changing behavior. Use when the user mentions "refactor this", "code smells",
-  "extract method", "replace conditional", "technical debt", "move method", "inline
-  variable", "decompose conditional", or "clean up this messy code". Also trigger
-  when cleaning up legacy code, preparing code for new features by restructuring,
-  or identifying which transformation fits a specific code smel...'
-full_prompt_length: 15940
+prompt_preview: "---\nname: refactoring-patterns\ndescription: 'Load before you restructure,\
+  \ merge or split working code, or approve somebody''s cleanup, even when the user\
+  \ pastes all of it. Use for \"refactor this\", \"remove this duplication\" or \"\
+  is this tidy-up safe to merge\". Needs tests; if the code has none, see working-with-legacy-code.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.6.0\"\n---\n\n# Refactoring\
+  \ Patterns Framework\n\nA disciplined approach to improving the internal structure\
+  \ of existing code..."
+full_prompt_length: 20217
 tools_mentioned:
 - go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/refactoring-patterns/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/refactoring-patterns/SKILL.md
-fetched_at: '2026-12-20T07:45:31.872613+00:00'
+fetched_at: '2026-12-27T08:33:04.828707+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.167309Z'
+  evaluated_at: '2026-12-27T08:34:24.853299Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.167314Z'
-indexed_at: '2026-12-20T07:46:42.167322Z'
+  fetched_at: '2026-12-27T08:34:24.853306Z'
+indexed_at: '2026-12-27T08:34:24.853312Z'
 ---

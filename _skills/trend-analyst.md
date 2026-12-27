@@ -22,15 +22,15 @@ prompt_preview: '---
   forecasting, impact assessment, and strategic foresight with emphasis on help...'
 full_prompt_length: 6697
 tools_mentioned: []
-category: 10-research-analysis
-category_display: 10 Research Analysis
+category: research-analysis
+category_display: Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/trend-analyst.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/trend-analyst.md
-fetched_at: '2026-12-26T08:09:52.061552Z'
+fetched_at: '2026-12-27T08:16:37.729554+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.618619Z'
+  evaluated_at: '2026-12-27T08:34:21.039503Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27539
+  forks: 3163
+  open_issues: 15
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.618644Z'
+  fetched_at: '2026-12-27T08:33:36.818352Z'
+indexed_at: '2026-12-27T08:34:21.039514Z'
 ---

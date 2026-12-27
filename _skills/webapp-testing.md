@@ -30,14 +30,14 @@ tools_mentioned:
 - Python
 - python
 category: official
-category_display: Official Anthropic Skills
+category_display: Official
 source_repo: anthropics/skills
 source_path: skills/webapp-testing/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md
-fetched_at: '2026-12-26T08:09:58.899284Z'
+fetched_at: '2026-12-27T08:17:04.251883+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.649839Z'
+  evaluated_at: '2026-12-27T08:34:21.094629Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 212332
-  forks: 24755
-  open_issues: 1687
+  stars: 212625
+  forks: 24795
+  open_issues: 1692
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-26T08:10:06.739396Z'
-indexed_at: '2026-12-26T08:10:48.649861Z'
+  fetched_at: '2026-12-27T08:33:37.704613Z'
+indexed_at: '2026-12-27T08:34:21.094639Z'
 ---

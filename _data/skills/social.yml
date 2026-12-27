@@ -12,17 +12,17 @@ prompt_preview: "---\nname: social\ndescription: \"When the user wants organic s
   \  version: 2.7.1\n---\n\n# Socia..."
 full_prompt_length: 21047
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/social/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md
-fetched_at: '2026-12-20T07:38:49.392829+00:00'
+fetched_at: '2026-12-27T08:19:22.649803+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.576676Z'
+  evaluated_at: '2026-12-27T08:34:21.638903Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.576681Z'
-indexed_at: '2026-12-20T07:46:36.576686Z'
+  fetched_at: '2026-12-27T08:34:21.638908Z'
+indexed_at: '2026-12-27T08:34:21.638913Z'

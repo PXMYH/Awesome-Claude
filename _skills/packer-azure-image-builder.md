@@ -19,10 +19,10 @@ category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/packer/skills/azure-image-builder/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/packer/skills/azure-image-builder/SKILL.md
-fetched_at: '2026-12-20T07:39:28.052517+00:00'
+fetched_at: '2026-12-27T08:20:40.444226+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.076349Z'
+  evaluated_at: '2026-12-27T08:34:21.882116Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.076354Z'
-indexed_at: '2026-12-20T07:46:37.076359Z'
+  fetched_at: '2026-12-27T08:34:21.882121Z'
+indexed_at: '2026-12-27T08:34:21.882126Z'
 ---

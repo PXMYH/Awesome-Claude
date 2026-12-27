@@ -2,29 +2,32 @@
 id: protocolsio-integration
 slug: protocolsio-integration
 name: protocols.io Integration
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
-prompt_preview: "---\nname: protocolsio-integration\ndescription: Reads, validates,\
-  \ and safely exports protocols.io data with current official REST/MCP contracts,\
-  \ or creates non-executing mutation plans. The bundled client makes bounded official-host\
-  \ GET requests only with explicit --execute. Use only for tasks explicitly targeting\
-  \ protocols.io or an exact protocols.io protocol version.\nlicense: MIT\nallowed-tools:\
-  \ Read Write Python\ncompatibility: >-\n  Bundled CLIs require Python 3.11+ and\
-  \ use only the standard lib..."
-full_prompt_length: 13495
+description: '- `dataset-deposit`: Prepare a dataset or code archive for deposit in
+  a research repository.'
+prompt_preview: '---
+
+  name: protocolsio-integration
+
+  description: Reads, validates, and exports protocols.io data using the documented
+  REST v3/v4 endpoints and the official MCP endpoint, and builds non-executing mutation
+  plans. The bundled client makes bounded GET requests to official hosts only with
+  --execute, and also validates saved protocol JSON offline for step order, version,
+  DOI, and attribution metadata. Use when fetching a protocol, its steps, materials,
+  or PDF from protocols.io by exact version. Use when...'
+full_prompt_length: 11711
 tools_mentioned:
 - REST
-- Python
 - go
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- Python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/protocolsio-integration/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/protocolsio-integration/SKILL.md
-fetched_at: '2026-12-20T07:35:56.195015+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/protocolsio-integration/SKILL.md
+fetched_at: '2026-12-27T08:15:05.633110+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.478945Z'
+  evaluated_at: '2026-12-27T08:34:20.675971Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.478950Z'
-indexed_at: '2026-12-20T07:46:34.478955Z'
+  fetched_at: '2026-12-27T08:34:20.675975Z'
+indexed_at: '2026-12-27T08:34:20.675979Z'
 ---

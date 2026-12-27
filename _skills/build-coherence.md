@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/build-coherence/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/build-coherence/SKILL.md
-fetched_at: '2026-12-20T07:43:17.129877+00:00'
+fetched_at: '2026-12-27T08:29:08.591774+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.446870Z'
+  evaluated_at: '2026-12-27T08:34:23.956877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.446875Z'
-indexed_at: '2026-12-20T07:46:40.446880Z'
+  fetched_at: '2026-12-27T08:34:23.956882Z'
+indexed_at: '2026-12-27T08:34:23.956886Z'
 ---

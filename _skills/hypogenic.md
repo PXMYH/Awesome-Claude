@@ -20,18 +20,18 @@ prompt_preview: '---
   exactl...'
 full_prompt_length: 14322
 tools_mentioned:
-- python
-- Python
 - Redis
+- Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/hypogenic/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/hypogenic/SKILL.md
-fetched_at: '2026-12-20T07:35:48.924358+00:00'
+fetched_at: '2026-12-27T08:13:29.884470+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.352474Z'
+  evaluated_at: '2026-12-27T08:34:20.399564Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.352480Z'
-indexed_at: '2026-12-20T07:46:34.352485Z'
+  fetched_at: '2026-12-27T08:34:20.399570Z'
+indexed_at: '2026-12-27T08:34:20.399574Z'
 ---

@@ -19,17 +19,17 @@ tools_mentioned:
 - grpc
 - gRPC
 - kubernetes
-- Kubernetes
 - go
+- Kubernetes
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-hybrid-cloud-setup/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-hybrid-cloud-setup/SKILL.md
-fetched_at: '2026-12-20T07:44:18.653206+00:00'
+fetched_at: '2026-12-27T08:31:16.643472+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.407014Z'
+  evaluated_at: '2026-12-27T08:34:24.450278Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.407019Z'
-indexed_at: '2026-12-20T07:46:41.407023Z'
+  fetched_at: '2026-12-27T08:34:24.450283Z'
+indexed_at: '2026-12-27T08:34:24.450288Z'
 ---

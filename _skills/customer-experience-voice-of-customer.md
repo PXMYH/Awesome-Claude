@@ -29,10 +29,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/customer-experience/skills/voice-of-customer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/customer-experience/skills/voice-of-customer/SKILL.md
-fetched_at: '2026-12-20T07:38:08.183650+00:00'
+fetched_at: '2026-12-27T08:18:04.935387+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.931446Z'
+  evaluated_at: '2026-12-27T08:34:21.321497Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.931451Z'
-indexed_at: '2026-12-20T07:46:35.931456Z'
+  fetched_at: '2026-12-27T08:34:21.321503Z'
+indexed_at: '2026-12-27T08:34:21.321508Z'
 ---

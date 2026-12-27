@@ -20,17 +20,17 @@ prompt_preview: '---
   # Ethi...'
 full_prompt_length: 5606
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-ethics-impact-scan/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-ethics-impact-scan/SKILL.md
-fetched_at: '2026-12-20T07:39:46.380843+00:00'
+fetched_at: '2026-12-27T08:21:22.494107+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.341127Z'
+  evaluated_at: '2026-12-27T08:34:22.007740Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.341132Z'
-indexed_at: '2026-12-20T07:46:37.341136Z'
+  fetched_at: '2026-12-27T08:34:22.007746Z'
+indexed_at: '2026-12-27T08:34:22.007751Z'
 ---

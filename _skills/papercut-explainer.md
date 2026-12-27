@@ -31,10 +31,10 @@ category_display: Community
 source_repo: 0xS4N4TG/papercut-explainer
 source_path: skills/papercut-explainer/SKILL.md
 source_url: https://github.com/0xS4N4TG/papercut-explainer/blob/main/skills/papercut-explainer/SKILL.md
-fetched_at: '2026-12-20T07:34:51.960930+00:00'
+fetched_at: '2026-12-27T08:11:40.414333+00:00'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-20T07:46:25.276667Z'
+  evaluated_at: '2026-12-27T08:33:55.266545Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.711598Z'
-indexed_at: '2026-12-20T07:46:33.711602Z'
+  fetched_at: '2026-12-27T08:34:20.029935Z'
+indexed_at: '2026-12-27T08:34:20.029941Z'
 ---

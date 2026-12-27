@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/drug-interaction-intervention/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/drug-interaction-intervention/SKILL.md
-fetched_at: '2026-12-20T07:42:07.864512+00:00'
+fetched_at: '2026-12-27T08:26:26.261046+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.463155Z'
+  evaluated_at: '2026-12-27T08:34:23.204040Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.463161Z'
-indexed_at: '2026-12-20T07:46:39.463166Z'
+  fetched_at: '2026-12-27T08:34:23.204045Z'
+indexed_at: '2026-12-27T08:34:23.204049Z'
 ---

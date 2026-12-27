@@ -11,21 +11,21 @@ prompt_preview: "---\nname: github-presence\ndescription: When the user wants to
   \ READMEs, discoverability through topics an..."
 full_prompt_length: 12372
 tools_mentioned:
-- python
-- react
-- django
-- javascript
 - rust
+- javascript
+- django
+- react
 - go
+- python
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/github-presence/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/github-presence/SKILL.md
-fetched_at: '2026-12-20T07:40:22.023005+00:00'
+fetched_at: '2026-12-27T08:22:42.246294+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.805461Z'
+  evaluated_at: '2026-12-27T08:34:22.272261Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.805467Z'
-indexed_at: '2026-12-20T07:46:37.805471Z'
+  fetched_at: '2026-12-27T08:34:22.272266Z'
+indexed_at: '2026-12-27T08:34:22.272271Z'

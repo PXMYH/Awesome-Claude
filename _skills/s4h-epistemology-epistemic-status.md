@@ -15,17 +15,17 @@ prompt_preview: '---
   read of our assumptions'', ''separate what we know...'
 full_prompt_length: 8196
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-epistemology-epistemic-status/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-epistemology-epistemic-status/SKILL.md
-fetched_at: '2026-12-20T07:39:44.675755+00:00'
+fetched_at: '2026-12-27T08:21:18.758012+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.314514Z'
+  evaluated_at: '2026-12-27T08:34:21.992051Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.314519Z'
-indexed_at: '2026-12-20T07:46:37.314524Z'
+  fetched_at: '2026-12-27T08:34:21.992057Z'
+indexed_at: '2026-12-27T08:34:21.992066Z'
 ---

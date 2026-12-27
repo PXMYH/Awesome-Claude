@@ -23,15 +23,15 @@ prompt_preview: '---
   the execution step of a d...'
 full_prompt_length: 4566
 tools_mentioned: []
-category: 06-developer-experience
-category_display: 06 Developer Experience
+category: developer-experience
+category_display: Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/docs-drift-editor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/docs-drift-editor.md
-fetched_at: '2026-12-26T08:09:33.999102Z'
+fetched_at: '2026-12-27T08:16:20.446513+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.488715Z'
+  evaluated_at: '2026-12-27T08:34:20.942480Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27539
+  forks: 3163
+  open_issues: 15
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.488737Z'
+  fetched_at: '2026-12-27T08:33:36.818352Z'
+indexed_at: '2026-12-27T08:34:20.942491Z'
 ---

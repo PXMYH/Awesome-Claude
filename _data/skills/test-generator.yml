@@ -48,10 +48,10 @@ category_display: Community
 source_repo: laolaoshiren/claude-code-skills-zh
 source_path: skills/test-generator/SKILL.md
 source_url: https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/test-generator/SKILL.md
-fetched_at: '2026-12-20T07:40:31.492021+00:00'
+fetched_at: '2026-12-27T08:23:02.152952+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.892282Z'
+  evaluated_at: '2026-12-27T08:34:22.320417Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -65,5 +65,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.892287Z'
-indexed_at: '2026-12-20T07:46:37.892297Z'
+  fetched_at: '2026-12-27T08:34:22.320422Z'
+indexed_at: '2026-12-27T08:34:22.320427Z'

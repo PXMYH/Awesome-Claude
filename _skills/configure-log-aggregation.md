@@ -13,23 +13,23 @@ prompt_preview: "---\nname: configure-log-aggregation\ndescription: >\n  Set up 
   \ or\n  troubleshooting p..."
 full_prompt_length: 14986
 tools_mentioned:
-- python
 - docker
-- Go
-- Docker
-- Python
 - aws
 - Kubernetes
 - go
+- Python
+- Docker
+- Go
+- python
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-log-aggregation/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-log-aggregation/SKILL.md
-fetched_at: '2026-12-20T07:43:21.310847+00:00'
+fetched_at: '2026-12-27T08:29:18.069905+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.513100Z'
+  evaluated_at: '2026-12-27T08:34:23.988870Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +43,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.513106Z'
-indexed_at: '2026-12-20T07:46:40.513110Z'
+  fetched_at: '2026-12-27T08:34:23.988875Z'
+indexed_at: '2026-12-27T08:34:23.988880Z'
 ---

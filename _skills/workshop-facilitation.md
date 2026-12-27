@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/workshop-facilitation/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/workshop-facilitation/SKILL.md
-fetched_at: '2026-12-20T07:39:14.169871+00:00'
+fetched_at: '2026-12-27T08:20:18.565592+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.948731Z'
+  evaluated_at: '2026-12-27T08:34:21.823878Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.948736Z'
-indexed_at: '2026-12-20T07:46:36.948741Z'
+  fetched_at: '2026-12-27T08:34:21.823883Z'
+indexed_at: '2026-12-27T08:34:21.823888Z'
 ---

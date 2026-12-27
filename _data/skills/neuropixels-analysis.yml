@@ -18,17 +18,17 @@ prompt_preview: '---
   compatibility:...'
 full_prompt_length: 20012
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/neuropixels-analysis/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/neuropixels-analysis/SKILL.md
-fetched_at: '2026-12-20T07:35:52.358713+00:00'
+fetched_at: '2026-12-27T08:13:40.318657+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.413375Z'
+  evaluated_at: '2026-12-27T08:34:20.440766Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.413380Z'
-indexed_at: '2026-12-20T07:46:34.413385Z'
+  fetched_at: '2026-12-27T08:34:20.440772Z'
+indexed_at: '2026-12-27T08:34:20.440777Z'

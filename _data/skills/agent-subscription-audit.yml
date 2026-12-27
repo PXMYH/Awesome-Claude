@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-subscription-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-subscription-audit/SKILL.md
-fetched_at: '2026-12-20T07:40:44.201877+00:00'
+fetched_at: '2026-12-27T08:23:26.886431+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.038712Z'
+  evaluated_at: '2026-12-27T08:34:22.409135Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.038717Z'
-indexed_at: '2026-12-20T07:46:38.038722Z'
+  fetched_at: '2026-12-27T08:34:22.409140Z'
+indexed_at: '2026-12-27T08:34:22.409144Z'

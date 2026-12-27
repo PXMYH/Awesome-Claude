@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/diagnosis-limbo-kit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/diagnosis-limbo-kit/SKILL.md
-fetched_at: '2026-12-20T07:42:02.746117+00:00'
+fetched_at: '2026-12-27T08:26:15.425755+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.374156Z'
+  evaluated_at: '2026-12-27T08:34:23.156438Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.374161Z'
-indexed_at: '2026-12-20T07:46:39.374166Z'
+  fetched_at: '2026-12-27T08:34:23.156443Z'
+indexed_at: '2026-12-27T08:34:23.156451Z'
 ---

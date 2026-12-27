@@ -44,14 +44,14 @@ prompt_preview: '---
 full_prompt_length: 9512
 tools_mentioned: []
 category: community
-category_display: Community Skills
+category_display: Community
 source_repo: obra/superpowers
 source_path: skills/systematic-debugging/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md
-fetched_at: '2026-12-26T08:10:02.851772Z'
+fetched_at: '2026-12-27T08:28:48.268842+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.668055Z'
+  evaluated_at: '2026-12-27T08:34:23.882093Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,10 +61,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 343825
-  forks: 30447
-  open_issues: 254
+  stars: 344247
+  forks: 30503
+  open_issues: 253
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-26T08:10:07.456866Z'
-indexed_at: '2026-12-26T08:10:48.668074Z'
+  fetched_at: '2026-12-27T08:33:38.593928Z'
+indexed_at: '2026-12-27T08:34:23.882103Z'
 ---

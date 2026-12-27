@@ -15,18 +15,18 @@ prompt_preview: '---
   of how each output was produced so it can be re-executed; o...'
 full_prompt_length: 17431
 tools_mentioned:
-- python
 - Docker
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/datalad/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/datalad/SKILL.md
-fetched_at: '2026-12-20T07:35:44.789747+00:00'
+fetched_at: '2026-12-27T08:13:16.177483+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.276210Z'
+  evaluated_at: '2026-12-27T08:34:20.358506Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.276215Z'
-indexed_at: '2026-12-20T07:46:34.276220Z'
+  fetched_at: '2026-12-27T08:34:20.358511Z'
+indexed_at: '2026-12-27T08:34:20.358516Z'
 ---

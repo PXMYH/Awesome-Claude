@@ -18,10 +18,10 @@ category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/sales-value-narrative/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/sales-value-narrative/SKILL.md
-fetched_at: '2026-12-20T07:39:11.992894+00:00'
+fetched_at: '2026-12-27T08:20:13.665126+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.909891Z'
+  evaluated_at: '2026-12-27T08:34:21.798296Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.909896Z'
-indexed_at: '2026-12-20T07:46:36.909901Z'
+  fetched_at: '2026-12-27T08:34:21.798301Z'
+indexed_at: '2026-12-27T08:34:21.798306Z'
 ---

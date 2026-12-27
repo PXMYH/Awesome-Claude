@@ -5,30 +5,27 @@ name: Product Positioning Framework
 description: April Dunford is a positioning consultant who has worked with over 200
   companies, including Google, IBM, Postman, and Epic Games, after 25 years as a startup
   VP of Marketing. Her book "Obviously Aweso...
-prompt_preview: '---
-
-  name: obviously-awesome
-
-  description: ''Define product positioning by mapping competitive alternatives, unique
-  attributes, and best-fit customers to the right market category. Use when the user
-  mentions "positioning", "competitive alternatives", "how to position", "market category",
-  "positioning canvas", "repositioning", "category creation", "what category are we
-  in", or "why prospects dont get what we do". Also trigger when launching a new product,
-  entering a crowded market, or diagnosing why...'
-full_prompt_length: 18594
+prompt_preview: "---\nname: obviously-awesome\ndescription: 'Load before you decide\
+  \ what a product is, who it is for or what to compare it with, pick its market category,\
+  \ or review its positioning, even with all the facts given. Use for \"people don''t\
+  \ understand what we do\", \"how are we different\". Writing website copy: storybrand-messaging.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.6.0\"\n---\n\n# Product\
+  \ Positioning Framework\n\nApril Dunford's \"Obviously Awesome\" methodology: a\
+  \ structured, repeatable p..."
+full_prompt_length: 28208
 tools_mentioned:
-- rest
-- Go
 - go
+- Go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/strategy-growth/skills/obviously-awesome/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/strategy-growth/skills/obviously-awesome/SKILL.md
-fetched_at: '2026-12-20T07:45:21.376956+00:00'
+fetched_at: '2026-12-27T08:32:51.842272+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.996569Z'
+  evaluated_at: '2026-12-27T08:34:24.755567Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.996575Z'
-indexed_at: '2026-12-20T07:46:41.996580Z'
+  fetched_at: '2026-12-27T08:34:24.755572Z'
+indexed_at: '2026-12-27T08:34:24.755578Z'
 ---

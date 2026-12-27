@@ -1,34 +1,31 @@
 id: pydeseq2
 slug: pydeseq2
 name: PyDESeq2
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `bulk-rnaseq`: End-to-end bulk RNA-seq orchestrator — takes raw FASTQ
+  reads through QC and trimming (FastQC, fastp/Trim Galore), alignment and quantificat…'
 prompt_preview: '---
 
   name: pydeseq2
 
-  description: Performs bulk RNA-seq differential expression analysis with PyDESeq2,
-  including count validation, formula designs, explicit contrasts, Wald tests, FDR
-  correction, coefficient-matched LFC shrinkage, and result visualization. Use for
-  PyDESeq2 or Python DESeq2 workflows with biological replicates.
-
-  allowed-tools: Read Write Edit Bash
-
-  compatibility: Requires Python >=3.11 and PyDESeq2 0.5.4. Tested current stack uses
-  Python 3.13 and AnnData 0.13.4 (which requires Pytho...'
-full_prompt_length: 10503
+  description: Runs differential expression analysis on bulk RNA-seq count data with
+  PyDESeq2, the Python port of DESeq2. Covers formulaic single- and multi-factor designs,
+  contrasts, Wald tests, Benjamini-Hochberg FDR correction, optional apeGLM LFC shrinkage,
+  pandas and AnnData (H5AD) integration, CSV export, volcano and MA plots, and a command-line
+  script. Use when comparing gene expression between conditions such as treated vs
+  control, adjusting for batch or covariates, port...'
+full_prompt_length: 14561
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pydeseq2/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pydeseq2/SKILL.md
-fetched_at: '2026-12-20T07:35:56.692705+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pydeseq2/SKILL.md
+fetched_at: '2026-12-27T08:15:06.039227+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.487902Z'
+  evaluated_at: '2026-12-27T08:34:20.680467Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.487908Z'
-indexed_at: '2026-12-20T07:46:34.487913Z'
+  fetched_at: '2026-12-27T08:34:20.680472Z'
+indexed_at: '2026-12-27T08:34:20.680482Z'

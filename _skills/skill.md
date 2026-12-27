@@ -1,45 +1,31 @@
 ---
 id: skill
 slug: skill
-name: Aria Icons
-description: '```json'
+name: AgentCard
+description: '**Warning**: Several CLI commands (`cards create`, `wallet fund`, `signup`,
+  `support`) use interactive prompts that crash or bail in non-interactive shells
+  (`wallet fund` prompts for the one-time veri...'
 prompt_preview: '---
 
-  name: aria-icons
+  name: agent-card
 
-  description: "Use when working with icons in any project. Search 1.4M icons, add
-  them as source files (no giant dependency), migrate existing icon libraries, and
-  run as an MCP server. Commands: `aria-icons search`, `aria-icons add`, `aria-icons
-  get`, `aria-icons migrate`, `aria-icons doctor`."
-
-  ---
-
-
-  # Aria Icons
-
-
-  Find any icon. Put it directly into the codebase. Let AI use it.
-
-
-  The CLI is tiny — it talks to the Aria Icons API and only downloads the icons you
-  ask for.
-
-
-  ## Inst...'
-full_prompt_length: 2331
-tools_mentioned:
-- react
-- Vue
-- React
+  description: Manage virtual Visa cards for AI agents with AgentCard. Fund a wallet
+  with Apple Pay or Google Pay, create single-use or multi-use cards, check balances,
+  view credentials, pay for things, shop and check out at merchants like DoorDash,
+  close cards, manage plans, and get support. Use when the user wants to create or
+  manage virtual payment cards for AI agents, fund their AgentCard wallet, pay for
+  online purchases, shop on their behalf, set up agent spending, or con...'
+full_prompt_length: 22935
+tools_mentioned: []
 category: community
 category_display: Community
-source_repo: LeulAria/Aria-Icons
-source_path: skills/SKILL.md
-source_url: https://github.com/LeulAria/Aria-Icons/blob/main/skills/SKILL.md
-fetched_at: '2026-12-20T07:36:44.120807+00:00'
+source_repo: agent-cards/skill
+source_path: SKILL.md
+source_url: https://github.com/agent-cards/skill/blob/main/SKILL.md
+fetched_at: '2026-12-27T08:16:49.672692+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.910867Z'
+  evaluated_at: '2026-12-27T08:34:21.064503Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.910872Z'
-indexed_at: '2026-12-20T07:46:34.910877Z'
+  fetched_at: '2026-12-27T08:34:21.064508Z'
+indexed_at: '2026-12-27T08:34:21.064513Z'
 ---

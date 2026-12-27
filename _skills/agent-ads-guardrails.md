@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-ads-guardrails/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-ads-guardrails/SKILL.md
-fetched_at: '2026-12-20T07:40:40.655027+00:00'
+fetched_at: '2026-12-27T08:23:19.511875+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.977853Z'
+  evaluated_at: '2026-12-27T08:34:22.368344Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.977858Z'
-indexed_at: '2026-12-20T07:46:37.977863Z'
+  fetched_at: '2026-12-27T08:34:22.368349Z'
+indexed_at: '2026-12-27T08:34:22.368354Z'
 ---

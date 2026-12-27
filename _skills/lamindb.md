@@ -19,19 +19,19 @@ prompt_preview: '---
   3.12 with lamindb 2.10.0, bionty 2.5.0, and IPython. Local SQLite n...'
 full_prompt_length: 8202
 tools_mentioned:
-- python
-- Python
 - PostgreSQL
 - SQLite
+- Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/lamindb/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/lamindb/SKILL.md
-fetched_at: '2026-12-20T07:35:49.834801+00:00'
+fetched_at: '2026-12-27T08:13:33.945930+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.368476Z'
+  evaluated_at: '2026-12-27T08:34:20.410981Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.368481Z'
-indexed_at: '2026-12-20T07:46:34.368486Z'
+  fetched_at: '2026-12-27T08:34:20.410986Z'
+indexed_at: '2026-12-27T08:34:20.410991Z'
 ---

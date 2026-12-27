@@ -27,17 +27,17 @@ prompt_preview: '---
   ## Prerequisites...'
 full_prompt_length: 3872
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: raphaelchristi/harness-evolver
 source_path: skills/health/SKILL.md
 source_url: https://github.com/raphaelchristi/harness-evolver/blob/main/skills/health/SKILL.md
-fetched_at: '2026-12-20T07:44:21.327926+00:00'
+fetched_at: '2026-12-27T08:31:22.177437+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.438884Z'
+  evaluated_at: '2026-12-27T08:34:24.466070Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,6 +51,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.438890Z'
-indexed_at: '2026-12-20T07:46:41.438895Z'
+  fetched_at: '2026-12-27T08:34:24.466075Z'
+indexed_at: '2026-12-27T08:34:24.466086Z'
 ---

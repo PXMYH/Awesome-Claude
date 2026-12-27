@@ -15,10 +15,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/memex-observe/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/memex-observe/SKILL.md
-fetched_at: '2026-12-20T07:43:42.779967+00:00'
+fetched_at: '2026-12-27T08:30:01.301496+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.856896Z'
+  evaluated_at: '2026-12-27T08:34:24.177023Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,5 +32,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.856901Z'
-indexed_at: '2026-12-20T07:46:40.856906Z'
+  fetched_at: '2026-12-27T08:34:24.177028Z'
+indexed_at: '2026-12-27T08:34:24.177033Z'

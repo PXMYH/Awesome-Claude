@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/feishu-doc-writer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/feishu-doc-writer/SKILL.md
-fetched_at: '2026-12-20T07:42:20.996943+00:00'
+fetched_at: '2026-12-27T08:26:54.997306+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.685992Z'
+  evaluated_at: '2026-12-27T08:34:23.484257Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.685997Z'
-indexed_at: '2026-12-20T07:46:39.686002Z'
+  fetched_at: '2026-12-27T08:34:23.484261Z'
+indexed_at: '2026-12-27T08:34:23.484266Z'
 ---

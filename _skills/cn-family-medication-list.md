@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-family-medication-list/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-family-medication-list/SKILL.md
-fetched_at: '2026-12-20T07:41:19.776154+00:00'
+fetched_at: '2026-12-27T08:24:47.950913+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.656783Z'
+  evaluated_at: '2026-12-27T08:34:22.749904Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.656788Z'
-indexed_at: '2026-12-20T07:46:38.656794Z'
+  fetched_at: '2026-12-27T08:34:22.749910Z'
+indexed_at: '2026-12-27T08:34:22.749915Z'
 ---

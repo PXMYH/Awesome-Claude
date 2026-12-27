@@ -1,7 +1,9 @@
 id: segment-anything-model
 slug: segment-anything-model
 name: Segment Anything Model (SAM)
-description: '- `clip`: OpenAI''s model connecting vision and language.'
+description: '- `vision-language-models`: Use pretrained vision-language models in
+  research: CLIP (zero-shot image classification, image-text matching, cross-modal
+  retrieval), BLIP-…'
 prompt_preview: "---\nname: segment-anything-model\ndescription: Foundation model\
   \ for image segmentation with zero-shot transfer. Use when you need to segment any\
   \ object in images using points, boxes, or masks as prompts, or automatically generate\
@@ -9,18 +11,19 @@ prompt_preview: "---\nname: segment-anything-model\ndescription: Foundation mode
   \ multimodal-and-emerging\n  maintainer: Kalaris Labs\n  tags: Multimodal, Image\
   \ Segmentation, Computer Vision, SAM, Zero-Shot\n  dependencies: segment-anything,\
   \ transformers>=4.30.0, torch>=1.7..."
-full_prompt_length: 13876
+full_prompt_length: 14173
 tools_mentioned:
+- Python
 - python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/segment-anything-model/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/segment-anything-model/SKILL.md
-fetched_at: '2026-12-20T07:36:36.547393+00:00'
+fetched_at: '2026-12-27T08:15:21.205473+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.851936Z'
+  evaluated_at: '2026-12-27T08:34:20.722232Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.851941Z'
-indexed_at: '2026-12-20T07:46:34.851945Z'
+  fetched_at: '2026-12-27T08:34:20.722238Z'
+indexed_at: '2026-12-27T08:34:20.722243Z'

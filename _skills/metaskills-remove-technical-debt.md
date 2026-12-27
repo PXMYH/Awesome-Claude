@@ -2,20 +2,17 @@
 id: metaskills-remove-technical-debt
 slug: metaskills-remove-technical-debt
 name: Remove Technical Debt
-description: 'Close the tracker: every phase `done` or `skipped: reason`, with remaining
-  Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then
-  route forward: when the starting point was a ...'
-prompt_preview: '---
-
-  name: remove-technical-debt
-
-  description: ''Guided journey from a large aged codebase everyone fears to touch
-  to one that is safe to change, legible, bounded, and resilient - paid down in place
-  without a rewrite. Orchestrates eight skills phase by phase - working-with-legacy-code,
-  refactoring-patterns, clean-code, software-design-philosophy, clean-architecture,
-  pragmatic-programmer, release-it, domain-driven-design - asking the user questions
-  at every decision point and recording results in th...'
-full_prompt_length: 25072
+description: 'Close the tracker: every phase `done`, `skipped: reason`, or `deferred:
+  reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so
+  nothing is lost. Then route forward: when the ...'
+prompt_preview: "---\nname: remove-technical-debt\ndescription: 'Load before you pay\
+  \ down technical debt in a big old codebase, judge a rewrite, switch from an old\
+  \ system to new code, or test code the team fears, even with all the facts given.\
+  \ Use for \"every change breaks something\" or \"should we rewrite it\". Young AI\
+  \ prototype: improve-code-quality.'\nlicense: MIT\nmetadata:\n  author: wondelai\n\
+  \  version: \"1.2.0\"\n---\n\n# Remove Technical Debt\n\nTake a large, aged, tangled\
+  \ codebase that everyone is afraid to touch and..."
+full_prompt_length: 27754
 tools_mentioned:
 - go
 category: community
@@ -23,10 +20,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/remove-technical-debt/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/remove-technical-debt/SKILL.md
-fetched_at: '2026-12-20T07:45:17.957187+00:00'
+fetched_at: '2026-12-27T08:32:47.628959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.949723Z'
+  evaluated_at: '2026-12-27T08:34:24.731024Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.949728Z'
-indexed_at: '2026-12-20T07:46:41.949733Z'
+  fetched_at: '2026-12-27T08:34:24.731029Z'
+indexed_at: '2026-12-27T08:34:24.731034Z'
 ---

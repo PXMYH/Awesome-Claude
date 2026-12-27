@@ -18,19 +18,19 @@ prompt_preview: '---
   compatibility: Requires Python 3...'
 full_prompt_length: 11740
 tools_mentioned:
-- python
 - Docker
-- Python
 - go
+- Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/hugging-science/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/hugging-science/SKILL.md
-fetched_at: '2026-12-20T07:35:48.793164+00:00'
+fetched_at: '2026-12-27T08:13:29.631238+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.350199Z'
+  evaluated_at: '2026-12-27T08:34:20.397257Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.350204Z'
-indexed_at: '2026-12-20T07:46:34.350208Z'
+  fetched_at: '2026-12-27T08:34:20.397263Z'
+indexed_at: '2026-12-27T08:34:20.397267Z'
 ---

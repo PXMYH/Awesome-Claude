@@ -24,10 +24,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-bank-written-test-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-bank-written-test-plan/SKILL.md
-fetched_at: '2026-12-20T07:41:14.219322+00:00'
+fetched_at: '2026-12-27T08:24:34.040940+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.556866Z'
+  evaluated_at: '2026-12-27T08:34:22.703628Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.556871Z'
-indexed_at: '2026-12-20T07:46:38.556879Z'
+  fetched_at: '2026-12-27T08:34:22.703633Z'
+indexed_at: '2026-12-27T08:34:22.703638Z'

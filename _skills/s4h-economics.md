@@ -30,10 +30,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-economics/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-economics/SKILL.md
-fetched_at: '2026-12-20T07:39:43.840264+00:00'
+fetched_at: '2026-12-27T08:21:17.102900+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.300865Z'
+  evaluated_at: '2026-12-27T08:34:21.982926Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.300870Z'
-indexed_at: '2026-12-20T07:46:37.300875Z'
+  fetched_at: '2026-12-27T08:34:21.982931Z'
+indexed_at: '2026-12-27T08:34:21.982936Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/dental-insurance-preauth/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/dental-insurance-preauth/SKILL.md
-fetched_at: '2026-12-20T07:42:00.009090+00:00'
+fetched_at: '2026-12-27T08:26:08.104749+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.328164Z'
+  evaluated_at: '2026-12-27T08:34:23.131598Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.328170Z'
-indexed_at: '2026-12-20T07:46:39.328174Z'
+  fetched_at: '2026-12-27T08:34:23.131603Z'
+indexed_at: '2026-12-27T08:34:23.131607Z'
 ---

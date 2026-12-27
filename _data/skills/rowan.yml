@@ -1,9 +1,7 @@
 id: rowan
 slug: rowan
 name: 'Rowan: Cloud-Native Molecular-Modeling and Drug-Design Workflows'
-description: Rowan is a molecular-design workflow platform, not just a remote chemistry
-  engine. It handles infrastructure scaling, result persistence, and multi-step pipeline
-  orchestration so you can focus on scie...
+description: '- `diffdock`: DiffDock and DiffDock-L molecular docking.'
 prompt_preview: '---
 
   name: rowan
@@ -14,20 +12,22 @@ prompt_preview: '---
   MSA generation, molecular dynamics, permeability, descriptor workflows, and related
   small-molecule or protein modeling tasks. Ideal for programmatic batch screening,
   multi-step chemistry pipelines, and workflows that would otherwise require...'
-full_prompt_length: 17301
+full_prompt_length: 14815
 tools_mentioned:
-- python
+- REST
 - FastAPI
+- go
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/rowan/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/rowan/SKILL.md
-fetched_at: '2026-12-20T07:35:59.114318+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/rowan/SKILL.md
+fetched_at: '2026-12-27T08:15:17.154127+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.532727Z'
+  evaluated_at: '2026-12-27T08:34:20.708659Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.532732Z'
-indexed_at: '2026-12-20T07:46:34.532737Z'
+  fetched_at: '2026-12-27T08:34:20.708664Z'
+indexed_at: '2026-12-27T08:34:20.708669Z'

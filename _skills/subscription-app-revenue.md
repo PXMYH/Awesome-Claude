@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/subscription-app-revenue/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/subscription-app-revenue/SKILL.md
-fetched_at: '2026-12-20T07:35:12.857777+00:00'
+fetched_at: '2026-12-27T08:12:16.312957+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.922248Z'
+  evaluated_at: '2026-12-27T08:34:20.166519Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.922254Z'
-indexed_at: '2026-12-20T07:46:33.922258Z'
+  fetched_at: '2026-12-27T08:34:20.166524Z'
+indexed_at: '2026-12-27T08:34:20.166529Z'
 ---

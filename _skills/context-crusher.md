@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/context-crusher/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/context-crusher/SKILL.md
-fetched_at: '2026-12-20T07:41:43.831463+00:00'
+fetched_at: '2026-12-27T08:25:39.465080+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.060670Z'
+  evaluated_at: '2026-12-27T08:34:22.982782Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.060676Z'
-indexed_at: '2026-12-20T07:46:39.060680Z'
+  fetched_at: '2026-12-27T08:34:22.982787Z'
+indexed_at: '2026-12-27T08:34:22.982791Z'
 ---

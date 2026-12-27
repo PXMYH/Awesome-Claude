@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/kb-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/kb-audit/SKILL.md
-fetched_at: '2026-12-20T07:42:51.702156+00:00'
+fetched_at: '2026-12-27T08:28:13.124059+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.207955Z'
+  evaluated_at: '2026-12-27T08:34:23.777301Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.207961Z'
-indexed_at: '2026-12-20T07:46:40.207965Z'
+  fetched_at: '2026-12-27T08:34:23.777306Z'
+indexed_at: '2026-12-27T08:34:23.777311Z'
 ---

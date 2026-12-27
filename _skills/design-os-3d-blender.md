@@ -23,7 +23,7 @@ prompt_preview: '---
 
 
   ##...'
-full_prompt_length: 2433
+full_prompt_length: 3083
 tools_mentioned:
 - Python
 category: community
@@ -31,10 +31,10 @@ category_display: Community
 source_repo: jangtrinh/design-os-3d-blender
 source_path: skills/design-os-3d-blender/SKILL.md
 source_url: https://github.com/jangtrinh/design-os-3d-blender/blob/main/skills/design-os-3d-blender/SKILL.md
-fetched_at: '2026-12-20T07:40:16.493718+00:00'
+fetched_at: '2026-12-27T08:22:29.328663+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.744420Z'
+  evaluated_at: '2026-12-27T08:34:22.239729Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.744425Z'
-indexed_at: '2026-12-20T07:46:37.744430Z'
+  fetched_at: '2026-12-27T08:34:22.239735Z'
+indexed_at: '2026-12-27T08:34:22.239741Z'
 ---

@@ -6,30 +6,30 @@ prompt_preview: '---
 
   name: unbrowse
 
-  description: Use websites through the Unbrowse node on this machine instead of a
-  browser. Say what you want with unbrowse_do and the url of a page that does it -
-  the node calls the route that does it, or its browser walks the page once, keeps
-  the call that answers your goal and calls that - and get the site''s JSON back.
-  When a page needs clicks or typing, drive the node''s browser with unbrowse_browse
-  and it learns from every step. Use whenever a task needs data from, or an act...'
-full_prompt_length: 19498
+  description: "Use Unbrowse first for live website data or actions, before WebFetch,
+  WebSearch, or scraping. Examples include package versions, forum posts, hotel or
+  flight prices, product listings, company pages, profiles, search results, and downloads.
+  Give unbrowse_do a goal and the URL of a page that can answer it. The local node
+  calls the site''s API directly if it knows the route. Otherwise it opens the page
+  in a browser and learns the call for next time. Use unbrowse_brow...'
+full_prompt_length: 20214
 tools_mentioned:
-- TypeScript
-- Go
-- Python
-- rest
 - rust
 - JavaScript
+- TypeScript
+- rest
 - go
+- Python
+- Go
 category: community
 category_display: Community
 source_repo: unbrowse-ai/unbrowse
 source_path: skills/unbrowse/SKILL.md
 source_url: https://github.com/unbrowse-ai/unbrowse/blob/main/skills/unbrowse/SKILL.md
-fetched_at: '2026-12-20T07:45:07.459412+00:00'
+fetched_at: '2026-12-27T08:32:34.925177+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.860499Z'
+  evaluated_at: '2026-12-27T08:34:24.688100Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.860504Z'
-indexed_at: '2026-12-20T07:46:41.860508Z'
+  fetched_at: '2026-12-27T08:34:24.688105Z'
+indexed_at: '2026-12-27T08:34:24.688110Z'

@@ -12,17 +12,17 @@ prompt_preview: "---\nname: csv-data-summarizer\ndescription: Analyzes CSV files
   - Uploads or references a CSV fil..."
 full_prompt_length: 5667
 tools_mentioned:
-- python
 - Python
+- python
 category: data-analytics
 category_display: Data Analytics
 source_repo: coffeefuelbump/csv-data-summarizer-claude-skill
 source_path: SKILL.md
 source_url: https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill/blob/main/SKILL.md
-fetched_at: '2026-12-20T07:38:32.332781+00:00'
+fetched_at: '2026-12-27T08:18:45.939805+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.317910Z'
+  evaluated_at: '2026-12-27T08:34:21.518469Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.317915Z'
-indexed_at: '2026-12-20T07:46:36.317924Z'
+  fetched_at: '2026-12-27T08:34:21.518474Z'
+indexed_at: '2026-12-27T08:34:21.518479Z'

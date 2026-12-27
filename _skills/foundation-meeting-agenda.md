@@ -24,10 +24,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-meeting-agenda/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-agenda/SKILL.md
-fetched_at: '2026-12-20T07:44:10.826398+00:00'
+fetched_at: '2026-12-27T08:31:00.618489+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.290623Z'
+  evaluated_at: '2026-12-27T08:34:24.385897Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.290629Z'
-indexed_at: '2026-12-20T07:46:41.290634Z'
+  fetched_at: '2026-12-27T08:34:24.385902Z'
+indexed_at: '2026-12-27T08:34:24.385907Z'
 ---

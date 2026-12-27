@@ -12,17 +12,17 @@ prompt_preview: "---\nname: code-review-gate-zh\ndescription: 写完代码、提
   \ 和 PyYAML；默认调..."
 full_prompt_length: 7147
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: kyy-logs/code-review-skill
 source_path: skills/code-review-gate-zh/SKILL.md
 source_url: https://github.com/kyy-logs/code-review-skill/blob/main/skills/code-review-gate-zh/SKILL.md
-fetched_at: '2026-12-20T07:40:27.203406+00:00'
+fetched_at: '2026-12-27T08:22:51.785479+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.843135Z'
+  evaluated_at: '2026-12-27T08:34:22.295438Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.843140Z'
-indexed_at: '2026-12-20T07:46:37.843146Z'
+  fetched_at: '2026-12-27T08:34:22.295443Z'
+indexed_at: '2026-12-27T08:34:22.295447Z'
 ---

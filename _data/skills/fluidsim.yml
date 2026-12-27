@@ -18,17 +18,17 @@ prompt_preview: '---
   metadata tools lazily use h5py when available. Simulation examples target fluidsim...'
 full_prompt_length: 13983
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/fluidsim/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/fluidsim/SKILL.md
-fetched_at: '2026-12-20T07:35:47.000125+00:00'
+fetched_at: '2026-12-27T08:13:24.698512+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.317514Z'
+  evaluated_at: '2026-12-27T08:34:20.383568Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.317521Z'
-indexed_at: '2026-12-20T07:46:34.317528Z'
+  fetched_at: '2026-12-27T08:34:20.383574Z'
+indexed_at: '2026-12-27T08:34:20.383579Z'

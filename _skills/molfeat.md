@@ -21,17 +21,17 @@ prompt_preview: '---
   macOS Intel needs Python 3.11–3.12 and upstream platform-spe...'
 full_prompt_length: 9481
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/molfeat/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/molfeat/SKILL.md
-fetched_at: '2026-12-20T07:35:51.868721+00:00'
+fetched_at: '2026-12-27T08:13:39.123348+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.404448Z'
+  evaluated_at: '2026-12-27T08:34:20.433880Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.404453Z'
-indexed_at: '2026-12-20T07:46:34.404458Z'
+  fetched_at: '2026-12-27T08:34:20.433885Z'
+indexed_at: '2026-12-27T08:34:20.433891Z'
 ---

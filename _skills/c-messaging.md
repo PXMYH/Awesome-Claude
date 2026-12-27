@@ -33,10 +33,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-messaging/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-messaging/SKILL.md
-fetched_at: '2026-12-20T07:38:58.005598+00:00'
+fetched_at: '2026-12-27T08:19:37.318506+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.682607Z'
+  evaluated_at: '2026-12-27T08:34:21.690449Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.682613Z'
-indexed_at: '2026-12-20T07:46:36.682618Z'
+  fetched_at: '2026-12-27T08:34:21.690454Z'
+indexed_at: '2026-12-27T08:34:21.690458Z'
 ---

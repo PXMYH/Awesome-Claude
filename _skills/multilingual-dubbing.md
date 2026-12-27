@@ -28,10 +28,10 @@ category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/multilingual-dubbing/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/multilingual-dubbing/SKILL.md
-fetched_at: '2026-12-20T07:45:38.823090+00:00'
+fetched_at: '2026-12-27T08:33:16.422454+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.253971Z'
+  evaluated_at: '2026-12-27T08:34:24.898623Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.253976Z'
-indexed_at: '2026-12-20T07:46:42.253981Z'
+  fetched_at: '2026-12-27T08:34:24.898629Z'
+indexed_at: '2026-12-27T08:34:24.898634Z'
 ---

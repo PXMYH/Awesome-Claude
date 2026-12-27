@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/community-appeal-and-thanks/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/community-appeal-and-thanks/SKILL.md
-fetched_at: '2026-12-20T07:41:39.370361+00:00'
+fetched_at: '2026-12-27T08:25:30.537248+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.985337Z'
+  evaluated_at: '2026-12-27T08:34:22.934934Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.985342Z'
-indexed_at: '2026-12-20T07:46:38.985347Z'
+  fetched_at: '2026-12-27T08:34:22.934939Z'
+indexed_at: '2026-12-27T08:34:22.934944Z'
 ---

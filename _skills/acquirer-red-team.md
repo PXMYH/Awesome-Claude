@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/acquirer-red-team/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/acquirer-red-team/SKILL.md
-fetched_at: '2026-12-20T07:40:39.257193+00:00'
+fetched_at: '2026-12-27T08:23:15.743838+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.955150Z'
+  evaluated_at: '2026-12-27T08:34:22.354653Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.955155Z'
-indexed_at: '2026-12-20T07:46:37.955160Z'
+  fetched_at: '2026-12-27T08:34:22.354658Z'
+indexed_at: '2026-12-27T08:34:22.354664Z'
 ---

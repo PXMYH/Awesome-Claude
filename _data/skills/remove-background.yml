@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/remove-background/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/remove-background/SKILL.md
-fetched_at: '2026-12-20T07:35:03.223688+00:00'
+fetched_at: '2026-12-27T08:11:57.093084+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.780816Z'
+  evaluated_at: '2026-12-27T08:34:20.066613Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.780821Z'
-indexed_at: '2026-12-20T07:46:33.780826Z'
+  fetched_at: '2026-12-27T08:34:20.066618Z'
+indexed_at: '2026-12-27T08:34:20.066624Z'

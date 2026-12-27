@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/optimize-shiny-performance/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/optimize-shiny-performance/SKILL.md
-fetched_at: '2026-12-20T07:43:45.340493+00:00'
+fetched_at: '2026-12-27T08:30:07.577570+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.898034Z'
+  evaluated_at: '2026-12-27T08:34:24.202419Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.898039Z'
-indexed_at: '2026-12-20T07:46:40.898043Z'
+  fetched_at: '2026-12-27T08:34:24.202424Z'
+indexed_at: '2026-12-27T08:34:24.202429Z'
 ---

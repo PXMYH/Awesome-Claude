@@ -2,34 +2,31 @@
 id: biopython
 slug: biopython
 name: 'Biopython: Computational Molecular Biology in Python'
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `scikit-bio`: Python library scikit-bio for biological sequence and
+  community-ecology analysis: DNA/RNA/protein sequences, pair_align alignment, phylogen…'
 prompt_preview: '---
 
   name: biopython
 
-  description: Provides Biopython workflows for sequence manipulation, file parsing
-  (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez).
-  Supports batch processing, custom molecular-biology pipelines, BLAST automation,
-  structure analysis, and motif analysis.
-
-  allowed-tools: Read Write Edit Bash
-
-  compatibility: Requires Python 3.10+, NumPy, and Biopython 1.88. Optional plotting
-  requires Matplotlib or ReportLab. Entrez and web BLAST require network a...'
-full_prompt_length: 17218
+  description: Provides Biopython (Bio.Seq, Bio.SeqIO, Bio.Align, Bio.Entrez, Bio.Blast,
+  Bio.PDB, Bio.Phylo, Bio.motifs, Bio.SeqUtils, Bio.Restriction) for sequence handling,
+  file parsing, NCBI access, BLAST, structures, and phylogenetic trees in Python.
+  Reads, writes, and converts FASTA, GenBank, FASTQ, PDB, mmCIF, Newick, and NEXUS
+  files. Use when manipulating or translating DNA, RNA, or protein sequences, converting
+  sequence file formats, fetching records from NCBI via Entre...'
+full_prompt_length: 14303
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/biopython/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/biopython/SKILL.md
-fetched_at: '2026-12-20T07:35:42.991691+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/biopython/SKILL.md
+fetched_at: '2026-12-27T08:14:13.934180+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.244378Z'
+  evaluated_at: '2026-12-27T08:34:20.565872Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.244384Z'
-indexed_at: '2026-12-20T07:46:34.244389Z'
+  fetched_at: '2026-12-27T08:34:20.565877Z'
+indexed_at: '2026-12-27T08:34:20.565882Z'
 ---

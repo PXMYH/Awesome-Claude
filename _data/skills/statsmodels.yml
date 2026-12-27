@@ -1,33 +1,35 @@
 id: statsmodels
 slug: statsmodels
 name: 'Statsmodels: Statistical Modeling and Econometrics'
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `statistical-analysis`: Guided statistical analysis for research data
+  - test selection, assumption checking, effect sizes, power analysis, Bayesian alternatives,
+  a…'
 prompt_preview: '---
 
   name: statsmodels
 
-  description: Fits and diagnoses Python statistical models including OLS, GLM, discrete
-  and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects,
-  model comparison and time series forecasting with explicit design and uncertainty
-  checks. Used for econometrics and statistical modeling; for guided test selection
-  with APA reporting, see statistical-analysis.
+  description: Statistical models library for Python. Use when you need specific model
+  classes (OLS, GLM, mixed models, ARIMA) with detailed diagnostics, residuals, and
+  inference. Best for econometrics, time series, rigorous inference with coefficient
+  tables. For guided statistical test selection with APA reporting use statistical-analysis.
 
-  allowed-tools: Read Write Edit Bash
+  license: BSD-3-Clause license
 
-  compatibility: Requires Python 3.10+ and statsmodels 0.15....'
-full_prompt_length: 12676
+  compatibility: Requires Python 3.9+ and statsmodels 0.14.6-compatible dependencies.
+  Use `uv pip install sta...'
+full_prompt_length: 12195
 tools_mentioned:
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/statsmodels/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/statsmodels/SKILL.md
-fetched_at: '2026-12-20T07:36:01.464240+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/statsmodels/SKILL.md
+fetched_at: '2026-12-27T08:15:24.070640+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.577860Z'
+  evaluated_at: '2026-12-27T08:34:20.738687Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.577865Z'
-indexed_at: '2026-12-20T07:46:34.577869Z'
+  fetched_at: '2026-12-27T08:34:20.738692Z'
+indexed_at: '2026-12-27T08:34:20.738698Z'

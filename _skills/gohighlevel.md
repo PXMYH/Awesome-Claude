@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/gohighlevel/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/gohighlevel/SKILL.md
-fetched_at: '2026-12-20T07:42:53.606429+00:00'
+fetched_at: '2026-12-27T08:28:16.897577+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.228370Z'
+  evaluated_at: '2026-12-27T08:34:23.795568Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.228376Z'
-indexed_at: '2026-12-20T07:46:40.228380Z'
+  fetched_at: '2026-12-27T08:34:23.795574Z'
+indexed_at: '2026-12-27T08:34:23.795578Z'
 ---

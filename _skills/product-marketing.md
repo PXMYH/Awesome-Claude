@@ -13,17 +13,17 @@ prompt_preview: "---\nname: product-marketing\ndescription: \"When the user want
   \nYou help users create and..."
 full_prompt_length: 15886
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/product-marketing/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md
-fetched_at: '2026-12-20T07:38:47.899398+00:00'
+fetched_at: '2026-12-27T08:19:19.726419+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.549803Z'
+  evaluated_at: '2026-12-27T08:34:21.622933Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.549808Z'
-indexed_at: '2026-12-20T07:46:36.549813Z'
+  fetched_at: '2026-12-27T08:34:21.622938Z'
+indexed_at: '2026-12-27T08:34:21.622944Z'
 ---

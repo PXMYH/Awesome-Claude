@@ -14,18 +14,18 @@ prompt_preview: "---\nname: build-smart-lists\ndescription: \"Create foundationa
   \ as the foundation for all marketing campai..."
 full_prompt_length: 13650
 tools_mentioned:
-- python
-- Python
 - Go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/build-smart-lists/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/build-smart-lists/SKILL.md
-fetched_at: '2026-12-20T07:36:53.504990+00:00'
+fetched_at: '2026-12-27T08:15:45.696019+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.986701Z'
+  evaluated_at: '2026-12-27T08:34:20.790343Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.986706Z'
-indexed_at: '2026-12-20T07:46:34.986711Z'
+  fetched_at: '2026-12-27T08:34:20.790348Z'
+indexed_at: '2026-12-27T08:34:20.790353Z'
 ---

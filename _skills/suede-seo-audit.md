@@ -13,7 +13,7 @@ prompt_preview: '---
   or produce a scored report. Includes offline source-review tools. NOT FOR: a quick
   promotion grade (use suede-visibility-grader), AI crawler and citation measurement
   (use suede-ai-seo), or conversion-path changes (use suede...'
-full_prompt_length: 18899
+full_prompt_length: 18894
 tools_mentioned:
 - Node.js
 - JavaScript
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-seo-audit/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-seo-audit/SKILL.md
-fetched_at: '2026-12-20T07:35:33.736150+00:00'
+fetched_at: '2026-12-27T08:12:53.214471+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.148835Z'
+  evaluated_at: '2026-12-27T08:34:20.290697Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.148840Z'
-indexed_at: '2026-12-20T07:46:34.148848Z'
+  fetched_at: '2026-12-27T08:34:20.290703Z'
+indexed_at: '2026-12-27T08:34:20.290707Z'
 ---

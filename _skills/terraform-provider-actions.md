@@ -12,18 +12,18 @@ prompt_preview: "---\nname: provider-actions\ndescription: Implement Terraform P
   \ Actions are experimental features that..."
 full_prompt_length: 17236
 tools_mentioned:
-- aws
 - AWS
 - go
+- aws
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/provider-actions/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-actions/SKILL.md
-fetched_at: '2026-12-20T07:39:28.799635+00:00'
+fetched_at: '2026-12-27T08:20:41.476083+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.087833Z'
+  evaluated_at: '2026-12-27T08:34:21.886741Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.087838Z'
-indexed_at: '2026-12-20T07:46:37.087842Z'
+  fetched_at: '2026-12-27T08:34:21.886746Z'
+indexed_at: '2026-12-27T08:34:21.886751Z'
 ---

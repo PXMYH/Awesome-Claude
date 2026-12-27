@@ -18,10 +18,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/linkedin-micro-campaigns/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/linkedin-micro-campaigns/SKILL.md
-fetched_at: '2026-12-20T07:38:38.415731+00:00'
+fetched_at: '2026-12-27T08:18:59.619643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.402500Z'
+  evaluated_at: '2026-12-27T08:34:21.563875Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.402505Z'
-indexed_at: '2026-12-20T07:46:36.402509Z'
+  fetched_at: '2026-12-27T08:34:21.563881Z'
+indexed_at: '2026-12-27T08:34:21.563886Z'
 ---

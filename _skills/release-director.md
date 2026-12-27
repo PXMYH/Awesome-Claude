@@ -12,17 +12,17 @@ prompt_preview: "---\nname: release-director\ndescription: Coordinates album rel
   \  - mcp__suno__playlists-c..."
 full_prompt_length: 14111
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/release-director/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/release-director/SKILL.md
-fetched_at: '2026-12-20T07:37:58.146455+00:00'
+fetched_at: '2026-12-27T08:17:45.179301+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.790982Z'
+  evaluated_at: '2026-12-27T08:34:21.245229Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.790987Z'
-indexed_at: '2026-12-20T07:46:35.790992Z'
+  fetched_at: '2026-12-27T08:34:21.245235Z'
+indexed_at: '2026-12-27T08:34:21.245241Z'
 ---

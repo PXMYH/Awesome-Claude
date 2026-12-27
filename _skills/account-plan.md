@@ -30,10 +30,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/account-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/account-plan/SKILL.md
-fetched_at: '2026-12-20T07:40:38.975562+00:00'
+fetched_at: '2026-12-27T08:23:15.374280+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.950566Z'
+  evaluated_at: '2026-12-27T08:34:22.349993Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.950572Z'
-indexed_at: '2026-12-20T07:46:37.950577Z'
+  fetched_at: '2026-12-27T08:34:22.349998Z'
+indexed_at: '2026-12-27T08:34:22.350015Z'
 ---

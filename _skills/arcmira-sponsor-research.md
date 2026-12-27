@@ -30,10 +30,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/sponsor-research/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/sponsor-research/SKILL.md
-fetched_at: '2026-12-20T07:37:49.132908+00:00'
+fetched_at: '2026-12-27T08:17:27.477832+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.688514Z'
+  evaluated_at: '2026-12-27T08:34:21.178584Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.688519Z'
-indexed_at: '2026-12-20T07:46:35.688523Z'
+  fetched_at: '2026-12-27T08:34:21.178589Z'
+indexed_at: '2026-12-27T08:34:21.178595Z'
 ---

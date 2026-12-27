@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/gantt-roadmap/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/gantt-roadmap/SKILL.md
-fetched_at: '2026-12-20T07:42:31.606944+00:00'
+fetched_at: '2026-12-27T08:27:23.965253+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.865467Z'
+  evaluated_at: '2026-12-27T08:34:23.598061Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.865473Z'
-indexed_at: '2026-12-20T07:46:39.865481Z'
+  fetched_at: '2026-12-27T08:34:23.598067Z'
+indexed_at: '2026-12-27T08:34:23.598071Z'
 ---

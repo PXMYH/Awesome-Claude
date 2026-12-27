@@ -1,34 +1,31 @@
 id: wondelai-skills-software-design-philosophy
 slug: wondelai-skills-software-design-philosophy
 name: A Philosophy of Software Design Framework
-description: '**John Ousterhout** is the Bosack Lerner Professor of Computer Science
-  at Stanford and the creator of the Tcl scripting language and Tk toolkit. He developed
-  *A Philosophy of Software Design* from his...'
-prompt_preview: '---
-
-  name: software-design-philosophy
-
-  description: ''Manage software complexity through deep modules, information hiding,
-  and strategic programming. Use when the user mentions "module design", "API too
-  complex", "shallow class", "complexity budget", "strategic vs tactical", "deep module",
-  "information leakage", "pass-through method", "this code is over-engineered", or
-  "simplify this design". Also trigger when reviewing an interface for simplicity,
-  evaluating whether an abstraction is pulling its w...'
-full_prompt_length: 16249
+description: '**John Ousterhout** is a professor of computer science at Stanford,
+  now retired from teaching, and the creator of the Tcl scripting language and Tk
+  toolkit. He developed *A Philosophy of Software Desi...'
+prompt_preview: "---\nname: software-design-philosophy\ndescription: 'Load before\
+  \ you design or review a module, class or API, split or merge classes, or judge\
+  \ if an abstraction or layer is worth it, even when given all the facts. Use for\
+  \ \"this API is too complex\", \"over-engineered\" or \"too many small classes\"\
+  . Line-level readability: clean-code.'\nlicense: MIT\nmetadata:\n  author: wondelai\n\
+  \  version: \"1.6.0\"\n---\n\n# A Philosophy of Software Design Framework\n\nA practical\
+  \ framework for managing the fundamental challen..."
+full_prompt_length: 20011
 tools_mentioned:
-- Java
-- gRPC
-- rest
 - java
+- Java
+- rest
+- gRPC
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/software-design-philosophy/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/software-design-philosophy/SKILL.md
-fetched_at: '2026-12-20T07:45:32.555000+00:00'
+fetched_at: '2026-12-27T08:33:06.189713+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.179329Z'
+  evaluated_at: '2026-12-27T08:34:24.862917Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.179334Z'
-indexed_at: '2026-12-20T07:46:42.179339Z'
+  fetched_at: '2026-12-27T08:34:24.862922Z'
+indexed_at: '2026-12-27T08:34:24.862928Z'

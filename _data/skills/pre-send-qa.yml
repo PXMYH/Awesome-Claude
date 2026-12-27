@@ -12,18 +12,18 @@ prompt_preview: "---\nname: pre-send-qa\ndescription: Pre-flight QA for an email
   \  - mcp__cogny..."
 full_prompt_length: 20674
 tools_mentioned:
-- rest
 - JavaScript
 - go
+- rest
 category: community
 category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/pre-send-qa/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/pre-send-qa/SKILL.md
-fetched_at: '2026-12-20T07:38:39.648791+00:00'
+fetched_at: '2026-12-27T08:19:01.628193+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.420985Z'
+  evaluated_at: '2026-12-27T08:34:21.573078Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.420990Z'
-indexed_at: '2026-12-20T07:46:36.420994Z'
+  fetched_at: '2026-12-27T08:34:21.573084Z'
+indexed_at: '2026-12-27T08:34:21.573088Z'

@@ -15,17 +15,17 @@ prompt_preview: '---
   an AI assistant, when a draft "sounds like...'
 full_prompt_length: 7075
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/unslop-academic-writing/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/unslop-academic-writing/SKILL.md
-fetched_at: '2026-12-20T07:36:41.336214+00:00'
+fetched_at: '2026-12-27T08:15:28.237733+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.897141Z'
+  evaluated_at: '2026-12-27T08:34:20.752269Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.897146Z'
-indexed_at: '2026-12-20T07:46:34.897152Z'
+  fetched_at: '2026-12-27T08:34:20.752274Z'
+indexed_at: '2026-12-27T08:34:20.752280Z'
 ---

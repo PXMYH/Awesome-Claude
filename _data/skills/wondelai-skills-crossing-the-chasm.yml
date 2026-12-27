@@ -4,28 +4,27 @@ name: Crossing the Chasm Framework
 description: '**Geoffrey A. Moore** is a consultant, venture partner, and author whose
   work at The Chasm Group and Chasm Institute has shaped go-to-market strategy for
   enterprise technology companies for over 30 ye...'
-prompt_preview: '---
-
-  name: crossing-the-chasm
-
-  description: ''Navigate the technology adoption lifecycle from early adopters to
-  mainstream market. Use when the user mentions "crossing the chasm", "beachhead segment",
-  "whole product", "early adopters vs mainstream", "tech go-to-market", "bowling pin
-  strategy", "technology adoption lifecycle", "pragmatist buyers", "growth stalled
-  after early adopters", or "our go-to-market plan". Also trigger when planning go-to-market
-  for a technical product. Covers the D-Day analo...'
-full_prompt_length: 14465
+prompt_preview: "---\nname: crossing-the-chasm\ndescription: 'Load before you pick\
+  \ the first market for a tech product, plan its go-to-market, win mainstream buyers\
+  \ or line up references, even if the user gives all the facts. Use for \"growth\
+  \ stalled after early adopters\" or \"which segment first\". Naming or framing a\
+  \ product: obviously-awesome.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.6.0\"\n---\n\n# Crossing the Chasm Framework\n\nStrategic framework for marketing\
+  \ and selling disruptive technology produc..."
+full_prompt_length: 18537
 tools_mentioned:
+- Go
 - go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/crossing-the-chasm/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/crossing-the-chasm/SKILL.md
-fetched_at: '2026-12-20T07:45:26.718390+00:00'
+fetched_at: '2026-12-27T08:32:58.032184+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.076227Z'
+  evaluated_at: '2026-12-27T08:34:24.799406Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.076232Z'
-indexed_at: '2026-12-20T07:46:42.076236Z'
+  fetched_at: '2026-12-27T08:34:24.799411Z'
+indexed_at: '2026-12-27T08:34:24.799416Z'

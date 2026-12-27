@@ -28,10 +28,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-psychology-motivation/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-psychology-motivation/SKILL.md
-fetched_at: '2026-12-20T07:39:57.091092+00:00'
+fetched_at: '2026-12-27T08:21:49.671399+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.516935Z'
+  evaluated_at: '2026-12-27T08:34:22.115063Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.516940Z'
-indexed_at: '2026-12-20T07:46:37.516945Z'
+  fetched_at: '2026-12-27T08:34:22.115068Z'
+indexed_at: '2026-12-27T08:34:22.115073Z'
 ---

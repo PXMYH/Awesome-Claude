@@ -2,40 +2,37 @@
 id: nextflow
 slug: nextflow
 name: Nextflow
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `pacsomatic`: Operator toolkit for nf-core/pacsomatic matched tumor-normal
+  workflows from BAM inputs.'
 prompt_preview: '---
 
   name: nextflow
 
-  description: Builds, runs, and debugs Nextflow DSL2 pipelines and nf-core workflows.
-  Use for Nextflow, nf-core, .nf files, nextflow.config, processes/channels/operators,
-  samplesheets, nf-test, modules/subworkflows, container and executor configuration,
-  HPC/SLURM or cloud deployment, and failed or resumed pipeline runs.
-
-  license: Apache-2.0
-
-  compatibility: Requires Bash 3.2+, Java 17-26 and Nextflow. nf-core tools requires
-  Python 3.10+. Containers, scheduler access and network or...'
-full_prompt_length: 14905
+  description: Build, run, and debug Nextflow data pipelines and nf-core workflows
+  end to end. Use whenever the user mentions Nextflow, nf-core, .nf files, nextflow.config,
+  DSL2, processes/channels/operators, samplesheets, or wants to run a community pipeline
+  (e.g. nf-core/rnaseq, nf-core/sarek), write or test a module/subworkflow with nf-test,
+  configure executors/containers (Docker, Singularity/Apptainer, Conda, Wave), scale
+  a workflow to HPC/SLURM or cloud (AWS Batch, Google B...'
+full_prompt_length: 16306
 tools_mentioned:
-- Azure
 - docker
-- java
 - Java
-- Docker
-- Python
-- AWS
+- Azure
 - Kubernetes
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- Python
+- java
+- Docker
+- AWS
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/nextflow/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/nextflow/SKILL.md
-fetched_at: '2026-12-20T07:35:52.486483+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/nextflow/SKILL.md
+fetched_at: '2026-12-27T08:14:54.345617+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.415623Z'
+  evaluated_at: '2026-12-27T08:34:20.643291Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.415628Z'
-indexed_at: '2026-12-20T07:46:34.415634Z'
+  fetched_at: '2026-12-27T08:34:20.643296Z'
+indexed_at: '2026-12-27T08:34:20.643301Z'
 ---

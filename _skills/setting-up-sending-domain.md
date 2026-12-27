@@ -14,17 +14,17 @@ prompt_preview: "---\nname: setting-up-sending-domain\ndescription: >-\n  Use wh
   \ **add the complete set** as given..."
 full_prompt_length: 4975
 tools_mentioned:
-- aws
 - AWS
+- aws
 category: community
 category_display: Community
 source_repo: mailtrap/mailtrap-skills
 source_path: skills/setting-up-sending-domain/SKILL.md
 source_url: https://github.com/mailtrap/mailtrap-skills/blob/main/skills/setting-up-sending-domain/SKILL.md
-fetched_at: '2026-12-20T07:40:35.372063+00:00'
+fetched_at: '2026-12-27T08:23:09.226474+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.920185Z'
+  evaluated_at: '2026-12-27T08:34:22.336061Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.920190Z'
-indexed_at: '2026-12-20T07:46:37.920195Z'
+  fetched_at: '2026-12-27T08:34:22.336066Z'
+indexed_at: '2026-12-27T08:34:22.336070Z'
 ---

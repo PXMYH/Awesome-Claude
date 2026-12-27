@@ -1,32 +1,31 @@
 ---
 id: ml-paper-writing
 slug: ml-paper-writing
-name: ML Paper Writing for Top AI Conferences
-description: '- `systems-paper-writing`: Provides paragraph-level structural blueprints
-  for 10-12 page systems papers targeting OSDI, SOSP, ASPLOS, NSDI, and EuroSys.'
-prompt_preview: "---\nname: ml-paper-writing\ndescription: Write publication-ready\
-  \ ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers\
-  \ from research repos, structuring arguments, verifying citations, or preparing\
-  \ camera-ready submissions. For systems venues (OSDI, NSDI, ASPLOS, SOSP), use systems-paper-writing\
-  \ instead.\nlicense: MIT\nmetadata:\n  version: 1.2.0\n  category: research-writing\n\
-  \  maintainer: Kalaris Labs\n  tags: Academic Writing, NeurIPS, ICML, ICLR, ACL,\
-  \ AAAI, COLM, LaTeX, Pap..."
-full_prompt_length: 19783
+name: ML paper writing
+description: '| Skill | Switch when |'
+prompt_preview: '---
+
+  name: ml-paper-writing
+
+  description: Help authors plan, draft and check machine-learning papers for NeurIPS,
+  ICML, ICLR, ACL/ARR and AAAI. Every section is built from the authors'' own results
+  and verified citations, with venue limits read from references/facts.yaml and checked
+  against the current call. Use when the user says "NeurIPS paper", "ICML submission",
+  "ICLR paper", "ACL ARR paper", "AAAI paper", "ML paper abstract", "paper checklist",
+  "camera-ready for an ML conference", or "convert...'
+full_prompt_length: 10165
 tools_mentioned:
-- python
-- react
 - Python
-- rest
-- go
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/ml-paper-writing/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/ml-paper-writing/SKILL.md
-fetched_at: '2026-12-20T07:36:22.264242+00:00'
+fetched_at: '2026-12-27T08:14:48.273846+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.760532Z'
+  evaluated_at: '2026-12-27T08:34:20.633620Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.760538Z'
-indexed_at: '2026-12-20T07:46:34.760543Z'
+  fetched_at: '2026-12-27T08:34:20.633624Z'
+indexed_at: '2026-12-27T08:34:20.633627Z'
 ---

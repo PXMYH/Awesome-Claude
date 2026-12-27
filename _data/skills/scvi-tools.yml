@@ -1,34 +1,30 @@
 id: scvi-tools
 slug: scvi-tools
 name: scvi-tools
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `scanpy`: Standard single-cell RNA-seq analysis pipeline.'
 prompt_preview: '---
 
   name: scvi-tools
 
-  description: Fits probabilistic models for single-cell omics, including scVI batch
-  integration, scANVI annotation, totalVI CITE-seq, MultiVI RNA/ATAC integration,
-  and posterior differential expression. Use for generative modeling, reference mapping,
-  multimodal analysis, or model-based uncertainty; use scanpy for standard preprocessing
-  and exploratory analysis.
-
-  license: BSD-3-Clause license
-
-  compatibility: Requires Python 3.12+ and scvi-tools with model-specific dependencies....'
-full_prompt_length: 10233
+  description: Trains and applies scvi-tools probabilistic deep generative models
+  (scVI, scANVI, totalVI, MultiVI, PeakVI, DestVI, Solo, CellAssign, MrVI and others)
+  on AnnData or MuData single-cell data using PyTorch. Covers batch correction, integration,
+  cell type annotation, probabilistic differential expression, and scRNA-seq, ATAC-seq,
+  CITE-seq, spatial and methylation data. Use when integrating batches or datasets
+  with scVI, annotating cells with scANVI, jointly modeling...'
+full_prompt_length: 10847
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/scvi-tools/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scvi-tools/SKILL.md
-fetched_at: '2026-12-20T07:36:00.620778+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/scvi-tools/SKILL.md
+fetched_at: '2026-12-27T08:15:20.239489+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.562098Z'
+  evaluated_at: '2026-12-27T08:34:20.720034Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.562103Z'
-indexed_at: '2026-12-20T07:46:34.562108Z'
+  fetched_at: '2026-12-27T08:34:20.720040Z'
+indexed_at: '2026-12-27T08:34:20.720046Z'

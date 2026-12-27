@@ -15,17 +15,17 @@ prompt_preview: '---
   ''inner day'' block, and Bennett''s own warnings about overre...'
 full_prompt_length: 5714
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/bennett-time-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/bennett-time-audit/SKILL.md
-fetched_at: '2026-12-20T07:40:56.142872+00:00'
+fetched_at: '2026-12-27T08:23:53.281274+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.236777Z'
+  evaluated_at: '2026-12-27T08:34:22.521828Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.236783Z'
-indexed_at: '2026-12-20T07:46:38.236788Z'
+  fetched_at: '2026-12-27T08:34:22.521833Z'
+indexed_at: '2026-12-27T08:34:22.521837Z'
 ---

@@ -20,10 +20,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/building-secure-contracts/skills/secure-workflow-guide/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/building-secure-contracts/skills/secure-workflow-guide/SKILL.md
-fetched_at: '2026-12-20T07:44:45.996815+00:00'
+fetched_at: '2026-12-27T08:31:59.719245+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.629941Z'
+  evaluated_at: '2026-12-27T08:34:24.571837Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.629947Z'
-indexed_at: '2026-12-20T07:46:41.629955Z'
+  fetched_at: '2026-12-27T08:34:24.571843Z'
+indexed_at: '2026-12-27T08:34:24.571848Z'

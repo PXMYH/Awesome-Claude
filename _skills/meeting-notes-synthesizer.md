@@ -21,15 +21,15 @@ prompt_preview: '---
   to transform noisy, m...'
 full_prompt_length: 3848
 tools_mentioned: []
-category: 08-business-product
-category_display: 08 Business Product
+category: business-product
+category_display: Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/meeting-notes-synthesizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/meeting-notes-synthesizer.md
-fetched_at: '2026-12-26T08:09:44.235856Z'
+fetched_at: '2026-12-27T08:16:30.967978+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.563511Z'
+  evaluated_at: '2026-12-27T08:34:21.000694Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,10 +39,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27539
+  forks: 3163
+  open_issues: 15
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.563533Z'
+  fetched_at: '2026-12-27T08:33:36.818352Z'
+indexed_at: '2026-12-27T08:34:21.000704Z'
 ---

@@ -4,31 +4,29 @@ name: High Performance Browser Networking Framework
 description: '**Ilya Grigorik** is a web performance engineer who spent over a decade
   at Google working on Chrome, web platform performance, and HTTP standards, and co-chaired
   the W3C Web Performance Working Group....'
-prompt_preview: '---
-
-  name: high-perf-browser
-
-  description: ''Optimize web performance through network protocols, resource loading,
-  and browser rendering internals. Use when the user mentions "my site is slow", "Core
-  Web Vitals", "HTTP/2 or HTTP/3", "resource hints", "network latency", "render blocking",
-  "TCP/TLS optimization", "service worker", "Cache-Control or caching strategy", or
-  "critical rendering path". Also trigger when diagnosing slow page loads, optimizing
-  time to first byte, choosing between WebSocket a...'
-full_prompt_length: 15987
+prompt_preview: "---\nname: high-perf-browser\ndescription: 'Load before you speed\
+  \ up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or\
+  \ CDN caching or pick WebSockets or server-sent events, even with all the facts\
+  \ given. Use for \"my site is slow\" or \"clicks feel laggy\". Backend or database\
+  \ overload: system-design.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.6.0\"\n---\n\n# High Performance Browser Networking Framework\n\nA systematic\
+  \ approach to web performance grounded in how bro..."
+full_prompt_length: 20965
 tools_mentioned:
-- rest
-- WebSocket
 - JavaScript
 - Redis
+- rest
+- WebSocket
+- go
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/high-perf-browser/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/high-perf-browser/SKILL.md
-fetched_at: '2026-12-20T07:45:28.506045+00:00'
+fetched_at: '2026-12-27T08:33:00.509556+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.108151Z'
+  evaluated_at: '2026-12-27T08:34:24.821480Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.108156Z'
-indexed_at: '2026-12-20T07:46:42.108161Z'
+  fetched_at: '2026-12-27T08:34:24.821485Z'
+indexed_at: '2026-12-27T08:34:24.821491Z'

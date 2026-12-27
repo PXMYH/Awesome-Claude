@@ -28,10 +28,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cs-health-scorecard/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cs-health-scorecard/SKILL.md
-fetched_at: '2026-12-20T07:41:49.940190+00:00'
+fetched_at: '2026-12-27T08:25:50.071849+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.162171Z'
+  evaluated_at: '2026-12-27T08:34:23.047197Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.162177Z'
-indexed_at: '2026-12-20T07:46:39.162181Z'
+  fetched_at: '2026-12-27T08:34:23.047202Z'
+indexed_at: '2026-12-27T08:34:23.047207Z'
 ---

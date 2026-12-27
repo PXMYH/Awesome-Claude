@@ -19,10 +19,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/tool-foundation-sprint-approach-options/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/tool-foundation-sprint-approach-options/SKILL.md
-fetched_at: '2026-12-20T07:44:14.565715+00:00'
+fetched_at: '2026-12-27T08:31:07.712499+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.350816Z'
+  evaluated_at: '2026-12-27T08:34:24.422516Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.350821Z'
-indexed_at: '2026-12-20T07:46:41.350830Z'
+  fetched_at: '2026-12-27T08:34:24.422522Z'
+indexed_at: '2026-12-27T08:34:24.422534Z'
 ---

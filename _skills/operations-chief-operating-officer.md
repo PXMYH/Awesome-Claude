@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/operations/skills/chief-operating-officer/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/operations/skills/chief-operating-officer/SKILL.md
-fetched_at: '2026-12-20T07:38:20.184014+00:00'
+fetched_at: '2026-12-27T08:18:25.603716+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.128643Z'
+  evaluated_at: '2026-12-27T08:34:21.425765Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.128649Z'
-indexed_at: '2026-12-20T07:46:36.128654Z'
+  fetched_at: '2026-12-27T08:34:21.425770Z'
+indexed_at: '2026-12-27T08:34:21.425776Z'
 ---

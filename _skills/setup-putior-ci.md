@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/setup-putior-ci/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/setup-putior-ci/SKILL.md
-fetched_at: '2026-12-20T07:43:57.214446+00:00'
+fetched_at: '2026-12-27T08:30:34.985327+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.096910Z'
+  evaluated_at: '2026-12-27T08:34:24.299318Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.096916Z'
-indexed_at: '2026-12-20T07:46:41.096926Z'
+  fetched_at: '2026-12-27T08:34:24.299324Z'
+indexed_at: '2026-12-27T08:34:24.299329Z'
 ---

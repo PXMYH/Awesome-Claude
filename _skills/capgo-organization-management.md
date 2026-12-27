@@ -17,10 +17,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capgo-organization-management/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capgo-organization-management/SKILL.md
-fetched_at: '2026-12-20T07:35:10.023784+00:00'
+fetched_at: '2026-12-27T08:12:09.323818+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.877697Z'
+  evaluated_at: '2026-12-27T08:34:20.132724Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.877703Z'
-indexed_at: '2026-12-20T07:46:33.877708Z'
+  fetched_at: '2026-12-27T08:34:20.132730Z'
+indexed_at: '2026-12-27T08:34:20.132736Z'
 ---

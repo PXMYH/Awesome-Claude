@@ -10,8 +10,8 @@ prompt_preview: "---\nname: prospecting\ndescription: \"When the user wants to f
   \ verification, account research. Verify emails before a sequence, never scrape\
   \ LinkedIn: define audiences in Sales Navigator and pull contacts from licensed\
   \ data. For outreach, see cold-email. For competitor research, see competitor-profiling.\"\
-  \nmetadata:\n  version: 1.9.0\n--..."
-full_prompt_length: 22297
+  \nmetadata:\n  version: 1.10.0\n-..."
+full_prompt_length: 25056
 tools_mentioned:
 - rest
 category: community
@@ -19,10 +19,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/prospecting/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/prospecting/SKILL.md
-fetched_at: '2026-12-20T07:38:48.125339+00:00'
+fetched_at: '2026-12-27T08:19:20.221188+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.554405Z'
+  evaluated_at: '2026-12-27T08:34:21.625207Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.554410Z'
-indexed_at: '2026-12-20T07:46:36.554414Z'
+  fetched_at: '2026-12-27T08:34:21.625212Z'
+indexed_at: '2026-12-27T08:34:21.625216Z'
 ---

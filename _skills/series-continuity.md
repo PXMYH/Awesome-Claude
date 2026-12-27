@@ -32,10 +32,10 @@ category_display: Community
 source_repo: danjdewhurst/story-skills
 source_path: skills/series-continuity/SKILL.md
 source_url: https://github.com/danjdewhurst/story-skills/blob/main/skills/series-continuity/SKILL.md
-fetched_at: '2026-12-20T07:38:53.401510+00:00'
+fetched_at: '2026-12-27T08:19:29.006729+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.620075Z'
+  evaluated_at: '2026-12-27T08:34:21.657090Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.620081Z'
-indexed_at: '2026-12-20T07:46:36.620089Z'
+  fetched_at: '2026-12-27T08:34:21.657095Z'
+indexed_at: '2026-12-27T08:34:21.657100Z'
 ---

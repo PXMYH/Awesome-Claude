@@ -18,10 +18,10 @@ category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/competitor-profiling/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md
-fetched_at: '2026-12-20T07:38:44.751901+00:00'
+fetched_at: '2026-12-27T08:19:12.101722+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.489017Z'
+  evaluated_at: '2026-12-27T08:34:21.602690Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.489022Z'
-indexed_at: '2026-12-20T07:46:36.489027Z'
+  fetched_at: '2026-12-27T08:34:21.602695Z'
+indexed_at: '2026-12-27T08:34:21.602700Z'
 ---

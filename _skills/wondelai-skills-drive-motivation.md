@@ -5,28 +5,26 @@ name: Drive Motivation Framework
 description: '**Daniel H. Pink** is the author of seven books, including four New
   York Times bestsellers. *Drive*, translated into 40+ languages, changed how organizations
   think about motivation, and his TED Talk o...'
-prompt_preview: '---
-
-  name: drive-motivation
-
-  description: ''Design motivation systems using Autonomy, Mastery, and Purpose (AMP)
-  for products and teams. Use when the user mentions "intrinsic motivation", "gamification
-  isnt working", "rewards arent working", "autonomy", "mastery", "purpose-driven",
-  "my team is disengaged", or "how do I motivate people". Also trigger when designing
-  onboarding progression, fixing broken gamification, or building team structures
-  that sustain high performance. Covers why carrot-and-sti...'
-full_prompt_length: 12389
+prompt_preview: "---\nname: drive-motivation\ndescription: 'Load before you design\
+  \ or judge a bonus, commission or reward plan, revive a disengaged team, or fix\
+  \ failing points and badges, even with all the facts given. Use for \"the bonus\
+  \ backfired\" or \"motivate people without paying more\". For daily-habit product\
+  \ loops, see hooked-ux.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.6.0\"\n---\n\n# Drive Motivation Framework\n\nDesign motivation systems for\
+  \ products, teams, and organizations using the science of..."
+full_prompt_length: 16731
 tools_mentioned:
+- go
 - rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/drive-motivation/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/drive-motivation/SKILL.md
-fetched_at: '2026-12-20T07:45:27.560250+00:00'
+fetched_at: '2026-12-27T08:32:59.266884+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.090264Z'
+  evaluated_at: '2026-12-27T08:34:24.809247Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.090269Z'
-indexed_at: '2026-12-20T07:46:42.090274Z'
+  fetched_at: '2026-12-27T08:34:24.809252Z'
+indexed_at: '2026-12-27T08:34:24.809257Z'
 ---

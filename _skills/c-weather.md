@@ -47,10 +47,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-weather/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-weather/SKILL.md
-fetched_at: '2026-12-20T07:39:00.983716+00:00'
+fetched_at: '2026-12-27T08:19:44.202450+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.729060Z'
+  evaluated_at: '2026-12-27T08:34:21.706040Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -64,6 +64,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.729065Z'
-indexed_at: '2026-12-20T07:46:36.729069Z'
+  fetched_at: '2026-12-27T08:34:21.706045Z'
+indexed_at: '2026-12-27T08:34:21.706050Z'
 ---

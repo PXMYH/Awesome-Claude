@@ -11,24 +11,24 @@ prompt_preview: "---\nname: docs-as-marketing\ndescription: |\n  Transform docum
   , \"developer documentation\", \"..."
 full_prompt_length: 10438
 tools_mentioned:
+- Node.js
+- JavaScript
+- Ruby
+- javascript
 - node.js
 - React
-- Go
-- Python
 - PHP
-- javascript
-- Ruby
-- JavaScript
-- Node.js
+- Python
+- Go
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/docs-as-marketing/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/docs-as-marketing/SKILL.md
-fetched_at: '2026-12-20T07:40:21.767635+00:00'
+fetched_at: '2026-12-27T08:22:41.715692+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.800646Z'
+  evaluated_at: '2026-12-27T08:34:22.267640Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.800651Z'
-indexed_at: '2026-12-20T07:46:37.800656Z'
+  fetched_at: '2026-12-27T08:34:22.267645Z'
+indexed_at: '2026-12-27T08:34:22.267650Z'

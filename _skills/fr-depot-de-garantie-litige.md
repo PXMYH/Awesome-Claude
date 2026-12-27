@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/fr-depot-de-garantie-litige/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/fr-depot-de-garantie-litige/SKILL.md
-fetched_at: '2026-12-20T07:42:28.564277+00:00'
+fetched_at: '2026-12-27T08:27:16.362741+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.815951Z'
+  evaluated_at: '2026-12-27T08:34:23.561495Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.815956Z'
-indexed_at: '2026-12-20T07:46:39.815961Z'
+  fetched_at: '2026-12-27T08:34:23.561500Z'
+indexed_at: '2026-12-27T08:34:23.561504Z'
 ---

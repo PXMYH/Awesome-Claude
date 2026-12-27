@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/huawen-business-writing/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/huawen-business-writing/SKILL.md
-fetched_at: '2026-12-20T07:42:40.581940+00:00'
+fetched_at: '2026-12-27T08:27:43.484551+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.020709Z'
+  evaluated_at: '2026-12-27T08:34:23.675059Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.020714Z'
-indexed_at: '2026-12-20T07:46:40.020719Z'
+  fetched_at: '2026-12-27T08:34:23.675064Z'
+indexed_at: '2026-12-27T08:34:23.675070Z'
 ---

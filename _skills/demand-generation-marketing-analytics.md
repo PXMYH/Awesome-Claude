@@ -32,10 +32,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/demand-generation/skills/marketing-analytics/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/demand-generation/skills/marketing-analytics/SKILL.md
-fetched_at: '2026-12-20T07:38:10.542108+00:00'
+fetched_at: '2026-12-27T08:18:07.978987+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.970880Z'
+  evaluated_at: '2026-12-27T08:34:21.333435Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,6 +49,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.970886Z'
-indexed_at: '2026-12-20T07:46:35.970891Z'
+  fetched_at: '2026-12-27T08:34:21.333440Z'
+indexed_at: '2026-12-27T08:34:21.333446Z'
 ---

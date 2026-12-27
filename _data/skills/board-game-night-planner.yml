@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/board-game-night-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/board-game-night-planner/SKILL.md
-fetched_at: '2026-12-20T07:40:57.713878+00:00'
+fetched_at: '2026-12-27T08:23:56.246609+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.263824Z'
+  evaluated_at: '2026-12-27T08:34:22.540233Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.263829Z'
-indexed_at: '2026-12-20T07:46:38.263834Z'
+  fetched_at: '2026-12-27T08:34:22.540238Z'
+indexed_at: '2026-12-27T08:34:22.540247Z'

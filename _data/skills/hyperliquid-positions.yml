@@ -15,20 +15,20 @@ prompt_preview: '---
   closes, protection checks and margin questions.
 
   licens...'
-full_prompt_length: 11693
+full_prompt_length: 11989
 tools_mentioned:
+- Python
 - python
 - TypeScript
-- Python
 category: community
 category_display: Community
 source_repo: galleonlabs/hypergrok-trading-desk
 source_path: skills/hyperliquid-positions/SKILL.md
 source_url: https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-positions/SKILL.md
-fetched_at: '2026-12-20T07:39:22.950118+00:00'
+fetched_at: '2026-12-27T08:20:31.740921+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.044907Z'
+  evaluated_at: '2026-12-27T08:34:21.866368Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.044912Z'
-indexed_at: '2026-12-20T07:46:37.044917Z'
+  fetched_at: '2026-12-27T08:34:21.866373Z'
+indexed_at: '2026-12-27T08:34:21.866378Z'

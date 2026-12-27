@@ -2,34 +2,32 @@
 id: scientific-writing
 slug: scientific-writing
 name: Scientific Writing
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `peer-review`: Prepare evidence-bounded, constructive peer-review
+  drafts and structured manuscript assessments.'
 prompt_preview: '---
 
   name: scientific-writing
 
-  description: Drafts, revises, and audits scientific manuscripts or reports with
-  explicit evidence provenance, reporting-guideline coverage, authorship accountability,
-  confidentiality controls, and local consistency checks. Use for manuscript sections,
-  references, declarations, tables, figures, or submission preparation when scientific
-  accuracy and traceability matter.
-
-  license: MIT
-
-  compatibility: Requires Python 3.11+ only for optional dependency-free local CLIs;
-  core...'
-full_prompt_length: 14895
+  description: Draft, revise, and audit scientific manuscripts with explicit evidence
+  provenance, reporting-guideline coverage (CONSORT, STROBE, PRISMA-ScR, CARE, SPIRIT
+  and more), authorship accountability, confidentiality controls, and local consistency
+  and word-budget checks. Routes by paper type - original research article, short
+  communication or letter, narrative review, scoping review, methods or protocol paper,
+  case report, replication, negative results, tutoria...'
+full_prompt_length: 21429
 tools_mentioned:
+- go
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/scientific-writing/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-writing/SKILL.md
-fetched_at: '2026-12-20T07:36:00.047758+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/scientific-writing/SKILL.md
+fetched_at: '2026-12-27T08:15:19.283039+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.550961Z'
+  evaluated_at: '2026-12-27T08:34:20.715508Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.550967Z'
-indexed_at: '2026-12-20T07:46:34.550976Z'
+  fetched_at: '2026-12-27T08:34:20.715513Z'
+indexed_at: '2026-12-27T08:34:20.715518Z'
 ---

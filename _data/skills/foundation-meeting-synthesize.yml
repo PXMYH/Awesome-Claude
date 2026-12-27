@@ -20,10 +20,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/foundation-meeting-synthesize/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/foundation-meeting-synthesize/SKILL.md
-fetched_at: '2026-12-20T07:44:11.267691+00:00'
+fetched_at: '2026-12-27T08:31:01.391966+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.297453Z'
+  evaluated_at: '2026-12-27T08:34:24.390466Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.297458Z'
-indexed_at: '2026-12-20T07:46:41.297463Z'
+  fetched_at: '2026-12-27T08:34:24.390471Z'
+indexed_at: '2026-12-27T08:34:24.390475Z'

@@ -29,10 +29,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/modern-cpp/skills/modern-cpp/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/modern-cpp/skills/modern-cpp/SKILL.md
-fetched_at: '2026-12-20T07:44:52.498384+00:00'
+fetched_at: '2026-12-27T08:32:09.704248+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.693738Z'
+  evaluated_at: '2026-12-27T08:34:24.595636Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.693743Z'
-indexed_at: '2026-12-20T07:46:41.693748Z'
+  fetched_at: '2026-12-27T08:34:24.595641Z'
+indexed_at: '2026-12-27T08:34:24.595646Z'
 ---

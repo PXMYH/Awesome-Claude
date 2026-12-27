@@ -39,10 +39,10 @@ category_display: Community
 source_repo: jnMetaCode/shellward
 source_path: skills/security-guide/SKILL.md
 source_url: https://github.com/jnMetaCode/shellward/blob/main/skills/security-guide/SKILL.md
-fetched_at: '2026-12-20T07:40:18.136488+00:00'
+fetched_at: '2026-12-27T08:22:32.634489+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.751386Z'
+  evaluated_at: '2026-12-27T08:34:22.242049Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -56,5 +56,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.751391Z'
-indexed_at: '2026-12-20T07:46:37.751401Z'
+  fetched_at: '2026-12-27T08:34:22.242055Z'
+indexed_at: '2026-12-27T08:34:22.242063Z'

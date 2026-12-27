@@ -17,17 +17,17 @@ prompt_preview: '---
   в Антиплагиате без потери смысла и без гарантий об...'
 full_prompt_length: 17044
 tools_mentioned:
-- python
 - Redis
+- python
 category: community
 category_display: Community
 source_repo: Vladimir-Human/humanizer-ru
 source_path: skills/humanizer-ru/SKILL.md
 source_url: https://github.com/Vladimir-Human/humanizer-ru/blob/main/skills/humanizer-ru/SKILL.md
-fetched_at: '2026-12-20T07:36:59.744099+00:00'
+fetched_at: '2026-12-27T08:16:00.428235+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.072397Z'
+  evaluated_at: '2026-12-27T08:34:20.830342Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.072402Z'
-indexed_at: '2026-12-20T07:46:35.072411Z'
+  fetched_at: '2026-12-27T08:34:20.830347Z'
+indexed_at: '2026-12-27T08:34:20.830352Z'
 ---

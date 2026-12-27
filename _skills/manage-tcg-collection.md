@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/manage-tcg-collection/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/manage-tcg-collection/SKILL.md
-fetched_at: '2026-12-20T07:43:42.027192+00:00'
+fetched_at: '2026-12-27T08:29:59.392872+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.845453Z'
+  evaluated_at: '2026-12-27T08:34:24.172407Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.845458Z'
-indexed_at: '2026-12-20T07:46:40.845463Z'
+  fetched_at: '2026-12-27T08:34:24.172412Z'
+indexed_at: '2026-12-27T08:34:24.172418Z'
 ---

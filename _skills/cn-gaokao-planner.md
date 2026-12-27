@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-gaokao-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-gaokao-planner/SKILL.md
-fetched_at: '2026-12-20T07:41:21.191078+00:00'
+fetched_at: '2026-12-27T08:24:51.107283+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.681795Z'
+  evaluated_at: '2026-12-27T08:34:22.765928Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.681801Z'
-indexed_at: '2026-12-20T07:46:38.681805Z'
+  fetched_at: '2026-12-27T08:34:22.765933Z'
+indexed_at: '2026-12-27T08:34:22.765939Z'
 ---

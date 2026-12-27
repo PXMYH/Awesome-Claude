@@ -2,9 +2,9 @@
 id: peft-fine-tuning
 slug: peft-fine-tuning
 name: PEFT (Parameter-Efficient Fine-Tuning)
-description: '- `unsloth`: Provides guidance on fine-tuning large language models
-  with Unsloth, a library for faster, lower-memory training using LoRA and QLoRA,
-  base…'
+description: '- `llm-finetuning-frontends`: Config-driven LLM fine-tuning front-ends:
+  Unsloth (fast low-memory LoRA/QLoRA), Axolotl (YAML configs, DPO/KTO/ORPO/GRPO,
+  multi-GPU), LLaMA…'
 prompt_preview: '---
 
   name: peft-fine-tuning
@@ -15,18 +15,19 @@ prompt_preview: '---
   serving, and integration with TRL SFTTrainer, Axolotl, and vLLM. Use when fine-tuning
   7B-70B models on limited GPU memory, when running QLoRA on a single 24GB GPU, when
   choosing LoRA rank and alpha, when merging or sw...'
-full_prompt_length: 13095
+full_prompt_length: 13032
 tools_mentioned:
+- Python
 - python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/peft-fine-tuning/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/peft-fine-tuning/SKILL.md
-fetched_at: '2026-12-20T07:36:27.968304+00:00'
+fetched_at: '2026-12-27T08:15:02.727334+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.802755Z'
+  evaluated_at: '2026-12-27T08:34:20.665231Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.802761Z'
-indexed_at: '2026-12-20T07:46:34.802766Z'
+  fetched_at: '2026-12-27T08:34:20.665237Z'
+indexed_at: '2026-12-27T08:34:20.665242Z'
 ---

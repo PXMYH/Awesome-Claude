@@ -11,17 +11,17 @@ prompt_preview: "---\nname: suede-ai-seo\ndescription: \"Suede Answer Engine Opt
   \nmetadata:\n  display-name: \"Suede Answer Engine Optimization Skills\"\n  versio..."
 full_prompt_length: 18415
 tools_mentioned:
-- rest
 - JavaScript
+- rest
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-ai-seo/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ai-seo/SKILL.md
-fetched_at: '2026-12-20T07:35:24.923487+00:00'
+fetched_at: '2026-12-27T08:12:37.303833+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.011845Z'
+  evaluated_at: '2026-12-27T08:34:20.219863Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.011850Z'
-indexed_at: '2026-12-20T07:46:34.011860Z'
+  fetched_at: '2026-12-27T08:34:20.219869Z'
+indexed_at: '2026-12-27T08:34:20.219879Z'
 ---

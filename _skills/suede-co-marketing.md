@@ -7,10 +7,10 @@ prompt_preview: "---\nname: suede-co-marketing\ndescription: \"Suede Co-Marketin
   \ Skills. Use when asked to \\\"find co-marketing partners\\\" or plan a joint campaign:\
   \ evidence-backed fit, reciprocal value, format, roles, consent, shared KPIs and\
   \ content. NOT FOR: affiliate/referral programs (suede-referrals), software release\
-  \ packaging (suede-launch-packaging), or partner-facing sales collateral (suede-sales-enablement).\"\
+  \ packaging (release preparation), or partner-facing sales collateral (suede-sales-enablement).\"\
   \nmetadata:\n  display-name: \"Suede Co-Marketing Skills\"\n  version: 2.1.0\n---\n\
-  \n# Suede Co-Marketing..."
-full_prompt_length: 13105
+  \n# Suede Co-Marketing Sk..."
+full_prompt_length: 13097
 tools_mentioned:
 - go
 category: community
@@ -18,10 +18,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-co-marketing/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-co-marketing/SKILL.md
-fetched_at: '2026-12-20T07:35:26.177655+00:00'
+fetched_at: '2026-12-27T08:12:39.942407+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.032568Z'
+  evaluated_at: '2026-12-27T08:34:20.231505Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,6 +35,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.032573Z'
-indexed_at: '2026-12-20T07:46:34.032578Z'
+  fetched_at: '2026-12-27T08:34:20.231511Z'
+indexed_at: '2026-12-27T08:34:20.231516Z'
 ---

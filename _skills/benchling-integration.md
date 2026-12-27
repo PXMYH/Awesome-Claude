@@ -13,19 +13,19 @@ prompt_preview: "---\nname: benchling-integration\ndescription: Benchling Python
   \ \"1.7\"\n  last-reviewed: \"2..."
 full_prompt_length: 8533
 tools_mentioned:
-- python
+- AWS
 - REST
 - Python
-- AWS
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/benchling-integration/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/benchling-integration/SKILL.md
-fetched_at: '2026-12-20T07:35:42.597766+00:00'
+fetched_at: '2026-12-27T08:13:09.431949+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.237474Z'
+  evaluated_at: '2026-12-27T08:34:20.337868Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.237479Z'
-indexed_at: '2026-12-20T07:46:34.237484Z'
+  fetched_at: '2026-12-27T08:34:20.337874Z'
+indexed_at: '2026-12-27T08:34:20.337882Z'
 ---

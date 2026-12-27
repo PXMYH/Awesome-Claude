@@ -13,17 +13,17 @@ prompt_preview: "---\nname: openai-image-gen\ndescription: Generate images via O
   ,\n        \"install\":\n          [\n            {..."
 full_prompt_length: 2819
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: swarmclawai/swarmclaw
 source_path: skills/openai-image-gen/SKILL.md
 source_url: https://github.com/swarmclawai/swarmclaw/blob/main/skills/openai-image-gen/SKILL.md
-fetched_at: '2026-12-20T07:44:35.942753+00:00'
+fetched_at: '2026-12-27T08:31:44.470280+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.555669Z'
+  evaluated_at: '2026-12-27T08:34:24.521684Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.555675Z'
-indexed_at: '2026-12-20T07:46:41.555684Z'
+  fetched_at: '2026-12-27T08:34:24.521689Z'
+indexed_at: '2026-12-27T08:34:24.521694Z'
 ---

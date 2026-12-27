@@ -37,10 +37,10 @@ category_display: Community
 source_repo: imbue-ai/blueprint
 source_path: skills/blueprint-generate/SKILL.md
 source_url: https://github.com/imbue-ai/blueprint/blob/main/skills/blueprint-generate/SKILL.md
-fetched_at: '2026-12-20T07:40:08.781818+00:00'
+fetched_at: '2026-12-27T08:22:16.335838+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.675874Z'
+  evaluated_at: '2026-12-27T08:34:22.198941Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,6 +54,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.675879Z'
-indexed_at: '2026-12-20T07:46:37.675884Z'
+  fetched_at: '2026-12-27T08:34:22.198946Z'
+indexed_at: '2026-12-27T08:34:22.198951Z'
 ---

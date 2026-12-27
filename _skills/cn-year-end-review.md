@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-year-end-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-year-end-review/SKILL.md
-fetched_at: '2026-12-20T07:41:36.295086+00:00'
+fetched_at: '2026-12-27T08:25:24.975288+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.939583Z'
+  evaluated_at: '2026-12-27T08:34:22.904939Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.939588Z'
-indexed_at: '2026-12-20T07:46:38.939593Z'
+  fetched_at: '2026-12-27T08:34:22.904945Z'
+indexed_at: '2026-12-27T08:34:22.904950Z'
 ---

@@ -1,34 +1,34 @@
 id: pufferlib
 slug: pufferlib
 name: PufferLib
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `stable-baselines3`: Production-ready reinforcement learning algorithms
+  (PPO, SAC, DQN, TD3, DDPG, A2C) with scikit-learn-like API.'
 prompt_preview: '---
 
   name: pufferlib
 
   description: Version-aware guidance for PufferLib reinforcement-learning environments,
   vectorization, policies, PuffeRL training, evaluation, and safe checkpoint review.
-  Covers the native 5.0 build and environment API, published 3.0.0 Gymnasium/PettingZoo
-  adaptation, and a pinned historical 4.0 profile.
+  Use when adapting Gymnasium/PettingZoo environments to published PufferLib 3.0.0
+  or working with the redesigned native 4.0 source line.
 
   license: MIT
 
-  compatibility: Bundled CLIs require Python 3.10+ (standard library only). PufferLib
-  5.0 requires a native C/CUDA toolchain; CPU builds support evaluation, not tra...'
-full_prompt_length: 15598
+  compatibility: Bundled CLIs require Python 3.10+ and use only the standard library.
+  Published pufferlib 3.0.0 supports Python >=3.9 but ships as a native-code so...'
+full_prompt_length: 11995
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pufferlib/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pufferlib/SKILL.md
-fetched_at: '2026-12-20T07:35:56.311477+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pufferlib/SKILL.md
+fetched_at: '2026-12-27T08:15:05.867975+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.481257Z'
+  evaluated_at: '2026-12-27T08:34:20.678238Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,5 +42,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.481262Z'
-indexed_at: '2026-12-20T07:46:34.481267Z'
+  fetched_at: '2026-12-27T08:34:20.678243Z'
+indexed_at: '2026-12-27T08:34:20.678249Z'

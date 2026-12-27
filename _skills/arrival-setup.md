@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/arrival-setup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/arrival-setup/SKILL.md
-fetched_at: '2026-12-20T07:40:51.540108+00:00'
+fetched_at: '2026-12-27T08:23:42.362115+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.160449Z'
+  evaluated_at: '2026-12-27T08:34:22.478352Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.160454Z'
-indexed_at: '2026-12-20T07:46:38.160459Z'
+  fetched_at: '2026-12-27T08:34:22.478357Z'
+indexed_at: '2026-12-27T08:34:22.478362Z'
 ---

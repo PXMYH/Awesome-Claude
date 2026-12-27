@@ -13,22 +13,22 @@ prompt_preview: "---\nname: annotate-source-files\ndescription: >\n  Add PUT wor
   \  source files, or when documenting da..."
 full_prompt_length: 12131
 tools_mentioned:
-- Rust
-- Go
 - Java
-- Python
-- typescript
 - javascript
+- Rust
 - go
+- Python
+- Go
+- typescript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/annotate-source-files/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/annotate-source-files/SKILL.md
-fetched_at: '2026-12-20T07:43:13.470765+00:00'
+fetched_at: '2026-12-27T08:29:00.130535+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.389610Z'
+  evaluated_at: '2026-12-27T08:34:23.924852Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.389615Z'
-indexed_at: '2026-12-20T07:46:40.389619Z'
+  fetched_at: '2026-12-27T08:34:23.924858Z'
+indexed_at: '2026-12-27T08:34:23.924862Z'
 ---

@@ -14,17 +14,17 @@ prompt_preview: '---
   me X", "make me a course on X", "I want to learn how to X"...'
 full_prompt_length: 10315
 tools_mentioned:
-- rest
 - JavaScript
+- rest
 category: community
 category_display: Community
 source_repo: assafkip/claudemy
 source_path: skills/claudemy/SKILL.md
 source_url: https://github.com/assafkip/claudemy/blob/main/skills/claudemy/SKILL.md
-fetched_at: '2026-12-20T07:37:50.965048+00:00'
+fetched_at: '2026-12-27T08:17:29.348811+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.702060Z'
+  evaluated_at: '2026-12-27T08:34:21.185625Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +38,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.702065Z'
-indexed_at: '2026-12-20T07:46:35.702071Z'
+  fetched_at: '2026-12-27T08:34:21.185630Z'
+indexed_at: '2026-12-27T08:34:21.185635Z'

@@ -23,10 +23,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/ad-resize/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/ad-resize/SKILL.md
-fetched_at: '2026-12-20T07:35:02.616924+00:00'
+fetched_at: '2026-12-27T08:11:56.078256+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.771810Z'
+  evaluated_at: '2026-12-27T08:34:20.059810Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.771816Z'
-indexed_at: '2026-12-20T07:46:33.771820Z'
+  fetched_at: '2026-12-27T08:34:20.059815Z'
+indexed_at: '2026-12-27T08:34:20.059820Z'
 ---

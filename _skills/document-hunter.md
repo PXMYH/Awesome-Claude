@@ -12,19 +12,19 @@ prompt_preview: "---\nname: document-hunter\ndescription: Searches and retrieves
   \      purpose: Browser for..."
 full_prompt_length: 7158
 tools_mentioned:
-- python
-- Python
 - JavaScript
 - go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/document-hunter/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/document-hunter/SKILL.md
-fetched_at: '2026-12-20T07:37:54.518120+00:00'
+fetched_at: '2026-12-27T08:17:35.118049+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.729807Z'
+  evaluated_at: '2026-12-27T08:34:21.206425Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.729812Z'
-indexed_at: '2026-12-20T07:46:35.729817Z'
+  fetched_at: '2026-12-27T08:34:21.206431Z'
+indexed_at: '2026-12-27T08:34:21.206436Z'
 ---

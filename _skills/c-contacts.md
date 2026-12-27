@@ -17,10 +17,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-contacts/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-contacts/SKILL.md
-fetched_at: '2026-12-20T07:38:56.157120+00:00'
+fetched_at: '2026-12-27T08:19:33.677266+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.654024Z'
+  evaluated_at: '2026-12-27T08:34:21.677367Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.654029Z'
-indexed_at: '2026-12-20T07:46:36.654033Z'
+  fetched_at: '2026-12-27T08:34:21.677372Z'
+indexed_at: '2026-12-27T08:34:21.677377Z'
 ---

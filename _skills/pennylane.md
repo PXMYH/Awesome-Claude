@@ -2,35 +2,32 @@
 id: pennylane
 slug: pennylane
 name: PennyLane
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `cirq`: Google quantum computing framework.'
 prompt_preview: '---
 
   name: pennylane
 
-  description: Builds and differentiates PennyLane quantum circuits, hybrid PyTorch
-  or JAX models, molecular VQE and QAOA workflows. Use for variational quantum algorithms,
-  quantum machine learning, simulator validation, and moving validated circuits to
-  provider plugins. For hardware-specific compilation use qiskit or cirq; for open-system
-  dynamics use qutip.
+  description: Hardware-agnostic quantum ML framework with automatic differentiation.
+  Use when training quantum circuits via gradients, building hybrid quantum-classical
+  models, or needing device portability across IBM/Google/Rigetti/IonQ. Best for variational
+  algorithms (VQE, QAOA), quantum neural networks, and integration with PyTorch or
+  JAX. For hardware-specific optimizations use qiskit (IBM) or cirq (Google); for
+  open quantum systems use qutip.
 
-  license: Apache-2.0 license
-
-  compatibility: Requires Python 3.11+ and PennyLane 0.45.1 with NumPy 2+. Optional
-  PyTorch, J...'
-full_prompt_length: 7218
+  license: Apache-2.0 license...'
+full_prompt_length: 10366
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pennylane/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pennylane/SKILL.md
-fetched_at: '2026-12-20T07:35:55.087615+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pennylane/SKILL.md
+fetched_at: '2026-12-27T08:15:02.964848+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.458690Z'
+  evaluated_at: '2026-12-27T08:34:20.667568Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.458696Z'
-indexed_at: '2026-12-20T07:46:34.458701Z'
+  fetched_at: '2026-12-27T08:34:20.667574Z'
+indexed_at: '2026-12-27T08:34:20.667579Z'
 ---

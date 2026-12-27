@@ -4,28 +4,26 @@ name: Negotiation
 description: '**Chris Voss** is a former FBI lead international kidnapping negotiator
   who worked over 150 hostage situations in a 24-year career, and the founder of the
   Black Swan Group, which trains businesses in ...'
-prompt_preview: '---
-
-  name: negotiation
-
-  description: ''Prepare and execute negotiations using tactical empathy, calibrated
-  questions, and the Ackerman method. Use when the user mentions "salary negotiation",
-  "contract terms", "handling objections", "mirroring and labeling", "difficult conversation",
-  "deal terms", "BATNA", "anchoring", "how do I ask for a raise", "get a better deal",
-  or "they wont budge on price". Also trigger when preparing for a vendor negotiation,
-  resolving a pricing dispute, or navigating a hig...'
-full_prompt_length: 18922
+prompt_preview: "---\nname: negotiation\ndescription: 'Load before you ask for a raise,\
+  \ answer a job offer, negotiate a vendor or contract price, settle a pricing dispute,\
+  \ or plan a difficult conversation, even with all the facts given. Use for \"how\
+  \ do I ask for a raise\", \"they won''t budge\". Persuasive copy: influence-psychology.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.7.1\"\n---\n\n# Negotiation\n\
+  \nTactical empathy-based negotiation framework from FBI hostage negotiator Chris\
+  \ Voss. Understand the emot..."
+full_prompt_length: 23310
 tools_mentioned:
 - go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-strategy/skills/negotiation/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-strategy/skills/negotiation/SKILL.md
-fetched_at: '2026-12-20T07:45:19.810521+00:00'
+fetched_at: '2026-12-27T08:32:49.494059+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.975466Z'
+  evaluated_at: '2026-12-27T08:34:24.740907Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.975472Z'
-indexed_at: '2026-12-20T07:46:41.975477Z'
+  fetched_at: '2026-12-27T08:34:24.740913Z'
+indexed_at: '2026-12-27T08:34:24.740918Z'

@@ -27,10 +27,10 @@ category_display: Community
 source_repo: Necmttn/ax
 source_path: skills/retro-meta/SKILL.md
 source_url: https://github.com/Necmttn/ax/blob/main/skills/retro-meta/SKILL.md
-fetched_at: '2026-12-20T07:36:46.324997+00:00'
+fetched_at: '2026-12-27T08:15:34.523639+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.928479Z'
+  evaluated_at: '2026-12-27T08:34:20.763184Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.928484Z'
-indexed_at: '2026-12-20T07:46:34.928489Z'
+  fetched_at: '2026-12-27T08:34:20.763189Z'
+indexed_at: '2026-12-27T08:34:20.763194Z'
 ---

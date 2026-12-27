@@ -22,21 +22,21 @@ prompt_preview: '---
   You are a senior security eng...'
 full_prompt_length: 7888
 tools_mentioned:
-- rest
-- kubernetes
-- AWS
-- GCP
 - Azure
+- rest
+- GCP
+- kubernetes
 - Kubernetes
+- AWS
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/security-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/security-engineer.md
-fetched_at: '2026-12-26T08:09:23.775210Z'
+fetched_at: '2026-12-27T08:16:12.585409+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.418147Z'
+  evaluated_at: '2026-12-27T08:34:20.894678Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,9 +46,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27539
+  forks: 3163
+  open_issues: 15
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.418169Z'
+  fetched_at: '2026-12-27T08:33:36.818352Z'
+indexed_at: '2026-12-27T08:34:20.894688Z'

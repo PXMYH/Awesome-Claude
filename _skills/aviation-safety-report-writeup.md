@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/aviation-safety-report-writeup/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/aviation-safety-report-writeup/SKILL.md
-fetched_at: '2026-12-20T07:40:54.359153+00:00'
+fetched_at: '2026-12-27T08:23:49.186786+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.207520Z'
+  evaluated_at: '2026-12-27T08:34:22.505996Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.207526Z'
-indexed_at: '2026-12-20T07:46:38.207531Z'
+  fetched_at: '2026-12-27T08:34:22.506001Z'
+indexed_at: '2026-12-27T08:34:22.506022Z'
 ---

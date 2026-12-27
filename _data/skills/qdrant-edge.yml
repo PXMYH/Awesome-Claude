@@ -14,20 +14,20 @@ prompt_preview: '---
   ''why is my Edge search slow after inserts'', or is writing custom sync, BM25, or
   fusion code against qdrant-edge. Also use when deciding what Edge ships built-in
   versu...'
-full_prompt_length: 5847
+full_prompt_length: 6412
 tools_mentioned:
-- Python
 - Rust
 - go
+- Python
 category: community
 category_display: Community
 source_repo: qdrant/skills
 source_path: skills/qdrant-edge/SKILL.md
 source_url: https://github.com/qdrant/skills/blob/main/skills/qdrant-edge/SKILL.md
-fetched_at: '2026-12-20T07:44:18.506293+00:00'
+fetched_at: '2026-12-27T08:31:16.428421+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.404721Z'
+  evaluated_at: '2026-12-27T08:34:24.447985Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.404727Z'
-indexed_at: '2026-12-20T07:46:41.404731Z'
+  fetched_at: '2026-12-27T08:34:24.447991Z'
+indexed_at: '2026-12-27T08:34:24.447996Z'

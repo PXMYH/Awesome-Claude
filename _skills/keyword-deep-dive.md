@@ -31,10 +31,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/keyword-deep-dive/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/keyword-deep-dive/SKILL.md
-fetched_at: '2026-12-20T07:40:10.444023+00:00'
+fetched_at: '2026-12-27T08:22:19.649611+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.691725Z'
+  evaluated_at: '2026-12-27T08:34:22.212391Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.691731Z'
-indexed_at: '2026-12-20T07:46:37.691736Z'
+  fetched_at: '2026-12-27T08:34:22.212396Z'
+indexed_at: '2026-12-27T08:34:22.212402Z'
 ---

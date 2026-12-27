@@ -15,17 +15,17 @@ prompt_preview: '---
   and a review point to drop what is not workin...'
 full_prompt_length: 4704
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-extracurricular-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-extracurricular-plan/SKILL.md
-fetched_at: '2026-12-20T07:41:19.138768+00:00'
+fetched_at: '2026-12-27T08:24:46.157145+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.645063Z'
+  evaluated_at: '2026-12-27T08:34:22.745295Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.645069Z'
-indexed_at: '2026-12-20T07:46:38.645074Z'
+  fetched_at: '2026-12-27T08:34:22.745300Z'
+indexed_at: '2026-12-27T08:34:22.745305Z'
 ---

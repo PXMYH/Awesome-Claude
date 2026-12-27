@@ -20,18 +20,18 @@ prompt_preview: '---
   (I...'
 full_prompt_length: 7285
 tools_mentioned:
-- python
 - Python
+- python
 - rest
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/pybamm/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pybamm/SKILL.md
-fetched_at: '2026-12-20T07:35:56.445707+00:00'
+fetched_at: '2026-12-27T08:13:48.116671+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.483436Z'
+  evaluated_at: '2026-12-27T08:34:20.473644Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.483441Z'
-indexed_at: '2026-12-20T07:46:34.483445Z'
+  fetched_at: '2026-12-27T08:34:20.473649Z'
+indexed_at: '2026-12-27T08:34:20.473654Z'
 ---

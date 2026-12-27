@@ -14,18 +14,18 @@ prompt_preview: "---\nname: assess-holistic-health\ndescription: >\n  Conduct te
 full_prompt_length: 17704
 tools_mentioned:
 - Rest
-- rest
 - Go
 - go
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/assess-holistic-health/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/assess-holistic-health/SKILL.md
-fetched_at: '2026-12-20T07:43:14.636540+00:00'
+fetched_at: '2026-12-27T08:29:02.757481+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.407855Z'
+  evaluated_at: '2026-12-27T08:34:23.936363Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.407860Z'
-indexed_at: '2026-12-20T07:46:40.407865Z'
+  fetched_at: '2026-12-27T08:34:23.936368Z'
+indexed_at: '2026-12-27T08:34:23.936372Z'
 ---

@@ -22,10 +22,10 @@ category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-performance/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-performance/SKILL.md
-fetched_at: '2026-12-20T07:35:07.193690+00:00'
+fetched_at: '2026-12-27T08:12:03.474230+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.832649Z'
+  evaluated_at: '2026-12-27T08:34:20.100850Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.832655Z'
-indexed_at: '2026-12-20T07:46:33.832660Z'
+  fetched_at: '2026-12-27T08:34:20.100855Z'
+indexed_at: '2026-12-27T08:34:20.100860Z'
 ---

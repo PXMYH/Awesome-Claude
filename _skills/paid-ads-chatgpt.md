@@ -29,10 +29,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/paid-ads-chatgpt/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/paid-ads-chatgpt/SKILL.md
-fetched_at: '2026-12-20T07:42:55.802077+00:00'
+fetched_at: '2026-12-27T08:28:21.230124+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.265090Z'
+  evaluated_at: '2026-12-27T08:34:23.823252Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.265095Z'
-indexed_at: '2026-12-20T07:46:40.265099Z'
+  fetched_at: '2026-12-27T08:34:23.823256Z'
+indexed_at: '2026-12-27T08:34:23.823261Z'
 ---

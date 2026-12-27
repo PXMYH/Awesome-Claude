@@ -16,21 +16,21 @@ prompt_preview: '---
   screen after cap sync, missing index.html, S...'
 full_prompt_length: 10339
 tools_mentioned:
-- Vue
-- React
-- react
 - angular
-- vue
 - Angular
+- React
+- Vue
+- react
+- vue
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/framework-to-capacitor/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/framework-to-capacitor/SKILL.md
-fetched_at: '2026-12-20T07:35:11.588203+00:00'
+fetched_at: '2026-12-27T08:12:13.264648+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.902314Z'
+  evaluated_at: '2026-12-27T08:34:20.155420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.902319Z'
-indexed_at: '2026-12-20T07:46:33.902323Z'
+  fetched_at: '2026-12-27T08:34:20.155425Z'
+indexed_at: '2026-12-27T08:34:20.155430Z'
 ---

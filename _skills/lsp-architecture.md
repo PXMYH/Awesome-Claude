@@ -23,20 +23,20 @@ prompt_preview: '---
   compatibility: Requires the agent-lsp MCP server (github.com/bla...'
 full_prompt_length: 9169
 tools_mentioned:
-- TypeScript
-- Go
-- Python
 - JavaScript
+- TypeScript
 - go
+- Python
+- Go
 category: community
 category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-architecture/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-architecture/SKILL.md
-fetched_at: '2026-12-20T07:38:02.244485+00:00'
+fetched_at: '2026-12-27T08:17:54.298022+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.848206Z'
+  evaluated_at: '2026-12-27T08:34:21.278197Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.848212Z'
-indexed_at: '2026-12-20T07:46:35.848217Z'
+  fetched_at: '2026-12-27T08:34:21.278202Z'
+indexed_at: '2026-12-27T08:34:21.278207Z'
 ---

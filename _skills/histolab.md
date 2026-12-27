@@ -2,34 +2,31 @@
 id: histolab
 slug: histolab
 name: Histolab
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `pathml`: Covers local, research-only computational pathology with
+  PathML 3.0.5: loading and tiling whole-slide images (OpenSlide, Bio-Formats), prep…'
 prompt_preview: '---
 
   name: histolab
 
-  description: Extracts and preprocesses whole-slide histology image tiles with Histolab.
-  Use for WSI inspection, tissue masks, random/grid/score-based tile extraction, H&E
-  stain normalization, and tile dataset preparation. For multiplexed imaging or deep
-  learning inference pipelines, use pathml.
-
-  license: Apache-2.0 license
-
-  compatibility: Requires Python 3.8–3.11 and histolab 0.7.0 on Linux or macOS, plus
-  native OpenSlide. Python 3.10 avoids scikit-image 0.19 source builds on ma...'
-full_prompt_length: 8786
+  description: Extracts tiles and preprocesses H&E whole slide images with the histolab
+  Python library (OpenSlide), covering slide inspection, tissue masks (TissueMask,
+  BiggestTissueBoxMask), RandomTiler, GridTiler and ScoreTiler extraction, image and
+  morphological filters, and Macenko or Reinhard stain normalization. Use when building
+  a tile dataset from WSI files for deep learning. Use when detecting tissue and excluding
+  background or pen annotations. Use when previewing tile...'
+full_prompt_length: 11713
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/histolab/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/histolab/SKILL.md
-fetched_at: '2026-12-20T07:35:48.660986+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/histolab/SKILL.md
+fetched_at: '2026-12-27T08:14:38.493826+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.347961Z'
+  evaluated_at: '2026-12-27T08:34:20.612335Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.347966Z'
-indexed_at: '2026-12-20T07:46:34.347971Z'
+  fetched_at: '2026-12-27T08:34:20.612339Z'
+indexed_at: '2026-12-27T08:34:20.612344Z'
 ---

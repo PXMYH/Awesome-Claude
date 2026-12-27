@@ -7,11 +7,11 @@ description: '- Do not claim wide availability from a commit, open PR, or limite
 prompt_preview: "---\nname: suede-release-to-marketing\ndescription: \"Turn Git changes\
   \ and verified deployments into accurate release notes and channel-specific drafts.\
   \ Use when asked \\\"What actually shipped this week?\\\" Separate merged, deployed,\
-  \ rolled out and directly verified changes. NOT FOR: deployment (use suede-launch-packaging),\
+  \ rolled out and directly verified changes. NOT FOR: deployment (use release preparation),\
   \ editorial team production (use suede-newsroom), or posting announcements.\"\n\
   metadata:\n  display-name: \"Suede Release to Marketing Skills\"\n  version: 1.0.0\n\
-  ---\n\n# Suede Release to M..."
-full_prompt_length: 5457
+  ---\n\n# Suede Release to Mark..."
+full_prompt_length: 5454
 tools_mentioned:
 - rest
 category: community
@@ -19,10 +19,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-release-to-marketing/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-release-to-marketing/SKILL.md
-fetched_at: '2026-12-20T07:35:32.885396+00:00'
+fetched_at: '2026-12-27T08:12:51.983359+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.135092Z'
+  evaluated_at: '2026-12-27T08:34:20.281594Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.135097Z'
-indexed_at: '2026-12-20T07:46:34.135102Z'
+  fetched_at: '2026-12-27T08:34:20.281599Z'
+indexed_at: '2026-12-27T08:34:20.281604Z'
 ---

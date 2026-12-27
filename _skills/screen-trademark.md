@@ -19,10 +19,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/screen-trademark/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/screen-trademark/SKILL.md
-fetched_at: '2026-12-20T07:43:55.235718+00:00'
+fetched_at: '2026-12-27T08:30:30.870620+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.063665Z'
+  evaluated_at: '2026-12-27T08:34:24.283092Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.063670Z'
-indexed_at: '2026-12-20T07:46:41.063676Z'
+  fetched_at: '2026-12-27T08:34:24.283098Z'
+indexed_at: '2026-12-27T08:34:24.283103Z'
 ---

@@ -13,17 +13,17 @@ prompt_preview: "---\nname: create-icp-tiers\ndescription: \"Classify companies 
   \ firmographic data. Creates a..."
 full_prompt_length: 16000
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/create-icp-tiers/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/create-icp-tiers/SKILL.md
-fetched_at: '2026-12-20T07:36:54.882260+00:00'
+fetched_at: '2026-12-27T08:15:50.818547+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.010468Z'
+  evaluated_at: '2026-12-27T08:34:20.804394Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.010473Z'
-indexed_at: '2026-12-20T07:46:35.010478Z'
+  fetched_at: '2026-12-27T08:34:20.804400Z'
+indexed_at: '2026-12-27T08:34:20.804405Z'

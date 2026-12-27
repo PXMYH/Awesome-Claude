@@ -28,18 +28,18 @@ prompt_preview: '---
 full_prompt_length: 16720
 tools_mentioned:
 - JavaScript
+- go
 - Python
 - TypeScript
-- go
 category: community
-category_display: Community Skills
+category_display: Community
 source_repo: obra/superpowers
 source_path: skills/writing-skills/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md
-fetched_at: '2026-12-26T08:10:05.218084Z'
+fetched_at: '2026-12-27T08:28:50.401614+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.678286Z'
+  evaluated_at: '2026-12-27T08:34:23.890906Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 343825
-  forks: 30447
-  open_issues: 254
+  stars: 344247
+  forks: 30503
+  open_issues: 253
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-26T08:10:07.456866Z'
-indexed_at: '2026-12-26T08:10:48.678309Z'
+  fetched_at: '2026-12-27T08:33:38.593928Z'
+indexed_at: '2026-12-27T08:34:23.890916Z'
 ---

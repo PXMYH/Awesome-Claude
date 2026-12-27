@@ -11,19 +11,19 @@ prompt_preview: "---\nname: deploy-to-vercel\ndescription: >\n  Deploy a Next.js
   metadata:\n  author: Ph..."
 full_prompt_length: 6431
 tools_mentioned:
-- TypeScript
 - Node.js
 - Go
 - typescript
+- TypeScript
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/deploy-to-vercel/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/deploy-to-vercel/SKILL.md
-fetched_at: '2026-12-20T07:43:27.952581+00:00'
+fetched_at: '2026-12-27T08:29:29.662653+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.622322Z'
+  evaluated_at: '2026-12-27T08:34:24.057774Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.622328Z'
-indexed_at: '2026-12-20T07:46:40.622332Z'
+  fetched_at: '2026-12-27T08:34:24.057779Z'
+indexed_at: '2026-12-27T08:34:24.057784Z'

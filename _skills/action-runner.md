@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/action-runner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/action-runner/SKILL.md
-fetched_at: '2026-12-20T07:40:39.795348+00:00'
+fetched_at: '2026-12-27T08:23:17.957988+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.964187Z'
+  evaluated_at: '2026-12-27T08:34:22.361485Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.964193Z'
-indexed_at: '2026-12-20T07:46:37.964198Z'
+  fetched_at: '2026-12-27T08:34:22.361490Z'
+indexed_at: '2026-12-27T08:34:22.361495Z'
 ---

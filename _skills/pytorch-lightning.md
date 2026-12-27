@@ -2,36 +2,32 @@
 id: pytorch-lightning
 slug: pytorch-lightning
 name: PyTorch Lightning
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `huggingface-accelerate`: Wraps existing PyTorch training scripts
+  with HuggingFace Accelerate (Accelerator class, accelerate config, accelerate launch)
+  so the same c…'
 prompt_preview: '---
 
   name: pytorch-lightning
 
-  description: Deep learning framework (PyTorch Lightning / lightning package). Organize
-  PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU, implement
-  data pipelines, callbacks, logging (W&B, TensorBoard, MLflow), distributed training
-  (DDP, FSDP, DeepSpeed), for scalable neural network training.
-
-  allowed-tools: Read Write Edit Bash
-
-  license: Apache-2.0 license
-
-  compatibility: Requires Python 3.10+ with lightning 2.6.6 and compatible PyTorch.
-  CPU examp...'
-full_prompt_length: 10262
+  description: ''Organizes PyTorch training code with the lightning package (PyTorch
+  Lightning): LightningModule, LightningDataModule, Trainer, callbacks such as ModelCheckpoint
+  and EarlyStopping, loggers (TensorBoard, W&B, MLflow, Comet, CSV), and multi-GPU/TPU
+  strategies (DDP, FSDP, DeepSpeed). Use when structuring a PyTorch model into training,
+  validation and test steps. Use when configuring a Trainer for multi-GPU or TPU runs.
+  Use when writing a LightningDataModule f...'
+full_prompt_length: 10881
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/pytorch-lightning/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/pytorch-lightning/SKILL.md
-fetched_at: '2026-12-20T07:35:57.892827+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/pytorch-lightning/SKILL.md
+fetched_at: '2026-12-27T08:15:10.233801+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.510308Z'
+  evaluated_at: '2026-12-27T08:34:20.682731Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.510313Z'
-indexed_at: '2026-12-20T07:46:34.510318Z'
+  fetched_at: '2026-12-27T08:34:20.682736Z'
+indexed_at: '2026-12-27T08:34:20.682741Z'
 ---

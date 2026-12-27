@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/figma-component-audit/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/figma-component-audit/SKILL.md
-fetched_at: '2026-12-20T07:42:21.759749+00:00'
+fetched_at: '2026-12-27T08:26:57.940710+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.699721Z'
+  evaluated_at: '2026-12-27T08:34:23.495535Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.699726Z'
-indexed_at: '2026-12-20T07:46:39.699731Z'
+  fetched_at: '2026-12-27T08:34:23.495541Z'
+indexed_at: '2026-12-27T08:34:23.495546Z'
 ---

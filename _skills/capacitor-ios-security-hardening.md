@@ -15,18 +15,18 @@ prompt_preview: '---
   pointer authentication / arm64e, m...'
 full_prompt_length: 12535
 tools_mentioned:
-- rest
 - JavaScript
 - SQLite
+- rest
 category: community
 category_display: Community
 source_repo: Cap-go/capgo-skills
 source_path: skills/capacitor-ios-security-hardening/SKILL.md
 source_url: https://github.com/Cap-go/capgo-skills/blob/main/skills/capacitor-ios-security-hardening/SKILL.md
-fetched_at: '2026-12-20T07:35:06.473787+00:00'
+fetched_at: '2026-12-27T08:12:02.133542+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.821580Z'
+  evaluated_at: '2026-12-27T08:34:20.094037Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.821585Z'
-indexed_at: '2026-12-20T07:46:33.821590Z'
+  fetched_at: '2026-12-27T08:34:20.094042Z'
+indexed_at: '2026-12-27T08:34:20.094047Z'
 ---

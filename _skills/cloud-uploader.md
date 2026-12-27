@@ -12,20 +12,20 @@ prompt_preview: "---\nname: cloud-uploader\ndescription: Uploads promo videos an
   \nAfter generating promo videos with `/bitwize-music:pr..."
 full_prompt_length: 8572
 tools_mentioned:
-- python
+- PYTHON
+- aws
 - Python
 - AWS
-- aws
-- PYTHON
+- python
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/cloud-uploader/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/cloud-uploader/SKILL.md
-fetched_at: '2026-12-20T07:37:54.267084+00:00'
+fetched_at: '2026-12-27T08:17:34.568260+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.725258Z'
+  evaluated_at: '2026-12-27T08:34:21.201801Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.725263Z'
-indexed_at: '2026-12-20T07:46:35.725268Z'
+  fetched_at: '2026-12-27T08:34:21.201805Z'
+indexed_at: '2026-12-27T08:34:21.201811Z'
 ---

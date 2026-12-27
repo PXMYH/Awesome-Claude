@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/flight-tracker/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/flight-tracker/SKILL.md
-fetched_at: '2026-12-20T07:42:26.608015+00:00'
+fetched_at: '2026-12-27T08:27:09.948920+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.780932Z'
+  evaluated_at: '2026-12-27T08:34:23.538867Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.780938Z'
-indexed_at: '2026-12-20T07:46:39.780943Z'
+  fetched_at: '2026-12-27T08:34:23.538872Z'
+indexed_at: '2026-12-27T08:34:23.538877Z'
 ---

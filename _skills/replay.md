@@ -33,10 +33,10 @@ category_display: Community
 source_repo: tuo-lei/vibe-replay
 source_path: skills/replay/SKILL.md
 source_url: https://github.com/tuo-lei/vibe-replay/blob/main/skills/replay/SKILL.md
-fetched_at: '2026-12-20T07:45:05.194275+00:00'
+fetched_at: '2026-12-27T08:32:30.046115+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.844669Z'
+  evaluated_at: '2026-12-27T08:34:24.679075Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -50,6 +50,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.844673Z'
-indexed_at: '2026-12-20T07:46:41.844677Z'
+  fetched_at: '2026-12-27T08:34:24.679080Z'
+indexed_at: '2026-12-27T08:34:24.679085Z'
 ---

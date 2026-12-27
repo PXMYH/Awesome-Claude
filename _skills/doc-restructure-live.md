@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/doc-restructure-live/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/doc-restructure-live/SKILL.md
-fetched_at: '2026-12-20T07:42:05.563914+00:00'
+fetched_at: '2026-12-27T08:26:21.859859+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.424814Z'
+  evaluated_at: '2026-12-27T08:34:23.185890Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.424819Z'
-indexed_at: '2026-12-20T07:46:39.424824Z'
+  fetched_at: '2026-12-27T08:34:23.185895Z'
+indexed_at: '2026-12-27T08:34:23.185903Z'
 ---

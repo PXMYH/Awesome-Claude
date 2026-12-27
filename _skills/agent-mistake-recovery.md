@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/agent-mistake-recovery/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/agent-mistake-recovery/SKILL.md
-fetched_at: '2026-12-20T07:40:42.426468+00:00'
+fetched_at: '2026-12-27T08:23:23.455294+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.007309Z'
+  evaluated_at: '2026-12-27T08:34:22.388754Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.007314Z'
-indexed_at: '2026-12-20T07:46:38.007323Z'
+  fetched_at: '2026-12-27T08:34:22.388760Z'
+indexed_at: '2026-12-27T08:34:22.388764Z'
 ---

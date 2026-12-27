@@ -15,17 +15,17 @@ prompt_preview: '---
   taxonomy reference, per-flag creation template, rollout decisio...'
 full_prompt_length: 15720
 tools_mentioned:
-- python
 - Go
+- python
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/feature-flag-guide/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/feature-flag-guide/SKILL.md
-fetched_at: '2026-12-20T07:42:20.473813+00:00'
+fetched_at: '2026-12-27T08:26:53.449626+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.676946Z'
+  evaluated_at: '2026-12-27T08:34:23.477388Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.676951Z'
-indexed_at: '2026-12-20T07:46:39.676955Z'
+  fetched_at: '2026-12-27T08:34:23.477392Z'
+indexed_at: '2026-12-27T08:34:23.477397Z'
 ---

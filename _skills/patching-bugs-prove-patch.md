@@ -36,10 +36,10 @@ category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/patching-bugs/skills/prove-patch/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/patching-bugs/skills/prove-patch/SKILL.md
-fetched_at: '2026-12-20T07:44:53.748902+00:00'
+fetched_at: '2026-12-27T08:32:12.118469+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.707326Z'
+  evaluated_at: '2026-12-27T08:34:24.604883Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.707331Z'
-indexed_at: '2026-12-20T07:46:41.707336Z'
+  fetched_at: '2026-12-27T08:34:24.604889Z'
+indexed_at: '2026-12-27T08:34:24.604897Z'
 ---

@@ -30,10 +30,10 @@ category_display: Community
 source_repo: ykdojo/claude-code-tips
 source_path: skills/hn-summarize/SKILL.md
 source_url: https://github.com/ykdojo/claude-code-tips/blob/main/skills/hn-summarize/SKILL.md
-fetched_at: '2026-12-20T07:45:41.366422+00:00'
+fetched_at: '2026-12-27T08:33:21.968191+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.276120Z'
+  evaluated_at: '2026-12-27T08:34:24.907770Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.276125Z'
-indexed_at: '2026-12-20T07:46:42.276129Z'
+  fetched_at: '2026-12-27T08:34:24.907775Z'
+indexed_at: '2026-12-27T08:34:24.907780Z'
 ---

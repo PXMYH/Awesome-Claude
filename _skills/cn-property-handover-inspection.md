@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-property-handover-inspection/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-property-handover-inspection/SKILL.md
-fetched_at: '2026-12-20T07:41:28.624905+00:00'
+fetched_at: '2026-12-27T08:25:10.194996+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.811045Z'
+  evaluated_at: '2026-12-27T08:34:22.844775Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.811050Z'
-indexed_at: '2026-12-20T07:46:38.811055Z'
+  fetched_at: '2026-12-27T08:34:22.844781Z'
+indexed_at: '2026-12-27T08:34:22.844785Z'
 ---

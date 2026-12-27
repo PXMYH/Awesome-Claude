@@ -7,23 +7,23 @@ prompt_preview: "---\nname: suede-ci-gate\ndescription: \"Suede CI Gate Skills. 
   \ when asked to \\\"fix a required check stuck pending\\\" or set up branch protection\
   \ and path-aware CI, runtime/lockfile pinning and one aggregator gate from the real\
   \ repository. Returns workflows and settings. NOT FOR: reviewing implementation\
-  \ (suede-code), designing AI evals (suede-ai-eval), or release packaging (suede-launch-packaging).\"\
-  \nmetadata:\n  display-name: \"Suede CI Gate Skills\"\n---\n\n# Suede CI Gate Skills\n\
-  \nRead [the worked de..."
-full_prompt_length: 10083
+  \ (suede-code), designing AI evals (suede-ai-eval), or release packaging (release\
+  \ preparation).\"\nmetadata:\n  display-name: \"Suede CI Gate Skills\"\n---\n\n\
+  # Suede CI Gate Skills\n\nRead [the worked deliv..."
+full_prompt_length: 10084
 tools_mentioned:
-- python
-- Python
 - go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-ci-gate/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-ci-gate/SKILL.md
-fetched_at: '2026-12-20T07:35:25.903652+00:00'
+fetched_at: '2026-12-27T08:12:39.252427+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.027894Z'
+  evaluated_at: '2026-12-27T08:34:20.229133Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.027899Z'
-indexed_at: '2026-12-20T07:46:34.027904Z'
+  fetched_at: '2026-12-27T08:34:20.229138Z'
+indexed_at: '2026-12-27T08:34:20.229143Z'

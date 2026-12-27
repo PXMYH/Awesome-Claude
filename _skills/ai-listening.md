@@ -28,10 +28,10 @@ category_display: Community
 source_repo: zhuyansen/new-term-radar
 source_path: skills/ai-listening/SKILL.md
 source_url: https://github.com/zhuyansen/new-term-radar/blob/main/skills/ai-listening/SKILL.md
-fetched_at: '2026-12-20T07:45:46.973680+00:00'
+fetched_at: '2026-12-27T08:33:30.912814+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.303051Z'
+  evaluated_at: '2026-12-27T08:34:24.922438Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.303056Z'
-indexed_at: '2026-12-20T07:46:42.303061Z'
+  fetched_at: '2026-12-27T08:34:24.922443Z'
+indexed_at: '2026-12-27T08:34:24.922448Z'
 ---

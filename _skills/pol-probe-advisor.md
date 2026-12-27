@@ -12,17 +12,17 @@ prompt_preview: "---\nname: pol-probe-advisor\nargument-hint: \"[hypothesis or r
   \ risk or test a narrow hypothe..."
 full_prompt_length: 21540
 tools_mentioned:
-- Flask
 - Python
+- Flask
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/pol-probe-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/pol-probe-advisor/SKILL.md
-fetched_at: '2026-12-20T07:39:09.110807+00:00'
+fetched_at: '2026-12-27T08:20:05.877237+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.860621Z'
+  evaluated_at: '2026-12-27T08:34:21.771144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.860627Z'
-indexed_at: '2026-12-20T07:46:36.860632Z'
+  fetched_at: '2026-12-27T08:34:21.771149Z'
+indexed_at: '2026-12-27T08:34:21.771154Z'
 ---

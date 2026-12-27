@@ -2,31 +2,32 @@
 id: genomic-coordinates
 slug: genomic-coordinates
 name: Genomic Coordinates
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `polars-bio`: Python library polars-bio for genomic interval operations
+  and bioinformatics file I/O on Polars DataFrames, built on Arrow and DataFusion.'
 prompt_preview: '---
 
   name: genomic-coordinates
 
-  description: Converts genomic intervals between coordinate conventions, normalises
-  and compares variant representations, and detects assembly or contig-naming mismatches
-  before they corrupt an analysis. Used whenever coordinates cross a format, tool,
+  description: Convert genomic intervals between coordinate conventions, normalise
+  and compare variant representations, and detect assembly or contig-naming mismatches
+  before they corrupt an analysis. Use whenever coordinates cross a format, tool,
   or assembly boundary - converting between BED, GFF/GTF, VCF, SAM/BAM, WIG, PSL,
   genePred, Picard interval_list, or region strings; reconciling 0-based half-open
-  with 1-based inclusive; left-aligning or trimming indels;...'
-full_prompt_length: 12740
+  with 1-based inclusive; left-aligning or trimming indels; check...'
+full_prompt_length: 11319
 tools_mentioned:
-- REST
+- Rust
+- go
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/genomic-coordinates/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/genomic-coordinates/SKILL.md
-fetched_at: '2026-12-20T07:35:47.503275+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/genomic-coordinates/SKILL.md
+fetched_at: '2026-12-27T08:14:35.367428+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.326965Z'
+  evaluated_at: '2026-12-27T08:34:20.605753Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.326970Z'
-indexed_at: '2026-12-20T07:46:34.326975Z'
+  fetched_at: '2026-12-27T08:34:20.605758Z'
+indexed_at: '2026-12-27T08:34:20.605763Z'
 ---

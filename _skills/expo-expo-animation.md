@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 19049
 tools_mentioned:
 - React
-- Go
 - react
+- Go
 category: community
 category_display: Community
 source_repo: expo/skills
 source_path: plugins/expo/skills/expo-animation/SKILL.md
 source_url: https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-animation/SKILL.md
-fetched_at: '2026-12-20T07:39:18.389161+00:00'
+fetched_at: '2026-12-27T08:20:25.122749+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.977240Z'
+  evaluated_at: '2026-12-27T08:34:21.841177Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.977245Z'
-indexed_at: '2026-12-20T07:46:36.977266Z'
+  fetched_at: '2026-12-27T08:34:21.841183Z'
+indexed_at: '2026-12-27T08:34:21.841187Z'
 ---

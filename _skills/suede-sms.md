@@ -13,17 +13,17 @@ prompt_preview: '---
   SMS welcome flow\" or audit a text program. Checks current consent, opt-out, and
   registration requirements. NOT FOR: email (use suede-emails), capture UX (use suede-site-alchemy),
   legal certification, or sending, scheduling, importing, or...'
-full_prompt_length: 19096
+full_prompt_length: 19090
 tools_mentioned: []
 category: community
 category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-sms/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-sms/SKILL.md
-fetched_at: '2026-12-20T07:35:34.550368+00:00'
+fetched_at: '2026-12-27T08:12:55.299935+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.162342Z'
+  evaluated_at: '2026-12-27T08:34:20.299745Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.162348Z'
-indexed_at: '2026-12-20T07:46:34.162353Z'
+  fetched_at: '2026-12-27T08:34:20.299751Z'
+indexed_at: '2026-12-27T08:34:20.299756Z'
 ---

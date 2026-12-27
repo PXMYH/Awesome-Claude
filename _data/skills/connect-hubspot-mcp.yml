@@ -13,17 +13,17 @@ prompt_preview: "---\nname: connect-hubspot-mcp\ndescription: \"Connect Claude t
 full_prompt_length: 9708
 tools_mentioned:
 - REST
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/connect-hubspot-mcp/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/connect-hubspot-mcp/SKILL.md
-fetched_at: '2026-12-20T07:36:54.749031+00:00'
+fetched_at: '2026-12-27T08:15:50.589667+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.008086Z'
+  evaluated_at: '2026-12-27T08:34:20.802054Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.008091Z'
-indexed_at: '2026-12-20T07:46:35.008096Z'
+  fetched_at: '2026-12-27T08:34:20.802059Z'
+indexed_at: '2026-12-27T08:34:20.802064Z'

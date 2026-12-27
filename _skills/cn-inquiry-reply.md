@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-inquiry-reply/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-inquiry-reply/SKILL.md
-fetched_at: '2026-12-20T07:41:23.503918+00:00'
+fetched_at: '2026-12-27T08:24:58.637999+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.723462Z'
+  evaluated_at: '2026-12-27T08:34:22.793660Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.723467Z'
-indexed_at: '2026-12-20T07:46:38.723472Z'
+  fetched_at: '2026-12-27T08:34:22.793666Z'
+indexed_at: '2026-12-27T08:34:22.793674Z'
 ---

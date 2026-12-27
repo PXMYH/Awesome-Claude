@@ -27,10 +27,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/autopilot-charter/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/autopilot-charter/SKILL.md
-fetched_at: '2026-12-20T07:40:54.216439+00:00'
+fetched_at: '2026-12-27T08:23:48.260334+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.205279Z'
+  evaluated_at: '2026-12-27T08:34:22.503710Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.205284Z'
-indexed_at: '2026-12-20T07:46:38.205289Z'
+  fetched_at: '2026-12-27T08:34:22.503715Z'
+indexed_at: '2026-12-27T08:34:22.503719Z'
 ---

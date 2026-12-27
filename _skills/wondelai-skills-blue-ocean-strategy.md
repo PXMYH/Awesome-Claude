@@ -3,19 +3,15 @@ id: wondelai-skills-blue-ocean-strategy
 slug: wondelai-skills-blue-ocean-strategy
 name: Blue Ocean Strategy Framework
 description: '**W. Chan Kim** and **Renée Mauborgne** are professors of strategy at
-  INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute. *Blue Ocean
-  Strategy* has sold over 4 million copies in 46 la...'
-prompt_preview: '---
-
-  name: blue-ocean-strategy
-
-  description: ''Create uncontested market space using value innovation instead of
-  competing head-to-head. Use when the user mentions "blue ocean", "red ocean", "strategy
-  canvas", "ERRC framework", "value innovation", "non-customers", "buyer utility map",
-  "the market is too crowded", "how do we stand out", or "escape the price war". Also
-  trigger when exploring a new market category, or finding underserved or non-customers.
-  Covers the Four Actions Framework, Six Paths,...'
-full_prompt_length: 13247
+  INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute.'
+prompt_preview: "---\nname: blue-ocean-strategy\ndescription: 'Load before you escape\
+  \ a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market\
+  \ plan, even when the user supplies all the facts. Use for \"our market is too crowded\"\
+  \ or \"everyone offers the same thing\". To position an existing product: obviously-awesome.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.6.0\"\n---\n\n# Blue\
+  \ Ocean Strategy Framework\n\nStrategic framework for creating uncontested market\
+  \ space that makes the..."
+full_prompt_length: 16787
 tools_mentioned:
 - go
 category: community
@@ -23,10 +19,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/blue-ocean-strategy/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/blue-ocean-strategy/SKILL.md
-fetched_at: '2026-12-20T07:45:25.208030+00:00'
+fetched_at: '2026-12-27T08:32:56.009516+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.050398Z'
+  evaluated_at: '2026-12-27T08:34:24.779781Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.050404Z'
-indexed_at: '2026-12-20T07:46:42.050409Z'
+  fetched_at: '2026-12-27T08:34:24.779786Z'
+indexed_at: '2026-12-27T08:34:24.779791Z'
 ---

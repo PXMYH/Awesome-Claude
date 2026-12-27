@@ -1,36 +1,31 @@
 id: scientific-schematics
 slug: scientific-schematics
 name: Scientific Schematics and Diagrams
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `generate-image`: Generate or edit images with AI models through the
+  OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow).'
 prompt_preview: '---
 
   name: scientific-schematics
 
-  description: Generates scientific diagram drafts using Nano Banana 2 AI with smart
-  iterative refinement. Uses Gemini 3.7 Flash for quality review. Refines when the
-  review requests improvement, with at most two generations. Specialized in neural
-  network architectures, system diagrams, flowcharts, biological pathways, and complex
-  scientific visualizations.
-
-  allowed-tools: Read Write Edit Bash
-
-  license: MIT license
-
-  compatibility: Requires Python 3.10+ with requests, ne...'
-full_prompt_length: 20244
+  description: Generates publication-style scientific diagrams as raster PNG images
+  from a natural-language prompt, using Nano Banana 2 via OpenRouter, then scores
+  each image with Gemini 3.6 Flash against a document-type threshold (journal, conference,
+  thesis, grant, preprint, poster, etc.) and regenerates up to twice. Writes versioned
+  PNGs and a review_log.json. Use when drawing neural network architectures, CONSORT
+  or PRISMA flowcharts, biological signaling pathwa...'
+full_prompt_length: 17190
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/scientific-schematics/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-schematics/SKILL.md
-fetched_at: '2026-12-20T07:35:59.711390+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/scientific-schematics/SKILL.md
+fetched_at: '2026-12-27T08:15:18.137182+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.544080Z'
+  evaluated_at: '2026-12-27T08:34:20.710914Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.544084Z'
-indexed_at: '2026-12-20T07:46:34.544089Z'
+  fetched_at: '2026-12-27T08:34:20.710919Z'
+indexed_at: '2026-12-27T08:34:20.710924Z'

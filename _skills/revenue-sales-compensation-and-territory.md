@@ -23,10 +23,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/revenue/skills/sales-compensation-and-territory/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/revenue/skills/sales-compensation-and-territory/SKILL.md
-fetched_at: '2026-12-20T07:38:27.279940+00:00'
+fetched_at: '2026-12-27T08:18:39.187959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.246555Z'
+  evaluated_at: '2026-12-27T08:34:21.484910Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.246560Z'
-indexed_at: '2026-12-20T07:46:36.246566Z'
+  fetched_at: '2026-12-27T08:34:21.484915Z'
+indexed_at: '2026-12-27T08:34:21.484920Z'
 ---

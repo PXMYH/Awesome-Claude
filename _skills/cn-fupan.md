@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-fupan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-fupan/SKILL.md
-fetched_at: '2026-12-20T07:41:21.068267+00:00'
+fetched_at: '2026-12-27T08:24:50.911947+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.679490Z'
+  evaluated_at: '2026-12-27T08:34:22.763629Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.679495Z'
-indexed_at: '2026-12-20T07:46:38.679500Z'
+  fetched_at: '2026-12-27T08:34:22.763635Z'
+indexed_at: '2026-12-27T08:34:22.763640Z'
 ---

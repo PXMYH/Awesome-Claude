@@ -15,17 +15,17 @@ prompt_preview: '---
   via OpenCV extraction script. Use when the...'
 full_prompt_length: 14281
 tools_mentioned:
-- python
 - Go
+- python
 category: security
 category_display: Security
 source_repo: trailofbits/skills
 source_path: plugins/culture-index/skills/interpreting-culture-index/SKILL.md
 source_url: https://github.com/trailofbits/skills/blob/main/plugins/culture-index/skills/interpreting-culture-index/SKILL.md
-fetched_at: '2026-12-20T07:44:48.335197+00:00'
+fetched_at: '2026-12-27T08:32:02.871466+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.658230Z'
+  evaluated_at: '2026-12-27T08:34:24.583931Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.658236Z'
-indexed_at: '2026-12-20T07:46:41.658241Z'
+  fetched_at: '2026-12-27T08:34:24.583937Z'
+indexed_at: '2026-12-27T08:34:24.583944Z'
 ---

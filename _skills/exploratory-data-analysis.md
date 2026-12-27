@@ -2,34 +2,33 @@
 id: exploratory-data-analysis
 slug: exploratory-data-analysis
 name: Exploratory Data Analysis
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `scanpy`: Standard single-cell RNA-seq analysis pipeline.'
 prompt_preview: '---
 
   name: exploratory-data-analysis
 
-  description: "Performs bounded, local exploratory analysis of explicitly supported
-  scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5,
+  description: Perform bounded, local exploratory analysis of explicitly supported
+  scientific files. Use for redacted CSV/TSV/JSON profiles; optional NumPy, HDF5,
   FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier
   and transformation sensitivity; and rigorous EDA report scaffolds. Other domain
-  formats are reference-only and unknown formats fail closed."
+  formats are reference-only and unknown formats fail closed.
 
   license: MIT
 
-  compatibility: Bundled core CLIs require Python 3.11+ and ar...'
-full_prompt_length: 14716
+  compatibility: Bundled core CLIs require Python 3.11+ and are lo...'
+full_prompt_length: 12816
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/exploratory-data-analysis/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/exploratory-data-analysis/SKILL.md
-fetched_at: '2026-12-20T07:35:46.471010+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md
+fetched_at: '2026-12-27T08:14:31.432371+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.305523Z'
+  evaluated_at: '2026-12-27T08:34:20.596698Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.305528Z'
-indexed_at: '2026-12-20T07:46:34.305533Z'
+  fetched_at: '2026-12-27T08:34:20.596703Z'
+indexed_at: '2026-12-27T08:34:20.596708Z'
 ---

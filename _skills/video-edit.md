@@ -15,17 +15,17 @@ prompt_preview: '---
   Static subtitles with a chosen font and positi...'
 full_prompt_length: 6560
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-edit/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-edit/SKILL.md
-fetched_at: '2026-12-20T07:45:10.073853+00:00'
+fetched_at: '2026-12-27T08:32:38.564699+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.871799Z'
+  evaluated_at: '2026-12-27T08:34:24.692584Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.871804Z'
-indexed_at: '2026-12-20T07:46:41.871809Z'
+  fetched_at: '2026-12-27T08:34:24.692589Z'
+indexed_at: '2026-12-27T08:34:24.692593Z'
 ---

@@ -23,25 +23,25 @@ prompt_preview: '---
   spans web development, data science,...'
 full_prompt_length: 8536
 tools_mentioned:
+- rust
+- FastAPI
 - Flask
-- python
-- pytest
-- Pytest
+- Redis
 - WebSocket
+- Django
 - Python
 - Docker
 - typescript
-- Redis
-- rust
+- python
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/python-pro.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/python-pro.md
-fetched_at: '2026-12-26T08:09:18.262158Z'
+fetched_at: '2026-12-27T08:16:06.946908+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.379265Z'
+  evaluated_at: '2026-12-27T08:34:20.864964Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27539
+  forks: 3163
+  open_issues: 15
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.379288Z'
+  fetched_at: '2026-12-27T08:33:36.818352Z'
+indexed_at: '2026-12-27T08:34:20.864974Z'
 ---

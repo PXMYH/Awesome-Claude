@@ -12,17 +12,17 @@ prompt_preview: "---\nname: pm-skills-navigator\nargument-hint: \"[the situation
   \ one to three skills in\n  order with..."
 full_prompt_length: 23801
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/pm-skills-navigator/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/pm-skills-navigator/SKILL.md
-fetched_at: '2026-12-20T07:39:08.984773+00:00'
+fetched_at: '2026-12-27T08:20:05.678468+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.858359Z'
+  evaluated_at: '2026-12-27T08:34:21.768920Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.858364Z'
-indexed_at: '2026-12-20T07:46:36.858368Z'
+  fetched_at: '2026-12-27T08:34:21.768925Z'
+indexed_at: '2026-12-27T08:34:21.768930Z'
 ---

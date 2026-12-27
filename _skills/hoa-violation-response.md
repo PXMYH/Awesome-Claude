@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/hoa-violation-response/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/hoa-violation-response/SKILL.md
-fetched_at: '2026-12-20T07:42:38.671340+00:00'
+fetched_at: '2026-12-27T08:27:39.179261+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.988773Z'
+  evaluated_at: '2026-12-27T08:34:23.656835Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.988777Z'
-indexed_at: '2026-12-20T07:46:39.988782Z'
+  fetched_at: '2026-12-27T08:34:23.656840Z'
+indexed_at: '2026-12-27T08:34:23.656844Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/formula-detangler/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/formula-detangler/SKILL.md
-fetched_at: '2026-12-20T07:42:27.920111+00:00'
+fetched_at: '2026-12-27T08:27:14.460881+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.804672Z'
+  evaluated_at: '2026-12-27T08:34:23.550266Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.804678Z'
-indexed_at: '2026-12-20T07:46:39.804682Z'
+  fetched_at: '2026-12-27T08:34:23.550271Z'
+indexed_at: '2026-12-27T08:34:23.550276Z'
 ---

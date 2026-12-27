@@ -22,17 +22,17 @@ prompt_preview: '---
   闪避混音 → 两遍 loudnorm（-14 LUFS）→ `ou...'
 full_prompt_length: 3459
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: xianyu110/ecommerce-video-skills
 source_path: skills/ffmpeg-auto-assemble/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-video-skills/blob/main/skills/ffmpeg-auto-assemble/SKILL.md
-fetched_at: '2026-12-20T07:45:38.258045+00:00'
+fetched_at: '2026-12-27T08:33:15.115992+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.242614Z'
+  evaluated_at: '2026-12-27T08:34:24.889225Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,5 +46,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.242620Z'
-indexed_at: '2026-12-20T07:46:42.242625Z'
+  fetched_at: '2026-12-27T08:34:24.889231Z'
+indexed_at: '2026-12-27T08:34:24.889236Z'

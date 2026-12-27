@@ -18,20 +18,20 @@ prompt_preview: '---
   3.9.18, PyTorch 1.13.1, fair-esm 2.0.0, RDKi...'
 full_prompt_length: 11830
 tools_mentioned:
-- python
-- docker
-- Docker
-- Python
 - REST
+- docker
+- Python
+- Docker
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/diffdock/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/diffdock/SKILL.md
-fetched_at: '2026-12-20T07:35:45.700122+00:00'
+fetched_at: '2026-12-27T08:13:20.578256+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.292011Z'
+  evaluated_at: '2026-12-27T08:34:20.369826Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.292016Z'
-indexed_at: '2026-12-20T07:46:34.292021Z'
+  fetched_at: '2026-12-27T08:34:20.369831Z'
+indexed_at: '2026-12-27T08:34:20.369836Z'

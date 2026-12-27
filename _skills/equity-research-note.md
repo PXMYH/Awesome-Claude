@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/equity-research-note/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/equity-research-note/SKILL.md
-fetched_at: '2026-12-20T07:42:11.623685+00:00'
+fetched_at: '2026-12-27T08:26:34.063643+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.527347Z'
+  evaluated_at: '2026-12-27T08:34:23.247263Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.527352Z'
-indexed_at: '2026-12-20T07:46:39.527361Z'
+  fetched_at: '2026-12-27T08:34:23.247268Z'
+indexed_at: '2026-12-27T08:34:23.247272Z'
 ---

@@ -13,20 +13,20 @@ prompt_preview: "---\nname: configure-api-gateway\ndescription: >\n  Deploy and 
   \ API versioning,\n  o..."
 full_prompt_length: 14574
 tools_mentioned:
-- kubernetes
-- Docker
 - PostgreSQL
 - Redis
+- kubernetes
 - Kubernetes
+- Docker
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/configure-api-gateway/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/configure-api-gateway/SKILL.md
-fetched_at: '2026-12-20T07:43:20.874303+00:00'
+fetched_at: '2026-12-27T08:29:17.253192+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.506132Z'
+  evaluated_at: '2026-12-27T08:34:23.986553Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.506138Z'
-indexed_at: '2026-12-20T07:46:40.506149Z'
+  fetched_at: '2026-12-27T08:34:23.986558Z'
+indexed_at: '2026-12-27T08:34:23.986562Z'
 ---

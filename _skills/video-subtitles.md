@@ -17,17 +17,17 @@ prompt_preview: '---
   ---...'
 full_prompt_length: 5986
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: video-db/skills
 source_path: skills/video-subtitles/SKILL.md
 source_url: https://github.com/video-db/skills/blob/main/skills/video-subtitles/SKILL.md
-fetched_at: '2026-12-20T07:45:10.468645+00:00'
+fetched_at: '2026-12-27T08:32:39.079037+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.878380Z'
+  evaluated_at: '2026-12-27T08:34:24.694784Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.878385Z'
-indexed_at: '2026-12-20T07:46:41.878389Z'
+  fetched_at: '2026-12-27T08:34:24.694789Z'
+indexed_at: '2026-12-27T08:34:24.694793Z'
 ---

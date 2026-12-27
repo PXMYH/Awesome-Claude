@@ -25,10 +25,10 @@ category_display: Community
 source_repo: iart-ai/motion-skills
 source_path: skills/remotion-video/SKILL.md
 source_url: https://github.com/iart-ai/motion-skills/blob/master/skills/remotion-video/SKILL.md
-fetched_at: '2026-12-20T07:40:06.907289+00:00'
+fetched_at: '2026-12-27T08:22:13.872784+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.666703Z'
+  evaluated_at: '2026-12-27T08:34:22.194245Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.666708Z'
-indexed_at: '2026-12-20T07:46:37.666713Z'
+  fetched_at: '2026-12-27T08:34:22.194250Z'
+indexed_at: '2026-12-27T08:34:22.194255Z'
 ---

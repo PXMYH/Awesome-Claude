@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-medical-report-reader/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-medical-report-reader/SKILL.md
-fetched_at: '2026-12-20T07:41:25.581417+00:00'
+fetched_at: '2026-12-27T08:25:02.938513+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.760486Z'
+  evaluated_at: '2026-12-27T08:34:22.814459Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.760491Z'
-indexed_at: '2026-12-20T07:46:38.760495Z'
+  fetched_at: '2026-12-27T08:34:22.814465Z'
+indexed_at: '2026-12-27T08:34:22.814470Z'
 ---

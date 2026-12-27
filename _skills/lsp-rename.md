@@ -28,10 +28,10 @@ category_display: Community
 source_repo: blackwell-systems/agent-lsp
 source_path: skills/lsp-rename/SKILL.md
 source_url: https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-rename/SKILL.md
-fetched_at: '2026-12-20T07:38:04.829764+00:00'
+fetched_at: '2026-12-27T08:17:59.838656+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.888938Z'
+  evaluated_at: '2026-12-27T08:34:21.302794Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.888943Z'
-indexed_at: '2026-12-20T07:46:35.888948Z'
+  fetched_at: '2026-12-27T08:34:21.302800Z'
+indexed_at: '2026-12-27T08:34:21.302805Z'
 ---

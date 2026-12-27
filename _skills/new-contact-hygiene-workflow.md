@@ -14,17 +14,17 @@ prompt_preview: "---\nname: new-contact-hygiene-workflow\ndescription: \"Build a
   \ every new contact at creation time. Th..."
 full_prompt_length: 8607
 tools_mentioned:
-- Python
 - go
+- Python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/new-contact-hygiene-workflow/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/new-contact-hygiene-workflow/SKILL.md
-fetched_at: '2026-12-20T07:36:56.748066+00:00'
+fetched_at: '2026-12-27T08:15:55.024382+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.041578Z'
+  evaluated_at: '2026-12-27T08:34:20.816330Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.041583Z'
-indexed_at: '2026-12-20T07:46:35.041587Z'
+  fetched_at: '2026-12-27T08:34:20.816336Z'
+indexed_at: '2026-12-27T08:34:20.816341Z'
 ---

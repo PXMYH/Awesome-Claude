@@ -17,10 +17,10 @@ category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/explicit-checker/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/explicit-checker/SKILL.md
-fetched_at: '2026-12-20T07:37:54.762331+00:00'
+fetched_at: '2026-12-27T08:17:35.616739+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.734350Z'
+  evaluated_at: '2026-12-27T08:34:21.211039Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.734355Z'
-indexed_at: '2026-12-20T07:46:35.734360Z'
+  fetched_at: '2026-12-27T08:34:21.211045Z'
+indexed_at: '2026-12-27T08:34:21.211050Z'
 ---

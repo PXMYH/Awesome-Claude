@@ -12,19 +12,19 @@ prompt_preview: "---\nname: api-onboarding\ndescription: |\n  Reduce time-to-fir
   \ docs\", \"try it now\", \"API playg..."
 full_prompt_length: 12521
 tools_mentioned:
-- javascript
+- React
 - Vue
 - Go
-- React
+- javascript
 category: community
 category_display: Community
 source_repo: jonathimer/devmarketing-skills
 source_path: skills/api-onboarding/SKILL.md
 source_url: https://github.com/jonathimer/devmarketing-skills/blob/main/skills/api-onboarding/SKILL.md
-fetched_at: '2026-12-20T07:40:19.084267+00:00'
+fetched_at: '2026-12-27T08:22:34.129234+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.756010Z'
+  evaluated_at: '2026-12-27T08:34:22.246589Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.756015Z'
-indexed_at: '2026-12-20T07:46:37.756020Z'
+  fetched_at: '2026-12-27T08:34:22.246594Z'
+indexed_at: '2026-12-27T08:34:22.246600Z'
 ---

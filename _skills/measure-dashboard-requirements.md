@@ -17,10 +17,10 @@ category_display: Community
 source_repo: product-on-purpose/pm-skills
 source_path: skills/measure-dashboard-requirements/SKILL.md
 source_url: https://github.com/product-on-purpose/pm-skills/blob/main/skills/measure-dashboard-requirements/SKILL.md
-fetched_at: '2026-12-20T07:44:12.708852+00:00'
+fetched_at: '2026-12-27T08:31:03.803325+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.320224Z'
+  evaluated_at: '2026-12-27T08:34:24.403978Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.320229Z'
-indexed_at: '2026-12-20T07:46:41.320234Z'
+  fetched_at: '2026-12-27T08:34:24.403983Z'
+indexed_at: '2026-12-27T08:34:24.403988Z'
 ---

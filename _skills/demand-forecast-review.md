@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/demand-forecast-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/demand-forecast-review/SKILL.md
-fetched_at: '2026-12-20T07:41:58.923992+00:00'
+fetched_at: '2026-12-27T08:26:05.889445+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.309918Z'
+  evaluated_at: '2026-12-27T08:34:23.120391Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.309923Z'
-indexed_at: '2026-12-20T07:46:39.309928Z'
+  fetched_at: '2026-12-27T08:34:23.120396Z'
+indexed_at: '2026-12-27T08:34:23.120400Z'
 ---

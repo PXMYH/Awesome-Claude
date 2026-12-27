@@ -17,17 +17,17 @@ prompt_preview: '---
   compatibility: Requires Python 3.10+ for the helper and M...'
 full_prompt_length: 8610
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/mageck/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/mageck/SKILL.md
-fetched_at: '2026-12-20T07:35:50.480622+00:00'
+fetched_at: '2026-12-27T08:13:36.028242+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.379805Z'
+  evaluated_at: '2026-12-27T08:34:20.417958Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,5 +41,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.379810Z'
-indexed_at: '2026-12-20T07:46:34.379818Z'
+  fetched_at: '2026-12-27T08:34:20.417963Z'
+indexed_at: '2026-12-27T08:34:20.417968Z'

@@ -23,17 +23,17 @@ prompt_preview: '---
   Amaz...'
 full_prompt_length: 6781
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: xianyu110/ecommerce-image-skills
 source_path: skills/amazon-white-background/SKILL.md
 source_url: https://github.com/xianyu110/ecommerce-image-skills/blob/main/skills/amazon-white-background/SKILL.md
-fetched_at: '2026-12-20T07:45:36.154995+00:00'
+fetched_at: '2026-12-27T08:33:10.649620+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.212453Z'
+  evaluated_at: '2026-12-27T08:34:24.879761Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.212458Z'
-indexed_at: '2026-12-20T07:46:42.212463Z'
+  fetched_at: '2026-12-27T08:34:24.879767Z'
+indexed_at: '2026-12-27T08:34:24.879772Z'
 ---

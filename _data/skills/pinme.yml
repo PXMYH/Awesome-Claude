@@ -22,20 +22,20 @@ prompt_preview: '---
   send...'
 full_prompt_length: 15190
 tools_mentioned:
+- Node.js
+- SQLite
 - React
 - Vue
-- SQLite
 - typescript
-- Node.js
 category: community
 category_display: Community
 source_repo: glitternetwork/pinme
 source_path: skills/pinme/SKILL.md
 source_url: https://github.com/glitternetwork/pinme/blob/main/skills/pinme/SKILL.md
-fetched_at: '2026-12-20T07:39:26.253021+00:00'
+fetched_at: '2026-12-27T08:20:37.290634+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.069613Z'
+  evaluated_at: '2026-12-27T08:34:21.879906Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.069619Z'
-indexed_at: '2026-12-20T07:46:37.069624Z'
+  fetched_at: '2026-12-27T08:34:21.879911Z'
+indexed_at: '2026-12-27T08:34:21.879916Z'

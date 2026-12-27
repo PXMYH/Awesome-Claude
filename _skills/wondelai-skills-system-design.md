@@ -4,31 +4,29 @@ slug: wondelai-skills-system-design
 name: System Design Framework
 description: '**Alex Xu** is a software engineer who previously worked at Twitter,
   Apple, and Oracle, and the creator of ByteByteGo. His two-volume *System Design
-  Interview* series, with over 500,000 copies sold, t...'
-prompt_preview: '---
-
-  name: system-design
-
-  description: ''Design scalable distributed systems using structured approaches for
-  load balancing, caching, database scaling, and message queues. Use when the user
-  mentions "system design", "scale this", "high availability", "rate limiter", "design
-  a URL shortener", "design Twitter", "design Uber", "design a news feed", "system
-  design interview", "capacity planning", or "distributed architecture". Also trigger
-  when estimating infrastructure requirements, choosing between m...'
-full_prompt_length: 16004
+  Interview* series turned system design into a learn...'
+prompt_preview: "---\nname: system-design\ndescription: 'Load before you plan servers,\
+  \ databases, caches or queues, size them for growth, or review a system design,\
+  \ even when the user supplies all the facts. Use for \"will this scale\", \"how\
+  \ many servers do we need\" or \"system design interview\". Database choice or data\
+  \ races: ddia-systems.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.6.0\"\n---\n\n# System Design Framework\n\nA structured approach to designing\
+  \ large-scale distributed systems. Apply these princ..."
+full_prompt_length: 19713
 tools_mentioned:
-- WebSocket
-- Kubernetes
+- go
 - Redis
+- Kubernetes
+- WebSocket
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/system-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/system-design/SKILL.md
-fetched_at: '2026-12-20T07:45:32.962403+00:00'
+fetched_at: '2026-12-27T08:33:06.664875+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.186431Z'
+  evaluated_at: '2026-12-27T08:34:24.867877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.186437Z'
-indexed_at: '2026-12-20T07:46:42.186442Z'
+  fetched_at: '2026-12-27T08:34:24.867883Z'
+indexed_at: '2026-12-27T08:34:24.867891Z'
 ---

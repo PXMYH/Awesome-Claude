@@ -11,17 +11,17 @@ prompt_preview: "---\nname: context-engineering-advisor\nargument-hint: \"[AI wo
   \ Hoarding Disorder,\" and implement..."
 full_prompt_length: 32757
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/context-engineering-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/context-engineering-advisor/SKILL.md
-fetched_at: '2026-12-20T07:39:04.138478+00:00'
+fetched_at: '2026-12-27T08:19:51.794071+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.769899Z'
+  evaluated_at: '2026-12-27T08:34:21.724050Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.769904Z'
-indexed_at: '2026-12-20T07:46:36.769909Z'
+  fetched_at: '2026-12-27T08:34:21.724055Z'
+indexed_at: '2026-12-27T08:34:21.724060Z'

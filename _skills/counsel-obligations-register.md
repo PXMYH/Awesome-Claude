@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/counsel-obligations-register/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/counsel-obligations-register/SKILL.md
-fetched_at: '2026-12-20T07:41:46.441707+00:00'
+fetched_at: '2026-12-27T08:25:43.974625+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.103883Z'
+  evaluated_at: '2026-12-27T08:34:23.008109Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.103887Z'
-indexed_at: '2026-12-20T07:46:39.103891Z'
+  fetched_at: '2026-12-27T08:34:23.008114Z'
+indexed_at: '2026-12-27T08:34:23.008119Z'
 ---

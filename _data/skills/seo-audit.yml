@@ -16,10 +16,10 @@ category_display: Community
 source_repo: cognyai/claude-code-marketing-skills
 source_path: skills/seo-audit/SKILL.md
 source_url: https://github.com/cognyai/claude-code-marketing-skills/blob/main/skills/seo-audit/SKILL.md
-fetched_at: '2026-12-20T07:38:40.366862+00:00'
+fetched_at: '2026-12-27T08:19:02.898150+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.432347Z'
+  evaluated_at: '2026-12-27T08:34:21.575385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -33,5 +33,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.432352Z'
-indexed_at: '2026-12-20T07:46:36.432357Z'
+  fetched_at: '2026-12-27T08:34:21.575391Z'
+indexed_at: '2026-12-27T08:34:21.575395Z'

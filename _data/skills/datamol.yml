@@ -20,17 +20,17 @@ prompt_preview: '---
   compatibility: Requires Python 3.11+ and datamol 0.13.0 with RDKit 2...'
 full_prompt_length: 10933
 tools_mentioned:
-- python
 - Python
+- python
 category: scientific
 category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/datamol/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/datamol/SKILL.md
-fetched_at: '2026-12-20T07:35:44.915691+00:00'
+fetched_at: '2026-12-27T08:13:16.944347+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.278458Z'
+  evaluated_at: '2026-12-27T08:34:20.360750Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,5 +44,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.278465Z'
-indexed_at: '2026-12-20T07:46:34.278471Z'
+  fetched_at: '2026-12-27T08:34:20.360755Z'
+indexed_at: '2026-12-27T08:34:20.360760Z'

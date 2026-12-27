@@ -21,7 +21,7 @@ prompt_preview: '---
   say it, each with the video, the show, the date, the second it starts and a link
   to that second. One video: `transcript` with `start` and `end` returns the lines
   of that window with seco...'
-full_prompt_length: 5105
+full_prompt_length: 5467
 tools_mentioned:
 - javascript
 category: community
@@ -29,10 +29,10 @@ category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/youtube-transcript-search/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/youtube-transcript-search/SKILL.md
-fetched_at: '2026-12-20T07:37:49.679841+00:00'
+fetched_at: '2026-12-27T08:17:27.803265+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.697464Z'
+  evaluated_at: '2026-12-27T08:34:21.180901Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.697469Z'
-indexed_at: '2026-12-20T07:46:35.697473Z'
+  fetched_at: '2026-12-27T08:34:21.180906Z'
+indexed_at: '2026-12-27T08:34:21.180911Z'
 ---

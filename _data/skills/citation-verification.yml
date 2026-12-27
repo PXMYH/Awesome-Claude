@@ -13,19 +13,19 @@ prompt_preview: '---
   assistant drafted citations, when a DOI may point to the wrong paper, when a paper
   may have been retracted, when a dataset or software DOI (Zenodo, DataCite) will
   not resolve, when adding missing DOIs, marking unverifiable...'
-full_prompt_length: 6205
+full_prompt_length: 9992
 tools_mentioned:
-- python
 - Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/citation-verification/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/citation-verification/SKILL.md
-fetched_at: '2026-12-20T07:36:09.259019+00:00'
+fetched_at: '2026-12-27T08:14:16.675916+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.660613Z'
+  evaluated_at: '2026-12-27T08:34:20.572679Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +39,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.660618Z'
-indexed_at: '2026-12-20T07:46:34.660623Z'
+  fetched_at: '2026-12-27T08:34:20.572684Z'
+indexed_at: '2026-12-27T08:34:20.572689Z'

@@ -14,7 +14,7 @@ prompt_preview: '---
   fix, or bump vulnerable packages. Covers scanning tracked lockfiles with osv-scanner,
   choosing the smallest version that clears each advisory, overrides for transitive
   deps, verifying with the repo''s own tests, and committing per r...'
-full_prompt_length: 5256
+full_prompt_length: 6162
 tools_mentioned:
 - rest
 category: community
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: sneg55/agent-starter
 source_path: skills/dep-vuln-update/SKILL.md
 source_url: https://github.com/sneg55/agent-starter/blob/main/skills/dep-vuln-update/SKILL.md
-fetched_at: '2026-12-20T07:44:31.881372+00:00'
+fetched_at: '2026-12-27T08:31:38.157993+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.525017Z'
+  evaluated_at: '2026-12-27T08:34:24.506199Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.525024Z'
-indexed_at: '2026-12-20T07:46:41.525029Z'
+  fetched_at: '2026-12-27T08:34:24.506204Z'
+indexed_at: '2026-12-27T08:34:24.506209Z'
 ---

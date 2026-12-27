@@ -31,10 +31,10 @@ category_display: Community
 source_repo: obra/superpowers-lab
 source_path: skills/finding-duplicate-functions/SKILL.md
 source_url: https://github.com/obra/superpowers-lab/blob/main/skills/finding-duplicate-functions/SKILL.md
-fetched_at: '2026-12-20T07:43:07.854267+00:00'
+fetched_at: '2026-12-27T08:28:51.468563+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.341366Z'
+  evaluated_at: '2026-12-27T08:34:23.893161Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,6 +48,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.341371Z'
-indexed_at: '2026-12-20T07:46:40.341375Z'
+  fetched_at: '2026-12-27T08:34:23.893166Z'
+indexed_at: '2026-12-27T08:34:23.893171Z'
 ---

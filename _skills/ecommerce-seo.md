@@ -19,10 +19,10 @@ category_display: Community
 source_repo: nowork-studio/NotFair
 source_path: skills/ecommerce-seo/SKILL.md
 source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/ecommerce-seo/SKILL.md
-fetched_at: '2026-12-20T07:42:53.343588+00:00'
+fetched_at: '2026-12-27T08:28:16.144171+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.223844Z'
+  evaluated_at: '2026-12-27T08:34:23.790980Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.223849Z'
-indexed_at: '2026-12-20T07:46:40.223853Z'
+  fetched_at: '2026-12-27T08:34:23.790985Z'
+indexed_at: '2026-12-27T08:34:23.790990Z'
 ---

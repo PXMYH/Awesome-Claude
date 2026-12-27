@@ -26,13 +26,13 @@ full_prompt_length: 918
 tools_mentioned: []
 category: community
 category_display: Community
-source_repo: nowork-studio/NotFair
+source_repo: nowork-studio/toprank
 source_path: skills/paid-ads-review/SKILL.md
-source_url: https://github.com/nowork-studio/NotFair/blob/main/skills/paid-ads-review/SKILL.md
-fetched_at: '2026-12-20T07:42:56.853373+00:00'
+source_url: https://github.com/nowork-studio/toprank/blob/main/skills/paid-ads-review/SKILL.md
+fetched_at: '2026-12-27T08:28:41.519959+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.283176Z'
+  evaluated_at: '2026-12-27T08:34:23.859582Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,6 +46,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.283181Z'
-indexed_at: '2026-12-20T07:46:40.283189Z'
+  fetched_at: '2026-12-27T08:34:23.859587Z'
+indexed_at: '2026-12-27T08:34:23.859592Z'
 ---

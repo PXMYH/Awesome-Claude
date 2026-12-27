@@ -10,19 +10,19 @@ prompt_preview: "---\nname: record-negative-evidence\ndescription: >\n  Record w
   \ schema, breaking\n  self-testimony with a second observer, detecting never-observed\
   \ work by\n  diffing an independent expected-intent source, append-only rechecks,\
   \ and..."
-full_prompt_length: 19002
+full_prompt_length: 19024
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/record-negative-evidence/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/record-negative-evidence/SKILL.md
-fetched_at: '2026-12-20T07:43:49.911456+00:00'
+fetched_at: '2026-12-27T08:30:18.414454+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.971574Z'
+  evaluated_at: '2026-12-27T08:34:24.239058Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.971580Z'
-indexed_at: '2026-12-20T07:46:40.971584Z'
+  fetched_at: '2026-12-27T08:34:24.239064Z'
+indexed_at: '2026-12-27T08:34:24.239074Z'

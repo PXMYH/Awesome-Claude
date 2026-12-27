@@ -20,10 +20,10 @@ category_display: Community
 source_repo: manavmishra/ZeroSlop
 source_path: SKILL.md
 source_url: https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md
-fetched_at: '2026-12-20T07:40:36.317771+00:00'
+fetched_at: '2026-12-27T08:23:10.372986+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.927620Z'
+  evaluated_at: '2026-12-27T08:34:22.338391Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.927625Z'
-indexed_at: '2026-12-20T07:46:37.927631Z'
+  fetched_at: '2026-12-27T08:34:22.338397Z'
+indexed_at: '2026-12-27T08:34:22.338402Z'
 ---

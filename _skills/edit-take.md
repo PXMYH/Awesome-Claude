@@ -16,18 +16,18 @@ prompt_preview: '---
   the bridge"), to apply a lyric or pronunciation fix made in the track file...'
 full_prompt_length: 9165
 tools_mentioned:
-- rest
 - Go
 - go
+- rest
 category: community
 category_display: Community
 source_repo: bitwize-music-studio/claude-ai-music-skills
 source_path: skills/edit-take/SKILL.md
 source_url: https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/edit-take/SKILL.md
-fetched_at: '2026-12-20T07:37:54.644126+00:00'
+fetched_at: '2026-12-27T08:17:35.442035+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.732115Z'
+  evaluated_at: '2026-12-27T08:34:21.208766Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,6 +41,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.732120Z'
-indexed_at: '2026-12-20T07:46:35.732125Z'
+  fetched_at: '2026-12-27T08:34:21.208770Z'
+indexed_at: '2026-12-27T08:34:21.208776Z'
 ---

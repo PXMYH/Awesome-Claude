@@ -15,17 +15,17 @@ prompt_preview: '---
   a re-securing checklist for after you''re back in, and warning...'
 full_prompt_length: 4733
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/account-recovery-plan/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/account-recovery-plan/SKILL.md
-fetched_at: '2026-12-20T07:40:39.109137+00:00'
+fetched_at: '2026-12-27T08:23:15.561777+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.952843Z'
+  evaluated_at: '2026-12-27T08:34:22.352305Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.952848Z'
-indexed_at: '2026-12-20T07:46:37.952853Z'
+  fetched_at: '2026-12-27T08:34:22.352310Z'
+indexed_at: '2026-12-27T08:34:22.352316Z'
 ---

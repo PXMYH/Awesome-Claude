@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/deck-autopsy/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/deck-autopsy/SKILL.md
-fetched_at: '2026-12-20T07:41:56.877023+00:00'
+fetched_at: '2026-12-27T08:26:01.923816+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.275612Z'
+  evaluated_at: '2026-12-27T08:34:23.102807Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.275617Z'
-indexed_at: '2026-12-20T07:46:39.275622Z'
+  fetched_at: '2026-12-27T08:34:23.102812Z'
+indexed_at: '2026-12-27T08:34:23.102817Z'
 ---

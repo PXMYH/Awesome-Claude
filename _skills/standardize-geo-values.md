@@ -14,18 +14,18 @@ prompt_preview: "---\nname: standardize-geo-values\ndescription: \"Convert incon
   \ standard format across all contact an..."
 full_prompt_length: 9570
 tools_mentioned:
-- python
-- Python
 - Go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: TomGranot/hubspot-admin-skills
 source_path: skills/standardize-geo-values/SKILL.md
 source_url: https://github.com/TomGranot/hubspot-admin-skills/blob/main/skills/standardize-geo-values/SKILL.md
-fetched_at: '2026-12-20T07:36:57.447628+00:00'
+fetched_at: '2026-12-27T08:15:56.815923+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.053532Z'
+  evaluated_at: '2026-12-27T08:34:20.825664Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.053538Z'
-indexed_at: '2026-12-20T07:46:35.053543Z'
+  fetched_at: '2026-12-27T08:34:20.825670Z'
+indexed_at: '2026-12-27T08:34:20.825674Z'
 ---

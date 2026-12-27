@@ -14,17 +14,17 @@ prompt_preview: "---\nname: crowdcast\ndescription: Run multi-agent social simul
   \nYou are the Crowdcast orchestrator. You..."
 full_prompt_length: 17910
 tools_mentioned:
-- python
 - react
+- python
 category: community
 category_display: Community
 source_repo: TheQmaks/crowdcast
 source_path: skills/crowdcast/SKILL.md
 source_url: https://github.com/TheQmaks/crowdcast/blob/main/skills/crowdcast/SKILL.md
-fetched_at: '2026-12-20T07:36:52.012171+00:00'
+fetched_at: '2026-12-27T08:15:43.182443+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.971693Z'
+  evaluated_at: '2026-12-27T08:34:20.785615Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.971698Z'
-indexed_at: '2026-12-20T07:46:34.971703Z'
+  fetched_at: '2026-12-27T08:34:20.785620Z'
+indexed_at: '2026-12-27T08:34:20.785625Z'
 ---

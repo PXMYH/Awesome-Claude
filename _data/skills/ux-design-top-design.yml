@@ -4,17 +4,14 @@ name: 'Top-Design: Award-Winning Digital Experiences'
 description: 'This skill synthesizes techniques from the world''s most awarded digital
   agencies: **Locomotive** (Montreal -- creators of Locomotive Scroll, masters of
   monochromatic tension and bold typography), **St...'
-prompt_preview: '---
-
-  name: top-design
-
-  description: ''Create award-winning, immersive web experiences at the level of Awwwards-featured
-  agencies. Use when the user mentions "Awwwards quality", "make my site stunning",
-  "scroll animations", "parallax storytelling", "cinematic web design", "portfolio
-  site", or "brand experience". Also trigger when elevating a standard landing page
-  into a memorable digital experience. Covers dramatic typography, purposeful motion,
-  scroll-based composition, and performance-optimized an...'
-full_prompt_length: 23127
+prompt_preview: "---\nname: top-design\ndescription: 'Load before you design, fix\
+  \ or review a showpiece website or portfolio, add or speed up scroll animation or\
+  \ 3D, or judge if a striking site works, even with all the facts given. Use for\
+  \ \"make it look like an Awwwards site\" or \"it needs a wow factor\". Everyday\
+  \ product UI: refactoring-ui.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.8.0\"\n---\n\n# Top-Design: Award-Winning Digital Experiences\n\nCreate websites\
+  \ and applications at the level of world-class..."
+full_prompt_length: 29563
 tools_mentioned:
 - rest
 category: community
@@ -22,10 +19,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/ux-design/skills/top-design/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/ux-design/skills/top-design/SKILL.md
-fetched_at: '2026-12-20T07:45:24.336560+00:00'
+fetched_at: '2026-12-27T08:32:54.892585+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.038675Z'
+  evaluated_at: '2026-12-27T08:34:24.770119Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.038680Z'
-indexed_at: '2026-12-20T07:46:42.038686Z'
+  fetched_at: '2026-12-27T08:34:24.770125Z'
+indexed_at: '2026-12-27T08:34:24.770134Z'

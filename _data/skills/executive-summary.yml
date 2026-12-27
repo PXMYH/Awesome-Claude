@@ -21,17 +21,17 @@ prompt_preview: '---
   with conclusions, structured for skimming, ruthless about what to...'
 full_prompt_length: 6099
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/executive-summary/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/executive-summary/SKILL.md
-fetched_at: '2026-12-20T07:42:15.671670+00:00'
+fetched_at: '2026-12-27T08:26:42.988257+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.595402Z'
+  evaluated_at: '2026-12-27T08:34:23.427564Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +45,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.595408Z'
-indexed_at: '2026-12-20T07:46:39.595412Z'
+  fetched_at: '2026-12-27T08:34:23.427569Z'
+indexed_at: '2026-12-27T08:34:23.427574Z'

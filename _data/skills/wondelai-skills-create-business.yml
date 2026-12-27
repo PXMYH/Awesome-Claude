@@ -1,31 +1,29 @@
 id: wondelai-skills-create-business
 slug: wondelai-skills-create-business
 name: Create a Business
-description: 'Close the tracker: every phase `done` or `skipped: reason`, and any
-  open Next Actions carried into the relevant artifacts. Forward routing: when the
-  beachhead is chosen and first customers are paying,...'
-prompt_preview: '---
-
-  name: create-business
-
-  description: ''Guided journey from raw idea to a validated, positioned, priced business
-  with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done,
-  mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy,
-  obviously-awesome, hundred-million-offers, monetizing-innovation, crossing-the-chasm
-  - asking the user questions at every decision point and recording results in the
-  project docs/ folder (CUSTOMER.md, POSITIONING.md,...'
-full_prompt_length: 24456
+description: 'Close the tracker: every phase `done`, `skipped: reason`, or `deferred:
+  reason`, and any open Next Actions carried into the relevant artifacts. Forward
+  routing: when the beachhead is chosen and first ...'
+prompt_preview: "---\nname: create-business\ndescription: 'Load before you test a\
+  \ business idea, choose its first customers, shape the offer, set its first price\
+  \ or judge a startup plan, even if the user gives all the facts. Use for \"I have\
+  \ an idea for a company\" or \"will anyone pay for this\". Already have paying customers:\
+  \ grow-business.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version: \"1.2.0\"\
+  \n---\n\n# Create a Business\n\nTake a raw idea to a business you can defend on\
+  \ every axis: who it is for, what job it doe..."
+full_prompt_length: 28244
 tools_mentioned:
 - go
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/wondelai-skills/skills/create-business/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/wondelai-skills/skills/create-business/SKILL.md
-fetched_at: '2026-12-20T07:45:26.311897+00:00'
+fetched_at: '2026-12-27T08:32:57.448921+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:42.069236Z'
+  evaluated_at: '2026-12-27T08:34:24.794542Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:42.069241Z'
-indexed_at: '2026-12-20T07:46:42.069246Z'
+  fetched_at: '2026-12-27T08:34:24.794547Z'
+indexed_at: '2026-12-27T08:34:24.794556Z'

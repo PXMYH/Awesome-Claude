@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/image-delivery-notes/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/image-delivery-notes/SKILL.md
-fetched_at: '2026-12-20T07:42:42.079459+00:00'
+fetched_at: '2026-12-27T08:27:47.226639+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.046434Z'
+  evaluated_at: '2026-12-27T08:34:23.693332Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.046439Z'
-indexed_at: '2026-12-20T07:46:40.046443Z'
+  fetched_at: '2026-12-27T08:34:23.693337Z'
+indexed_at: '2026-12-27T08:34:23.693342Z'
 ---

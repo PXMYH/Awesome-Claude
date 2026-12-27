@@ -12,17 +12,17 @@ prompt_preview: "---\nname: provider-resources\ndescription: >-\n  Implement Ter
   \ resource to the provider's\n  config..."
 full_prompt_length: 18248
 tools_mentioned:
-- aws
 - go
+- aws
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/provider-resources/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/provider-resources/SKILL.md
-fetched_at: '2026-12-20T07:39:29.456532+00:00'
+fetched_at: '2026-12-27T08:20:42.253349+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.099267Z'
+  evaluated_at: '2026-12-27T08:34:21.893668Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.099272Z'
-indexed_at: '2026-12-20T07:46:37.099276Z'
+  fetched_at: '2026-12-27T08:34:21.893673Z'
+indexed_at: '2026-12-27T08:34:21.893678Z'
 ---

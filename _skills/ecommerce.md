@@ -21,10 +21,10 @@ category_display: Community
 source_repo: Bria-AI/bria-skill
 source_path: skills/ecommerce/SKILL.md
 source_url: https://github.com/Bria-AI/bria-skill/blob/dev/skills/ecommerce/SKILL.md
-fetched_at: '2026-12-20T07:35:02.926968+00:00'
+fetched_at: '2026-12-27T08:11:56.536873+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:33.776333Z'
+  evaluated_at: '2026-12-27T08:34:20.062086Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.776338Z'
-indexed_at: '2026-12-20T07:46:33.776343Z'
+  fetched_at: '2026-12-27T08:34:20.062092Z'
+indexed_at: '2026-12-27T08:34:20.062097Z'
 ---

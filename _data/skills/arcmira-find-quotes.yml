@@ -23,19 +23,19 @@ prompt_preview: '---
 
   Run each program with `arcmira_execute_read`; `arcmira_describe` has the method
   reference. If the Ar...'
-full_prompt_length: 5904
+full_prompt_length: 6270
 tools_mentioned:
-- javascript
 - go
+- javascript
 category: community
 category_display: Community
 source_repo: arcmira/mcp
 source_path: plugins/arcmira/skills/find-quotes/SKILL.md
 source_url: https://github.com/arcmira/mcp/blob/master/plugins/arcmira/skills/find-quotes/SKILL.md
-fetched_at: '2026-12-20T07:37:48.711961+00:00'
+fetched_at: '2026-12-27T08:17:26.836654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.681787Z'
+  evaluated_at: '2026-12-27T08:34:21.173931Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,5 +49,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.681792Z'
-indexed_at: '2026-12-20T07:46:35.681797Z'
+  fetched_at: '2026-12-27T08:34:21.173936Z'
+indexed_at: '2026-12-27T08:34:21.173941Z'

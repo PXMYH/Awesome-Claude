@@ -19,10 +19,10 @@ category_display: Community
 source_repo: uizze/uizze
 source_path: skills/image-to-ui/SKILL.md
 source_url: https://github.com/uizze/uizze/blob/main/skills/image-to-ui/SKILL.md
-fetched_at: '2026-12-20T07:45:06.105338+00:00'
+fetched_at: '2026-12-27T08:32:31.169127+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.849306Z'
+  evaluated_at: '2026-12-27T08:34:24.681386Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.849312Z'
-indexed_at: '2026-12-20T07:46:41.849317Z'
+  fetched_at: '2026-12-27T08:34:24.681391Z'
+indexed_at: '2026-12-27T08:34:24.681396Z'
 ---

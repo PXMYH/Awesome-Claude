@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/validate-analytical-method/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/validate-analytical-method/SKILL.md
-fetched_at: '2026-12-20T07:44:02.724154+00:00'
+fetched_at: '2026-12-27T08:30:45.175454+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.185281Z'
+  evaluated_at: '2026-12-27T08:34:24.343124Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.185287Z'
-indexed_at: '2026-12-20T07:46:41.185292Z'
+  fetched_at: '2026-12-27T08:34:24.343130Z'
+indexed_at: '2026-12-27T08:34:24.343135Z'
 ---

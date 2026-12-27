@@ -17,10 +17,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/chat-with-anyone/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/chat-with-anyone/SKILL.md
-fetched_at: '2026-12-20T07:36:47.769231+00:00'
+fetched_at: '2026-12-27T08:15:37.093818+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.941693Z'
+  evaluated_at: '2026-12-27T08:34:20.771992Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.941699Z'
-indexed_at: '2026-12-20T07:46:34.941704Z'
+  fetched_at: '2026-12-27T08:34:20.771997Z'
+indexed_at: '2026-12-27T08:34:20.772002Z'
 ---

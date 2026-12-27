@@ -12,17 +12,17 @@ prompt_preview: "---\nname: derisk-measurement-advisor\nargument-hint: \"[produc
   \ Environmental, Legal) — to ide..."
 full_prompt_length: 24247
 tools_mentioned:
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: deanpeters/Product-Manager-Skills
 source_path: skills/derisk-measurement-advisor/SKILL.md
 source_url: https://github.com/deanpeters/Product-Manager-Skills/blob/main/skills/derisk-measurement-advisor/SKILL.md
-fetched_at: '2026-12-20T07:39:04.638241+00:00'
+fetched_at: '2026-12-27T08:19:52.725594+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.778915Z'
+  evaluated_at: '2026-12-27T08:34:21.726325Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,6 +36,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.778920Z'
-indexed_at: '2026-12-20T07:46:36.778924Z'
+  fetched_at: '2026-12-27T08:34:21.726330Z'
+indexed_at: '2026-12-27T08:34:21.726335Z'
 ---

@@ -3,17 +3,14 @@ slug: metaskills-grow-business
 name: Grow a Business
 description: '- When growth stalls because the fundamentals underneath it are broken
   — retention, churn, operational drag — continue with the `improve-business` skill.'
-prompt_preview: '---
-
-  name: grow-business
-
-  description: ''Guided journey from a business with lucky months to a repeatable
-  growth engine that produces a forecast. Orchestrates nine skills phase by phase
-  - one-page-marketing, hundred-million-offers, predictable-revenue, contagious, influence-psychology,
-  crossing-the-chasm, cold-start-problem, lean-analytics, negotiation - asking the
-  user questions at every decision point and recording results in the project docs/
-  folder (MARKETING.md, OFFER.md, METRICS.md, GROW-BUSI...'
-full_prompt_length: 25177
+prompt_preview: "---\nname: grow-business\ndescription: 'Load before you plan steady\
+  \ sales and marketing for a business with customers, set up outreach, sharpen the\
+  \ offer or start a referral program, even with all the facts given. Use for \"revenue\
+  \ is lumpy\" or \"we depend on referrals\". Sales stalled, cause unknown: improve-business.'\n\
+  license: MIT\nmetadata:\n  author: wondelai\n  version: \"1.2.0\"\n---\n\n# Grow\
+  \ a Business\n\nYou already have the hard part: a product people pay for. Revenue\
+  \ is real but lumpy — a good month..."
+full_prompt_length: 29097
 tools_mentioned:
 - go
 category: community
@@ -21,10 +18,10 @@ category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/metaskills/skills/grow-business/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/metaskills/skills/grow-business/SKILL.md
-fetched_at: '2026-12-20T07:45:16.936884+00:00'
+fetched_at: '2026-12-27T08:32:46.609145+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.934060Z'
+  evaluated_at: '2026-12-27T08:34:24.723877Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.934065Z'
-indexed_at: '2026-12-20T07:46:41.934070Z'
+  fetched_at: '2026-12-27T08:34:24.723882Z'
+indexed_at: '2026-12-27T08:34:24.723888Z'

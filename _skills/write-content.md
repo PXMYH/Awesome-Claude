@@ -30,10 +30,10 @@ category_display: Community
 source_repo: inhouseseo/superseo-skills
 source_path: skills/write-content/SKILL.md
 source_url: https://github.com/inhouseseo/superseo-skills/blob/main/skills/write-content/SKILL.md
-fetched_at: '2026-12-20T07:40:11.128861+00:00'
+fetched_at: '2026-12-27T08:22:21.635925+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.703232Z'
+  evaluated_at: '2026-12-27T08:34:22.221586Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,6 +47,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.703245Z'
-indexed_at: '2026-12-20T07:46:37.703252Z'
+  fetched_at: '2026-12-27T08:34:22.221591Z'
+indexed_at: '2026-12-27T08:34:22.221596Z'
 ---

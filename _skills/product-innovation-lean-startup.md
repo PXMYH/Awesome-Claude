@@ -3,29 +3,27 @@ id: product-innovation-lean-startup
 slug: product-innovation-lean-startup
 name: Lean Startup Methodology
 description: '**Eric Ries** is an entrepreneur and author who developed the Lean Startup
-  methodology as co-founder and CTO of IMVU, where he pioneered the continuous deployment
-  and customer development practices be...'
-prompt_preview: '---
-
-  name: lean-startup
-
-  description: ''Design MVPs, validated learning experiments, and pivot-or-persevere
-  decisions using Build-Measure-Learn. Use when the user mentions "MVP scope", "validated
-  learning", "pivot or persevere", "vanity metrics", "test assumptions", "innovation
-  accounting", "build-measure-learn", "minimum viable experiment", "should we pivot",
-  "test a business idea cheaply", or "build the smallest version first". Also trigger
-  when deciding what to include in a first version, measur...'
-full_prompt_length: 16968
-tools_mentioned: []
+  methodology as co-founder and CTO of IMVU, where he pioneered continuous deployment
+  and applied Steve Blank''s customer develo...'
+prompt_preview: "---\nname: lean-startup\ndescription: 'Load before you scope a first\
+  \ version, test a business idea cheaply, judge if early growth is real, or decide\
+  \ whether to change direction, even with all facts given. Use for \"what should\
+  \ the MVP include\", \"is this traction real\", \"should we pivot\". 5-day prototype\
+  \ test: design-sprint.'\nlicense: MIT\nmetadata:\n  author: wondelai\n  version:\
+  \ \"1.6.0\"\n---\n\n# Lean Startup Methodology\n\nA systematic approach to building\
+  \ startups and launching new products that shorten..."
+full_prompt_length: 23189
+tools_mentioned:
+- rest
 category: community
 category_display: Community
 source_repo: wondelai/skills
 source_path: plugins/product-innovation/skills/lean-startup/SKILL.md
 source_url: https://github.com/wondelai/skills/blob/main/plugins/product-innovation/skills/lean-startup/SKILL.md
-fetched_at: '2026-12-20T07:45:18.903399+00:00'
+fetched_at: '2026-12-27T08:32:48.706388+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:41.963825Z'
+  evaluated_at: '2026-12-27T08:34:24.738414Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:41.963830Z'
-indexed_at: '2026-12-20T07:46:41.963835Z'
+  fetched_at: '2026-12-27T08:34:24.738419Z'
+indexed_at: '2026-12-27T08:34:24.738424Z'
 ---

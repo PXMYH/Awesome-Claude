@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/cn-kaoyan-planner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/cn-kaoyan-planner/SKILL.md
-fetched_at: '2026-12-20T07:41:23.900899+00:00'
+fetched_at: '2026-12-27T08:24:59.768685+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.730432Z'
+  evaluated_at: '2026-12-27T08:34:22.795985Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.730437Z'
-indexed_at: '2026-12-20T07:46:38.730442Z'
+  fetched_at: '2026-12-27T08:34:22.795990Z'
+indexed_at: '2026-12-27T08:34:22.795995Z'
 ---

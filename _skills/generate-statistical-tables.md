@@ -17,10 +17,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/generate-statistical-tables/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/generate-statistical-tables/SKILL.md
-fetched_at: '2026-12-20T07:43:35.033672+00:00'
+fetched_at: '2026-12-27T08:29:45.112299+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.735100Z'
+  evaluated_at: '2026-12-27T08:34:24.117031Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -34,6 +34,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.735105Z'
-indexed_at: '2026-12-20T07:46:40.735109Z'
+  fetched_at: '2026-12-27T08:34:24.117036Z'
+indexed_at: '2026-12-27T08:34:24.117040Z'
 ---

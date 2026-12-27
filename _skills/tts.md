@@ -21,10 +21,10 @@ category_display: Community
 source_repo: NoizAI/skills
 source_path: skills/tts/SKILL.md
 source_url: https://github.com/NoizAI/skills/blob/main/skills/tts/SKILL.md
-fetched_at: '2026-12-20T07:36:48.741064+00:00'
+fetched_at: '2026-12-27T08:15:39.183244+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.958193Z'
+  evaluated_at: '2026-12-27T08:34:20.778876Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.958199Z'
-indexed_at: '2026-12-20T07:46:34.958208Z'
+  fetched_at: '2026-12-27T08:34:20.778881Z'
+indexed_at: '2026-12-27T08:34:20.778886Z'
 ---

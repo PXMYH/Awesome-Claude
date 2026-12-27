@@ -15,20 +15,20 @@ prompt_preview: '---
   resource-page inclusion, outdated-content...'
 full_prompt_length: 42137
 tools_mentioned:
-- python
-- Python
-- rest
-- php
 - Node.js
+- php
+- rest
+- Python
+- python
 category: community
 category_display: Community
 source_repo: apify/awesome-skills
 source_path: skills/apify-link-prospecting-outreach/SKILL.md
 source_url: https://github.com/apify/awesome-skills/blob/main/skills/apify-link-prospecting-outreach/SKILL.md
-fetched_at: '2026-12-20T07:37:43.280658+00:00'
+fetched_at: '2026-12-27T08:17:14.372754+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:35.622248Z'
+  evaluated_at: '2026-12-27T08:34:21.131088Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:35.622253Z'
-indexed_at: '2026-12-20T07:46:35.622263Z'
+  fetched_at: '2026-12-27T08:34:21.131093Z'
+indexed_at: '2026-12-27T08:34:21.131099Z'
 ---

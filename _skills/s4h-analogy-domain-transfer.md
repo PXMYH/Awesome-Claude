@@ -28,10 +28,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-analogy-domain-transfer/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-analogy-domain-transfer/SKILL.md
-fetched_at: '2026-12-20T07:39:36.767107+00:00'
+fetched_at: '2026-12-27T08:20:56.118497+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.183336Z'
+  evaluated_at: '2026-12-27T08:34:21.930333Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,6 +45,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.183344Z'
-indexed_at: '2026-12-20T07:46:37.183353Z'
+  fetched_at: '2026-12-27T08:34:21.930339Z'
+indexed_at: '2026-12-27T08:34:21.930344Z'
 ---

@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/gift-finder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/gift-finder/SKILL.md
-fetched_at: '2026-12-20T07:42:32.413870+00:00'
+fetched_at: '2026-12-27T08:27:26.499552+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.879023Z'
+  evaluated_at: '2026-12-27T08:34:23.604769Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.879028Z'
-indexed_at: '2026-12-20T07:46:39.879032Z'
+  fetched_at: '2026-12-27T08:34:23.604774Z'
+indexed_at: '2026-12-27T08:34:23.604780Z'
 ---

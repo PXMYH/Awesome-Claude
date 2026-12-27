@@ -11,17 +11,17 @@ prompt_preview: "---\nname: run-acceptance-tests\ndescription: Guide for running
   \ with the prefix `TestAcc..."
 full_prompt_length: 3059
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: hashicorp/agent-skills
 source_path: plugins/terraform/skills/run-acceptance-tests/SKILL.md
 source_url: https://github.com/hashicorp/agent-skills/blob/main/plugins/terraform/skills/run-acceptance-tests/SKILL.md
-fetched_at: '2026-12-20T07:39:29.821946+00:00'
+fetched_at: '2026-12-27T08:20:42.625531+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.106129Z'
+  evaluated_at: '2026-12-27T08:34:21.895993Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.106134Z'
-indexed_at: '2026-12-20T07:46:37.106139Z'
+  fetched_at: '2026-12-27T08:34:21.896000Z'
+indexed_at: '2026-12-27T08:34:21.896017Z'

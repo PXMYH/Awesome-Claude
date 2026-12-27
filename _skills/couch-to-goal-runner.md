@@ -16,17 +16,17 @@ prompt_preview: '---
 full_prompt_length: 4028
 tools_mentioned:
 - Rest
-- rest
 - go
+- rest
 category: community
 category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/couch-to-goal-runner/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/couch-to-goal-runner/SKILL.md
-fetched_at: '2026-12-20T07:41:46.017468+00:00'
+fetched_at: '2026-12-27T08:25:43.418841+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.097621Z'
+  evaluated_at: '2026-12-27T08:34:23.003528Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,6 +40,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.097626Z'
-indexed_at: '2026-12-20T07:46:39.097630Z'
+  fetched_at: '2026-12-27T08:34:23.003534Z'
+indexed_at: '2026-12-27T08:34:23.003539Z'
 ---

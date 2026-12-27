@@ -19,10 +19,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/counsel-outside-invoice-review/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/counsel-outside-invoice-review/SKILL.md
-fetched_at: '2026-12-20T07:41:46.704871+00:00'
+fetched_at: '2026-12-27T08:25:44.295460+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.107756Z'
+  evaluated_at: '2026-12-27T08:34:23.010331Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.107760Z'
-indexed_at: '2026-12-20T07:46:39.107764Z'
+  fetched_at: '2026-12-27T08:34:23.010336Z'
+indexed_at: '2026-12-27T08:34:23.010341Z'

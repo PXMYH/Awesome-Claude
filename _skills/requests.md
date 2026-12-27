@@ -51,10 +51,10 @@ category_display: Community
 source_repo: obra/superpowers-skills
 source_path: skills/REQUESTS.md
 source_url: https://github.com/obra/superpowers-skills/blob/main/skills/REQUESTS.md
-fetched_at: '2026-12-20T07:43:09.028179+00:00'
+fetched_at: '2026-12-27T08:28:53.172921+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.350948Z'
+  evaluated_at: '2026-12-27T08:34:23.900033Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -68,6 +68,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.350953Z'
-indexed_at: '2026-12-20T07:46:40.350958Z'
+  fetched_at: '2026-12-27T08:34:23.900038Z'
+indexed_at: '2026-12-27T08:34:23.900043Z'
 ---

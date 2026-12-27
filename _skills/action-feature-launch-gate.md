@@ -22,10 +22,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/action-feature-launch-gate/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/action-feature-launch-gate/SKILL.md
-fetched_at: '2026-12-20T07:40:39.524135+00:00'
+fetched_at: '2026-12-27T08:23:17.256862+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.959682Z'
+  evaluated_at: '2026-12-27T08:34:22.359208Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.959688Z'
-indexed_at: '2026-12-20T07:46:37.959692Z'
+  fetched_at: '2026-12-27T08:34:22.359214Z'
+indexed_at: '2026-12-27T08:34:22.359219Z'
 ---

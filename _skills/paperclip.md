@@ -2,33 +2,33 @@
 id: paperclip
 slug: paperclip
 name: Paperclip CLI
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `preregistration-osf`: Prepare an OSF preregistration (hypotheses,
+  sampling and stopping rule, exclusions, variables, analysis plan), fetch an existing
+  OSF regist…'
 prompt_preview: '---
 
   name: paperclip
 
-  description: Searches and reads biomedical papers, FDA/PMDA/EMA documents, clinical
-  trials, and protein records with the GXL Paperclip CLI and Python SDK. Supports
-  source-scoped search, full-text grep, metadata SQL, map/reduce extraction, figure
-  analysis, optional repositories and claim verification, and line-pinned citations.
-  Use when a task names GXL paperclip, asks to install or authenticate it, or requests
-  literature retrieval and evidence extraction through Paperclip.
-
-  al...'
-full_prompt_length: 12962
+  description: Search and read full-text biomedical papers, FDA/PMDA/EMA regulatory
+  documents, clinical trial registries, and UniProt/PDB/ChEMBL entries with the Paperclip
+  CLI from GXL. Covers installing and authenticating the `paperclip` binary with a
+  PAPERCLIP_API_KEY, the read-only virtual filesystem under /papers, /fda, /trials,
+  /proteins and /clipboard, source-scoped semantic search, corpus-wide grep, metadata
+  lookup and SQL, map/reduce reading across many papers, figure v...'
+full_prompt_length: 25689
 tools_mentioned:
-- python
 - Python
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+- python
+- rest
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/paperclip/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/paperclip/SKILL.md
-fetched_at: '2026-12-20T07:35:54.222602+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/paperclip/SKILL.md
+fetched_at: '2026-12-27T08:15:01.257775+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.442907Z'
+  evaluated_at: '2026-12-27T08:34:20.655790Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.442912Z'
-indexed_at: '2026-12-20T07:46:34.442917Z'
+  fetched_at: '2026-12-27T08:34:20.655798Z'
+indexed_at: '2026-12-27T08:34:20.655805Z'
 ---

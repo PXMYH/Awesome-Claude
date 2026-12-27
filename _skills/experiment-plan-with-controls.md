@@ -21,10 +21,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/experiment-plan-with-controls/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/experiment-plan-with-controls/SKILL.md
-fetched_at: '2026-12-20T07:42:17.279885+00:00'
+fetched_at: '2026-12-27T08:26:46.589160+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:39.622431Z'
+  evaluated_at: '2026-12-27T08:34:23.445695Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,6 +38,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:39.622436Z'
-indexed_at: '2026-12-20T07:46:39.622441Z'
+  fetched_at: '2026-12-27T08:34:23.445700Z'
+indexed_at: '2026-12-27T08:34:23.445705Z'
 ---

@@ -20,10 +20,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/claim-denial-decoder/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/claim-denial-decoder/SKILL.md
-fetched_at: '2026-12-20T07:41:10.515414+00:00'
+fetched_at: '2026-12-27T08:24:24.175654+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.489991Z'
+  evaluated_at: '2026-12-27T08:34:22.662127Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -37,6 +37,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.489998Z'
-indexed_at: '2026-12-20T07:46:38.490003Z'
+  fetched_at: '2026-12-27T08:34:22.662133Z'
+indexed_at: '2026-12-27T08:34:22.662137Z'
 ---

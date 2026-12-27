@@ -14,22 +14,22 @@ prompt_preview: '---
   ds_nvme_tune, ds_report) for fast transfers between NVMe storage and host or GPU
   tensors. Use when configuring ZeRO stages for large-model training, enabling mixed
   precision or 1-bit Adam, offloading parameters or optimizer state to...'
-full_prompt_length: 147613
+full_prompt_length: 147615
 tools_mentioned:
-- python
 - Azure
-- Python
 - rest
 - go
+- Python
+- python
 category: community
 category_display: Community
 source_repo: KalarisLabs/research-agent-skills
 source_path: skills/deepspeed/SKILL.md
 source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/deepspeed/SKILL.md
-fetched_at: '2026-12-20T07:36:11.329796+00:00'
+fetched_at: '2026-12-27T08:14:24.474508+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.674355Z'
+  evaluated_at: '2026-12-27T08:34:20.583466Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -43,5 +43,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.674360Z'
-indexed_at: '2026-12-20T07:46:34.674369Z'
+  fetched_at: '2026-12-27T08:34:20.583472Z'
+indexed_at: '2026-12-27T08:34:20.583477Z'

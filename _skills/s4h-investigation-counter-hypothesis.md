@@ -27,10 +27,10 @@ category_display: Community
 source_repo: human-avatar/skills-for-humanity
 source_path: skills/s4h-investigation-counter-hypothesis/SKILL.md
 source_url: https://github.com/human-avatar/skills-for-humanity/blob/main/skills/s4h-investigation-counter-hypothesis/SKILL.md
-fetched_at: '2026-12-20T07:39:50.628442+00:00'
+fetched_at: '2026-12-27T08:21:33.055718+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:37.411281Z'
+  evaluated_at: '2026-12-27T08:34:22.050857Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:37.411286Z'
-indexed_at: '2026-12-20T07:46:37.411294Z'
+  fetched_at: '2026-12-27T08:34:22.050863Z'
+indexed_at: '2026-12-27T08:34:22.050869Z'
 ---

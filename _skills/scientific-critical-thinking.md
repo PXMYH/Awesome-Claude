@@ -27,10 +27,10 @@ category_display: Scientific
 source_repo: K-Dense-AI/claude-scientific-skills
 source_path: skills/scientific-critical-thinking/SKILL.md
 source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/scientific-critical-thinking/SKILL.md
-fetched_at: '2026-12-20T07:35:59.593775+00:00'
+fetched_at: '2026-12-27T08:13:55.509227+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.541847Z'
+  evaluated_at: '2026-12-27T08:34:20.502801Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,6 +44,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.541853Z'
-indexed_at: '2026-12-20T07:46:34.541857Z'
+  fetched_at: '2026-12-27T08:34:20.502806Z'
+indexed_at: '2026-12-27T08:34:20.502811Z'
 ---

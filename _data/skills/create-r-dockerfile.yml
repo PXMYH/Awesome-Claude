@@ -18,10 +18,10 @@ category_display: Community
 source_repo: pjt222/agent-almanac
 source_path: skills/create-r-dockerfile/SKILL.md
 source_url: https://github.com/pjt222/agent-almanac/blob/main/skills/create-r-dockerfile/SKILL.md
-fetched_at: '2026-12-20T07:43:24.829199+00:00'
+fetched_at: '2026-12-27T08:29:23.892457+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:40.570992Z'
+  evaluated_at: '2026-12-27T08:34:24.025523Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -35,5 +35,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:40.570997Z'
-indexed_at: '2026-12-20T07:46:40.571001Z'
+  fetched_at: '2026-12-27T08:34:24.025528Z'
+indexed_at: '2026-12-27T08:34:24.025532Z'

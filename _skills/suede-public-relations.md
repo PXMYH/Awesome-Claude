@@ -2,7 +2,7 @@
 id: suede-public-relations
 slug: suede-public-relations
 name: Suede Public Relations Skills
-description: '- Use `suede-launch-packaging` to coordinate a broader product launch.'
+description: '- Use release preparation to coordinate a broader product launch.'
 prompt_preview: '---
 
   name: suede-public-relations
@@ -12,8 +12,8 @@ prompt_preview: '---
   asked to \"draft a journalist pitch\", assess newsjacking, or prepare third-party
   coverage for search and AI citations. Returns review-ready drafts and measurement
   steps. NOT FOR: directory submissions (use suede-directory-submissions), release
-  packaging (use suede-launch-packaging), social posts (us...'
-full_prompt_length: 12076
+  packaging (use release preparation), social posts (use s...'
+full_prompt_length: 12068
 tools_mentioned:
 - Go
 - go
@@ -22,10 +22,10 @@ category_display: Community
 source_repo: JasonColapietro/suede-creator-skills
 source_path: skills/suede-public-relations/SKILL.md
 source_url: https://github.com/JasonColapietro/suede-creator-skills/blob/main/skills/suede-public-relations/SKILL.md
-fetched_at: '2026-12-20T07:35:32.317182+00:00'
+fetched_at: '2026-12-27T08:12:51.039026+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.126048Z'
+  evaluated_at: '2026-12-27T08:34:20.275025Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,6 +39,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.126053Z'
-indexed_at: '2026-12-20T07:46:34.126062Z'
+  fetched_at: '2026-12-27T08:34:20.275031Z'
+indexed_at: '2026-12-27T08:34:20.275035Z'
 ---

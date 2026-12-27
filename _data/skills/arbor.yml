@@ -1,37 +1,32 @@
 id: arbor
 slug: arbor
 name: Arbor — Autonomous Optimization via Hypothesis Tree Refinement
-description: Always cite the current version. The DOI and https://arxiv.org/abs/2609.00065
-  resolve to the
+description: '- `research-skill-creator`: Create, improve and test agent skills for
+  research workflows (paper writing, lab protocols, analysis pipelines, domain databases)
+  that meet…'
 prompt_preview: '---
 
   name: arbor
 
-  description: Applies Arbor Hypothesis Tree Refinement to research artifacts with
-  repeatable evaluators, including model training, agent harnesses, data synthesis
-  and benchmark optimization. Uses persistent hypotheses, isolated experiments, evidence
-  propagation and held-out candidate comparison for multi-experiment research runs.
-  Includes a standard-library state manager and guidance for the RUC-NLPIR Arbor CLI.
-
-  allowed-tools: Read Write Edit Bash Agent
-
-  license: MIT license
-
-  compat...'
-full_prompt_length: 17015
+  description: Autonomously improve a real artifact (code, training recipe, agent
+  harness, data pipeline, prompt) against an objective and an evaluator, using Hypothesis
+  Tree Refinement (HTR) from the Arbor paper. Use this whenever someone wants to iteratively
+  optimize something over many experiments without overfitting — e.g. "get my model''s
+  eval score up", "improve this agent/harness", "tune this pipeline", "beat the baseline
+  on this benchmark", "run a search over approaches and...'
+full_prompt_length: 15790
 tools_mentioned:
 - python
-- Python
 - rest
-category: scientific
-category_display: Scientific
-source_repo: K-Dense-AI/claude-scientific-skills
+category: community
+category_display: Community
+source_repo: KalarisLabs/research-agent-skills
 source_path: skills/arbor/SKILL.md
-source_url: https://github.com/K-Dense-AI/claude-scientific-skills/blob/main/skills/arbor/SKILL.md
-fetched_at: '2026-12-20T07:35:42.065077+00:00'
+source_url: https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/arbor/SKILL.md
+fetched_at: '2026-12-27T08:14:09.872739+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:34.228443Z'
+  evaluated_at: '2026-12-27T08:34:20.550337Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,5 +40,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:34.228448Z'
-indexed_at: '2026-12-20T07:46:34.228453Z'
+  fetched_at: '2026-12-27T08:34:20.550342Z'
+indexed_at: '2026-12-27T08:34:20.550347Z'

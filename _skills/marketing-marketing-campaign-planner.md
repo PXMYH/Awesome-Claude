@@ -25,10 +25,10 @@ category_display: Community
 source_repo: cbrock84/headcount
 source_path: plugins/marketing/skills/marketing-campaign-planner/SKILL.md
 source_url: https://github.com/cbrock84/headcount/blob/main/plugins/marketing/skills/marketing-campaign-planner/SKILL.md
-fetched_at: '2026-12-20T07:38:18.215538+00:00'
+fetched_at: '2026-12-27T08:18:21.564037+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.095005Z'
+  evaluated_at: '2026-12-27T08:34:21.401929Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.095010Z'
-indexed_at: '2026-12-20T07:46:36.095015Z'
+  fetched_at: '2026-12-27T08:34:21.401934Z'
+indexed_at: '2026-12-27T08:34:21.401939Z'
 ---

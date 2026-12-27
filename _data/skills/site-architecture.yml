@@ -12,17 +12,17 @@ prompt_preview: "---\nname: site-architecture\ndescription: \"When the user want
   \ navigation, URL patterns, and..."
 full_prompt_length: 13368
 tools_mentioned:
-- Go
 - go
+- Go
 category: community
 category_display: Community
 source_repo: coreyhaines31/marketingskills
 source_path: skills/site-architecture/SKILL.md
 source_url: https://github.com/coreyhaines31/marketingskills/blob/main/skills/site-architecture/SKILL.md
-fetched_at: '2026-12-20T07:38:49.127176+00:00'
+fetched_at: '2026-12-27T08:19:22.229991+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.572128Z'
+  evaluated_at: '2026-12-27T08:34:21.634102Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -36,5 +36,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.572132Z'
-indexed_at: '2026-12-20T07:46:36.572137Z'
+  fetched_at: '2026-12-27T08:34:21.634107Z'
+indexed_at: '2026-12-27T08:34:21.634112Z'

@@ -9,20 +9,20 @@ prompt_preview: "---\r\nname: 0xarchive\r\nversion: 1.23.1\r\ndescription: >\r\n
   \  Hyperliquid includes HIP-3 builder perps (/v1/hyperliquid/hip3), HIP-4 outcome\
   \ markets (/v1/hyperliquid/hip4), and Spot (/v1/hyperliquid/spot, e.g. HYPE-USDC).\r\
   \n  Covers orderbooks, trades, candles, fun..."
-full_prompt_length: 109754
+full_prompt_length: 109759
 tools_mentioned:
 - REST
-- WebSocket
 - go
+- WebSocket
 category: community
 category_display: Community
 source_repo: 0xArchiveIO/0xarchive-quant
 source_path: skills/query/SKILL.md
 source_url: https://github.com/0xArchiveIO/0xarchive-quant/blob/main/skills/query/SKILL.md
-fetched_at: '2026-12-20T07:34:51.043045+00:00'
+fetched_at: '2026-12-27T08:11:38.799100+00:00'
 evaluation:
   model: xiaomi/mimo-v2-flash:free
-  evaluated_at: '2026-12-20T07:46:08.997246Z'
+  evaluated_at: '2026-12-27T08:33:47.051979Z'
   prompt_quality:
     score: 3.0
     reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
@@ -37,5 +37,5 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:33.706628Z'
-indexed_at: '2026-12-20T07:46:33.706633Z'
+  fetched_at: '2026-12-27T08:34:20.026799Z'
+indexed_at: '2026-12-27T08:34:20.026823Z'

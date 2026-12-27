@@ -25,10 +25,10 @@ category_display: Community
 source_repo: mohitagw15856/pm-claude-skills
 source_path: skills/board-game-designer/SKILL.md
 source_url: https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/board-game-designer/SKILL.md
-fetched_at: '2026-12-20T07:40:57.576666+00:00'
+fetched_at: '2026-12-27T08:23:56.044669+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:38.261526Z'
+  evaluated_at: '2026-12-27T08:34:22.537910Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,6 +42,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:38.261532Z'
-indexed_at: '2026-12-20T07:46:38.261542Z'
+  fetched_at: '2026-12-27T08:34:22.537915Z'
+indexed_at: '2026-12-27T08:34:22.537924Z'
 ---

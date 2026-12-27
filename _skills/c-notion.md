@@ -36,10 +36,10 @@ category_display: Community
 source_repo: daxaur/openpaw
 source_path: skills/c-notion/SKILL.md
 source_url: https://github.com/daxaur/openpaw/blob/main/skills/c-notion/SKILL.md
-fetched_at: '2026-12-20T07:38:58.719670+00:00'
+fetched_at: '2026-12-27T08:19:39.127693+00:00'
 evaluation:
   model: default
-  evaluated_at: '2026-12-20T07:46:36.693504Z'
+  evaluated_at: '2026-12-27T08:34:21.696905Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -53,6 +53,6 @@ github_metrics:
   forks: 0
   open_issues: 0
   last_commit: null
-  fetched_at: '2026-12-20T07:46:36.693509Z'
-indexed_at: '2026-12-20T07:46:36.693514Z'
+  fetched_at: '2026-12-27T08:34:21.696910Z'
+indexed_at: '2026-12-27T08:34:21.696914Z'
 ---
