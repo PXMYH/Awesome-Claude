@@ -29,10 +29,10 @@ category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/fintech-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/fintech-engineer.md
-fetched_at: '2026-12-26T08:09:38.367798Z'
+fetched_at: '2026-12-28T09:21:01.446090Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.520017Z'
+  evaluated_at: '2026-12-28T09:22:04.930771Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.520043Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.930787Z'
 ---

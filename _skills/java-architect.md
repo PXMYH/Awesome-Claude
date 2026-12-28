@@ -23,10 +23,10 @@ prompt_preview: '---
   Spring Boot, microservices architecture, and reactive pro...'
 full_prompt_length: 7653
 tools_mentioned:
-- rest
-- JUnit
 - REST
+- rest
 - Kubernetes
+- JUnit
 - java
 - Java
 category: language-specialists
@@ -34,10 +34,10 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/java-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/java-architect.md
-fetched_at: '2026-12-26T08:09:16.157924Z'
+fetched_at: '2026-12-28T09:20:45.768174Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.363264Z'
+  evaluated_at: '2026-12-28T09:22:04.659362Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.363304Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.659387Z'
 ---

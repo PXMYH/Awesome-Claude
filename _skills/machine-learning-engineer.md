@@ -24,15 +24,15 @@ prompt_preview: '---
 full_prompt_length: 6502
 tools_mentioned:
 - Kubernetes
-category: data-ai
-category_display: Data Ai
+category: 05-data-ai
+category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/machine-learning-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/machine-learning-engineer.md
-fetched_at: '2026-12-27T08:16:17.464786+00:00'
+fetched_at: '2026-12-28T09:20:56.434123Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-27T08:34:20.931103Z'
+  evaluated_at: '2026-12-28T09:22:04.848144Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -42,10 +42,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.931114Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.848157Z'
 ---

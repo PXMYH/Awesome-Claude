@@ -28,10 +28,10 @@ category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/task-distributor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/task-distributor.md
-fetched_at: '2026-12-26T08:09:49.122737Z'
+fetched_at: '2026-12-28T09:21:08.995697Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.597692Z'
+  evaluated_at: '2026-12-28T09:22:05.066329Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.597715Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:05.066342Z'
 ---

@@ -39,10 +39,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/verification-before-completion/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md
-fetched_at: '2026-12-26T08:10:04.322844Z'
+fetched_at: '2026-12-28T09:21:19.065544Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.674899Z'
+  evaluated_at: '2026-12-28T09:22:05.198469Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -52,10 +52,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 343825
-  forks: 30447
-  open_issues: 254
+  stars: 344724
+  forks: 30556
+  open_issues: 255
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-26T08:10:07.456866Z'
-indexed_at: '2026-12-26T08:10:48.674920Z'
+  fetched_at: '2026-12-28T09:21:21.366398Z'
+indexed_at: '2026-12-28T09:22:05.198481Z'
 ---

@@ -22,15 +22,15 @@ prompt_preview: '---
   assets by crafting precise prompts and routing them...'
 full_prompt_length: 1892
 tools_mentioned: []
-category: developer-experience
-category_display: Developer Experience
+category: 06-developer-experience
+category_display: 06 Developer Experience
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/06-developer-experience/visual-asset-generator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/06-developer-experience/visual-asset-generator.md
-fetched_at: '2026-12-27T08:16:24.083150+00:00'
+fetched_at: '2026-12-28T09:21:00.420276Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-27T08:34:20.961201Z'
+  evaluated_at: '2026-12-28T09:22:04.915765Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.961212Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.915777Z'
 ---

@@ -32,10 +32,10 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/microservices-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/microservices-architect.md
-fetched_at: '2026-12-27T08:16:02.794813+00:00'
+fetched_at: '2026-12-28T09:20:42.924125Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-27T08:34:20.841919Z'
+  evaluated_at: '2026-12-28T09:22:04.609744Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.841930Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.609757Z'
 ---

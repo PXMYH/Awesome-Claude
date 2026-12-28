@@ -23,34 +23,35 @@ prompt_preview: '---
   building scalable, secure, and performant backend systems....'
 full_prompt_length: 6682
 tools_mentioned:
-- Node.js
-- PostgreSQL
+- Docker
 - Redis
 - Python
-- Docker
+- Node.js
+- PostgreSQL
 - Go
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/backend-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/backend-developer.md
-fetched_at: '2026-12-27T08:16:02.033034+00:00'
+fetched_at: '2026-12-28T09:20:41.917693Z'
 evaluation:
-  model: default
-  evaluated_at: '2026-12-27T08:34:20.835070Z'
+  model: xiaomi/mimo-v2-flash:free
+  evaluated_at: '2026-12-28T09:21:47.557953Z'
   prompt_quality:
     score: 3.0
-    reasoning: Not yet evaluated
+    reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
   usefulness:
     score: 3.0
-    reasoning: Not yet evaluated
+    reasoning: 'Evaluation error: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions'
   overall_rating: 3.0
-  summary: Pending evaluation
+  summary: Evaluation failed
+  tags_suggested: []
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.835080Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.591384Z'
 ---

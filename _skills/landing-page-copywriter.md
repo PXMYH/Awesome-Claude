@@ -23,15 +23,15 @@ prompt_preview: '---
   and microcopy, with emphasis on measurable conversion...'
 full_prompt_length: 7199
 tools_mentioned: []
-category: business-product
-category_display: Business Product
+category: 08-business-product
+category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/landing-page-copywriter.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/landing-page-copywriter.md
-fetched_at: '2026-12-27T08:16:30.714654+00:00'
+fetched_at: '2026-12-28T09:21:05.153662Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-27T08:34:20.998412Z'
+  evaluated_at: '2026-12-28T09:22:04.995443Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.998423Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.995455Z'
 ---

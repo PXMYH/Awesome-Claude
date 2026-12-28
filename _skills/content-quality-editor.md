@@ -21,15 +21,15 @@ prompt_preview: '---
   text and make it indistinguishable from writing by a thoughtful human. You use...'
 full_prompt_length: 2196
 tools_mentioned: []
-category: business-product
-category_display: Business Product
+category: 08-business-product
+category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/content-quality-editor.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/content-quality-editor.md
-fetched_at: '2026-12-27T08:16:30.048702+00:00'
+fetched_at: '2026-12-28T09:21:04.665284Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-27T08:34:20.990749Z'
+  evaluated_at: '2026-12-28T09:22:04.986562Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -39,10 +39,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27539
-  forks: 3163
-  open_issues: 15
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-27T08:33:36.818352Z'
-indexed_at: '2026-12-27T08:34:20.990762Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.986574Z'
 ---

@@ -23,10 +23,10 @@ prompt_preview: '---
   spans app...'
 full_prompt_length: 9735
 tools_mentioned:
-- Jest
-- react
-- JavaScript
 - TypeScript
+- Jest
+- JavaScript
+- react
 - typescript
 - React
 category: language-specialists
@@ -34,10 +34,10 @@ category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/expo-react-native-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/expo-react-native-expert.md
-fetched_at: '2026-12-26T08:09:15.262700Z'
+fetched_at: '2026-12-28T09:20:45.092347Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.355911Z'
+  evaluated_at: '2026-12-28T09:22:04.645385Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27529
-  forks: 3161
-  open_issues: 14
+  stars: 27568
+  forks: 3167
+  open_issues: 16
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-26T08:10:06.098693Z'
-indexed_at: '2026-12-26T08:10:48.355924Z'
+  fetched_at: '2026-12-28T09:21:20.287359Z'
+indexed_at: '2026-12-28T09:22:04.645398Z'
 ---

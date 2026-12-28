@@ -27,19 +27,19 @@ prompt_preview: '---
   services th...'
 full_prompt_length: 11092
 tools_mentioned:
-- Python
-- TypeScript
 - typescript
+- TypeScript
+- Python
 - python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/mcp-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md
-fetched_at: '2026-12-26T08:09:56.368854Z'
+fetched_at: '2026-12-28T09:21:13.868460Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-26T08:10:48.637784Z'
+  evaluated_at: '2026-12-28T09:22:05.135470Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,10 +49,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 212332
-  forks: 24755
-  open_issues: 1687
+  stars: 212939
+  forks: 24838
+  open_issues: 1694
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-26T08:10:06.739396Z'
-indexed_at: '2026-12-26T08:10:48.637808Z'
+  fetched_at: '2026-12-28T09:21:20.805438Z'
+indexed_at: '2026-12-28T09:22:05.135484Z'
 ---
