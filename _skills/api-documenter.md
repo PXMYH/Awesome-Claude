@@ -23,19 +23,19 @@ prompt_preview: '---
   code example generation, and documen...'
 full_prompt_length: 6328
 tools_mentioned:
+- REST
 - GraphQL
 - WebSocket
-- REST
 - gRPC
 category: 07-specialized-domains
 category_display: 07 Specialized Domains
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/07-specialized-domains/api-documenter.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/api-documenter.md
-fetched_at: '2026-12-28T09:21:00.703887Z'
+fetched_at: '2026-12-29T09:05:53.283623Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:04.918879Z'
+  evaluated_at: '2026-12-29T09:07:05.189489Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:04.918892Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.189551Z'
 ---

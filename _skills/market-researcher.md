@@ -28,10 +28,10 @@ category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/market-researcher.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/market-researcher.md
-fetched_at: '2026-12-28T09:21:10.235171Z'
+fetched_at: '2026-12-29T09:06:07.419425Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:05.087548Z'
+  evaluated_at: '2026-12-29T09:07:05.289829Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:05.087560Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.289848Z'
 ---

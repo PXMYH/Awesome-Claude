@@ -26,17 +26,17 @@ prompt_preview: '---
 full_prompt_length: 3073
 tools_mentioned:
 - JavaScript
-- TypeScript
 - React
+- TypeScript
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/web-artifacts-builder/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md
-fetched_at: '2026-12-28T09:21:15.305158Z'
+fetched_at: '2026-12-29T09:06:15.066322Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:05.153282Z'
+  evaluated_at: '2026-12-29T09:07:05.328982Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 212939
-  forks: 24838
+  stars: 213307
+  forks: 24870
   open_issues: 1694
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-28T09:21:20.805438Z'
-indexed_at: '2026-12-28T09:22:05.153295Z'
+  fetched_at: '2026-12-29T09:06:23.335311Z'
+indexed_at: '2026-12-29T09:07:05.329004Z'
 ---

@@ -28,10 +28,10 @@ category_display: 08 Business Product
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/08-business-product/project-manager.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/08-business-product/project-manager.md
-fetched_at: '2026-12-28T09:21:05.951689Z'
+fetched_at: '2026-12-29T09:06:00.822976Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:05.010243Z'
+  evaluated_at: '2026-12-29T09:07:05.245302Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:05.010257Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.245329Z'
 ---

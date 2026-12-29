@@ -22,20 +22,20 @@ prompt_preview: '---
   development, state management, security compliance,...'
 full_prompt_length: 6898
 tools_mentioned:
-- kubernetes
 - AWS
 - Kubernetes
-- Azure
 - GCP
+- kubernetes
+- Azure
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/terraform-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/terraform-engineer.md
-fetched_at: '2026-12-28T09:20:51.362187Z'
+fetched_at: '2026-12-29T09:05:40.032644Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:04.762165Z'
+  evaluated_at: '2026-12-29T09:07:05.093386Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,9 +45,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:04.762178Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.093415Z'

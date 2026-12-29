@@ -23,21 +23,21 @@ prompt_preview: '---
   delive...'
 full_prompt_length: 6948
 tools_mentioned:
-- kubernetes
 - Docker
 - AWS
 - Kubernetes
-- Azure
 - GCP
+- kubernetes
+- Azure
 category: infrastructure
 category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/devops-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/devops-engineer.md
-fetched_at: '2026-12-28T09:20:49.594371Z'
+fetched_at: '2026-12-29T09:05:37.690873Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:04.733150Z'
+  evaluated_at: '2026-12-29T09:07:05.075885Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:04.733163Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.075905Z'
 ---

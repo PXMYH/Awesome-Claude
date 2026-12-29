@@ -34,10 +34,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/brainstorming/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-fetched_at: '2026-12-28T09:21:16.180232Z'
+fetched_at: '2026-12-29T09:06:16.384151Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:05.162330Z'
+  evaluated_at: '2026-12-29T09:07:05.334539Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 344724
-  forks: 30556
-  open_issues: 255
+  stars: 345266
+  forks: 30599
+  open_issues: 252
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-28T09:21:21.366398Z'
-indexed_at: '2026-12-28T09:22:05.162342Z'
+  fetched_at: '2026-12-29T09:06:24.063229Z'
+indexed_at: '2026-12-29T09:07:05.334564Z'
 ---

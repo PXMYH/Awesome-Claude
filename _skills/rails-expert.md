@@ -23,25 +23,25 @@ prompt_preview: '---
   8.1, Ruby 3.2 through 3.4, and the modern Ra...'
 full_prompt_length: 13459
 tools_mentioned:
-- WebSocket
-- SQLite
 - Docker
-- JavaScript
-- ruby
-- GraphQL
-- react
-- Redis
-- Kubernetes
 - Ruby
+- react
+- Kubernetes
+- Redis
+- Mocha
+- JavaScript
+- GraphQL
+- WebSocket
+- ruby
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/rails-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/rails-expert.md
-fetched_at: '2026-12-28T09:20:47.350378Z'
+fetched_at: '2026-12-29T09:05:34.229985Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-28T09:22:04.693886Z'
+  evaluated_at: '2026-12-29T09:07:05.052544Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27568
-  forks: 3167
-  open_issues: 16
+  stars: 27584
+  forks: 3172
+  open_issues: 18
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-28T09:21:20.287359Z'
-indexed_at: '2026-12-28T09:22:04.693905Z'
+  fetched_at: '2026-12-29T09:06:22.614285Z'
+indexed_at: '2026-12-29T09:07:05.052568Z'
 ---
