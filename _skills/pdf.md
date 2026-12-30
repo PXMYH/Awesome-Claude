@@ -17,18 +17,18 @@ prompt_preview: '---
   license: Complete terms in LICENSE....'
 full_prompt_length: 8021
 tools_mentioned:
+- python
 - JavaScript
 - Python
-- python
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/pdf/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md
-fetched_at: '2026-12-29T09:06:13.247321Z'
+fetched_at: '2026-12-30T08:59:13.585103Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-29T09:07:05.320252Z'
+  evaluated_at: '2026-12-30T09:00:02.438755Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -38,10 +38,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 213307
-  forks: 24870
-  open_issues: 1694
+  stars: 213617
+  forks: 24916
+  open_issues: 1695
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-29T09:06:23.335311Z'
-indexed_at: '2026-12-29T09:07:05.320277Z'
+  fetched_at: '2026-12-30T08:59:20.524913Z'
+indexed_at: '2026-12-30T09:00:02.438777Z'
 ---

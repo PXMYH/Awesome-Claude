@@ -41,10 +41,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/finishing-a-development-branch/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md
-fetched_at: '2026-12-29T09:06:17.991440Z'
+fetched_at: '2026-12-30T08:59:16.735410Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-29T09:07:05.341626Z'
+  evaluated_at: '2026-12-30T09:00:02.459326Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -54,10 +54,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 345266
-  forks: 30599
+  stars: 345733
+  forks: 30643
   open_issues: 252
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-29T09:06:24.063229Z'
-indexed_at: '2026-12-29T09:07:05.341653Z'
+  fetched_at: '2026-12-30T08:59:21.074044Z'
+indexed_at: '2026-12-30T09:00:02.459348Z'
 ---

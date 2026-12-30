@@ -21,17 +21,17 @@ prompt_preview: '---
   throu...'
 full_prompt_length: 19735
 tools_mentioned:
-- javascript
 - Go
+- javascript
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/algorithmic-art/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md
-fetched_at: '2026-12-29T09:06:09.542146Z'
+fetched_at: '2026-12-30T08:59:10.334799Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-29T09:07:05.302306Z'
+  evaluated_at: '2026-12-30T09:00:02.421482Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 213307
-  forks: 24870
-  open_issues: 1694
+  stars: 213617
+  forks: 24916
+  open_issues: 1695
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-29T09:06:23.335311Z'
-indexed_at: '2026-12-29T09:07:05.302331Z'
+  fetched_at: '2026-12-30T08:59:20.524913Z'
+indexed_at: '2026-12-30T09:00:02.421522Z'
 ---
