@@ -28,10 +28,10 @@ category_display: 09 Meta Orchestration
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/09-meta-orchestration/memory-curator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/09-meta-orchestration/memory-curator.md
-fetched_at: '2026-12-30T08:59:06.967278Z'
+fetched_at: '2026-12-31T08:57:55.589347Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-30T09:00:02.391695Z'
+  evaluated_at: '2026-12-31T08:59:01.181959Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,10 +41,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27604
-  forks: 3175
+  stars: 27620
+  forks: 3174
   open_issues: 22
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-30T08:59:19.993562Z'
-indexed_at: '2026-12-30T09:00:02.391717Z'
+  fetched_at: '2026-12-31T08:58:17.319996Z'
+indexed_at: '2026-12-31T08:59:01.181971Z'
 ---

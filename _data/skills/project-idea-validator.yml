@@ -21,17 +21,17 @@ prompt_preview: '---
   wants. You operate on the fatal flaw hypothesis...'
 full_prompt_length: 6880
 tools_mentioned:
-- Go
 - go
+- Go
 category: 10-research-analysis
 category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/project-idea-validator.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/project-idea-validator.md
-fetched_at: '2026-12-30T08:59:09.003330Z'
+fetched_at: '2026-12-31T08:57:58.710746Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-30T09:00:02.410868Z'
+  evaluated_at: '2026-12-31T08:59:01.209472Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -41,9 +41,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27604
-  forks: 3175
+  stars: 27620
+  forks: 3174
   open_issues: 22
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-30T08:59:19.993562Z'
-indexed_at: '2026-12-30T09:00:02.410899Z'
+  fetched_at: '2026-12-31T08:58:17.319996Z'
+indexed_at: '2026-12-31T08:59:01.209484Z'

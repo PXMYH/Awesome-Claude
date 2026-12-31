@@ -24,21 +24,21 @@ prompt_preview: '---
 full_prompt_length: 11067
 tools_mentioned:
 - rest
-- React
 - Jest
 - SQLite
-- REST
 - TypeScript
 - GraphQL
+- REST
+- React
 category: core-development
 category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/mobile-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/mobile-developer.md
-fetched_at: '2026-12-30T08:58:41.198811Z'
+fetched_at: '2026-12-31T08:57:13.370420Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-30T09:00:02.131841Z'
+  evaluated_at: '2026-12-31T08:59:00.808420Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -48,10 +48,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27604
-  forks: 3175
+  stars: 27620
+  forks: 3174
   open_issues: 22
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-30T08:59:19.993562Z'
-indexed_at: '2026-12-30T09:00:02.131859Z'
+  fetched_at: '2026-12-31T08:58:17.319996Z'
+indexed_at: '2026-12-31T08:59:00.808431Z'
 ---

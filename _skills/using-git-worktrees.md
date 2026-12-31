@@ -28,20 +28,20 @@ prompt_preview: '---
 full_prompt_length: 8659
 tools_mentioned:
 - Go
-- pytest
+- Python
 - go
 - Rust
-- Python
+- pytest
 - Node.js
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/using-git-worktrees/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md
-fetched_at: '2026-12-30T08:59:18.289145Z'
+fetched_at: '2026-12-31T08:58:14.610967Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-30T09:00:02.469673Z'
+  evaluated_at: '2026-12-31T08:59:01.294155Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -51,10 +51,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 345733
-  forks: 30643
-  open_issues: 252
+  stars: 346355
+  forks: 30679
+  open_issues: 256
   last_commit: '2026-12-12'
-  fetched_at: '2026-12-30T08:59:21.074044Z'
-indexed_at: '2026-12-30T09:00:02.469687Z'
+  fetched_at: '2026-12-31T08:58:19.028150Z'
+indexed_at: '2026-12-31T08:59:01.294166Z'
 ---

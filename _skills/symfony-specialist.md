@@ -25,19 +25,19 @@ full_prompt_length: 10663
 tools_mentioned:
 - PHP
 - redis
-- docker
 - Redis
-- Docker
+- docker
 - php
+- Docker
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/symfony-specialist.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/symfony-specialist.md
-fetched_at: '2026-12-30T08:58:46.524275Z'
+fetched_at: '2026-12-31T08:57:21.731876Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-30T09:00:02.187003Z'
+  evaluated_at: '2026-12-31T08:59:00.887761Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27604
-  forks: 3175
+  stars: 27620
+  forks: 3174
   open_issues: 22
   last_commit: '2026-12-21'
-  fetched_at: '2026-12-30T08:59:19.993562Z'
-indexed_at: '2026-12-30T09:00:02.187028Z'
+  fetched_at: '2026-12-31T08:58:17.319996Z'
+indexed_at: '2026-12-31T08:59:00.887774Z'
 ---
