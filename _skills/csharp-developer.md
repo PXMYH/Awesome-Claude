@@ -26,17 +26,17 @@ tools_mentioned:
 - azure
 - Kubernetes
 - JavaScript
-- gRPC
 - Azure
+- gRPC
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/csharp-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/csharp-developer.md
-fetched_at: '2026-12-31T08:57:15.155663Z'
+fetched_at: '2027-01-01T09:17:56.744527Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-31T08:59:00.824095Z'
+  evaluated_at: '2027-01-01T09:19:30.982174Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27620
-  forks: 3174
-  open_issues: 22
-  last_commit: '2026-12-21'
-  fetched_at: '2026-12-31T08:58:17.319996Z'
-indexed_at: '2026-12-31T08:59:00.824107Z'
+  stars: 27634
+  forks: 3175
+  open_issues: 7
+  last_commit: '2026-12-31'
+  fetched_at: '2027-01-01T09:18:48.128050Z'
+indexed_at: '2027-01-01T09:19:30.982184Z'
 ---

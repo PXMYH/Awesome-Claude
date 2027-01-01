@@ -27,10 +27,10 @@ category_display: 10 Research Analysis
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/10-research-analysis/first-principles-thinking.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/10-research-analysis/first-principles-thinking.md
-fetched_at: '2026-12-31T08:57:58.218972Z'
+fetched_at: '2027-01-01T09:18:33.288321Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-31T08:59:01.204500Z'
+  evaluated_at: '2027-01-01T09:19:31.347430Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27620
-  forks: 3174
-  open_issues: 22
-  last_commit: '2026-12-21'
-  fetched_at: '2026-12-31T08:58:17.319996Z'
-indexed_at: '2026-12-31T08:59:01.204512Z'
+  stars: 27634
+  forks: 3175
+  open_issues: 7
+  last_commit: '2026-12-31'
+  fetched_at: '2027-01-01T09:18:48.128050Z'
+indexed_at: '2027-01-01T09:19:31.347441Z'
 ---

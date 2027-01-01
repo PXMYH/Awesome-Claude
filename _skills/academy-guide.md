@@ -12,17 +12,17 @@ prompt_preview: "---\nname: academy-guide\ndescription: >\n  Stop and check this
   \ connectors, MCP; requests about\n  rolling Clau..."
 full_prompt_length: 7715
 tools_mentioned:
-- go
 - rest
+- go
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/academy-guide/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md
-fetched_at: '2026-12-31T08:58:00.578200Z'
+fetched_at: '2027-01-01T09:18:35.822060Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-31T08:59:01.221795Z'
+  evaluated_at: '2027-01-01T09:19:31.367684Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -32,10 +32,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 213888
-  forks: 24958
-  open_issues: 1694
+  stars: 214135
+  forks: 24996
+  open_issues: 1697
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-31T08:58:18.158420Z'
-indexed_at: '2026-12-31T08:59:01.221806Z'
+  fetched_at: '2027-01-01T09:18:48.717471Z'
+indexed_at: '2027-01-01T09:19:31.367695Z'
 ---

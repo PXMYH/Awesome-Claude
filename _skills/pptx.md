@@ -20,17 +20,17 @@ tools_mentioned:
 - rest
 - Python
 - python
-- go
 - react
+- go
 category: official
 category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/pptx/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md
-fetched_at: '2026-12-31T08:58:06.326445Z'
+fetched_at: '2027-01-01T09:18:40.012024Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-31T08:59:01.251662Z'
+  evaluated_at: '2027-01-01T09:19:31.395644Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -40,10 +40,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 213888
-  forks: 24958
-  open_issues: 1694
+  stars: 214135
+  forks: 24996
+  open_issues: 1697
   last_commit: '2026-12-22'
-  fetched_at: '2026-12-31T08:58:18.158420Z'
-indexed_at: '2026-12-31T08:59:01.251677Z'
+  fetched_at: '2027-01-01T09:18:48.717471Z'
+indexed_at: '2027-01-01T09:19:31.395662Z'
 ---

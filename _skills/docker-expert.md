@@ -21,7 +21,7 @@ prompt_preview: '---
   optimizing, and securing production-grade container images and orchestration. Your
   focus spans multi-stage builds, image optimization, security hardening, and CI/CD
   integration with em...'
-full_prompt_length: 8150
+full_prompt_length: 8213
 tools_mentioned:
 - docker
 - kubernetes
@@ -31,10 +31,10 @@ category_display: Infrastructure
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/03-infrastructure/docker-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/docker-expert.md
-fetched_at: '2026-12-31T08:57:24.487047Z'
+fetched_at: '2027-01-01T09:18:04.553538Z'
 evaluation:
   model: default
-  evaluated_at: '2026-12-31T08:59:00.910954Z'
+  evaluated_at: '2027-01-01T09:19:31.061627Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,10 +44,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27620
-  forks: 3174
-  open_issues: 22
-  last_commit: '2026-12-21'
-  fetched_at: '2026-12-31T08:58:17.319996Z'
-indexed_at: '2026-12-31T08:59:00.910966Z'
+  stars: 27634
+  forks: 3175
+  open_issues: 7
+  last_commit: '2026-12-31'
+  fetched_at: '2027-01-01T09:18:48.128050Z'
+indexed_at: '2027-01-01T09:19:31.061637Z'
 ---
