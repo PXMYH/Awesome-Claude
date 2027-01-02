@@ -23,21 +23,21 @@ prompt_preview: '---
   optimization, and full-stack development with emphasis...'
 full_prompt_length: 6502
 tools_mentioned:
-- javascript
-- Vue
-- typescript
 - vue
-- JavaScript
+- Vue
+- javascript
+- typescript
 - TypeScript
+- JavaScript
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/vue-expert.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/vue-expert.md
-fetched_at: '2027-01-01T09:18:02.865829Z'
+fetched_at: '2027-01-02T08:47:27.208404Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.045514Z'
+  evaluated_at: '2027-01-02T08:49:06.678546Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:31.045525Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.678559Z'
 ---

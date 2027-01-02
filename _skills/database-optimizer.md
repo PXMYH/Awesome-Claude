@@ -23,19 +23,19 @@ prompt_preview: '---
   plan analysis, and system configuration with emphasis on...'
 full_prompt_length: 6553
 tools_mentioned:
-- PostgreSQL
 - MongoDB
-- MySQL
 - Redis
+- MySQL
+- PostgreSQL
 category: 05-data-ai
 category_display: 05 Data Ai
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/05-data-ai/database-optimizer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/database-optimizer.md
-fetched_at: '2027-01-01T09:18:13.562893Z'
+fetched_at: '2027-01-02T08:47:39.306131Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.150554Z'
+  evaluated_at: '2027-01-02T08:49:06.789007Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -45,10 +45,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:31.150564Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.789017Z'
 ---

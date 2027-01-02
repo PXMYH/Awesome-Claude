@@ -23,20 +23,20 @@ prompt_preview: '---
   Spring Cloud ecosystem, and enterprise integration wit...'
 full_prompt_length: 6590
 tools_mentioned:
-- REST
-- Kubernetes
-- Docker
-- java
 - Java
+- Docker
+- Kubernetes
+- java
+- REST
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/spring-boot-engineer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/spring-boot-engineer.md
-fetched_at: '2027-01-01T09:18:01.724094Z'
+fetched_at: '2027-01-02T08:47:25.954859Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.033800Z'
+  evaluated_at: '2027-01-02T08:49:06.666283Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:31.033810Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.666294Z'
 ---

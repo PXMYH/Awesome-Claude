@@ -22,24 +22,24 @@ prompt_preview: '---
   v2 data validation, dependency injection patterns,...'
 full_prompt_length: 6886
 tools_mentioned:
-- WebSocket
-- Python
-- GraphQL
-- FastAPI
 - python
-- fastapi
-- docker
-- pytest
 - gRPC
+- fastapi
+- Python
+- docker
+- WebSocket
+- FastAPI
+- GraphQL
+- pytest
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/fastapi-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/fastapi-developer.md
-fetched_at: '2027-01-01T09:17:58.107766Z'
+fetched_at: '2027-01-02T08:47:21.961108Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:30.996478Z'
+  evaluated_at: '2027-01-02T08:49:06.629595Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -49,9 +49,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:30.996489Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.629604Z'

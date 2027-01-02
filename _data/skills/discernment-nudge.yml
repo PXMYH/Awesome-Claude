@@ -18,10 +18,10 @@ category_display: Official Anthropic Skills
 source_repo: anthropics/skills
 source_path: skills/discernment-nudge/SKILL.md
 source_url: https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md
-fetched_at: '2027-01-01T09:18:37.533653Z'
+fetched_at: '2027-01-02T08:48:08.563133Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.379354Z'
+  evaluated_at: '2027-01-02T08:49:07.013419Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -31,9 +31,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 214135
-  forks: 24996
-  open_issues: 1697
+  stars: 214372
+  forks: 25016
+  open_issues: 1698
   last_commit: '2026-12-22'
-  fetched_at: '2027-01-01T09:18:48.717471Z'
-indexed_at: '2027-01-01T09:19:31.379366Z'
+  fetched_at: '2027-01-02T08:48:24.153436Z'
+indexed_at: '2027-01-02T08:49:07.013430Z'

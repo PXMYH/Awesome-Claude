@@ -26,18 +26,18 @@ prompt_preview: '---
   anything gets built....'
 full_prompt_length: 17707
 tools_mentioned:
-- rest
 - react
+- rest
 - go
 category: community
 category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/brainstorming/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md
-fetched_at: '2027-01-01T09:18:42.724475Z'
+fetched_at: '2027-01-02T08:48:15.538593Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.412027Z'
+  evaluated_at: '2027-01-02T08:49:07.045257Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -47,10 +47,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 346695
-  forks: 30724
-  open_issues: 257
+  stars: 347129
+  forks: 30761
+  open_issues: 258
   last_commit: '2026-12-12'
-  fetched_at: '2027-01-01T09:18:49.289503Z'
-indexed_at: '2027-01-01T09:19:31.412038Z'
+  fetched_at: '2027-01-02T08:48:24.905807Z'
+indexed_at: '2027-01-02T08:49:07.045268Z'
 ---

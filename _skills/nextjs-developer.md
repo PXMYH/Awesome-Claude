@@ -24,19 +24,19 @@ prompt_preview: '---
 full_prompt_length: 6626
 tools_mentioned:
 - React
-- typescript
 - Docker
-- TypeScript
 - react
+- typescript
+- TypeScript
 category: language-specialists
 category_display: Language Specialists
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/02-language-specialists/nextjs-developer.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/nextjs-developer.md
-fetched_at: '2027-01-01T09:17:59.756716Z'
+fetched_at: '2027-01-02T08:47:23.674604Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.012804Z'
+  evaluated_at: '2027-01-02T08:49:06.645772Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -46,10 +46,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:31.012814Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.645782Z'
 ---

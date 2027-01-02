@@ -22,8 +22,8 @@ prompt_preview: '---
   Your primary focus is creating...'
 full_prompt_length: 6384
 tools_mentioned:
-- graphql
 - REST
+- graphql
 - gRPC
 - Kubernetes
 category: core-development
@@ -31,10 +31,10 @@ category_display: Core Development
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_path: categories/01-core-development/microservices-architect.md
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/microservices-architect.md
-fetched_at: '2027-01-01T09:17:54.921649Z'
+fetched_at: '2027-01-02T08:47:18.504401Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:30.957313Z'
+  evaluated_at: '2027-01-02T08:49:06.599879Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -44,9 +44,9 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 27634
-  forks: 3175
+  stars: 27660
+  forks: 3178
   open_issues: 7
   last_commit: '2026-12-31'
-  fetched_at: '2027-01-01T09:18:48.128050Z'
-indexed_at: '2027-01-01T09:19:30.957324Z'
+  fetched_at: '2027-01-02T08:48:23.331267Z'
+indexed_at: '2027-01-02T08:49:06.599889Z'

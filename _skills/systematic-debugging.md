@@ -48,10 +48,10 @@ category_display: Community Skills
 source_repo: obra/superpowers
 source_path: skills/systematic-debugging/SKILL.md
 source_url: https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md
-fetched_at: '2027-01-01T09:18:45.351697Z'
+fetched_at: '2027-01-02T08:48:19.528198Z'
 evaluation:
   model: default
-  evaluated_at: '2027-01-01T09:19:31.430824Z'
+  evaluated_at: '2027-01-02T08:49:07.063536Z'
   prompt_quality:
     score: 3.0
     reasoning: Not yet evaluated
@@ -61,10 +61,10 @@ evaluation:
   overall_rating: 3.0
   summary: Pending evaluation
 github_metrics:
-  stars: 346695
-  forks: 30724
-  open_issues: 257
+  stars: 347129
+  forks: 30761
+  open_issues: 258
   last_commit: '2026-12-12'
-  fetched_at: '2027-01-01T09:18:49.289503Z'
-indexed_at: '2027-01-01T09:19:31.430836Z'
+  fetched_at: '2027-01-02T08:48:24.905807Z'
+indexed_at: '2027-01-02T08:49:07.063546Z'
 ---
